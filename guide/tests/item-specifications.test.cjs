@@ -8,7 +8,7 @@ test('equipment statistics are visible, searchable and linked to exact definitio
   const armor=data.topics.find(t=>t.sourceObjectType==='/obj/item/clothing/suit/roguetown/armor/plate');
   assert.ok(sword);assert.ok(armor);
   const html=context.specificationsHTML(sword);
-  assert.match(html,/Weapon &amp; shield<\/summary>/);assert.match(html,/<dt>Damage<\/dt>/);assert.match(html,/>22</);assert.match(html,/Attacks — standard grip/);
+  assert.match(html,/Weapon &amp; shield<\/summary>/);assert.match(html,/<dt>Damage<\/dt>/);assert.match(html,/>22</);assert.match(html,/Attacks — either grip/);assert.doesNotMatch(html,/wielded grip/,"identical grips are listed once");
   assert.match(context.specificationsHTML(armor),/Chest, Groin, Vitals/);
   const indexed=core.indexTopics([sword]);assert.equal(core.search(indexed,{query:'parry defense'}).length,1);
   for(const t of data.topics)for(const g of t.itemProperties?.useCases||[]){
