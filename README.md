@@ -4,7 +4,7 @@ Two browser tools for Ratwood: a Flavor Text Workshop and a searchable player's 
 
 The player's field guide is a **work in progress**: a quick reference built from the game's code, not a replacement for the community's own guides or the [Ratwood wiki](https://wiki.ratwood.rip/).
 
-**AI disclosure.** This project was built with the help of AI assistants, ChatGPT (OpenAI) and Claude (Anthropic), which wrote much of the code and drafted guide text under the creator's direction and review. Guide entries are generated from the Ratwood source by scripts; see [credits](credits.html) for details.
+**AI disclosure.** This project was built with the help of AI assistants, ChatGPT (OpenAI) and Claude (Anthropic), which wrote much of the code and drafted guide text under my direction and review. Guide entries are generated from the Ratwood source by scripts; see [credits](credits.html) for details.
 
 This is an independent player project, unaffiliated with the Ratwood maintainers. See [credits and sources](credits.html), [source notices](NOTICE.md), and the [guide instructions](guide/README.md).
 
