@@ -73,13 +73,15 @@ test('filter controls update actual catalogue results, reset, and hide on an art
   assert.match(view.innerHTML,/class="start"/,'a fresh visit opens on the start page');assert.equal(bar.hidden,true);
   for(const [name,value] of [['quality','Fine'],['method','Baking']]){const control=controls.find(c=>c.dataset.filter===name);control.value=value;host.listeners.change({target:control});}
   const ids=html=>[...html.matchAll(/class="item-tile"[^>]*data-topic="([^"]+)"/g)].map(m=>m[1]);
-  assert.deepEqual(ids(view.innerHTML),core.search(topics,{section:'items',category:'Dishes',quality:'Fine',method:'Baking'}).slice(0,96).map(t=>t.id));
+  const expected=core.groupVariants(core.search(topics,{section:'items',category:'Dishes',quality:'Fine',method:'Baking'})).slice(0,96);
+  assert.deepEqual(ids(view.innerHTML),expected.filter(t=>!t.members).map(t=>t.id));
+  assert.equal((view.innerHTML.match(/data-family="/g)||[]).length,expected.filter(t=>t.members).length);
   assert.equal(bar.hidden,false);assert.equal(clear.disabled,false);
   const button={dataset:{},closest(){return this;},hasAttribute:name=>name==='data-clear-filters'};
   host.listeners.click({target:button});assert.ok(controls.every(c=>c.value===''));assert.equal(clear.disabled,true);
   panel.navigate('sheet-7-r38');assert.equal(bar.hidden,true);assert.match(view.innerHTML,/recipe-panel/);
   const back={dataset:{},closest(){return this;},hasAttribute:name=>name==='data-back'};
-  host.listeners.click({target:back});assert.equal(bar.hidden,false);
+  host.listeners.click({target:back});assert.equal(bar.hidden,true,'filters stay folded without active filters');assert.match(view.innerHTML,/data-toggle-filters/);
 });
 
 test('filter choices belong to the current category and compatible routes',()=>{
@@ -96,4 +98,13 @@ test('filter choices belong to the current category and compatible routes',()=>{
   assert.deepEqual(core.filterOptions(rows,{bookmarksOnly:true,bookmarks:new Set(['armor'])}).method,['Smithing']);
   for(const [field,values] of Object.entries(core.filterOptions(rows,{category:'Dishes'})))for(const value of values)
     assert.ok(core.search(rows,{category:'Dishes',[field]:value}).length,field+' '+value);
+});
+
+test('variant families fold only three or more look-alike entries and keep each member',()=>{
+  assert.equal(core.variantFamily('Dot Tart with Plums'),'Dot Tart');assert.equal(core.variantFamily('Floor (Hexstone)'),'Floor');
+  assert.equal(core.variantFamily('Sliced Pear Bookbread'),'Sliced Bookbread');assert.equal(core.variantFamily('Fish Stew'),'');
+  const rows=[{title:'Bread'},{title:'Pie (Meat)'},{title:'Pie (Fish)'},{title:'Cake'},{title:'Pie (Poison Berry)'},{title:'Curtain (Red)'},{title:'Curtain (Blue)'}];
+  const out=core.groupVariants(rows);
+  assert.deepEqual(out.map(r=>r.members?'family:'+r.family:r.title),['Bread','family:Pie','Cake','Curtain (Red)','Curtain (Blue)']);
+  assert.equal(out[1].members.length,3);
 });

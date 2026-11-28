@@ -192,6 +192,20 @@
     if(/\bbarrel\b/.test(normalize(topic.title)))return 'barrel';
     return liquidIcon(topic)||({'Dishes':'food','Prepared ingredients':'ingredient','Ingredients':'ingredient','Plants & crops':'plant','Alchemy ingredients':'flask','Alchemy products':'flask','Tools & stations':'tool','Materials':'material','Armor':'armor','Clothing & armor':'armor','Weapons':'weapon','Construction':'construction'}[topic.category]||'item');
   }
-  const api={normalize,escapeHTML,safeURL,indexTopics,search,suggestions,recipeRoutes,materialTotals,routeSummary,parseBookmarkBackup,readBookmarks,writeBookmarks,floatingController,preparationTree,liquidIcon,placeholderIcon,recipeProfile,recipeSummary,filterOptions,itemTags,inCategory,itemSummary};
+  // Variants that differ only in a filling, colour or design: "Dot Tart with Plums", "Floor (Hexstone)", "Sliced Pear Bookbread".
+  function variantFamily(title){
+    const t=String(title||'');let m;
+    if((m=t.match(/^(.+?) with .+$/))||(m=t.match(/^(.+?) \([^()]+\)$/)))return m[1];
+    if((m=t.match(/^(Sliced |Raw |Uncooked )?(?:.+ )?(Bookbread|Handpie)$/)))return (m[1]||'')+m[2];
+    return '';
+  }
+  // Fold rows into families of three or more, keeping the position of each family's first member.
+  function groupVariants(rows){
+    const counts=new Map();for(const t of rows){const k=variantFamily(t.title);if(k)counts.set(k,(counts.get(k)||0)+1);}
+    const families=new Map(),out=[];
+    for(const t of rows){const k=variantFamily(t.title);if(!k||counts.get(k)<3){out.push(t);continue;}if(!families.has(k)){const f={family:k,title:k,members:[]};families.set(k,f);out.push(f);}families.get(k).members.push(t);}
+    return out;
+  }
+  const api={variantFamily,groupVariants,normalize,escapeHTML,safeURL,indexTopics,search,suggestions,recipeRoutes,materialTotals,routeSummary,parseBookmarkBackup,readBookmarks,writeBookmarks,floatingController,preparationTree,liquidIcon,placeholderIcon,recipeProfile,recipeSummary,filterOptions,itemTags,inCategory,itemSummary};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.GuideCore=api;
 })(globalThis);
