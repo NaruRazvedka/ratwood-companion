@@ -26,7 +26,7 @@
   <link rel="stylesheet" href="styles.css">
   <script defer src="parser.js"></script>
   <script defer src="gradient.js"></script>
-  <script defer src="app.js"></script>
+  <script defer src="palette.js"></script><script defer src="app.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#editor">Skip to editor</a>
@@ -51,18 +51,19 @@
           <h3 class="small-label">PICK A COLOR</h3>
           <div class="rail-buttons">
             <button id="pick-screen" hidden title="Pick a color from anywhere on screen. Hold Shift for the gradient end.">From screen</button>
-            <label class="file-button">From image<input id="pick-image" type="file" accept="image/*"></label>
-          </div>
-          <div id="image-picker" class="image-picker" hidden>
-            <p class="rail-hint">Click for the start color, right-click for the gradient end. Paste or drop an image anytime.</p>
-            <canvas id="pick-canvas"></canvas>
-            <button id="close-image">Close image</button>
+            <button id="open-image">From image</button>
           </div>
         </section>
         <section class="rail-block rail-symbols">
-          <h3 class="small-label">SYMBOLS &amp; TEMPLATES</h3>
+          <h3 class="small-label">SYMBOLS</h3>
           <div id="symbol-tabs" class="symbol-tabs" role="group" aria-label="Symbol groups"></div>
           <div id="symbol-grid" class="symbol-grid"></div>
+        </section>
+        <section class="rail-block rail-decor">
+          <h3 class="small-label">DECORATIONS</h3>
+          <div id="deco-tabs" class="symbol-tabs" role="group" aria-label="Decoration groups"></div>
+          <p id="deco-hint" class="rail-hint"></p>
+          <div id="deco-grid" class="deco-grid"></div>
         </section>
       </aside>
     <div class="workspace-heading">
@@ -165,6 +166,29 @@
       <p>Use a backslash to escape supported formatting characters, for example <code>\*literal asterisks\*</code>. Use Ctrl+Z to undo edits. Each tab is copied separately.</p>
     </details>
     <footer class="page-footer"><span>Made for the details that make a character.</span><a href="README.md">Source, compatibility & license ↗</a></footer>
+  <dialog id="image-dialog" class="image-dialog" aria-labelledby="image-dialog-title">
+    <div class="image-dialog-head"><h2 id="image-dialog-title">Pick a color from an image</h2><label class="file-button">Open image<input id="pick-image" type="file" accept="image/*"></label><button id="close-image" aria-label="Close">✕</button></div>
+    <div class="image-dialog-body">
+      <div class="pick-stage" id="pick-stage">
+        <p id="pick-empty" class="pick-empty">Open, paste or drop an image here.</p>
+        <canvas id="pick-canvas" tabindex="0" aria-label="Image. Move the pointer or use the arrow keys, Shift for bigger steps, Enter to pick."></canvas>
+        <div id="loupe" class="loupe" hidden><canvas id="loupe-canvas" width="132" height="132"></canvas><span id="loupe-hex"></span></div>
+      </div>
+      <aside class="pick-panel">
+        <h3 class="small-label">SELECTED COLOR</h3>
+        <div id="picked-swatch" class="picked-swatch"></div>
+        <dl class="picked-values">
+          <div><dt>HEX</dt><dd><code id="picked-hex">—</code><button data-copy="picked-hex">Copy</button></dd></div>
+          <div><dt>RGB</dt><dd><code id="picked-rgb">—</code><button data-copy="picked-rgb">Copy</button></dd></div>
+          <div><dt>HSL</dt><dd><code id="picked-hsl">—</code><button data-copy="picked-hsl">Copy</button></dd></div>
+        </dl>
+        <div class="picked-actions"><button id="use-start">Use as start color</button><button id="use-end">Use as gradient end</button><button id="add-palette">Add to palette</button></div>
+        <h3 class="small-label">PALETTE</h3>
+        <p class="rail-hint">Colors from the image. Click one to select it.</p>
+        <div id="image-palette" class="image-palette"></div>
+      </aside>
+    </div>
+  </dialog>
   </main>
 </body>
 </html>
