@@ -400,3 +400,15 @@ test('image palette keeps the most common, clearly different colors and skips tr
   const data = Uint8ClampedArray.from([...Array(50)].flatMap(() => px(200, 30, 30)).concat([...Array(30)].flatMap(() => px(30, 30, 200)), [...Array(20)].flatMap(() => px(202, 32, 31)), [...Array(90)].flatMap(() => px(0, 255, 0, 0))));
   assert.deepEqual(dominantColors(data, 10), ['C81E1E', '1E1EC8'], 'near-duplicates merge and transparent pixels are ignored');
 });
+
+test('a pasted hex color with # or spaces is accepted', async () => {
+  const app = setup();
+  for (const [field, pasted] of [['hex-color', ' #E39C9F '], ['gradient-hex', '#a1b2c3']]) {
+    app.get(field).value = pasted;
+    await app.get(field).fire('input');
+    assert.equal(app.get(field).value, pasted.replace(/[#\s]/g, ''));
+    assert.notEqual(app.get(field).attributes['aria-invalid'], 'true');
+  }
+  await app.get('apply-color').fire('click');
+  assert.equal(app.editor.value, '-=E39C9F=-');
+});

@@ -177,6 +177,9 @@
       updateGradientSwatch();
     });
     $(hex).addEventListener('input', () => {
+      // pasted colors often carry a # or spaces ("#E39C9F"); keep just the six digits
+      const cleaned = $(hex).value.replace(/[#\s]/g, '').slice(0, 6);
+      if (cleaned !== $(hex).value) $(hex).value = cleaned;
       if (validColor(hex, status)) $(picker).value = '#' + $(hex).value;
       updateGradientSwatch();
     });
