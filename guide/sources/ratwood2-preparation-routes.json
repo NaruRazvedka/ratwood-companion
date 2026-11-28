@@ -16659,6 +16659,650 @@
     "difficulty": "2"
   },
   {
+    "id": "prep-c581531892d209",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/chastity_belt_iron",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/chastity/chastity_belt",
+    "outputName": "chastity insertable",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/iron",
+        "amount": 1,
+        "name": "iron bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 1"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat iron bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Chastity Insertable, Iron\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L8",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L8"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Chastity Insertable, Iron",
+    "skill": "Blacksmithing",
+    "difficulty": "1"
+  },
+  {
+    "id": "prep-7684b8113abfab",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/chastity_belt_anal_steel",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/chastity/chastity_belt/anal",
+    "outputName": "chastity insertable with anal shield",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/steel",
+        "amount": 1,
+        "name": "steel bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 2"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat steel bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Chastity Insertable with Anal Shield, Steel\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L22",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L22"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Chastity Insertable with Anal Shield, Steel",
+    "skill": "Blacksmithing",
+    "difficulty": "2"
+  },
+  {
+    "id": "prep-404d6fe8ce6b1c",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/chastity_belt_spiked_steel",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/chastity/chastity_belt/spiked",
+    "outputName": "spiked chastity insertable",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/steel",
+        "amount": 1,
+        "name": "steel bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 3"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat steel bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Spiked Chastity Insertable, Steel\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L43",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L43"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Spiked Chastity Insertable, Steel",
+    "skill": "Blacksmithing",
+    "difficulty": "3"
+  },
+  {
+    "id": "prep-6a189bcc84a4a6",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/chastity_belt_spiked_anal_steel",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/chastity/chastity_belt/spiked_anal",
+    "outputName": "spiked chastity insertable with anal shield",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/steel",
+        "amount": 1,
+        "name": "steel bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 4"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat steel bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Spiked Chastity Insertable with Anal Shield, Steel\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L85",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L85"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Spiked Chastity Insertable with Anal Shield, Steel",
+    "skill": "Blacksmithing",
+    "difficulty": "4"
+  },
+  {
+    "id": "prep-f3bf1083f3699a",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/chastity_cage_iron",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/chastity/chastity_cage",
+    "outputName": "chastity cage",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/iron",
+        "amount": 1,
+        "name": "iron bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 1"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat iron bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Chastity Cage, Iron\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L1",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L1"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Chastity Cage, Iron",
+    "skill": "Blacksmithing",
+    "difficulty": "1"
+  },
+  {
+    "id": "prep-1abb0a2252574d",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/chastity_cage_anal_steel",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/chastity/chastity_cage/anal",
+    "outputName": "chastity cage with anal shield",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/steel",
+        "amount": 1,
+        "name": "steel bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 2"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat steel bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Chastity Cage with Anal Shield, Steel\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L15",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L15"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Chastity Cage with Anal Shield, Steel",
+    "skill": "Blacksmithing",
+    "difficulty": "2"
+  },
+  {
+    "id": "prep-16e8c9e8e07c37",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/chastity_cage_flat_steel",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/chastity/chastity_cage/flat",
+    "outputName": "flat chastity cage",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/steel",
+        "amount": 1,
+        "name": "steel bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 2"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat steel bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Flat Chastity Cage, Steel\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L57",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L57"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Flat Chastity Cage, Steel",
+    "skill": "Blacksmithing",
+    "difficulty": "2"
+  },
+  {
+    "id": "prep-8a0ed216c23aba",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/chastity_cage_flat_anal_steel",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/chastity/chastity_cage/flat/anal",
+    "outputName": "flat chastity cage with anal shield",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/steel",
+        "amount": 1,
+        "name": "steel bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 3"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat steel bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Flat Chastity Cage with Anal Shield, Steel\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L64",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L64"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Flat Chastity Cage with Anal Shield, Steel",
+    "skill": "Blacksmithing",
+    "difficulty": "3"
+  },
+  {
+    "id": "prep-98208ac3650b94",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/chastity_cage_flat_spiked_steel",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/chastity/chastity_cage/flat/spiked",
+    "outputName": "spiked flat chastity cage",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/steel",
+        "amount": 1,
+        "name": "steel bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 3"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat steel bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Spiked Flat Chastity Cage, Steel\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L71",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L71"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Spiked Flat Chastity Cage, Steel",
+    "skill": "Blacksmithing",
+    "difficulty": "3"
+  },
+  {
+    "id": "prep-316b67a62059c7",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/chastity_cage_flat_spiked_anal_steel",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/chastity/chastity_cage/flat/spiked_anal",
+    "outputName": "spiked flat chastity cage with anal shield",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/steel",
+        "amount": 1,
+        "name": "steel bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 4"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat steel bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Spiked Flat Chastity Cage with Anal Shield, Steel\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L78",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L78"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Spiked Flat Chastity Cage with Anal Shield, Steel",
+    "skill": "Blacksmithing",
+    "difficulty": "4"
+  },
+  {
+    "id": "prep-394da132ad627b",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/chastity_cage_spiked_steel",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/chastity/chastity_cage/spiked",
+    "outputName": "spiked chastity cage",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/steel",
+        "amount": 1,
+        "name": "steel bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 3"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat steel bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Spiked Chastity Cage, Steel\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L36",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L36"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Spiked Chastity Cage, Steel",
+    "skill": "Blacksmithing",
+    "difficulty": "3"
+  },
+  {
+    "id": "prep-b68ef6cecf7b96",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/chastity_cage_spiked_anal_steel",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/chastity/chastity_cage/spiked_anal",
+    "outputName": "spiked chastity cage with anal shield",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/steel",
+        "amount": 1,
+        "name": "steel bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 4"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat steel bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Spiked Chastity Cage with Anal Shield, Steel\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L50",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L50"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Spiked Chastity Cage with Anal Shield, Steel",
+    "skill": "Blacksmithing",
+    "difficulty": "4"
+  },
+  {
+    "id": "prep-402f29f8992def",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/chastity_intersex_steel",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/chastity/intersex",
+    "outputName": "intersex chastity device",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/steel",
+        "amount": 1,
+        "name": "steel bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 2"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat steel bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Combination Chastity Device, Steel\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L29",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L29"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Combination Chastity Device, Steel",
+    "skill": "Blacksmithing",
+    "difficulty": "2"
+  },
+  {
+    "id": "prep-c5683e91305fc5",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/chastity_intersex_spiked_steel",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/chastity/intersex/spiked",
+    "outputName": "spiked intersex chastity device",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/steel",
+        "amount": 1,
+        "name": "steel bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 4"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat steel bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Spiked Combination Chastity Device, Steel\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L92",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L92"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Spiked Combination Chastity Device, Steel",
+    "skill": "Blacksmithing",
+    "difficulty": "4"
+  },
+  {
     "id": "prep-9ebf0fe86abce3",
     "method": "Crafting menu",
     "recipeType": "/datum/crafting_recipe/roguetown/leather/sophisticated_coat",
@@ -64646,6 +65290,369 @@
     "recipeName": "bone die (d8)",
     "skill": "Crafting",
     "difficulty": "2"
+  },
+  {
+    "id": "prep-858606af9c1155",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/blacksteel_dildo",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/dildo/blacksteel",
+    "outputName": "unfinished dildo",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/blacksteel",
+        "amount": 1,
+        "name": "blacksteel bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 0"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat blacksteel bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Dildo, Blacksteel (x3)\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L48",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L48"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 3,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Dildo, Blacksteel (x3)",
+    "skill": "Blacksmithing",
+    "difficulty": "0"
+  },
+  {
+    "id": "prep-a3ce9b1e72ed40",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/bronze_dildo",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/dildo/bronze",
+    "outputName": "unfinished dildo",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/bronze",
+        "amount": 1,
+        "name": "bronze bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 0"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat bronze bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Dildo, Bronze (x3)\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L27",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L27"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 3,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Dildo, Bronze (x3)",
+    "skill": "Blacksmithing",
+    "difficulty": "0"
+  },
+  {
+    "id": "prep-ccf7e971b5acd0",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/copper_dildo",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/dildo/copper",
+    "outputName": "unfinished dildo",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/copper",
+        "amount": 1,
+        "name": "copper bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 0"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat copper bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Dildo, Copper (x3)\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L13",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L13"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 3,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Dildo, Copper (x3)",
+    "skill": "Blacksmithing",
+    "difficulty": "0"
+  },
+  {
+    "id": "prep-aa2ed9f10980d4",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/gold_dildo",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/dildo/gold",
+    "outputName": "unfinished dildo",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/gold",
+        "amount": 1,
+        "name": "gold bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 0"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat gold bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Dildo, Gold (x3)\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L41",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L41"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 3,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Dildo, Gold (x3)",
+    "skill": "Blacksmithing",
+    "difficulty": "0"
+  },
+  {
+    "id": "prep-dd1dd2bf168bb3",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/iron_dildo",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/dildo/iron",
+    "outputName": "unfinished dildo",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/iron",
+        "amount": 1,
+        "name": "iron bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 0"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat iron bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Dildo, Iron (x3)\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L6",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L6"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 3,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Dildo, Iron (x3)",
+    "skill": "Blacksmithing",
+    "difficulty": "0"
+  },
+  {
+    "id": "prep-9457cc85fdfd21",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/silver_dildo",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/dildo/silver",
+    "outputName": "unfinished dildo",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/silver",
+        "amount": 1,
+        "name": "silver bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 0"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat silver bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Dildo, Silver (x3)\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L34",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L34"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 3,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Dildo, Silver (x3)",
+    "skill": "Blacksmithing",
+    "difficulty": "0"
+  },
+  {
+    "id": "prep-e8327ae6fe1c02",
+    "method": "Smithing",
+    "recipeType": "/datum/anvil_recipe/steel_dildo",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/dildo/steel",
+    "outputName": "unfinished dildo",
+    "ingredients": [
+      {
+        "type": "/obj/item/ingot/steel",
+        "amount": 1,
+        "name": "steel bar"
+      }
+    ],
+    "requirements": [
+      "Forge",
+      "Anvil",
+      "Hammer",
+      "Tongs",
+      "Water for quenching",
+      "Skill: Blacksmithing",
+      "Recipe difficulty: 0"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Heat steel bar in a forge and transfer it to the anvil with tongs.",
+      "Select \"Dildo, Steel (x3)\" and hammer the workpiece.",
+      "Finish the forging stages and quench the finished workpiece as prompted."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L20",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L20"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 3,
+    "gaps": [],
+    "priority": 2,
+    "alternateBlankType": null,
+    "recipeName": "Dildo, Steel (x3)",
+    "skill": "Blacksmithing",
+    "difficulty": "0"
+  },
+  {
+    "id": "prep-a54c450a0b4253",
+    "method": "Crafting menu",
+    "recipeType": "/datum/crafting_recipe/roguetown/wood_dildo",
+    "inputType": null,
+    "inputName": null,
+    "outputType": "/obj/item/dildo/wood",
+    "outputName": "unfinished dildo",
+    "ingredients": [
+      {
+        "type": "/obj/item/grown/log/tree/small",
+        "amount": 1,
+        "name": "small log"
+      }
+    ],
+    "requirements": [
+      "Skill: Crafting",
+      "Recipe difficulty: 1"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Gather the listed materials and keep the listed tools within reach.",
+      "Open the crafting menu and select \"wooden dildo\".",
+      "Meet the listed skill/trait requirements and complete the crafting action."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L1",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L1"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 2,
+    "knowledgeRequired": false,
+    "recipeName": "wooden dildo",
+    "skill": "Crafting",
+    "difficulty": "1"
   },
   {
     "id": "prep-08127ab1d3880e",

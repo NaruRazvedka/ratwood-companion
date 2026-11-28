@@ -115,3 +115,24 @@ test('requirement lists do not repeat a skill already named',()=>{
   const tools=core.routeSummary(sword,route).tools;
   assert.ok(tools.includes('Skill: Weaponsmithing'));assert.ok(!tools.includes('Weaponsmithing'),tools.join(' · '));
 });
+
+test('adult entries stay out of search and links until the reader turns them on',()=>{
+  class Element{
+    constructor(){this.listeners={};this.dataset={};this.value='';this.classList={toggle(){},add(){}};this.innerHTML='';}
+    addEventListener(name,fn){this.listeners[name]=fn;}
+    setAttribute(){} removeAttribute(){} focus(){} before(){}
+    querySelector(){return new Element();}querySelectorAll(){return [];}
+  }
+  const selectors=Object.fromEntries(['.menu-view','.category-list','.mobile-categories','.saved-nav','.saved-nav span','.app-notice','input','.quick-results'].map(k=>[k,new Element()]));
+  const host=new Element();host.querySelector=s=>selectors[s]||new Element();
+  const asked=[];
+  const doc={createElement:()=>new Element(),addEventListener(){},defaultView:{scrollTo(){},confirm:m=>{asked.push(m);return true;}}};
+  const panel=renderers().mount(doc,host),view=selectors['.menu-view'],input=selectors.input;
+  input.value='chastity cage';input.listeners.input({target:input});
+  assert.doesNotMatch(view.innerHTML,/Chastity Cage/,'hidden while off');
+  const toggle={dataset:{},closest(){return this;},hasAttribute:name=>name==='data-adult-toggle'};host.listeners.click({target:toggle});
+  assert.equal(asked.length,1,'turning it on asks for age once');
+  input.listeners.input({target:input});
+  assert.match(view.innerHTML,/Chastity Cage/,'shown once on');
+  const adult=topics.find(t=>t.adult&&t.section==='items');assert.equal(adult.category,'Adult');
+});

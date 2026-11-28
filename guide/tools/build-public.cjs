@@ -46,7 +46,7 @@ function writeBundles(data){
     const filename='details/'+bucket+'.js';
     if(!buckets.has(filename))buckets.set(filename,{});
     buckets.get(filename)[t.id]=t;summary.detailBundles[t.id]=filename;
-    const out={};for(const field of ['id','title','kind','section','category','summary','aliases','sprite','status','availability'])if(t[field]!==undefined)out[field]=t[field];
+    const out={};for(const field of ['id','title','kind','section','category','summary','aliases','sprite','status','availability','adult'])if(t[field]!==undefined)out[field]=t[field];
     out.browseTags=core.itemTags(t);
     out.searchKey=[...new Set(core.indexTopics([t])[0].searchKey.split(' '))].join(' ');
     out.recipeProfile=core.recipeProfile(t);out.detailLoaded=false;
@@ -109,6 +109,7 @@ function main(){
   }
   const clean=sanitize(data);
   require('./readability.cjs').apply(clean);
+  require('./adult-content.cjs').apply(clean);
   clean.updated=clean.currentSource?.reviewed||clean.updated;
   const audit=require('./recipe-audit.cjs');
   const declarations=fs.existsSync(path.join(root,'sources/ratwood2-preparation-routes.json'))?load('ratwood2-preparation-routes.json'):[];

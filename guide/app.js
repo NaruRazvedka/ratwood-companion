@@ -23,6 +23,9 @@
     if(icon)return `<img class="item-sprite liquid-icon" src="${esc(new URL('assets/icons/'+icon+'.svg',location.href).href)}" alt="${esc(iconNames[icon])} icon" title="${esc(iconNames[icon])} · guide icon" loading="lazy">`;
     return `<img class="item-sprite" src="${esc(new URL(t.sprite,location.href).href)}" alt="" loading="lazy" data-sprite-fallback="${esc(core.placeholderIcon(t))}">`;
   }
+  const adultKey='ratwood-guide-adult';let showAdult=false;
+  try{showAdult=storage.getItem(adultKey)==='on';}catch{showAdult=false;}
+  const visible=t=>Boolean(t)&&(showAdult||!t.adult);
   const recentKey='ratwood-guide-recent';let recent=[];
   try{recent=JSON.parse(storage.getItem(recentKey)||'[]').filter(id=>byId.has(id)).slice(0,8);}catch{recent=[];}
   function remember(id){recent=[id,...recent.filter(r=>r!==id)].slice(0,8);try{storage.setItem(recentKey,JSON.stringify(recent));}catch{}}
@@ -117,7 +120,7 @@
   function relationshipsHTML(t){
     const names={obtainedFrom:'Obtained from / prepared with',equipment:'Required equipment',usedIn:'Used in',system:'System guide'},groups=t.relationships;
     if(!groups)return '';
-    return `<section class="typed-relationships"><h2>Connections</h2>${Object.entries(names).map(([key,label])=>{const ids=(groups[key]||[]).filter(id=>byId.has(id));if(!ids.length)return '';return `<div><h3>${label}</h3><div class="chips">${ids.slice(0,6).map(id=>chipHTML(byId.get(id))).join('')}</div>${ids.length>6?`<details><summary>Show ${ids.length-6} more</summary><div class="chips">${ids.slice(6).map(id=>chipHTML(byId.get(id))).join('')}</div></details>`:''}</div>`;}).join('')}</section>`;
+    return `<section class="typed-relationships"><h2>Connections</h2>${Object.entries(names).map(([key,label])=>{const ids=(groups[key]||[]).filter(id=>visible(byId.get(id)));if(!ids.length)return '';return `<div><h3>${label}</h3><div class="chips">${ids.slice(0,6).map(id=>chipHTML(byId.get(id))).join('')}</div>${ids.length>6?`<details><summary>Show ${ids.length-6} more</summary><div class="chips">${ids.slice(6).map(id=>chipHTML(byId.get(id))).join('')}</div></details>`:''}</div>`;}).join('')}</section>`;
   }
   // "Granted trait" ×11 becomes one "Granted traits" row of links
   function referenceHTML(facts,titled){
@@ -130,9 +133,9 @@
   const guideLinks=names=>{const ids=(names||[]).map(n=>byTitle.get(n.toLowerCase())).filter(Boolean);return ids.length?`<div class="chips guide-links">${ids.map(id=>chipHTML(byId.get(id))).join('')}</div>`:'';};
   function sectionsHTML(sections){return (sections||[]).map(s=>`<section class="guide-section"><h2>${esc(s.title)}</h2>${s.text&&s.steps?.length?'':s.text?`<p>${esc(s.text)}</p>`:''}${(s.paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${writtenSteps(s.steps)}${s.text&&s.steps?.length?`<p>${esc(s.text)}</p>`:''}${factsHTML(s.facts)}${guideLinks(s.links)}</section>`).join('');}
   function articleHTML(t,compact){
-    const titled=new Map((t.related||[]).filter(id=>byId.has(id)).map(id=>[byId.get(id).title.toLowerCase(),id]));
+    const titled=new Map((t.related||[]).filter(id=>visible(byId.get(id))).map(id=>[byId.get(id).title.toLowerCase(),id]));
     const named=new Set((t.facts||[]).map(f=>String(f.value).toLowerCase()).filter(v=>titled.has(v)));
-    const related=(t.related||[]).filter(id=>byId.has(id)&&byId.get(id).section!=='sources'&&!named.has(byId.get(id).title.toLowerCase()));
+    const related=(t.related||[]).filter(id=>visible(byId.get(id))&&byId.get(id).section!=='sources'&&!named.has(byId.get(id).title.toLowerCase()));
     const specLabels=new Set((t.itemProperties?.useCases||[]).flatMap(g=>(g.facts||[]).map(f=>f.label.toLowerCase())));
     const reference=(t.facts||[]).filter(f=>!/^Process$|^Ingredient(?: \d+)?$/.test(f.label)&&!specLabels.has(f.label.toLowerCase()));
     const item=t.section==='items';
@@ -153,7 +156,7 @@
     const state={section:first?.section||'items',scope:'',category:first?'':'Dishes',query:'',quality:'',method:'',skill:'',evidence:'',bookmarksOnly:false,id:first?.id||initial,limit:96,start:!first&&!initial,family:''};
     let catalogue=null,request=0,pendingBookmarks=null,lastResult=[],quickIndex=-1;
     const win=doc.defaultView||window;
-    host.innerHTML=`<div class="menu-shell ${compact?'compact':''}"><aside class="menu-sidebar"><p class="eyebrow">FIELD GUIDE</p><div class="mode-nav">${Object.entries(modes).map(([id,name])=>`<button data-mode="${id}">${name}</button>`).join('')}</div><div class="category-list"></div><button class="saved-nav" data-saved>☆ Bookmarks <span>${bookmarks.size}</span></button><details class="bookmark-tools"><summary>Back up bookmarks</summary><button data-export-bookmarks>Export to file</button><button data-import-bookmarks>Import from file</button></details><a class="source-link" href="../credits.html">Credits & sources</a></aside><main class="menu-main"><div class="menu-search"><label><span aria-hidden="true">⌕</span><input type="search" aria-label="Search the whole guide" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="quick-results"><kbd>/</kbd></label><div class="quick-results" id="quick-results" role="listbox" aria-label="Top matches" hidden></div><button class="float-button" data-float>${compact?'↗ Full guide':'↗ Float guide'}</button></div><div class="mobile-modes">${Object.entries(modes).map(([id,name])=>`<button data-mode="${id}">${name}</button>`).join('')}</div><div class="mobile-bookmarks"><button data-saved>☆ Bookmarks</button><button data-export-bookmarks>Export bookmarks</button><button data-import-bookmarks>Import bookmarks</button></div><div class="mobile-categories"></div><p class="app-notice" role="status"></p><p class="search-status" role="status" aria-live="polite" aria-atomic="true"></p><div class="menu-view"></div></main></div>`;
+    host.innerHTML=`<div class="menu-shell ${compact?'compact':''}"><aside class="menu-sidebar"><p class="eyebrow">FIELD GUIDE</p><div class="mode-nav">${Object.entries(modes).map(([id,name])=>`<button data-mode="${id}">${name}</button>`).join('')}</div><div class="category-list"></div><button class="saved-nav" data-saved>☆ Bookmarks <span>${bookmarks.size}</span></button><details class="bookmark-tools"><summary>Back up bookmarks</summary><button data-export-bookmarks>Export to file</button><button data-import-bookmarks>Import from file</button></details><button class="adult-toggle" data-adult-toggle aria-pressed="false">Show adult content <small>18+</small></button><a class="source-link" href="../credits.html">Credits & sources</a></aside><main class="menu-main"><div class="menu-search"><label><span aria-hidden="true">⌕</span><input type="search" aria-label="Search the whole guide" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="quick-results"><kbd>/</kbd></label><div class="quick-results" id="quick-results" role="listbox" aria-label="Top matches" hidden></div><button class="float-button" data-float>${compact?'↗ Full guide':'↗ Float guide'}</button></div><div class="mobile-modes">${Object.entries(modes).map(([id,name])=>`<button data-mode="${id}">${name}</button>`).join('')}</div><div class="mobile-bookmarks"><button data-saved>☆ Bookmarks</button><button data-export-bookmarks>Export bookmarks</button><button data-import-bookmarks>Import bookmarks</button></div><div class="mobile-categories"></div><p class="app-notice" role="status"></p><p class="search-status" role="status" aria-live="polite" aria-atomic="true"></p><div class="menu-view"></div></main></div>`;
     const q=s=>host.querySelector(s),view=q('.menu-view');
     const filterBar=doc.createElement('div');filterBar.className='recipe-filters';
     const filterLabels={quality:'Quality',method:'Preparation method',skill:'Required skill'};let filtersOpen=false;
@@ -179,15 +182,15 @@
     let welcomeChoice=null;// session fallback when storage is blocked
     const welcomeHidden=()=>{if(welcomeChoice!==null)return welcomeChoice;try{return storage.getItem(welcomeKey)==='hidden';}catch{return false;}};
     function startHTML(){
-      const saved=[...bookmarks].map(id=>byId.get(id)).filter(Boolean).slice(0,12);
+      const saved=[...bookmarks].map(id=>byId.get(id)).filter(visible).slice(0,12);
       const welcome=welcomeHidden()?'<p class="welcome-reopen"><button data-welcome="show">New to Ratwood? Show the first steps</button></p>':`<section class="welcome" aria-labelledby="welcome-title"><div class="welcome-head"><h2 id="welcome-title">First time in Rockhill?</h2><button data-welcome="hide" aria-label="Hide first steps">Hide</button></div><ol><li>Read ${link('guide-controls','Controls & essentials')} before your first round.</li><li>Search for anything: an item, a skill, or a question like <em>how do I get sinew?</em> Press <kbd>/</kbd> to jump to the box.</li><li>Open a recipe and expand each ingredient to trace it back to raw materials.</li><li>Use <strong>Float guide</strong> to keep a small copy beside the game window.</li></ol></section>`;
-      return `<div class="start" id="guide-content" tabindex="-1"><h1 class="start-title">What are you making?</h1><div class="doors">${doors.map(d=>`<div class="door"><button data-door="${esc(d.section)}|${esc(d.category)}">${d.icon?image(d.icon):''}<span><strong>${esc(d.title)}</strong><small>${esc(d.text)}</small></span></button>${byId.has(d.guide)?`<a class="door-guide" href="${route(d.guide)}" data-topic="${esc(d.guide)}">Guide</a>`:''}</div>`).join('')}</div>${recent.length?`<section class="start-saved"><h2>Recently viewed</h2><div class="chips">${recent.map(id=>byId.get(id)).filter(Boolean).map(chipHTML).join('')}</div></section>`:''}${saved.length?`<section class="start-saved"><h2>Bookmarks</h2>${listHTML(saved,'items')}</section>`:''}${welcome}</div>`;
+      return `<div class="start" id="guide-content" tabindex="-1"><h1 class="start-title">What are you making?</h1><div class="doors">${doors.map(d=>`<div class="door"><button data-door="${esc(d.section)}|${esc(d.category)}">${d.icon?image(d.icon):''}<span><strong>${esc(d.title)}</strong><small>${esc(d.text)}</small></span></button>${byId.has(d.guide)?`<a class="door-guide" href="${route(d.guide)}" data-topic="${esc(d.guide)}">Guide</a>`:''}</div>`).join('')}</div>${recent.some(id=>visible(byId.get(id)))?`<section class="start-saved"><h2>Recently viewed</h2><div class="chips">${recent.map(id=>byId.get(id)).filter(visible).map(chipHTML).join('')}</div></section>`:''}${saved.length?`<section class="start-saved"><h2>Bookmarks</h2>${listHTML(saved,'items')}</section>`:''}${welcome}</div>`;
     }
     function render(){
       const section=state.query||state.bookmarksOnly?'':state.section;
       const onStart=state.start&&!state.query&&!state.bookmarksOnly&&!state.id;
       host.querySelector('.menu-main')?.classList.toggle('is-start',onStart);
-      const pool=topics.filter(t=>t.section!=='sources'||section==='sources').map(t=>byId.get(t.id)||t);
+      const pool=topics.filter(t=>visible(t)&&(t.section!=='sources'||section==='sources')).map(t=>byId.get(t.id)||t);
       const context={...state,section,bookmarks};
       // filterOptions is the slowest step of a render, so it runs only while filters are in use
       const filterView=!(onStart||Boolean(state.id)||(!state.query&&state.section!=='items'));
@@ -209,17 +212,18 @@
         if(select.parentElement)select.parentElement.hidden=values.length<2&&!state[field];
       });
       filterBar.querySelector('[data-clear-filters]').disabled=!Object.keys(filterLabels).some(k=>state[k]);
-      const cats=[...new Set(topics.filter(t=>t.section===state.section).flatMap(t=>[t.category,...(t.browseTags||[])]))].sort((a,b)=>{const i=categoryOrder.indexOf(a),j=categoryOrder.indexOf(b);return(i<0?99:i)-(j<0?99:j)||a.localeCompare(b);});
+      const cats=[...new Set(topics.filter(t=>visible(t)&&t.section===state.section).flatMap(t=>[t.category,...(t.browseTags||[])]))].sort((a,b)=>{const i=categoryOrder.indexOf(a),j=categoryOrder.indexOf(b);return(i<0?99:i)-(j<0?99:j)||a.localeCompare(b);});
       host.querySelectorAll('[data-mode]').forEach(b=>{b.classList.toggle('active',b.dataset.mode===state.section);b.setAttribute('aria-pressed',String(b.dataset.mode===state.section));});
       const current=c=>!onStart&&!state.query&&!state.bookmarksOnly&&state.category===c;
-      const catButton=c=>`<button data-category="${esc(c)}" class="${current(c)?'active':''}">${esc(c)}<span>${topics.filter(t=>t.section===state.section&&core.inCategory(t,c)).length}</span></button>`;
+      const catButton=c=>`<button data-category="${esc(c)}" class="${current(c)?'active':''}">${esc(c)}<span>${topics.filter(t=>visible(t)&&t.section===state.section&&core.inCategory(t,c)).length}</span></button>`;
       const defined=categoryGroups[state.section],sideGroups=defined?[...defined.map(([name,list])=>[name,list.filter(c=>cats.includes(c))]),['More',cats.filter(c=>!defined.some(([,list])=>list.includes(c)))]].filter(([,list])=>list.length):null;
-      q('.category-list').innerHTML=`<button data-category="" class="${current('')?'active':''}">All ${esc(modes[state.section].toLowerCase())}<span>${topics.filter(t=>t.section===state.section).length}</span></button>${sideGroups?sideGroups.map(([name,list])=>`<details class="category-group" data-group="${esc(name)}" ${openGroups.has(name)||list.some(current)?'open':''}><summary>${esc(name)}</summary>${list.map(catButton).join('')}</details>`).join(''):cats.map(catButton).join('')}`;
+      q('.category-list').innerHTML=`<button data-category="" class="${current('')?'active':''}">All ${esc(modes[state.section].toLowerCase())}<span>${topics.filter(t=>visible(t)&&t.section===state.section).length}</span></button>${sideGroups?sideGroups.map(([name,list])=>`<details class="category-group" data-group="${esc(name)}" ${openGroups.has(name)||list.some(current)?'open':''}><summary>${esc(name)}</summary>${list.map(catButton).join('')}</details>`).join(''):cats.map(catButton).join('')}`;
       q('.mobile-categories').innerHTML=`<label>Category <select aria-label="Category" data-category-select><option value="">All ${esc(modes[state.section].toLowerCase())}</option>${cats.map(c=>`<option ${c===state.category?'selected':''}>${esc(c)}</option>`).join('')}</select></label>`;
+      host.querySelectorAll('[data-adult-toggle]').forEach(b=>b.setAttribute('aria-pressed',String(showAdult)));
       q('.saved-nav span').textContent=bookmarks.size;q('.saved-nav').classList.toggle('active',state.bookmarksOnly);host.querySelectorAll('[data-saved]').forEach(b=>b.setAttribute('aria-pressed',String(state.bookmarksOnly)));
       q('input').placeholder='Search items, recipes, skills, spells…';q('input').value=state.query;
       if(!storageAvailable)q('.app-notice').textContent='Bookmarks will last for this session; browser storage is unavailable.';
-      if(state.id){const t=byId.get(resolve(state.id));view.innerHTML=t?articleHTML(t,compact||Boolean(doc.body?.classList?.contains('compact-inline'))):'<p class="empty">Entry not found. Use search or choose a category.</p>';return;}
+      if(state.id){const t=byId.get(resolve(state.id));view.innerHTML=t&&!visible(t)?'<p class="empty adult-hidden">This entry is adult content and is hidden. <button data-adult-on>Show adult content</button></p>':t?articleHTML(t,compact||Boolean(doc.body?.classList?.contains('compact-inline'))):'<p class="empty">Entry not found. Use search or choose a category.</p>';return;}
       if(onStart){view.innerHTML=startHTML();q('.search-status').textContent='';return;}
       const found=lastResult=core.search(pool,{...state,section,bookmarks});
       // browsing folds variants into one tile; any search lists every entry on its own
@@ -254,6 +258,12 @@
     function backNow(){request++;const saved=catalogue;Object.assign(state,saved?.state||{id:'',query:'',category:'',section:state.section});state.id='';render();saveHistory(true);win.scrollTo({top:saved?.scroll||0});if(saved?.focusId)view.querySelector(`[data-topic="${saved.focusId}"]`)?.focus({preventScroll:true});else view.querySelector('#guide-content')?.focus({preventScroll:true});}
     function home({start=false}={}){request++;state.start=start;state.family='';state.id='';state.query='';state.category=state.section==='items'?'Dishes':'';state.bookmarksOnly=false;for(const key of ['quality','method','skill','evidence'])state[key]='';clearRoute();render();}
     function restore(snapshot){const serial=++request;if(!snapshot?.ratwoodGuide)return;Object.assign(state,snapshot.state);catalogue=snapshot.catalogue;const done=()=>{if(serial!==request)return;render();win.scrollTo({top:snapshot.scroll||0});const focus=state.id?'.entry':catalogue?.focusId?`[data-topic="${catalogue.focusId}"]`:'#guide-content';view.querySelector(focus)?.focus({preventScroll:true});};if(state.id&&data.detailBundles?.[state.id]&&!byId.get(state.id)?.detailLoaded)loadTopic(state.id).then(done).catch(e=>{q('.app-notice').textContent=e.message;});else done();}
+    // turning it on asks once for age; every open panel (including the floating one) follows
+    function setAdult(on){
+      if(on&&!showAdult&&win.confirm&&!win.confirm('Adult content is for players aged 18 and over. Show it?')){render();return;}
+      showAdult=on;try{storage.setItem(adultKey,on?'on':'off');}catch{}
+      state.family='';panels.forEach(p=>p.refresh());
+    }
     const panel={refresh:render,navigate,home,restore};panels.add(panel);
     host.addEventListener('error',event=>{const img=event.target,icon=img.dataset?.spriteFallback;if(!icon)return;delete img.dataset.spriteFallback;img.src=new URL('assets/icons/'+icon+'.svg',location.href).href;img.alt=(iconNames[icon]||'Item')+' guide icon';img.title='Game sprite unavailable · guide icon';img.classList.add('liquid-icon');},true);
     q('input').addEventListener('input',event=>{request++;state.family='';state.query=event.target.value;state.id='';state.category='';state.limit=96;clearRoute();render();quickIndex=-1;showQuick();});
@@ -295,6 +305,8 @@
       else if(target.dataset.mode){fade(()=>{state.section=target.dataset.mode;state.scope='';home();});}
       else if(target.hasAttribute('data-category')){fade(()=>{state.start=false;state.family='';state.category=target.dataset.category;state.scope=state.section;state.id='';state.limit=96;clearRoute();render();[...host.querySelectorAll('[data-category]')].find(b=>b.dataset.category===state.category)?.focus();});}
       else if(target.hasAttribute('data-back'))back();
+      else if(target.hasAttribute('data-adult-on'))setAdult(true);
+      else if(target.hasAttribute('data-adult-toggle'))setAdult(!showAdult);
       else if(target.hasAttribute('data-family')){fade(()=>{const from=state.family;state.family=target.dataset.family;state.limit=96;clearRoute();saveHistory(true);render();win.scrollTo({top:0});(from?view.querySelector(`[data-family="${CSS.escape(from)}"]`):view.querySelector('.family-back'))?.focus({preventScroll:true});});}
       else if(target.hasAttribute('data-toggle-filters')){filtersOpen=filterBar.hidden;render();if(filtersOpen)filterBar.querySelector('select:not([hidden])')?.focus();else view.querySelector('[data-toggle-filters]')?.focus();}
       else if(target.dataset.door){fade(()=>{const [section,category]=target.dataset.door.split('|');Object.assign(state,{start:false,section,category,scope:section,id:'',query:'',limit:96,family:''});clearRoute();render();win.scrollTo({top:0});view.querySelector('#guide-content')?.focus({preventScroll:true});});}

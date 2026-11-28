@@ -660,6 +660,10 @@
     "file": "sources/ratwood-current/code/__DEFINES/roguetown/armor_defines.dm"
   },
   {
+    "path": "code/__DEFINES/roguetown/chastity.dm",
+    "file": "sources/ratwood-current/code/__DEFINES/roguetown/chastity.dm"
+  },
+  {
     "path": "code/__DEFINES/roguetown/combat.dm",
     "file": "sources/ratwood-current/code/__DEFINES/roguetown/combat.dm"
   },
@@ -6892,6 +6896,46 @@
     "file": "sources/ratwood-current/modular/code/game/objects/items/items.dm"
   },
   {
+    "path": "modular/code/game/objects/items/lewd/chastity/chastity_core.dm",
+    "file": "sources/ratwood-current/modular/code/game/objects/items/lewd/chastity/chastity_core.dm"
+  },
+  {
+    "path": "modular/code/game/objects/items/lewd/chastity/chastity_cursed.dm",
+    "file": "sources/ratwood-current/modular/code/game/objects/items/lewd/chastity/chastity_cursed.dm"
+  },
+  {
+    "path": "modular/code/game/objects/items/lewd/chastity/chastity_equip.dm",
+    "file": "sources/ratwood-current/modular/code/game/objects/items/lewd/chastity/chastity_equip.dm"
+  },
+  {
+    "path": "modular/code/game/objects/items/lewd/chastity/chastity_variants.dm",
+    "file": "sources/ratwood-current/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm"
+  },
+  {
+    "path": "modular/code/game/objects/items/lewd/chastity/strings/chastity_string_banks.dm",
+    "file": "sources/ratwood-current/modular/code/game/objects/items/lewd/chastity/strings/chastity_string_banks.dm"
+  },
+  {
+    "path": "modular/code/game/objects/items/lewd/dildo.dm",
+    "file": "sources/ratwood-current/modular/code/game/objects/items/lewd/dildo.dm"
+  },
+  {
+    "path": "modular/code/game/objects/items/lewd/dildo_belts.dm",
+    "file": "sources/ratwood-current/modular/code/game/objects/items/lewd/dildo_belts.dm"
+  },
+  {
+    "path": "modular/code/game/objects/items/rogueitems/chastity/chastityitems.dm",
+    "file": "sources/ratwood-current/modular/code/game/objects/items/rogueitems/chastity/chastityitems.dm"
+  },
+  {
+    "path": "modular/code/game/objects/items/rogueitems/keys_chastity.dm",
+    "file": "sources/ratwood-current/modular/code/game/objects/items/rogueitems/keys_chastity.dm"
+  },
+  {
+    "path": "modular/code/game/objects/items/rogueitems/keys_chastity_overrides.dm",
+    "file": "sources/ratwood-current/modular/code/game/objects/items/rogueitems/keys_chastity_overrides.dm"
+  },
+  {
     "path": "modular/code/game/objects/pillory.dm",
     "file": "sources/ratwood-current/modular/code/game/objects/pillory.dm"
   },
@@ -6906,6 +6950,14 @@
   {
     "path": "modular/code/modules/admin/bunker_bypass.dm",
     "file": "sources/ratwood-current/modular/code/modules/admin/bunker_bypass.dm"
+  },
+  {
+    "path": "modular/code/modules/crafting/lewd/chastity_crafting.dm",
+    "file": "sources/ratwood-current/modular/code/modules/crafting/lewd/chastity_crafting.dm"
+  },
+  {
+    "path": "modular/code/modules/crafting/lewd/dildo_crafting.dm",
+    "file": "sources/ratwood-current/modular/code/modules/crafting/lewd/dildo_crafting.dm"
   },
   {
     "path": "modular/code/modules/jobs/job_types/roguetown/roguetown.dm",
@@ -6940,8 +6992,16 @@
     "file": "sources/ratwood-current/modular/code/modules/maturity-prompt/code/maturity_subsystem.dm"
   },
   {
+    "path": "modular/code/modules/mob/dead/new_player/sprite_accessory/chastity.dm",
+    "file": "sources/ratwood-current/modular/code/modules/mob/dead/new_player/sprite_accessory/chastity.dm"
+  },
+  {
     "path": "modular/code/modules/mob/dead/new_player/sprite_accessory/genitals.dm",
     "file": "sources/ratwood-current/modular/code/modules/mob/dead/new_player/sprite_accessory/genitals.dm"
+  },
+  {
+    "path": "modular/code/modules/mob/living/carbon/chastity_hooks.dm",
+    "file": "sources/ratwood-current/modular/code/modules/mob/living/carbon/chastity_hooks.dm"
   },
   {
     "path": "modular/code/modules/mob/living/carbon/examine_hooks.dm",

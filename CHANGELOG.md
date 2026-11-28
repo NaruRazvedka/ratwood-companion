@@ -7,6 +7,8 @@
 - All twelve guides were rewritten against the current source and the game's own help text. Wiki, workbook and "older source" material is gone; each guide explains the workflow, shows key tables and numbered steps, and links the stations, tools and ingredients it uses.
 - New in the guides: scythe reaping, the stockpile and NERVELOCK accounts, chop parries damaging shields, and flesh-node research for heartbeasts.
 - Collapsible sections open and close smoothly, and switching categories, sections or families crossfades. Typing stays instant.
+- Adult content: 22 adult items and their crafting routes are now imported, and adult items, traits and effects are tagged. They stay hidden from lists, counts, search, links, bookmarks and recently viewed until a reader turns on "Show adult content" (asks once for 18+). The game's explicit interaction system is still not imported.
+- Flavor Text Workshop: a tool rail beside the editor with recent colors, ten gradient presets plus your own, color picking from an image or (Chrome and Edge) the screen, eleven symbol groups, and templates including your own saved ones. Editor and preview stay equal halves.
 
 ## 2026-11-28 · Faster browsing, variant families, tidier entries
 

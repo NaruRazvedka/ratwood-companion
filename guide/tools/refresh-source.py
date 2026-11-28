@@ -25,7 +25,8 @@ PATHS = ['code/__HELPERS/text.dm', 'code/__HELPERS/sanitize.dm', 'code/__DEFINES
          'code/modules/jobs/job_types/roguetown', 'code/modules/spells',
          'code/modules/roguetown/roguecrafting', 'code/modules/mob/living/simple_animal/rogue',
          'code/modules/farming', 'code/game/objects/items/rogueitems/skillbooks.dm',
-         'modular/Neu_Food/code', 'html/changelogs', 'LICENSE', 'README.md']
+         'modular/Neu_Food/code', 'modular/code/game/objects/items/lewd', 'modular/code/modules/crafting/lewd',
+         'code/__DEFINES/lewd.dm', 'html/changelogs', 'LICENSE', 'README.md']
 
 
 def main():
@@ -66,7 +67,8 @@ def main():
             path = Path(entry.filename)
             if entry.is_dir() or path.suffix not in ['.dm', '.dme', '.yml', '.yaml', '.md'] and entry.filename != 'LICENSE':
                 continue
-            if any(p in path.parts for p in ['lewd', 'sexcon']):
+            # Adult items are imported and tagged adult in the guide; the explicit interaction system is not.
+            if 'sexcon' in path.parts:
                 excluded.append({'path':entry.filename,'reason':'Explicit adult interaction implementation excluded from this source snapshot.'})
                 continue
             data = source.read(entry)
