@@ -115435,6 +115435,331 @@
     "descriptionDynamic": false
   },
   {
+    "type": "/obj/item/chastity",
+    "name": "chastity belt",
+    "aliases": [],
+    "description": {
+      "text": "A unisex metal device designed to prevent penetrative sex. It has a lock on the front, and encloses the groin area behind robust iron bars. For the devout.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_core.dm#L39"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/chastity_cage",
+    "name": "chastity cage",
+    "aliases": [],
+    "description": {
+      "text": "A secure metal cage for keeping a cock from getting hard.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L5"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/chastity_cage/anal",
+    "name": "chastity cage with anal shield",
+    "aliases": [],
+    "description": {
+      "text": "A secure cage with a rear shield to deny anal access too.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L16"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/chastity_cage/spiked",
+    "name": "spiked chastity cage",
+    "aliases": [],
+    "description": {
+      "text": "A punitive cage lined with inward spikes.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L24"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/chastity_cage/spiked_anal",
+    "name": "spiked chastity cage with anal shield",
+    "aliases": [],
+    "description": {
+      "text": "A cruel spiked cage with rear denial shielding.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L33"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/chastity_cage/flat",
+    "name": "flat chastity cage",
+    "aliases": [],
+    "description": {
+      "text": "A flattened cage profile that presses close against the body.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L42"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/chastity_cage/flat/anal",
+    "name": "flat chastity cage with anal shield",
+    "aliases": [],
+    "description": {
+      "text": "A flat-profile cage with rear denial shielding.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L51"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/chastity_cage/flat/spiked",
+    "name": "spiked flat chastity cage",
+    "aliases": [],
+    "description": {
+      "text": "A flat-profile cage with inward punishment spikes.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L59"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/chastity_cage/flat/spiked_anal",
+    "name": "spiked flat chastity cage with anal shield",
+    "aliases": [],
+    "description": {
+      "text": "A flat, spiked cage with rear denial shielding.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L67"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/chastity_belt",
+    "name": "chastity insertable",
+    "aliases": [],
+    "description": {
+      "text": "A locked belt with an inward insertable shape for constant denial.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L75"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/chastity_belt/anal",
+    "name": "chastity insertable with anal shield",
+    "aliases": [],
+    "description": {
+      "text": "An insertable belt with additional rear shielding.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L86"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/chastity_belt/spiked",
+    "name": "spiked chastity insertable",
+    "aliases": [],
+    "description": {
+      "text": "An insertable belt fitted with cruel inward spikes.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L95"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/chastity_belt/spiked_anal",
+    "name": "spiked chastity insertable with anal shield",
+    "aliases": [],
+    "description": {
+      "text": "A spiked insertable belt with rear denial shielding.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L104"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/intersex",
+    "name": "intersex chastity device",
+    "aliases": [],
+    "description": {
+      "text": "A broad frame combining a cage and a shield in one locked device.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L113"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/intersex/spiked",
+    "name": "spiked intersex chastity device",
+    "aliases": [],
+    "description": {
+      "text": "An intersex device fitted with inward punishment spikes.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L124"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/chastity/cursed",
+    "name": "cursed chastity device",
+    "aliases": [],
+    "description": {
+      "text": "A writhing, rune-etched chastity frame. It flexes like something alive.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L134"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/dildo",
+    "name": "unfinished dildo",
+    "aliases": [],
+    "description": {
+      "text": "You have to finish it first.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L3"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/dildo/wood",
+    "name": "unfinished dildo",
+    "aliases": [],
+    "description": {
+      "text": "You have to finish it first.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L3"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/dildo/iron",
+    "name": "unfinished dildo",
+    "aliases": [],
+    "description": {
+      "text": "You have to finish it first.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L3"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/dildo/copper",
+    "name": "unfinished dildo",
+    "aliases": [],
+    "description": {
+      "text": "You have to finish it first.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L3"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/dildo/steel",
+    "name": "unfinished dildo",
+    "aliases": [],
+    "description": {
+      "text": "You have to finish it first.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L3"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/dildo/bronze",
+    "name": "unfinished dildo",
+    "aliases": [],
+    "description": {
+      "text": "You have to finish it first.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L3"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/dildo/silver",
+    "name": "unfinished dildo",
+    "aliases": [],
+    "description": {
+      "text": "You have to finish it first.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L3"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/dildo/gold",
+    "name": "unfinished dildo",
+    "aliases": [],
+    "description": {
+      "text": "You have to finish it first.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L3"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
+    "type": "/obj/item/dildo/blacksteel",
+    "name": "unfinished dildo",
+    "aliases": [],
+    "description": {
+      "text": "You have to finish it first.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L3"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
     "type": "/obj/item/roguekey/chastity",
     "name": "chastity key",
     "aliases": [],

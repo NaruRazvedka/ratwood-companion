@@ -90,7 +90,7 @@ def main():
             if current and relative not in current_paths:continue
             if current and relative not in active_dme:continue
             if not relative.startswith(('code/','modular/','modular_')):continue
-            if any(x in relative.lower() for x in ['/lewd/','/sexcon/','chastity']):continue
+            if '/sexcon/' in relative.lower():continue
             files.setdefault(relative,file)
     index=[{'path':p,'file':f.relative_to(ROOT).as_posix()} for p,f in files.items()]
     index_path=ROOT/'sources/ratwood2-preparation-index.json'

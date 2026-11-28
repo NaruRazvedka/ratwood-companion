@@ -13,6 +13,8 @@ class Element {
   setSelectionRange(start, end) { this.selectionStart = start; this.selectionEnd = end; }
   setRangeText(text, start, end) { this.value = this.value.slice(0, start) + text + this.value.slice(end); this.setSelectionRange(start + text.length, start + text.length); }
   select() { this.setSelectionRange(0, this.value.length); }
+  replaceChildren(...children) { this.children = children; }
+  getContext() { return {}; }
 }
 function setup({ stored = null, records = new Map(), storageError = false, writeError = false, clipboard = true, download = false } = {}) {
   const ids = {};
@@ -26,7 +28,7 @@ function setup({ stored = null, records = new Map(), storageError = false, write
   const lifecycle = new Element(), frames = [];
   let copied, downloadBlob, downloadName;
   const context = {
-    document: { getElementById: get, querySelectorAll: selector => selector === '[data-tab]' ? tabs : formats },
+    document: { getElementById: get, querySelectorAll: selector => selector === '[data-tab]' ? tabs : formats, querySelector: selector => get('query:' + selector), addEventListener() {}, createElement: () => new Element() },
     localStorage: { getItem: key => { if (storageError) throw Error(); return records.get(key) ?? null; }, setItem: (key, value) => { if (writeError) throw Error(); records.set(key, value); } },
     window: { addEventListener: (name, fn) => lifecycle.addEventListener(name, fn), requestAnimationFrame: fn => frames.push(fn) },
     navigator: { clipboard: clipboard === false ? undefined : { writeText: async value => { if (clipboard === 'denied') throw Error(); copied = value; } } },
@@ -36,13 +38,13 @@ function setup({ stored = null, records = new Map(), storageError = false, write
     context.Blob = Blob;
     context.URL = { createObjectURL: blob => { downloadBlob = blob; return 'blob:backup'; }, revokeObjectURL() {} };
     context.document.body = { append() {} };
-    context.document.createElement = () => ({ click() { downloadName = this.download; }, remove() {} });
+    context.document.createElement = tag => tag === 'a' ? { click() { downloadName = this.download; }, remove() {} } : new Element();
     context.window.setTimeout = fn => fn();
   }
   vm.runInNewContext(fs.readFileSync(require.resolve('../app.js'), 'utf8'), context);
   const editor = get('editor');
   return {
-    get, tabs, formats, editor, saved: () => records.get(key) ?? null, records, copied: () => copied, downloaded: async () => ({ name: downloadName, text: await downloadBlob?.text() }),
+    get, tabs, formats, editor, context, saved: () => records.get(key) ?? null, records, copied: () => copied, downloaded: async () => ({ name: downloadName, text: await downloadBlob?.text() }),
     pageshow: () => lifecycle.fire('pageshow'), flushFrames: () => { while (frames.length) frames.shift()(); },
     type: async text => { await editor.fire('beforeinput', { inputType: 'insertFromPaste' }); editor.value = text; editor.setSelectionRange(text.length, text.length); await editor.fire('input', { inputType: 'insertFromPaste' }); },
     select: async (start, end) => { editor.setSelectionRange(start, end); await editor.fire('select'); },
@@ -330,4 +332,61 @@ test('file import reads JSON for preview without changing current drafts', async
   await target.fire('change', { target });
   assert.equal(app.get('preview-sfw').value, 'from file');
   assert.equal(app.editor.value, 'appearance');
+});
+
+test('applied colors join a recent list that survives reloads and fills either picker', async () => {
+  const records = new Map();
+  const app = setup({ records });
+  app.get('hex-color').value = 'FFAA00';
+  await app.get('apply-color').fire('click');
+  app.get('hex-color').value = '112233';
+  await app.get('apply-color').fire('click');
+  app.get('hex-color').value = 'FFAA00';
+  await app.get('apply-color').fire('click');
+  assert.deepEqual(JSON.parse(records.get('ratwood-flavor-colors-v1')), ['FFAA00', '112233'], 'newest first, no duplicates');
+  const again = setup({ records });
+  const [first, second] = again.get('recent-colors').children;
+  await second.fire('click');
+  assert.equal(again.get('hex-color').value, '112233');
+  await first.fire('contextmenu');
+  assert.equal(again.get('gradient-hex').value, 'FFAA00');
+});
+
+test('symbols insert at the caret and templates use the current start color', async () => {
+  const app = setup();
+  await app.type('ab');
+  await app.select(1, 1);
+  const star = app.get('symbol-grid').children.find(b => b.textContent === '✦');
+  await star.fire('click');
+  assert.equal(app.editor.value, 'a✦b');
+  const templatesTab = app.get('symbol-tabs').children.find(b => b.textContent === 'Templates');
+  await templatesTab.fire('click');
+  app.get('hex-color').value = '112233';
+  await app.get('symbol-grid').children.find(b => b.textContent === 'Section label').fire('click');
+  assert.match(app.editor.value, /\|-=112233\[Label\]=-\|/);
+});
+
+test('gradient presets load both ends; saved gradients and templates persist and can be deleted', async () => {
+  const records = new Map();
+  const app = setup({ records });
+  const [honey] = app.get('gradient-presets').children;
+  await honey.fire('click');
+  assert.deepEqual([app.get('hex-color').value, app.get('gradient-hex').value], ['E0B87C', 'F8DFC0']);
+  app.get('hex-color').value = '112233'; app.get('gradient-hex').value = '445566';
+  await app.get('gradient-presets').children.at(-1).fire('click');
+  assert.deepEqual(JSON.parse(records.get('ratwood-flavor-gradients-v1')), [['112233', '445566']]);
+  await app.type('-=AA0000Tail=-');
+  await app.select(0, 14);
+  await app.get('symbol-tabs').children.find(b => b.textContent === 'Templates').fire('click');
+  app.context.window.prompt = () => 'Red tail';
+  await app.get('symbol-grid').children.at(-1).fire('click');
+  assert.deepEqual(JSON.parse(records.get('ratwood-flavor-templates-v1')), [{ name: 'Red tail', text: '-=AA0000Tail=-' }]);
+  const again = setup({ records });
+  await again.get('symbol-tabs').children.find(b => b.textContent === 'Templates').fire('click');
+  const mine = again.get('symbol-grid').children.find(b => b.textContent === '★ Red tail');
+  const before = again.editor.value;
+  await mine.fire('click');
+  assert.equal(again.editor.value, before + '-=AA0000Tail=-', 'the saved draft is kept and the template is added at the caret');
+  await mine.fire('contextmenu');
+  assert.deepEqual(JSON.parse(records.get('ratwood-flavor-templates-v1')), []);
 });

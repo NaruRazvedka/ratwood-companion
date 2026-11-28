@@ -1,16 +1,16 @@
 {
   "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
   "reviewed": "2026-11-28",
-  "files": 1906,
-  "routeCount": 2748,
-  "actionableRoutes": 2716,
+  "files": 1921,
+  "routeCount": 2770,
+  "actionableRoutes": 2738,
   "methods": {
     "Alchemy cauldron": 23,
     "Brewing": 26,
     "Reviewed preparation": 45,
-    "Crafting menu": 1606,
+    "Crafting menu": 1607,
     "Alchemical grinding": 67,
-    "Smithing": 734,
+    "Smithing": 755,
     "Direct food preparation": 78,
     "Cutting": 129,
     "Milling": 40
@@ -3135,6 +3135,24 @@
       "state": "indexed"
     },
     {
+      "type": "/datum/anvil_recipe/blacksteel_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L48",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-858606af9c1155"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/bronze_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L27",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-a3ce9b1e72ed40"
+      ],
+      "state": "indexed"
+    },
+    {
       "type": "/datum/anvil_recipe/cannon/cannonball",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_twilight_axis/code/modules/structures/cannon.dm#L15",
       "family": "/datum/anvil_recipe",
@@ -3158,6 +3176,141 @@
       "family": "/datum/anvil_recipe",
       "routeIds": [
         "prep-358ec291a53206"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/chastity_belt_anal_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L22",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-7684b8113abfab"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/chastity_belt_iron",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L8",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-c581531892d209"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/chastity_belt_spiked_anal_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L85",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-6a189bcc84a4a6"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/chastity_belt_spiked_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L43",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-404d6fe8ce6b1c"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/chastity_cage_anal_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L15",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-1abb0a2252574d"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/chastity_cage_flat_anal_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L64",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-8a0ed216c23aba"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/chastity_cage_flat_spiked_anal_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L78",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-316b67a62059c7"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/chastity_cage_flat_spiked_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L71",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-98208ac3650b94"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/chastity_cage_flat_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L57",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-16e8c9e8e07c37"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/chastity_cage_iron",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L1",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-f3bf1083f3699a"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/chastity_cage_spiked_anal_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L50",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-b68ef6cecf7b96"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/chastity_cage_spiked_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L36",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-394da132ad627b"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/chastity_intersex_spiked_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L92",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-c5683e91305fc5"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/chastity_intersex_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L29",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-402f29f8992def"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/copper_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L13",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-ccf7e971b5acd0"
       ],
       "state": "indexed"
     },
@@ -3266,6 +3419,24 @@
       "family": "/datum/anvil_recipe",
       "routeIds": [
         "prep-bfa80b529410f1"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/gold_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L41",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-aa2ed9f10980d4"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/iron_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L6",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-dd1dd2bf168bb3"
       ],
       "state": "indexed"
     },
@@ -3419,6 +3590,24 @@
       "family": "/datum/anvil_recipe",
       "routeIds": [
         "prep-824c4b154c2b6e"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/silver_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L34",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-9457cc85fdfd21"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/anvil_recipe/steel_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L20",
+      "family": "/datum/anvil_recipe",
+      "routeIds": [
+        "prep-e8327ae6fe1c02"
       ],
       "state": "indexed"
     },
@@ -22305,6 +22494,15 @@
       "family": "/datum/crafting_recipe",
       "routeIds": [
         "prep-8d3de5903eb338"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/crafting_recipe/roguetown/wood_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L1",
+      "family": "/datum/crafting_recipe",
+      "routeIds": [
+        "prep-a54c450a0b4253"
       ],
       "state": "indexed"
     },

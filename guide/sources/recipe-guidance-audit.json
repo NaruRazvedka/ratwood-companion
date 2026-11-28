@@ -25194,6 +25194,118 @@
       "note": "Recipe from the game source."
     },
     {
+      "id": "prep-c31353bed1db",
+      "title": "Chastity Insertable",
+      "type": "/obj/item/chastity/chastity_belt",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-643eb0c54b23",
+      "title": "Chastity Insertable with Anal Shield",
+      "type": "/obj/item/chastity/chastity_belt/anal",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-b0713212c7dd",
+      "title": "Spiked Chastity Insertable",
+      "type": "/obj/item/chastity/chastity_belt/spiked",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-ceeffcfce573",
+      "title": "Spiked Chastity Insertable with Anal Shield",
+      "type": "/obj/item/chastity/chastity_belt/spiked_anal",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-bf2f25833361",
+      "title": "Chastity Cage",
+      "type": "/obj/item/chastity/chastity_cage",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-be79e358a9c7",
+      "title": "Chastity Cage with Anal Shield",
+      "type": "/obj/item/chastity/chastity_cage/anal",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-c0d257947a1d",
+      "title": "Flat Chastity Cage",
+      "type": "/obj/item/chastity/chastity_cage/flat",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-d278f09d0bfd",
+      "title": "Flat Chastity Cage with Anal Shield",
+      "type": "/obj/item/chastity/chastity_cage/flat/anal",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-083d2cd4170d",
+      "title": "Spiked Flat Chastity Cage",
+      "type": "/obj/item/chastity/chastity_cage/flat/spiked",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-614c3575122a",
+      "title": "Spiked Flat Chastity Cage with Anal Shield",
+      "type": "/obj/item/chastity/chastity_cage/flat/spiked_anal",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-45ca34b5f72b",
+      "title": "Spiked Chastity Cage",
+      "type": "/obj/item/chastity/chastity_cage/spiked",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-b89bce381c7e",
+      "title": "Spiked Chastity Cage with Anal Shield",
+      "type": "/obj/item/chastity/chastity_cage/spiked_anal",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-3693b19cd88e",
+      "title": "Intersex Chastity Device",
+      "type": "/obj/item/chastity/intersex",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-afe26f55d853",
+      "title": "Spiked Intersex Chastity Device",
+      "type": "/obj/item/chastity/intersex/spiked",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
       "id": "prep-67dd0d4bfe0a",
       "title": "Kabuto",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/kabuto",
@@ -25221,6 +25333,70 @@
       "id": "prep-ea0d2f5930b8",
       "title": "Leather Poleyns",
       "type": "/obj/item/clothing/under/roguetown/trou/leathertights/kneelpads",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-939f5267b790",
+      "title": "Unfinished Dildo",
+      "type": "/obj/item/dildo/blacksteel",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-cb789156e1db",
+      "title": "Dildo, Bronze (X3)",
+      "type": "/obj/item/dildo/bronze",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-a31d4bdcfe30",
+      "title": "Dildo, Copper (X3)",
+      "type": "/obj/item/dildo/copper",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-d20527fbdedf",
+      "title": "Dildo, Gold (X3)",
+      "type": "/obj/item/dildo/gold",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-0ed0d93414ce",
+      "title": "Dildo, Iron (X3)",
+      "type": "/obj/item/dildo/iron",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-a29a3534ef38",
+      "title": "Dildo, Silver (X3)",
+      "type": "/obj/item/dildo/silver",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-8fbe96532ac2",
+      "title": "Dildo, Steel (X3)",
+      "type": "/obj/item/dildo/steel",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-323facf6da1d",
+      "title": "Wooden Dildo",
+      "type": "/obj/item/dildo/wood",
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
@@ -28305,6 +28481,118 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/roguetown/roguejobs/mages/arcana_crafting.dm#L29",
       "evidence": "source",
       "topicId": "prep-87d2f2a436f8",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-c581531892d209",
+      "recipeType": "/datum/anvil_recipe/chastity_belt_iron",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L8",
+      "evidence": "source",
+      "topicId": "prep-c31353bed1db",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-7684b8113abfab",
+      "recipeType": "/datum/anvil_recipe/chastity_belt_anal_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L22",
+      "evidence": "source",
+      "topicId": "prep-643eb0c54b23",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-404d6fe8ce6b1c",
+      "recipeType": "/datum/anvil_recipe/chastity_belt_spiked_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L43",
+      "evidence": "source",
+      "topicId": "prep-b0713212c7dd",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-6a189bcc84a4a6",
+      "recipeType": "/datum/anvil_recipe/chastity_belt_spiked_anal_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L85",
+      "evidence": "source",
+      "topicId": "prep-ceeffcfce573",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-f3bf1083f3699a",
+      "recipeType": "/datum/anvil_recipe/chastity_cage_iron",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L1",
+      "evidence": "source",
+      "topicId": "prep-bf2f25833361",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-1abb0a2252574d",
+      "recipeType": "/datum/anvil_recipe/chastity_cage_anal_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L15",
+      "evidence": "source",
+      "topicId": "prep-be79e358a9c7",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-16e8c9e8e07c37",
+      "recipeType": "/datum/anvil_recipe/chastity_cage_flat_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L57",
+      "evidence": "source",
+      "topicId": "prep-c0d257947a1d",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-8a0ed216c23aba",
+      "recipeType": "/datum/anvil_recipe/chastity_cage_flat_anal_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L64",
+      "evidence": "source",
+      "topicId": "prep-d278f09d0bfd",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-98208ac3650b94",
+      "recipeType": "/datum/anvil_recipe/chastity_cage_flat_spiked_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L71",
+      "evidence": "source",
+      "topicId": "prep-083d2cd4170d",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-316b67a62059c7",
+      "recipeType": "/datum/anvil_recipe/chastity_cage_flat_spiked_anal_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L78",
+      "evidence": "source",
+      "topicId": "prep-614c3575122a",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-394da132ad627b",
+      "recipeType": "/datum/anvil_recipe/chastity_cage_spiked_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L36",
+      "evidence": "source",
+      "topicId": "prep-45ca34b5f72b",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-b68ef6cecf7b96",
+      "recipeType": "/datum/anvil_recipe/chastity_cage_spiked_anal_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L50",
+      "evidence": "source",
+      "topicId": "prep-b89bce381c7e",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-402f29f8992def",
+      "recipeType": "/datum/anvil_recipe/chastity_intersex_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L29",
+      "evidence": "source",
+      "topicId": "prep-3693b19cd88e",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-c5683e91305fc5",
+      "recipeType": "/datum/anvil_recipe/chastity_intersex_spiked_steel",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/chastity_crafting.dm#L92",
+      "evidence": "source",
+      "topicId": "prep-afe26f55d853",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -35721,6 +36009,70 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/roguetown/roguecrafting/items.dm#L292",
       "evidence": "source",
       "topicId": "prep-d93f6c0a3fa0",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-858606af9c1155",
+      "recipeType": "/datum/anvil_recipe/blacksteel_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L48",
+      "evidence": "source",
+      "topicId": "prep-939f5267b790",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-a3ce9b1e72ed40",
+      "recipeType": "/datum/anvil_recipe/bronze_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L27",
+      "evidence": "source",
+      "topicId": "prep-cb789156e1db",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-ccf7e971b5acd0",
+      "recipeType": "/datum/anvil_recipe/copper_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L13",
+      "evidence": "source",
+      "topicId": "prep-a31d4bdcfe30",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-aa2ed9f10980d4",
+      "recipeType": "/datum/anvil_recipe/gold_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L41",
+      "evidence": "source",
+      "topicId": "prep-d20527fbdedf",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-dd1dd2bf168bb3",
+      "recipeType": "/datum/anvil_recipe/iron_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L6",
+      "evidence": "source",
+      "topicId": "prep-0ed0d93414ce",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-9457cc85fdfd21",
+      "recipeType": "/datum/anvil_recipe/silver_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L34",
+      "evidence": "source",
+      "topicId": "prep-a29a3534ef38",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-e8327ae6fe1c02",
+      "recipeType": "/datum/anvil_recipe/steel_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L20",
+      "evidence": "source",
+      "topicId": "prep-8fbe96532ac2",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-a54c450a0b4253",
+      "recipeType": "/datum/crafting_recipe/roguetown/wood_dildo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/modules/crafting/lewd/dildo_crafting.dm#L1",
+      "evidence": "source",
+      "topicId": "prep-323facf6da1d",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
