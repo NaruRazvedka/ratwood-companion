@@ -195,17 +195,21 @@
     'Marks': '✓✔✗✘⛌☐☑☒✕✖⚠‼⁉❗❓❔❕♪♫♬♩§¶†‡',
     'Accents': '彡ミ乂丨ノヽ〆〇ᐟᐠᐡᐢᐣ꒰꒱˚˖ˎˏ˗ˋˊ'
   };
-  const templates = () => {
-    const c = /^[0-9a-f]{6}$/i.test($('hex-color').value) ? $('hex-color').value.toUpperCase() : 'E0B87C';
-    return {
-      'Divider': `|-=${c}彡★ ───── ｡･ﾟ･｡ ───── ✧ ───── ｡･ﾟ･｡ ───── ★彡=-|`,
-      'Header with quote': `# |((-=${c}彡★ ───── ✧ ───── ★彡=-))|\n|((-=${c}"A line your character might say."=-))|\n---`,
-      'Section label': `|-=${c}[Label]=-|`,
-      'Simple rule': '---',
-      'OOC note': `**-=${c}A note for other players.=-**`,
-      'Preference lists': `|-=${c}♥ Favorites=-\n-=${c}Item - ((note))=-|\n\n|-=${c}♡ Depends=-\n-=${c}Item - ((note))=-|\n\n|-=${c}⛌ No.=-\n-=${c}Item=-|`
-    };
+  // Decorations are uncolored so the player colors them with the tools; Layouts keep the example's own palette.
+  const decorations = {
+    Lines: ['彡★ ───── ｡･ﾟ･｡ ───── ✧ ───── ｡･ﾟ･｡ ───── ★彡', '─── ⋆⋅☆⋅⋆ ───', '━━━━━━ ✦ ━━━━━━', '⊹ ──────────── ⊹', '•───────•°•❀•°•───────•',
+      '═══════ ❖ ═══════', '┈┈┈┈┈┈ ✿ ┈┈┈┈┈┈', '⋆ ˚｡⋆୨୧˚ ˚୨୧⋆｡˚ ⋆', '◇─────◇─────◇', '♰ ─────────── ♰', '⚔ ━━━━━━━━━━ ⚔', '❦ ══════════ ❦',
+      '꒷꒦︶꒷꒦︶꒷꒦︶꒷꒦', '︵‿︵‿︵‿︵‿︵‿︵', '▸▹▸▹▸▹▸▹▸▹', '⟡ · ⟡ · ⟡ · ⟡', '┄┄┄┄ ☾ ┄┄┄┄', '•───── ⋅☾ ☽⋅ ─────•', '⊱ ────── {⋅ ✯ ⋅} ────── ⊰',
+      '▬▬▬▬▬ ⚜ ▬▬▬▬▬', '〔 ✦ 〕━━━━━━━━〔 ✦ 〕', '❀ ⊹ ❀ ⊹ ❀ ⊹ ❀', '·͙⁺˚*•̩̩͙✩•̩̩͙*˚⁺‧͙', '━━━━━━ ⸙ ━━━━━━', '─── ✠ ───', '✶ ✷ ✸ ✹ ✺ ✹ ✸ ✷ ✶'],
+    Pairs: [['✧･ﾟ: ', ' :ﾟ･✧'], ['꒰ ', ' ꒱'], ['⋆｡˚ ', ' ˚｡⋆'], ['❀ ', ' ❀'], ['『', '』'], ['【', '】'], ['⟨ ', ' ⟩'], ['✦ ', ' ✦'], ['─── ', ' ───'],
+      ['༺ ', ' ༻'], ['♡ ', ' ♡'], ['☾ ', ' ☽'], ['⚜ ', ' ⚜'], ['» ', ' «'], ['˗ˏˋ ', ' ˎˊ˗'], ['⊹ ', ' ⊹'], ['彡★ ', ' ★彡'], ['[ ', ' ]'], ['〔 ', ' 〕'], ['♰ ', ' ♰']],
+    Faces: ['(˶ᵔ ᵕ ᵔ˶)', '(｡•́︿•̀｡)', '(⁄ ⁄•⁄ω⁄•⁄ ⁄)', '(ꈍᴗꈍ)', '(¬‿¬)', '(＾▽＾)', '(╥﹏╥)', '(￣ω￣)', '(•̀ᴗ•́)و', '(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧', 'ʕ•ᴥ•ʔ', '(=^･ω･^=)',
+      '(ᵔᴥᵔ)', '(ó﹏ò｡)', '(¬_¬)', '(°ロ°)', '(ง •̀_•́)ง', '(っ˘ω˘ς )', '(*≧ω≦*)', '(,,>﹏<,,)', 'ᓚᘏᗢ', '(=ↀωↀ=)', '/ᐠ｡ꞈ｡ᐟ\\', '(｡•̀ᴗ-)✧', '(⸝⸝ᵕᴗᵕ⸝⸝)', '( ͡° ͜ʖ ͡°)']
   };
+  const layouts = {
+    'Preference lists': '|-=C8A4C2♥ Favorites=-\n-=C8A4C2Item - ((note))=-|\n\n|-=FFFF59♡ Depends=-\n-=FFFF59Item - ((note))=-|\n\n|-=E08080⛌ No.=-\n-=E08080Item=-|'
+  };
+  const decoHints = { Lines: 'Click to insert a divider line.', Pairs: 'Select text, then click to wrap it.', Faces: 'Click to insert.', Layouts: 'Ready layouts and the ones you save from a selection.' };
   function insertText(text) {
     const [start, end] = selection;
     editor.focus();
@@ -217,39 +221,56 @@
   }
   let symbolGroup = 'Stars';
   function renderSymbols() {
-    const names = [...Object.keys(symbolGroups), 'Templates'];
+    const names = Object.keys(symbolGroups);
     $('symbol-tabs').replaceChildren(...names.map(name => {
       const b = document.createElement('button');
       b.textContent = name; b.setAttribute('aria-pressed', String(name === symbolGroup));
       b.addEventListener('click', () => { symbolGroup = name; renderSymbols(); });
       return b;
     }));
-    const isTemplates = symbolGroup === 'Templates';
-    const items = isTemplates ? [...Object.entries(templates()), ...mine.map(t => [t.name, t.text, true])] : [...new Intl.Segmenter().segment(symbolGroups[symbolGroup])].map(s => [s.segment, s.segment]);
-    $('symbol-grid').className = isTemplates ? 'symbol-grid template-grid' : 'symbol-grid';
-    const buttons = items.map(([label, text, own]) => {
+    $('symbol-grid').replaceChildren(...[...new Intl.Segmenter().segment(symbolGroups[symbolGroup])].map(({ segment }) => {
       const b = document.createElement('button');
-      b.textContent = own ? '★ ' + label : label; b.title = text.replaceAll('\n', ' ⏎ ') + (own ? '\nRight-click to delete.' : '');
-      b.setAttribute('aria-label', isTemplates ? 'Insert ' + label + ' template' : 'Insert ' + label);
-      // built-in templates are rebuilt on click so they pick up a start color chosen after the tab opened
-      b.addEventListener('click', () => insertText(isTemplates && !own ? templates()[label] : text));
-      if (own) b.addEventListener('contextmenu', event => { event.preventDefault(); if (window.confirm?.(`Delete the template "${label}"?`) === false) return; mine = mine.filter(t => t.name !== label); keep(mineKey, mine); renderSymbols(); });
+      b.textContent = segment; b.title = segment; b.setAttribute('aria-label', 'Insert ' + segment);
+      b.addEventListener('click', () => insertText(segment));
       return b;
-    });
-    if (isTemplates) {
-      const save = document.createElement('button');
-      save.className = 'save-template'; save.textContent = '＋ Save selection as template';
-      save.addEventListener('click', () => {
+    }));
+  }
+  let decoGroup = 'Lines';
+  function renderDecor() {
+    $('deco-tabs').replaceChildren(...[...Object.keys(decorations), 'Layouts'].map(name => {
+      const b = document.createElement('button');
+      b.textContent = name; b.setAttribute('aria-pressed', String(name === decoGroup));
+      b.addEventListener('click', () => { decoGroup = name; renderDecor(); });
+      return b;
+    }));
+    $('deco-hint').textContent = decoHints[decoGroup];
+    const button = (label, title, run, remove) => {
+      const b = document.createElement('button');
+      b.textContent = label; b.title = title; b.setAttribute('aria-label', 'Insert ' + label);
+      b.addEventListener('click', run);
+      if (remove) b.addEventListener('contextmenu', event => { event.preventDefault(); remove(); });
+      return b;
+    };
+    let items;
+    if (decoGroup === 'Pairs') items = decorations.Pairs.map(([left, right]) => button(left + 'text' + right, 'Wrap the selection', () => insert(left, right)));
+    else if (decoGroup === 'Layouts') {
+      items = [...Object.entries(layouts).map(([name, text]) => button(name, text.replaceAll('\n', ' ⏎ '), () => insertText(text))),
+        ...mine.map(t => button('★ ' + t.name, t.text.replaceAll('\n', ' ⏎ ') + '\nRight-click to delete.', () => insertText(t.text), () => {
+          if (window.confirm?.(`Delete the template "${t.name}"?`) === false) return;
+          mine = mine.filter(x => x.name !== t.name); keep(mineKey, mine); renderDecor();
+        }))];
+      const save = button('＋ Save selection as template', 'Save the selected text as your own layout', () => {
         const [start, end] = selection, text = editor.value.slice(start, end);
-        if (!text.trim()) { $('gradient-status').textContent = 'Select the text you want to save as a template first.'; return; }
+        if (!text.trim()) { $('deco-hint').textContent = 'Select the text you want to save first.'; return; }
         const name = (window.prompt?.('Name this template', 'My template') || '').trim().slice(0, 40);
         if (!name) return;
         mine = [...mine.filter(t => t.name !== name), { name, text }].slice(-30);
-        keep(mineKey, mine); renderSymbols();
+        keep(mineKey, mine); renderDecor();
       });
-      buttons.push(save);
-    }
-    $('symbol-grid').replaceChildren(...buttons);
+      save.className = 'save-template'; items.push(save);
+    } else items = decorations[decoGroup].map(text => button(text, text, () => insertText(text)));
+    $('deco-grid').className = 'deco-grid deco-' + decoGroup.toLowerCase();
+    $('deco-grid').replaceChildren(...items);
   }
   // Personal templates and gradients live in this browser only; blocked storage just means they are not kept.
   function stored(key) { try { return JSON.parse(localStorage.getItem(key) || '[]'); } catch { return []; } }
@@ -257,20 +278,24 @@
   const mineKey = 'ratwood-flavor-templates-v1', gradientKey = 'ratwood-flavor-gradients-v1';
   let mine = stored(mineKey).filter(t => t && typeof t.name === 'string' && typeof t.text === 'string');
   // Gradient presets: click to load both ends; save the current pair as your own.
-  const presets = [['Honey', 'E0B87C', 'F8DFC0'], ['Plum dusk', '492233', 'E0B87C'], ['Rose petal', 'FFFFFF', '351927'], ['Ember', 'F57A7A', 'AC0F69'],
-    ['Violet bloom', 'BF4AAB', 'F1E7DE'], ['Blood', 'BF1717', 'E0B87C'], ['Frost', 'DCE9F5', '6A8CB8'], ['Moss', 'C9D8A0', '3E5A2E'], ['Gilded', 'FFE29A', 'B8860B'], ['Nightshade', 'A721BF', '2B1340']];
+  // Softer pairs, several taken from the example flavor text; each reads as one hue family rather than a jump.
+  const presets = [['Honey', 'E0B87C', 'F8DFC0'], ['Rosewood', '8A3B4F', 'E8A0A8'], ['Lilac', '6F4A8E', 'E3C9F0'], ['Ember', 'F57A7A', 'AC0F69'],
+    ['Amethyst', 'BF4AAB', 'F1E7DE'], ['Blood', 'BF1717', 'E0B87C'], ['Frost', 'E6F0F7', '7FA6C9'], ['Moss', 'B8C98A', '4A6B35'], ['Gilded', 'F8E3A0', 'B8862E'], ['Dusk', '2B1340', 'A721BF']];
   let myGradients = stored(gradientKey).filter(g => Array.isArray(g) && g.every(c => /^[0-9A-F]{6}$/.test(c))).slice(0, 20);
   function renderGradients() {
     const swatch = ([name, a, b], own) => {
       const el = document.createElement('button');
-      el.className = 'gradient-preset'; el.style.background = `linear-gradient(to right,#${a},#${b})`;
+      el.className = 'gradient-preset';
+      const label = document.createElement('span'), bar = document.createElement('span');
+      label.textContent = name || '#' + a; bar.className = 'gradient-bar'; bar.style.background = `linear-gradient(to right,#${a},#${b})`;
+      el.replaceChildren(label, bar);
       el.title = (name || `#${a} → #${b}`) + (own ? ' · right-click to delete' : ''); el.setAttribute('aria-label', 'Use gradient ' + el.title);
       el.addEventListener('click', () => { setColor(a, 'start'); setColor(b, 'end'); });
       if (own) el.addEventListener('contextmenu', event => { event.preventDefault(); myGradients = myGradients.filter(g => g.join() !== [a, b].join()); keep(gradientKey, myGradients); renderGradients(); });
       return el;
     };
     const save = document.createElement('button');
-    save.className = 'save-gradient'; save.textContent = '＋'; save.title = 'Save the current start and end colors'; save.setAttribute('aria-label', save.title);
+    save.className = 'save-gradient'; save.textContent = '＋ Save current pair'; save.title = 'Save the current start and end colors'; save.setAttribute('aria-label', save.title);
     save.addEventListener('click', () => {
       if (!validColor() || !validColor('gradient-hex', 'gradient-status')) return;
       const pair = [$('hex-color').value.toUpperCase(), $('gradient-hex').value.toUpperCase()];
@@ -279,6 +304,7 @@
     $('gradient-presets').replaceChildren(...presets.map(p => swatch(p, false)), ...myGradients.map(([a, b]) => swatch(['', a, b], true)), save);
   }
   renderSymbols();
+  renderDecor();
   // Recent colors: the last 16 applied, newest first; kept per browser, harmless when storage is blocked.
   const recentKey = 'ratwood-flavor-colors-v1';
   let recent = [];
@@ -305,34 +331,101 @@
   }
   renderRecent();
   renderGradients();
-  // Color from an image: draw it on a canvas and read the clicked pixel.
-  const canvas = $('pick-canvas'), context = canvas.getContext('2d', { willReadFrequently: true });
+  // Color from an image, in a dialog: a loupe magnifies the pixels under the pointer, a click selects one,
+  // and the panel shows its HEX, RGB and HSL beside the image's main colors.
+  const dialog = $('image-dialog'), canvas = $('pick-canvas'), context = canvas.getContext('2d', { willReadFrequently: true });
+  const loupeCanvas = $('loupe-canvas'), loupeContext = loupeCanvas.getContext('2d');
+  let point = null, picked = null, imagePalette = [];
+  const hexAt = (x, y) => [...context.getImageData(x, y, 1, 1).data.slice(0, 3)].map(v => v.toString(16).padStart(2, '0')).join('').toUpperCase();
+  const rgbOf = hex => [0, 2, 4].map(i => parseInt(hex.slice(i, i + 2), 16));
+  function hslOf(hex) {
+    const [r, g, b] = rgbOf(hex).map(v => v / 255), max = Math.max(r, g, b), min = Math.min(r, g, b), l = (max + min) / 2, d = max - min;
+    const sat = d ? d / (1 - Math.abs(2 * l - 1)) : 0;
+    const hue = !d ? 0 : max === r ? ((g - b) / d + 6) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+    return `hsl(${Math.round(hue * 60)}, ${Math.round(sat * 100)}%, ${Math.round(l * 100)}%)`;
+  }
+  function select(hex) {
+    picked = hex;
+    $('picked-swatch').style.background = '#' + hex;
+    $('picked-hex').textContent = '#' + hex;
+    $('picked-rgb').textContent = `rgb(${rgbOf(hex).join(', ')})`;
+    $('picked-hsl').textContent = hslOf(hex);
+    renderImagePalette();
+  }
+  function renderImagePalette() {
+    $('image-palette').replaceChildren(...imagePalette.map(hex => {
+      const b = document.createElement('button');
+      b.className = 'palette-swatch'; b.style.background = '#' + hex; b.title = '#' + hex; b.setAttribute('aria-label', 'Select #' + hex);
+      b.setAttribute('aria-pressed', String(hex === picked));
+      b.addEventListener('click', () => select(hex));
+      return b;
+    }));
+  }
+  function drawLoupe() {
+    if (!point) { $('loupe').hidden = true; return; }
+    const cells = 11, size = 12, half = 5;
+    for (let dy = -half; dy <= half; dy++) for (let dx = -half; dx <= half; dx++) {
+      const x = point.x + dx, y = point.y + dy, inside = x >= 0 && y >= 0 && x < canvas.width && y < canvas.height;
+      loupeContext.fillStyle = inside ? '#' + hexAt(x, y) : '#000';
+      loupeContext.fillRect((dx + half) * size, (dy + half) * size, size, size);
+    }
+    loupeContext.strokeStyle = 'rgba(0,0,0,.25)'; loupeContext.lineWidth = 1;
+    for (let i = 1; i < cells; i++) { loupeContext.beginPath(); loupeContext.moveTo(i * size + .5, 0); loupeContext.lineTo(i * size + .5, cells * size); loupeContext.moveTo(0, i * size + .5); loupeContext.lineTo(cells * size, i * size + .5); loupeContext.stroke(); }
+    loupeContext.lineWidth = 2; loupeContext.strokeStyle = '#000'; loupeContext.strokeRect(half * size, half * size, size, size);
+    loupeContext.strokeStyle = '#fff'; loupeContext.strokeRect(half * size - 2, half * size - 2, size + 4, size + 4);
+    const hex = hexAt(point.x, point.y), box = canvas.getBoundingClientRect(), stage = $('pick-stage').getBoundingClientRect();
+    $('loupe-hex').textContent = '#' + hex; $('loupe-hex').style.background = '#' + hex;
+    $('loupe-hex').style.color = rgbOf(hex).reduce((a, v, i) => a + v * [.299, .587, .114][i], 0) > 140 ? '#000' : '#fff';
+    const left = box.left - stage.left + (point.x + .5) * box.width / canvas.width, top = box.top - stage.top + (point.y + .5) * box.height / canvas.height;
+    $('loupe').style.left = left + 'px'; $('loupe').style.top = top + 'px';
+    $('loupe').hidden = false;
+  }
   function showImage(file) {
     if (!file || !file.type.startsWith('image/')) return;
     const image = new Image(), url = URL.createObjectURL(file);
     image.onload = () => {
-      const scale = Math.min(1, 520 / image.width);
-      canvas.width = Math.round(image.width * scale); canvas.height = Math.round(image.height * scale);
+      const scale = Math.min(1, 760 / image.width, 520 / image.height);
+      canvas.width = Math.max(1, Math.round(image.width * scale)); canvas.height = Math.max(1, Math.round(image.height * scale));
       context.imageSmoothingEnabled = false;
       context.drawImage(image, 0, 0, canvas.width, canvas.height);
-      URL.revokeObjectURL(url); $('image-picker').hidden = false;
+      URL.revokeObjectURL(url);
+      $('pick-empty').hidden = true; canvas.hidden = false;
+      imagePalette = window.ratwoodPalette ? window.ratwoodPalette(context.getImageData(0, 0, canvas.width, canvas.height).data, 10) : [];
+      point = { x: canvas.width >> 1, y: canvas.height >> 1 };
+      select(imagePalette[0] || hexAt(point.x, point.y));
+      if (!dialog.open) dialog.showModal?.();
+      canvas.focus();
     };
     image.src = url;
   }
-  function pixel(event) {
+  function pointAt(event) {
     const box = canvas.getBoundingClientRect();
-    const x = Math.floor((event.clientX - box.left) * canvas.width / box.width), y = Math.floor((event.clientY - box.top) * canvas.height / box.height);
-    return [...context.getImageData(x, y, 1, 1).data.slice(0, 3)].map(v => v.toString(16).padStart(2, '0')).join('').toUpperCase();
+    return { x: Math.min(canvas.width - 1, Math.max(0, Math.floor((event.clientX - box.left) * canvas.width / box.width))),
+             y: Math.min(canvas.height - 1, Math.max(0, Math.floor((event.clientY - box.top) * canvas.height / box.height))) };
   }
-  canvas.addEventListener('click', event => setColor(pixel(event), 'start'));
-  canvas.addEventListener('contextmenu', event => { event.preventDefault(); setColor(pixel(event), 'end'); });
+  canvas.hidden = true;
+  canvas.addEventListener('pointermove', event => { point = pointAt(event); drawLoupe(); });
+  canvas.addEventListener('pointerleave', () => { $('loupe').hidden = true; });
+  canvas.addEventListener('click', event => { point = pointAt(event); select(hexAt(point.x, point.y)); drawLoupe(); });
+  canvas.addEventListener('keydown', event => {
+    if (!point) return;
+    const step = event.shiftKey ? 10 : 1, moves = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] };
+    if (moves[event.key]) {
+      event.preventDefault();
+      point = { x: Math.min(canvas.width - 1, Math.max(0, point.x + moves[event.key][0])), y: Math.min(canvas.height - 1, Math.max(0, point.y + moves[event.key][1])) };
+      drawLoupe();
+    } else if (event.key === 'Enter') { event.preventDefault(); select(hexAt(point.x, point.y)); }
+  });
+  $('open-image').addEventListener('click', () => { dialog.showModal?.(); });
+  $('close-image').addEventListener('click', () => dialog.close?.());
   $('pick-image').addEventListener('change', event => { showImage(event.target.files[0]); event.target.value = ''; });
-  $('close-image').addEventListener('click', () => { $('image-picker').hidden = true; });
+  $('use-start').addEventListener('click', () => { if (picked) setColor(picked, 'start'); });
+  $('use-end').addEventListener('click', () => { if (picked) setColor(picked, 'end'); });
+  $('add-palette').addEventListener('click', () => { if (picked && !imagePalette.includes(picked)) { imagePalette = [...imagePalette, picked].slice(-12); renderImagePalette(); } });
+  for (const id of ['picked-hex', 'picked-rgb', 'picked-hsl']) document.querySelector(`[data-copy="${id}"]`).addEventListener('click', async () => { try { await navigator.clipboard.writeText($(id).textContent); } catch {} });
   document.addEventListener('paste', event => { const file = [...(event.clipboardData?.files || [])].find(f => f.type.startsWith('image/')); if (file) { event.preventDefault(); showImage(file); } });
-  $('image-picker').addEventListener('dragover', event => event.preventDefault());
-  $('image-picker').addEventListener('drop', event => { event.preventDefault(); showImage(event.dataTransfer.files[0]); });
-  document.querySelector('.tool-rail').addEventListener('drop', event => { event.preventDefault(); showImage(event.dataTransfer.files[0]); });
-  document.querySelector('.tool-rail').addEventListener('dragover', event => event.preventDefault());
+  $('pick-stage').addEventListener('dragover', event => event.preventDefault());
+  $('pick-stage').addEventListener('drop', event => { event.preventDefault(); showImage(event.dataTransfer.files[0]); });
   // Chromium's EyeDropper samples anywhere on screen, including the game window.
   if (window.EyeDropper) {
     $('pick-screen').hidden = false;

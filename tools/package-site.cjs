@@ -2,7 +2,7 @@
 const fs=require('node:fs');
 const path=require('node:path');
 const root=path.resolve(__dirname,'..');
-const runtimeRoot=new Set(['index.html','app.js','parser.js','gradient.js','styles.css','credits.html','LICENSE','NOTICE.md','README.md','CHANGELOG.md']);
+const runtimeRoot=new Set(['index.html','app.js','parser.js','gradient.js','palette.js','styles.css','credits.html','LICENSE','NOTICE.md','README.md','CHANGELOG.md']);
 const runtimeGuide=new Set(['index.html','app.js','core.js','recipe-ui.js','styles.css','search.js','README.md','NOTICE.md','coverage-report.json','tools.html','tools.css','scenario-tools.js','tools-ui.js']);
 function permitted(name,repository=false){
   if(name.split('/').some(p=>p.startsWith('.')||p==='node_modules'||p==='__pycache__'))return repository&&(['.gitignore','.gitattributes'].includes(name)||/^\.github\/workflows\/[\w.-]+\.ya?ml$/.test(name));
@@ -32,7 +32,7 @@ function files(dir=root,prefix=''){
   }
   return out;
 }
-const workshopAssets=['styles.css','parser.js','gradient.js','app.js'];
+const workshopAssets=['styles.css','parser.js','gradient.js','palette.js','app.js'];
 const stampWorkshop=(html,version)=>workshopAssets.reduce((out,asset)=>out.replace(new RegExp('((?:src|href)="'+asset.replaceAll('.','\\.')+')(?:\\?v=[^"]*)?"','g'),'$1?v='+version+'"'),html);
 function stage(output,{repository=false}={}){
   const target=path.resolve(root,output),relative=path.relative(root,target);

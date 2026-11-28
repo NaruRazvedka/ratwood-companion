@@ -352,20 +352,23 @@ test('applied colors join a recent list that survives reloads and fills either p
   assert.equal(again.get('gradient-hex').value, 'FFAA00');
 });
 
-test('symbols insert at the caret and templates use the current start color', async () => {
+test('symbols insert at the caret, pairs wrap the selection and layouts keep their own colors', async () => {
   const app = setup();
   await app.type('ab');
   await app.select(1, 1);
-  const star = app.get('symbol-grid').children.find(b => b.textContent === '✦');
-  await star.fire('click');
+  await app.get('symbol-grid').children.find(b => b.textContent === '✦').fire('click');
   assert.equal(app.editor.value, 'a✦b');
-  const templatesTab = app.get('symbol-tabs').children.find(b => b.textContent === 'Templates');
-  await templatesTab.fire('click');
+  const tab = name => app.get('deco-tabs').children.find(b => b.textContent === name);
+  await tab('Pairs').fire('click');
+  await app.select(0, 3);
+  await app.get('deco-grid').children.find(b => b.textContent === '꒰ text ꒱').fire('click');
+  assert.equal(app.editor.value, '꒰ a✦b ꒱');
+  await tab('Layouts').fire('click');
   app.get('hex-color').value = '112233';
-  await app.get('symbol-grid').children.find(b => b.textContent === 'Section label').fire('click');
-  assert.match(app.editor.value, /\|-=112233\[Label\]=-\|/);
+  await app.get('deco-grid').children.find(b => b.textContent === 'Preference lists').fire('click');
+  assert.match(app.editor.value, /-=C8A4C2♥ Favorites=-/);assert.match(app.editor.value, /-=FFFF59♡ Depends=-/);assert.match(app.editor.value, /-=E08080⛌ No\.=-/);
+  assert.doesNotMatch(app.editor.value, /112233/, 'layouts do not take the current color');
 });
-
 test('gradient presets load both ends; saved gradients and templates persist and can be deleted', async () => {
   const records = new Map();
   const app = setup({ records });
@@ -377,16 +380,23 @@ test('gradient presets load both ends; saved gradients and templates persist and
   assert.deepEqual(JSON.parse(records.get('ratwood-flavor-gradients-v1')), [['112233', '445566']]);
   await app.type('-=AA0000Tail=-');
   await app.select(0, 14);
-  await app.get('symbol-tabs').children.find(b => b.textContent === 'Templates').fire('click');
+  await app.get('deco-tabs').children.find(b => b.textContent === 'Layouts').fire('click');
   app.context.window.prompt = () => 'Red tail';
-  await app.get('symbol-grid').children.at(-1).fire('click');
+  await app.get('deco-grid').children.at(-1).fire('click');
   assert.deepEqual(JSON.parse(records.get('ratwood-flavor-templates-v1')), [{ name: 'Red tail', text: '-=AA0000Tail=-' }]);
   const again = setup({ records });
-  await again.get('symbol-tabs').children.find(b => b.textContent === 'Templates').fire('click');
-  const mine = again.get('symbol-grid').children.find(b => b.textContent === '★ Red tail');
+  await again.get('deco-tabs').children.find(b => b.textContent === 'Layouts').fire('click');
+  const mine = again.get('deco-grid').children.find(b => b.textContent === '★ Red tail');
   const before = again.editor.value;
   await mine.fire('click');
   assert.equal(again.editor.value, before + '-=AA0000Tail=-', 'the saved draft is kept and the template is added at the caret');
   await mine.fire('contextmenu');
   assert.deepEqual(JSON.parse(records.get('ratwood-flavor-templates-v1')), []);
+});
+
+test('image palette keeps the most common, clearly different colors and skips transparency', () => {
+  const dominantColors = require('../palette.js');
+  const px = (r, g, b, a = 255) => [r, g, b, a];
+  const data = Uint8ClampedArray.from([...Array(50)].flatMap(() => px(200, 30, 30)).concat([...Array(30)].flatMap(() => px(30, 30, 200)), [...Array(20)].flatMap(() => px(202, 32, 31)), [...Array(90)].flatMap(() => px(0, 255, 0, 0))));
+  assert.deepEqual(dominantColors(data, 10), ['C81E1E', '1E1EC8'], 'near-duplicates merge and transparent pixels are ignored');
 });
