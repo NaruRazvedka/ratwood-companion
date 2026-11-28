@@ -33,13 +33,13 @@ test('food and tool examine hints include actionable preparation details',()=>{
   assert.ok(core.search(indexed,{section:'items',query:'cocooned'}).some(t=>t.title==='Fresh Cheese'));
 });
 
-test('description renderer escapes source text and makes missing descriptions explicit',()=>{
+test('description renderer escapes source text and skips missing descriptions',()=>{
   const app=fs.readFileSync(path.join(__dirname,'../app.js'),'utf8');
   const prefix=app.slice(0,app.indexOf('  mainPanel=mount('));
   const context={GUIDE_DATA:data,GuideCore:core,window:{localStorage:{getItem:()=>null}},location:{href:'https://example.invalid/guide/'},URL};
-  vm.runInNewContext(prefix+'globalThis.renderDescription=itemInfoHTML;})();',context);
+  vm.runInNewContext(prefix+'globalThis.renderDescription=t=>itemLeadHTML(t)+itemInfoHTML(t);})();',context);
   const html=context.renderDescription({section:'items',itemInfo:{description:{text:'<img src=x onerror="bad()">'},mechanics:[{owner:'/obj/tool',text:'<script>bad()</script>'}]}});
   assert.match(html,/&lt;img/);assert.match(html,/&lt;script&gt;/);assert.doesNotMatch(html,/<img|<script/);
-  assert.match(context.renderDescription({section:'items'}),/No description/i);
-  assert.match(context.renderDescription({section:'items',itemInfo:{description:{text:''}}}),/No written description/i);
+  assert.equal(context.renderDescription({section:'items'}),'','a missing description adds no filler line');
+  assert.match(context.renderDescription({section:'items',itemInfo:{descriptionDynamic:true}}),/changes in-game/);
 });

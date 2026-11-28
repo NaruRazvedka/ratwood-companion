@@ -21,13 +21,18 @@
   const writtenSteps=steps=>steps?.length?`<ol class="written-steps">${steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol>`:'';
   const factsHTML=facts=>facts?.length?`<dl class="compact-facts">${facts.map(f=>`<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join('')}</dl>`:'';
   const statusNames={community:'Community source',historical:'Historical source',corroborated:'Sources compared',unverified:'Incomplete source',source:'Ratwood 2.0 source'};
+  function itemLeadHTML(t){
+    const info=t.itemInfo;if(t.section!=='items')return '';
+    return info?.description?.text?`<p class="entry-lead">${esc(info.description.text)}</p>`:info?.descriptionDynamic?'<p class="entry-lead">The description changes in-game.</p>':'';
+  }
   function itemInfoHTML(t){
     if(t.section!=='items')return '';
-    const info=t.itemInfo;
+    const mechanics=t.itemInfo?.mechanics||[];
+    if(!mechanics.length)return '';
     const shared=m=>['/obj','/obj/item','/obj/item/reagent_containers','/obj/item/reagent_containers/food/snacks/rogue'].includes(m.owner);
-    const hints=(info?.mechanics||[]).filter(m=>!shared(m)),common=(info?.mechanics||[]).filter(shared);
+    const hints=mechanics.filter(m=>!shared(m)),common=mechanics.filter(shared);
     const messages=entries=>`<ul class="mechanics-hints">${entries.map(m=>`<li>${esc(m.text)}</li>`).join('')}</ul>`;
-    return `<section class="item-description"><h2>Description</h2><p>${info?.description?esc(info.description.text)||'No written description.':info?.descriptionDynamic?'The description changes in-game.':'No description recorded.'}</p>${hints.length?`<h3>Mechanics</h3>${messages(hints)}`:''}${common.length?`<details><summary>Shared food/item mechanics</summary>${messages(common)}</details>`:''}</section>`;
+    return `<details class="reference-notes item-description"><summary>How it behaves</summary>${hints.length?messages(hints):''}${common.length?`<details><summary>Shared food and item behaviour</summary>${messages(common)}</details>`:''}</details>`;
   }
   function coverageHTML(t,groups){
     const armor=groups.find(g=>g.id==='armor'),states=armor?.coverageStates||[];
@@ -50,7 +55,8 @@
     if(!groups.length)return ['Weapons','Clothing & armor','Tools & stations'].includes(t.category)?'<p class="preparation-gap">Use-specific statistics have not been matched to this exact item definition.</p>':'';
     const overview=core.itemSummary(t),primary=overview.primary;
     const facts=rows=>rows.length?`<dl class="compact-facts">${rows.map(f=>`<div><dt>${esc(f.label)}</dt><dd>${f.topicId?link(f.topicId,f.value):esc(f.value)}</dd></div>`).join('')}</dl>`:'';
-    return `<section class="item-specifications"><h2>At a glance</h2>${facts(overview.facts)}${coverageHTML(t,groups)}${storageGridHTML(groups)}<details class="all-specifications"><summary>All specifications</summary>${groups.map(g=>`<details class="specification-group" ><summary>${esc(g.title)}</summary>${g.note?`<p class="specification-note">${esc(g.note)}</p>`:''}${g.topicId?`<p>${link(g.topicId,'Open '+g.title)}</p>`:''}${facts(g.facts||[])}${(g.attacks||[]).map(a=>`<details class="attack-specification"><summary>${esc(a.name)}${a.facts?.length?` <span>${esc(a.facts.filter(f=>['Armor damage channel','Damage multiplier','Penetration tier'].includes(f.label)).map(f=>(f.label==='Damage multiplier'?'×':f.label==='Penetration tier'?'Penetration ':'')+f.value).join(' · '))}</span>`:''}</summary>${a.description?`<p>${esc(a.description)}</p>`:''}${facts(a.facts||[])}${a.gap?'<p>Details for this source attack are not resolved.</p>':''}</details>`).join('')}</details>`).join('')}</details></section>`;
+    const glance=facts(overview.facts)+coverageHTML(t,groups)+storageGridHTML(groups);
+    return `<section class="item-specifications">${glance?'<h2>At a glance</h2>'+glance:''}<details class="all-specifications"><summary>All specifications</summary>${groups.map(g=>`<details class="specification-group" ><summary>${esc(g.title)}</summary>${g.note?`<p class="specification-note">${esc(g.note)}</p>`:''}${g.topicId?`<p>${link(g.topicId,'Open '+g.title)}</p>`:''}${facts(g.facts||[])}${(g.attacks||[]).map(a=>`<details class="attack-specification"><summary>${esc(a.name)}${a.facts?.length?` <span>${esc(a.facts.filter(f=>['Armor damage channel','Damage multiplier','Penetration tier'].includes(f.label)).map(f=>(f.label==='Damage multiplier'?'×':f.label==='Penetration tier'?'Penetration ':'')+f.value).join(' · '))}</span>`:''}</summary>${a.description?`<p>${esc(a.description)}</p>`:''}${facts(a.facts||[])}${a.gap?'<p>Details for this source attack are not resolved.</p>':''}</details>`).join('')}</details>`).join('')}</details></section>`;
   }
   function propertiesHTML(t){
     if(t.section!=='items')return '';
@@ -88,7 +94,7 @@
   function recipePanelHTML(t,compact=false) {
     const routes=core.recipeRoutes(t),r=routes.find(r=>r.id===selectedRoutes.get(t.id))||routes[0];
     if(!r)return '';
-    const s=core.routeSummary(t,r),facts=[{label:'Tools & requirements',value:s.tools.join(' · ')||'Not specified'},{label:'Yield',value:s.yield},...(/^Not fixed/.test(s.time)?[]:[{label:'Preparation time',value:s.time}])];
+    const s=core.routeSummary(t,r),facts=[{label:'Tools & requirements',value:s.tools.join(' · ')||'Not specified'},...(s.yield==='1 item(s)'?[]:[{label:'Yield',value:s.yield}]),...(/^Not fixed/.test(s.time)?[]:[{label:'Preparation time',value:s.time}])];
     return `<section class="recipe-panel" data-recipe-panel="${esc(t.id)}" ${compact?'data-compact-prerequisite="true"':''}><div class="recipe-panel-heading"><h2>${compact?esc(t.title):'Preparation'}</h2>${routes.length>1?`<label>Recipe route<select data-recipe-route="${esc(t.id)}">${routes.map((v,i)=>`<option value="${esc(v.id)}" ${v.id===r.id?'selected':''}>${esc(v.name)}${routes.filter(x=>x.name===v.name).length>1?' '+(i+1):''}</option>`).join('')}</select></label>`:`<span>${esc(r.name)}</span>`}</div>${compact?factsHTML(facts.slice(1,2)):factsHTML(facts)}${equipmentHTML(r.tools||[])}${r.groups.filter(g=>!g.tool).length?`<div class="recipe-diagram" aria-label="Ingredients and result"><ul class="diagram-inputs">${r.groups.map((g,index)=>g.tool?'':ingredientCard(g,t.id+':'+r.id+':'+index)).join('')}</ul><div class="diagram-result"><span class="diagram-arrow" aria-hidden="true">↓</span>${image(t)}<strong>${esc(t.title)}</strong></div></div>`:''}<div class="recipe-instructions"><h3>Steps</h3>${r.steps.length?writtenSteps(r.steps):'<p>Preparation steps are missing for this route.</p>'}</div>${r.gaps.map(g=>`<p class="preparation-gap">${esc(g)}</p>`).join('')}</section>`;
   }
   function relationshipsHTML(t){
@@ -104,7 +110,7 @@
     return `<article class="entry ${compact&&item?'floating-recipe':''}" id="guide-content" tabindex="-1"><div class="entry-path"><button data-back>← Back to results</button><span>${esc(t.category)}</span>${t.status==='historical'?'<span class="historical-label">Historical</span>':''}</div><div class="entry-title">${item?`<button class="inspect-sprite" data-inspect-sprite="${esc(t.id)}" aria-label="Enlarge ${esc(t.title)} image">${image(t)}</button>`:''}<h1>${esc(t.title)}</h1><button class="bookmark" data-bookmark="${esc(t.id)}" aria-label="${bookmarks.has(t.id)?'Remove bookmark':'Bookmark topic'}" aria-pressed="${bookmarks.has(t.id)}">${bookmarks.has(t.id)?'★':'☆'}</button></div>${t.summary?`<p class="entry-summary">${esc(t.summary)}</p>`:''}
     ${t.availability?`<aside class="availability-note"><strong>${esc(t.availability.label)}</strong><p>${esc(t.availability.reason)}</p></aside>`:''}
     ${t.recipeAudit&&t.recipeAudit.state!=='source-procedure'?`<p class="preparation-gap">${esc(t.recipeAudit.note)}</p>`:''}
-    ${item?itemInfoHTML(t)+specificationsHTML(t)+sectionsHTML(t.sections?.filter(s=>s.title==='Use'))+equipmentHTML(t.stationTools)+recipePanelHTML(t):specificationsHTML(t)+writtenSteps(t.steps)}
+    ${item?itemLeadHTML(t)+recipePanelHTML(t)+sectionsHTML(t.sections?.filter(s=>s.title==='Use'))+equipmentHTML(t.stationTools)+specificationsHTML(t)+itemInfoHTML(t):specificationsHTML(t)+writtenSteps(t.steps)}
     ${item?`<details class="reference-notes"><summary>Storage, quality & value</summary>${propertiesHTML(t)}</details>`:''}
     ${sectionsHTML(item?t.sections?.filter(s=>s.title!=='Use'):t.sections)}
     ${reference.length?`<details class="reference-notes" ${t.section==='reference'&&t.kind!=='spell'?'open':''}><summary>${t.section==='reference'?'Reference':'Details'}</summary>${factsHTML(reference)}</details>`:''}
@@ -115,7 +121,7 @@
   }
   function mount(doc,host,{compact=false,initial=''}={}){
     const first=byId.get(resolve(initial));
-    const state={section:first?.section||'items',scope:'',category:first?'':'Dishes',query:'',quality:'',method:'',skill:'',evidence:'',bookmarksOnly:false,id:first?.id||initial,limit:96};
+    const state={section:first?.section||'items',scope:'',category:first?'':'Dishes',query:'',quality:'',method:'',skill:'',evidence:'',bookmarksOnly:false,id:first?.id||initial,limit:96,start:!first&&!initial};
     let catalogue=null,request=0,pendingBookmarks=null;
     const win=doc.defaultView||window;
     host.innerHTML=`<div class="menu-shell ${compact?'compact':''}"><aside class="menu-sidebar"><p class="eyebrow">FIELD GUIDE</p><div class="mode-nav">${Object.entries(modes).map(([id,name])=>`<button data-mode="${id}">${name}</button>`).join('')}</div><div class="category-list"></div><button class="saved-nav" data-saved>☆ Bookmarks <span>${bookmarks.size}</span></button><div class="bookmark-tools"><button data-export-bookmarks>Export bookmarks</button><button data-import-bookmarks>Import bookmarks</button></div><a class="source-link" href="../credits.html">Credits & sources</a></aside><main class="menu-main"><div class="menu-search"><label><span aria-hidden="true">⌕</span><input type="search" aria-label="Search the whole guide"><kbd>/</kbd></label><button class="float-button" data-float>${compact?'↗ Full guide':'↗ Float guide'}</button></div><label class="search-scope">Search in <select data-search-scope aria-label="Search section"><option value="">Everything</option>${Object.entries(modes).map(([id,name])=>`<option value="${id}">${name}</option>`).join('')}</select></label><div class="mobile-modes">${Object.entries(modes).map(([id,name])=>`<button data-mode="${id}">${name}</button>`).join('')}</div><div class="mobile-bookmarks"><button data-saved>☆ Bookmarks</button><button data-export-bookmarks>Export bookmarks</button><button data-import-bookmarks>Import bookmarks</button></div><div class="mobile-categories"></div><p class="app-notice" role="status"></p><p class="search-status" role="status" aria-live="polite" aria-atomic="true"></p><div class="menu-view"></div></main></div>`;
@@ -130,8 +136,26 @@
     function clearRoute(){saveHistory();}
     function tileHTML(t){return `<a class="item-tile" href="${route(t.id)}" data-topic="${esc(t.id)}" ${t.itemInfo?.description?.text?`title="${esc(t.itemInfo.description.text)}"`:''}>${image(t)}<span>${esc(t.title)}</span>${bookmarks.has(t.id)?'<small aria-label="Bookmarked">★</small>':''}</a>`;}
     function listHTML(rows,section){return section==='items'?`<div class="item-menu">${rows.map(tileHTML).join('')}</div>`:`<div class="guide-menu">${rows.map(t=>`<a href="${route(t.id)}" data-topic="${esc(t.id)}"><span><strong>${esc(t.title)}</strong>${t.summary?`<small>${esc(t.summary)}</small>`:''}</span><span aria-hidden="true">↗</span></a>`).join('')}</div>`;}
+    const doors=[
+      ['Cook a meal','Dishes, soups and stews','Bread','items','Dishes','guide-cooking'],
+      ['Brew & alchemy','Drinks, potions, reagents','Elixir of Health','items','Potions','guide-alchemy'],
+      ['Make gear','Weapons, armour, tools','Arming Sword','items','Weapons','guide-smithing'],
+      ['Gather & farm','Crops, herbs, foraging','Wheat','items','Plants & crops','guide-plants'],
+      ['Treat wounds','Surgery and medicine','Bandage','reference','Surgery','guide-medicine'],
+      ['Magic & faith','Spells and abilities','Jade Amulet','reference','Spells & abilities','guide-magic']
+    ].map(([title,text,icon,section,category,guide])=>({title,text,icon:topics.find(t=>t.title===icon),section,category,guide}));
+    const welcomeKey='ratwood-guide-welcome';
+    let welcomeChoice=null;// session fallback when storage is blocked
+    const welcomeHidden=()=>{if(welcomeChoice!==null)return welcomeChoice;try{return storage.getItem(welcomeKey)==='hidden';}catch{return false;}};
+    function startHTML(){
+      const saved=[...bookmarks].map(id=>byId.get(id)).filter(Boolean).slice(0,12);
+      const welcome=welcomeHidden()?'<p class="welcome-reopen"><button data-welcome="show">New to Ratwood? Show the first steps</button></p>':`<section class="welcome" aria-labelledby="welcome-title"><div class="welcome-head"><h2 id="welcome-title">First time in Rockhill?</h2><button data-welcome="hide" aria-label="Hide first steps">Hide</button></div><ol><li>Read ${link('guide-controls','Controls & essentials')} before your first round.</li><li>Search for anything: an item, a skill, or a question like <em>how do I get sinew?</em> Press <kbd>/</kbd> to jump to the box.</li><li>Open a recipe and expand each ingredient to trace it back to raw materials.</li><li>Use <strong>Float guide</strong> to keep a small copy beside the game window.</li></ol></section>`;
+      return `<div class="start" id="guide-content" tabindex="-1"><h1 class="start-title">What are you making?</h1><div class="doors">${doors.map(d=>`<div class="door"><button data-door="${esc(d.section)}|${esc(d.category)}">${d.icon?image(d.icon):''}<span><strong>${esc(d.title)}</strong><small>${esc(d.text)}</small></span></button>${byId.has(d.guide)?`<a class="door-guide" href="${route(d.guide)}" data-topic="${esc(d.guide)}">Guide</a>`:''}</div>`).join('')}</div>${saved.length?`<section class="start-saved"><h2>Bookmarks</h2>${listHTML(saved,'items')}</section>`:''}${welcome}</div>`;
+    }
     function render(){
       const section=state.query?state.scope:state.bookmarksOnly?'':state.section;
+      const onStart=state.start&&!state.query&&!state.bookmarksOnly&&!state.id;
+      host.querySelector('.menu-main')?.classList.toggle('is-start',onStart);
       const pool=topics.filter(t=>t.section!=='sources'||section==='sources').map(t=>byId.get(t.id)||t);
       const context={...state,section,bookmarks};
       const unfiltered={...context,quality:'',method:'',skill:'',evidence:''};
@@ -140,7 +164,7 @@
       if(removedFilters.length)q('.app-notice').textContent='Cleared filters unavailable in this view: '+removedFilters.join(', ')+'.';
       const currentFilters=()=>Object.fromEntries(Object.keys(filterLabels).map(k=>[k,state[k]]));
       const choices=core.filterOptions(pool,{...context,...currentFilters()});
-      filterBar.hidden=Boolean(state.id)||(!state.query&&state.section!=='items')||(Boolean(state.query)&&Boolean(state.scope)&&state.scope!=='items')||(!Object.values(choices).some(values=>values.length>1)&&!Object.keys(filterLabels).some(k=>state[k]));
+      filterBar.hidden=onStart||Boolean(state.id)||(!state.query&&state.section!=='items')||(Boolean(state.query)&&Boolean(state.scope)&&state.scope!=='items')||(!Object.values(choices).some(values=>values.length>1)&&!Object.keys(filterLabels).some(k=>state[k]));
       filterBar.querySelectorAll('[data-filter]').forEach(select=>{
         const field=select.dataset.filter,values=[...new Set([...choices[field],...(state[field]?[state[field]]:[])])];
         select.innerHTML='<option value="">Any</option>'+values.map(value=>`<option value="${esc(value)}">${esc(field==='evidence'?evidenceLabels[value]||value:value)}</option>`).join('');
@@ -150,13 +174,14 @@
       filterBar.querySelector('[data-clear-filters]').disabled=!Object.keys(filterLabels).some(k=>state[k]);
       const cats=[...new Set(topics.filter(t=>t.section===state.section).flatMap(t=>[t.category,...(t.browseTags||[])]))].sort((a,b)=>{const i=categoryOrder.indexOf(a),j=categoryOrder.indexOf(b);return(i<0?99:i)-(j<0?99:j)||a.localeCompare(b);});
       host.querySelectorAll('[data-mode]').forEach(b=>{b.classList.toggle('active',b.dataset.mode===state.section);b.setAttribute('aria-pressed',String(b.dataset.mode===state.section));});
-      q('.category-list').innerHTML=`<button data-category="" class="${!state.category?'active':''}">All ${esc(modes[state.section].toLowerCase())}<span>${topics.filter(t=>t.section===state.section).length}</span></button>${cats.map(c=>`<button data-category="${esc(c)}" class="${state.category===c?'active':''}">${esc(c)}<span>${topics.filter(t=>t.section===state.section&&core.inCategory(t,c)).length}</span></button>`).join('')}`;
+      q('.category-list').innerHTML=`<button data-category="" class="${!onStart&&!state.query&&!state.category?'active':''}">All ${esc(modes[state.section].toLowerCase())}<span>${topics.filter(t=>t.section===state.section).length}</span></button>${cats.map(c=>`<button data-category="${esc(c)}" class="${!onStart&&!state.query&&state.category===c?'active':''}">${esc(c)}<span>${topics.filter(t=>t.section===state.section&&core.inCategory(t,c)).length}</span></button>`).join('')}`;
       q('.mobile-categories').innerHTML=`<label>Category <select aria-label="Category" data-category-select><option value="">All ${esc(modes[state.section].toLowerCase())}</option>${cats.map(c=>`<option ${c===state.category?'selected':''}>${esc(c)}</option>`).join('')}</select></label>`;
       q('.saved-nav span').textContent=bookmarks.size;q('.saved-nav').classList.toggle('active',state.bookmarksOnly);host.querySelectorAll('[data-saved]').forEach(b=>b.setAttribute('aria-pressed',String(state.bookmarksOnly)));
       q('input').placeholder='Search items, recipes, skills, spells…';q('input').value=state.query;
       q('[data-search-scope]').value=state.scope;
       if(!storageAvailable)q('.app-notice').textContent='Bookmarks will last for this session; browser storage is unavailable.';
       if(state.id){const t=byId.get(resolve(state.id));view.innerHTML=t?articleHTML(t,compact||Boolean(doc.body?.classList?.contains('compact-inline'))):'<p class="empty">Entry not found. Use search or choose a category.</p>';return;}
+      if(onStart){view.innerHTML=startHTML();q('.search-status').textContent='';return;}
       const result=core.search(pool,{...state,section,bookmarks}),shown=result.slice(0,state.limit);
       q('.search-status').textContent=result.length+' '+(result.length===1?'result':'results')+(state.query?' for '+state.query:'');
       const grouped=Boolean(state.query)||state.bookmarksOnly;
@@ -174,7 +199,7 @@
       return loadTopic(id).then(()=>{if(serial!==request)return;q('.app-notice').textContent='';activate(id,options);}).catch(error=>{if(serial===request)q('.app-notice').textContent=error.message;});
     }
     function back(){request++;const saved=catalogue;Object.assign(state,saved?.state||{id:'',query:'',category:'',section:state.section});state.id='';render();saveHistory(true);win.scrollTo({top:saved?.scroll||0});if(saved?.focusId)view.querySelector(`[data-topic="${saved.focusId}"]`)?.focus({preventScroll:true});else view.querySelector('#guide-content')?.focus({preventScroll:true});}
-    function home(){request++;state.id='';state.query='';state.category=state.section==='items'?'Dishes':'';state.bookmarksOnly=false;for(const key of ['quality','method','skill','evidence'])state[key]='';clearRoute();render();}
+    function home({start=false}={}){request++;state.start=start;state.id='';state.query='';state.category=state.section==='items'?'Dishes':'';state.bookmarksOnly=false;for(const key of ['quality','method','skill','evidence'])state[key]='';clearRoute();render();}
     function restore(snapshot){const serial=++request;if(!snapshot?.ratwoodGuide)return;Object.assign(state,snapshot.state);catalogue=snapshot.catalogue;const done=()=>{if(serial!==request)return;render();win.scrollTo({top:snapshot.scroll||0});const focus=state.id?'.entry':catalogue?.focusId?`[data-topic="${catalogue.focusId}"]`:'#guide-content';view.querySelector(focus)?.focus({preventScroll:true});};if(state.id&&data.detailBundles?.[state.id]&&!byId.get(state.id)?.detailLoaded)loadTopic(state.id).then(done).catch(e=>{q('.app-notice').textContent=e.message;});else done();}
     const panel={refresh:render,navigate,home,restore};panels.add(panel);
     host.addEventListener('error',event=>{const img=event.target,icon=img.dataset?.spriteFallback;if(!icon)return;delete img.dataset.spriteFallback;img.src=new URL('assets/icons/'+icon+'.svg',location.href).href;img.alt=(iconNames[icon]||'Item')+' guide icon';img.title='Game sprite unavailable · guide icon';img.classList.add('liquid-icon');},true);
@@ -185,8 +210,8 @@
       else if(event.target.matches('[data-search-scope]')){state.scope=event.target.value;state.id='';state.category='';state.limit=96;for(const key of ['quality','method','skill','evidence'])state[key]='';clearRoute();render();}
       else if(event.target.matches('[data-ingredient-choice]')){selectedChoices.set(event.target.dataset.ingredientChoice,event.target.value);const old=event.target.closest('.recipe-panel'),id=old.dataset.recipePanel,compact=Boolean(old.dataset.compactPrerequisite);const key=event.target.dataset.ingredientChoice;old.outerHTML=recipePanelHTML(byId.get(id),compact);host.querySelector(`[data-ingredient-choice="${key}"]`)?.focus();panels.forEach(p=>{if(p!==panel)p.refresh();});}
       else if(event.target.matches('[data-coverage-state]')){selectedCoverage.set(event.target.dataset.coverageState,event.target.value);render();host.querySelector('[data-coverage-state]')?.focus();}
-      else if(event.target.matches('[data-filter]')){state[event.target.dataset.filter]=event.target.value;state.id='';state.limit=96;clearRoute();render();}
-      else if(event.target.matches('[data-category-select]')){state.category=event.target.value;state.scope=state.section;state.id='';state.limit=96;clearRoute();render();q('[data-category-select]')?.focus();}
+      else if(event.target.matches('[data-filter]')){state.start=false;state[event.target.dataset.filter]=event.target.value;state.id='';state.limit=96;clearRoute();render();}
+      else if(event.target.matches('[data-category-select]')){state.start=false;state.category=event.target.value;state.scope=state.section;state.id='';state.limit=96;clearRoute();render();q('[data-category-select]')?.focus();}
     });
     host.addEventListener('click',event=>{
       const target=event.target.closest('button,a');if(!target)return;
@@ -198,9 +223,11 @@
         if(dialog.showModal)dialog.showModal();else{dialog.setAttribute('open','');}
       }
       else if(target.dataset.mode){state.section=target.dataset.mode;state.scope='';home();}
-      else if(target.hasAttribute('data-category')){state.category=target.dataset.category;state.scope=state.section;state.id='';state.limit=96;clearRoute();render();[...host.querySelectorAll('[data-category]')].find(b=>b.dataset.category===state.category)?.focus();}
+      else if(target.hasAttribute('data-category')){state.start=false;state.category=target.dataset.category;state.scope=state.section;state.id='';state.limit=96;clearRoute();render();[...host.querySelectorAll('[data-category]')].find(b=>b.dataset.category===state.category)?.focus();}
       else if(target.hasAttribute('data-back'))back();
-      else if(target.hasAttribute('data-saved')){state.bookmarksOnly=!state.bookmarksOnly;state.id='';state.category='';clearRoute();render();}
+      else if(target.dataset.door){const [section,category]=target.dataset.door.split('|');Object.assign(state,{start:false,section,category,scope:section,id:'',query:'',limit:96});clearRoute();render();win.scrollTo({top:0});view.querySelector('#guide-content')?.focus({preventScroll:true});}
+      else if(target.dataset.welcome){welcomeChoice=target.dataset.welcome==='hide';try{if(target.dataset.welcome==='hide')storage.setItem(welcomeKey,'hidden');else storage.removeItem?.(welcomeKey);}catch{}render();host.querySelector(target.dataset.welcome==='hide'?'[data-welcome="show"]':'[data-welcome="hide"]')?.focus();}
+      else if(target.hasAttribute('data-saved')){state.start=false;state.bookmarksOnly=!state.bookmarksOnly;state.id='';state.category='';clearRoute();render();}
       else if(target.dataset.bookmark){const id=target.dataset.bookmark;bookmarks.has(id)?bookmarks.delete(id):bookmarks.add(id);if(storageAvailable&&!core.writeBookmarks(storage,bookmarks))storageAvailable=false;panels.forEach(p=>p.refresh());host.querySelector('[data-bookmark]')?.focus({preventScroll:true});}
       else if(target.hasAttribute('data-more')){const previous=state.limit;state.limit+=96;render();const links=[...view.querySelectorAll('[data-topic]')];links[previous]?.focus({preventScroll:true});}
       else if(target.hasAttribute('data-clear-filters')){for(const key of ['quality','method','skill','evidence'])state[key]='';state.limit=96;render();filterBar.querySelector('[data-filter]')?.focus();}
@@ -214,7 +241,7 @@
       else if(target.hasAttribute('data-confirm-bookmarks')&&pendingBookmarks){
         for(const id of pendingBookmarks)bookmarks.add(id);pendingBookmarks=null;if(storageAvailable&&!core.writeBookmarks(storage,bookmarks))storageAvailable=false;panels.forEach(p=>p.refresh());q('.app-notice').textContent=storageAvailable?'Bookmarks imported.':'Bookmarks imported for this session; browser storage is unavailable.';
       }
-      else if(target.dataset.suggestion){state.query=target.dataset.suggestion;state.id='';state.category='';state.limit=96;render();q('input').focus();}
+      else if(target.dataset.suggestion){state.start=false;state.query=target.dataset.suggestion;state.id='';state.category='';state.limit=96;render();q('input').focus();}
       else if(target.hasAttribute('data-float')){if(compact){window.focus();if(state.id)mainPanel.navigate(state.id);}else floating.open(target.dataset.float||state.id);}
     });
     doc.addEventListener('keydown',event=>{if(event.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(doc.activeElement?.tagName)&&!doc.activeElement?.isContentEditable){event.preventDefault();q('input').focus();}});
@@ -227,7 +254,8 @@
   const hashId=()=>{try{return new URLSearchParams(location.hash.slice(1)).get('topic')||'';}catch{return '';}};
   mainPanel=mount(document,document.getElementById('app'),{initial:hashId()});
   const version=document.querySelector('.site-footer span');if(version&&data.currentSource)version.textContent=`Source ${data.currentSource.revision.slice(0,10)} · Reviewed ${data.currentSource.reviewed}`;
+  document.querySelector('.wordmark')?.addEventListener('click',event=>{if(event.ctrlKey||event.metaKey||event.shiftKey)return;event.preventDefault();history.pushState?.(null,'',location.pathname+location.search);mainPanel.home({start:true});});
   document.querySelector('.skip')?.addEventListener('click',event=>{event.preventDefault();const content=document.getElementById('guide-content');content?.focus();content?.scrollIntoView({block:'start'});});
-  window.addEventListener('popstate',event=>{if(event.state?.ratwoodGuide)mainPanel.restore(event.state);else{const id=hashId();if(id)mainPanel.navigate(id,{push:false});else mainPanel.home();}});
-  window.addEventListener('hashchange',()=>{const id=hashId();if(history.state?.ratwoodGuide&&(history.state.state.id||'')===id)return;if(id)mainPanel.navigate(id,{push:false});else mainPanel.home();});
+  window.addEventListener('popstate',event=>{if(event.state?.ratwoodGuide)mainPanel.restore(event.state);else{const id=hashId();if(id)mainPanel.navigate(id,{push:false});else mainPanel.home({start:true});}});
+  window.addEventListener('hashchange',()=>{const id=hashId();if(history.state?.ratwoodGuide&&(history.state.state.id||'')===id)return;if(id)mainPanel.navigate(id,{push:false});else mainPanel.home({start:true});});
 })();

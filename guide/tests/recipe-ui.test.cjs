@@ -42,7 +42,9 @@ test('articles use one compact recipe panel with collapsed prerequisites and foo
   const ui=renderers(),t=topics.find(t=>t.title==='Hardtack');
   for(const compact of [false,true]){
     const html=ui.articleHTML(t,compact);
-    assert.ok(html.indexOf('<h2>Description</h2>')<html.indexOf('recipe-panel'));
+    assert.ok(html.indexOf('entry-lead')<html.indexOf('recipe-panel'),'one-line description leads');
+    if(html.includes('<h2>At a glance</h2>'))assert.ok(html.indexOf('recipe-panel')<html.indexOf('<h2>At a glance</h2>'),'recipe comes before specifications');
+    assert.doesNotMatch(html,/<dt>Yield<\/dt><dd>1 item\(s\)<\/dd>/);
     for(const label of ['Tools & requirements','Yield'])assert.ok(html.includes('<dt>'+core.escapeHTML(label)+'</dt>'),label);
     assert.doesNotMatch(html,/Not fixed/,'unknown preparation time is hidden');
     assert.match(html,/recipe-diagram/);assert.match(html,/data-prerequisite=/);
@@ -68,6 +70,7 @@ test('filter controls update actual catalogue results, reset, and hide on an art
   const host=new Element();host.querySelector=s=>selectors[s]||new Element();
   const doc={createElement:()=>bar,addEventListener(){},defaultView:{scrollTo(){}}};
   const panel=renderers().mount(doc,host),view=selectors['.menu-view'];
+  assert.match(view.innerHTML,/class="start"/,'a fresh visit opens on the start page');assert.equal(bar.hidden,true);
   for(const [name,value] of [['quality','Fine'],['method','Baking']]){const control=controls.find(c=>c.dataset.filter===name);control.value=value;host.listeners.change({target:control});}
   const ids=html=>[...html.matchAll(/class="item-tile"[^>]*data-topic="([^"]+)"/g)].map(m=>m[1]);
   assert.deepEqual(ids(view.innerHTML),core.search(topics,{section:'items',category:'Dishes',quality:'Fine',method:'Baking'}).slice(0,96).map(t=>t.id));
