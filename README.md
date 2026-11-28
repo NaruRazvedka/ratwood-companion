@@ -2,6 +2,10 @@
 
 Two browser tools for Ratwood: a Flavor Text Workshop and a searchable player's field guide. The websites use plain HTML, CSS and JavaScript. Reading and editing need no account, installation, backend or build step.
 
+The player's field guide is a **work in progress**: a quick reference built from the game's code, not a replacement for the community's own guides or the [Ratwood wiki](https://wiki.ratwood.rip/).
+
+**AI disclosure.** This project was built with the help of AI assistants, ChatGPT (OpenAI) and Claude (Anthropic), which wrote much of the code and drafted guide text under the creator's direction and review. Guide entries are generated from the Ratwood source by scripts; see [credits](credits.html) for details.
+
 This is an independent player project, unaffiliated with the Ratwood maintainers. See [credits and sources](credits.html), [source notices](NOTICE.md), and the [guide instructions](guide/README.md).
 
 **Content notice.** Ratwood is a game for adults. The field guide documents its adult items, traits and status effects by name, with the game's own short descriptions, for players who need them. These entries are hidden unless a reader turns on **Show adult content (18+)**. The guide does not include the game's sexual interaction system or explicit descriptions of sexual acts.
