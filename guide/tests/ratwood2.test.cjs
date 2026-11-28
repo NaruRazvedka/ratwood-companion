@@ -22,7 +22,7 @@ test('current recipes retain ordered preparation and separate public/private his
   assert.equal(rice.sourceRecipeVariants[0].base.name,'rice and beef');
   assert.equal(rice.sourceRecipeVariants[0].ingredients[0].name,'baked carrot');
   assert.ok(data.topics.some(t=>t.sourceRecipeVariants?.length>1));
-  const fish=data.topics.find(t=>t.title==='Fish stew');
+  const fish=data.topics.find(t=>t.title==='Fish Stew');
   assert.equal(fish.category,'Soups & stews');assert.equal(fish.potRecipes[0].seconds,60);
   assert.match(fish.steps.join(' '),/30 drams/);
   assert.equal(data.topics.find(t=>t.title==='Coffee').potRecipes[0].seconds,15);
