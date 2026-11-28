@@ -181,9 +181,70 @@
       updateGradientSwatch();
     });
   }
+  // Recent colors: the last 16 applied, newest first; kept per browser, harmless when storage is blocked.
+  const recentKey = 'ratwood-flavor-colors-v1';
+  let recent = [];
+  try { recent = JSON.parse(localStorage.getItem(recentKey) || '[]').filter(c => /^[0-9A-F]{6}$/.test(c)).slice(0, 16); } catch { recent = []; }
+  function setColor(hex, target) {
+    const [picker, field, status] = target === 'end' ? ['gradient-picker', 'gradient-hex', 'gradient-status'] : ['color-picker', 'hex-color', 'color-error'];
+    $(field).value = hex.toUpperCase(); $(picker).value = '#' + hex.toLowerCase();
+    validColor(field, status); updateGradientSwatch();
+  }
+  function renderRecent() {
+    $('recent-colors').replaceChildren(...recent.map(hex => {
+      const b = document.createElement('button');
+      b.className = 'swatch'; b.style.background = '#' + hex; b.title = '#' + hex; b.setAttribute('aria-label', 'Use #' + hex);
+      b.addEventListener('click', () => setColor(hex, 'start'));
+      b.addEventListener('contextmenu', event => { event.preventDefault(); setColor(hex, 'end'); });
+      return b;
+    }));
+  }
+  function remember(...colors) {
+    for (const c of colors) recent = [c.toUpperCase(), ...recent.filter(r => r !== c.toUpperCase())];
+    recent = recent.slice(0, 16);
+    try { localStorage.setItem(recentKey, JSON.stringify(recent)); } catch {}
+    renderRecent();
+  }
+  renderRecent();
+  // Color from an image: draw it on a canvas and read the clicked pixel.
+  const canvas = $('pick-canvas'), context = canvas.getContext('2d', { willReadFrequently: true });
+  function showImage(file) {
+    if (!file || !file.type.startsWith('image/')) return;
+    const image = new Image(), url = URL.createObjectURL(file);
+    image.onload = () => {
+      const scale = Math.min(1, 520 / image.width);
+      canvas.width = Math.round(image.width * scale); canvas.height = Math.round(image.height * scale);
+      context.imageSmoothingEnabled = false;
+      context.drawImage(image, 0, 0, canvas.width, canvas.height);
+      URL.revokeObjectURL(url); $('image-picker').hidden = false;
+    };
+    image.src = url;
+  }
+  function pixel(event) {
+    const box = canvas.getBoundingClientRect();
+    const x = Math.floor((event.clientX - box.left) * canvas.width / box.width), y = Math.floor((event.clientY - box.top) * canvas.height / box.height);
+    return [...context.getImageData(x, y, 1, 1).data.slice(0, 3)].map(v => v.toString(16).padStart(2, '0')).join('').toUpperCase();
+  }
+  canvas.addEventListener('click', event => setColor(pixel(event), 'start'));
+  canvas.addEventListener('contextmenu', event => { event.preventDefault(); setColor(pixel(event), 'end'); });
+  $('pick-image').addEventListener('change', event => { showImage(event.target.files[0]); event.target.value = ''; });
+  $('close-image').addEventListener('click', () => { $('image-picker').hidden = true; });
+  document.addEventListener('paste', event => { const file = [...(event.clipboardData?.files || [])].find(f => f.type.startsWith('image/')); if (file) { event.preventDefault(); showImage(file); } });
+  $('image-picker').addEventListener('dragover', event => event.preventDefault());
+  $('image-picker').addEventListener('drop', event => { event.preventDefault(); showImage(event.dataTransfer.files[0]); });
+  document.querySelector('.picker-toolbar').addEventListener('drop', event => { event.preventDefault(); showImage(event.dataTransfer.files[0]); });
+  document.querySelector('.picker-toolbar').addEventListener('dragover', event => event.preventDefault());
+  // Chromium's EyeDropper samples anywhere on screen, including the game window.
+  if (window.EyeDropper) {
+    $('pick-screen').hidden = false;
+    $('pick-screen').addEventListener('click', async event => {
+      try { const { sRGBHex } = await new EyeDropper().open(); setColor(sRGBHex.slice(1), event.shiftKey ? 'end' : 'start'); } catch {}
+    });
+  }
   $('apply-color').addEventListener('click', () => {
     if (!validColor()) { $('hex-color').focus(); return; }
     insert('-=' + $('hex-color').value.toUpperCase(), '=-');
+    remember($('hex-color').value);
   });
   $('apply-gradient').addEventListener('click', () => {
     if (!validColor()) { $('hex-color').focus(); return; }
@@ -199,6 +260,7 @@
     editor.setSelectionRange(start, start + replacement.length);
     commit();
     $('gradient-status').textContent = 'Gradient applied. Ctrl+Z undoes this change.';
+    remember($('gradient-hex').value, $('hex-color').value);
   });
   function showActiveDraft() {
     const history = histories[active];

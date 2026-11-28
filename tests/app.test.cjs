@@ -13,6 +13,8 @@ class Element {
   setSelectionRange(start, end) { this.selectionStart = start; this.selectionEnd = end; }
   setRangeText(text, start, end) { this.value = this.value.slice(0, start) + text + this.value.slice(end); this.setSelectionRange(start + text.length, start + text.length); }
   select() { this.setSelectionRange(0, this.value.length); }
+  replaceChildren(...children) { this.children = children; }
+  getContext() { return {}; }
 }
 function setup({ stored = null, records = new Map(), storageError = false, writeError = false, clipboard = true, download = false } = {}) {
   const ids = {};
@@ -26,7 +28,7 @@ function setup({ stored = null, records = new Map(), storageError = false, write
   const lifecycle = new Element(), frames = [];
   let copied, downloadBlob, downloadName;
   const context = {
-    document: { getElementById: get, querySelectorAll: selector => selector === '[data-tab]' ? tabs : formats },
+    document: { getElementById: get, querySelectorAll: selector => selector === '[data-tab]' ? tabs : formats, querySelector: selector => get('query:' + selector), addEventListener() {}, createElement: () => new Element() },
     localStorage: { getItem: key => { if (storageError) throw Error(); return records.get(key) ?? null; }, setItem: (key, value) => { if (writeError) throw Error(); records.set(key, value); } },
     window: { addEventListener: (name, fn) => lifecycle.addEventListener(name, fn), requestAnimationFrame: fn => frames.push(fn) },
     navigator: { clipboard: clipboard === false ? undefined : { writeText: async value => { if (clipboard === 'denied') throw Error(); copied = value; } } },
@@ -330,4 +332,22 @@ test('file import reads JSON for preview without changing current drafts', async
   await target.fire('change', { target });
   assert.equal(app.get('preview-sfw').value, 'from file');
   assert.equal(app.editor.value, 'appearance');
+});
+
+test('applied colors join a recent list that survives reloads and fills either picker', async () => {
+  const records = new Map();
+  const app = setup({ records });
+  app.get('hex-color').value = 'FFAA00';
+  await app.get('apply-color').fire('click');
+  app.get('hex-color').value = '112233';
+  await app.get('apply-color').fire('click');
+  app.get('hex-color').value = 'FFAA00';
+  await app.get('apply-color').fire('click');
+  assert.deepEqual(JSON.parse(records.get('ratwood-flavor-colors-v1')), ['FFAA00', '112233'], 'newest first, no duplicates');
+  const again = setup({ records });
+  const [first, second] = again.get('recent-colors').children;
+  await second.fire('click');
+  assert.equal(again.get('hex-color').value, '112233');
+  await first.fire('contextmenu');
+  assert.equal(again.get('gradient-hex').value, 'FFAA00');
 });
