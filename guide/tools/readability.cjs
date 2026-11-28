@@ -16,6 +16,8 @@ const DROP=new Set([
 
 // Robotic sentences, rewritten in plain words.
 const REWRITE=new Map([
+  ['Recipe quote excludes the empty keg. An untapped finished keg adds its 15-mammon base; tapping sets the keg price to zero. Sealed bottle value is recipe quote divided by bottle count, rounded down (BYOND single-argument round). Unsealing a brewer bottle sets its sellprice to zero. Aging changes the reagent, not this price formula. These are source values, not guaranteed buyer payouts.','An untapped keg is worth the recipe price plus 15 mammons for the keg; tapping it drops its price to zero. Each sealed bottle is worth the recipe price divided by the number of bottles, rounded down, and opening it drops its price to zero. Aging changes the drink, not its price, and payouts from buyers are not guaranteed.'],
+  ['Recipe quote excludes the empty keg. An untapped finished keg adds its 15-mammon base; tapping sets the keg price to zero. Sealed bottle value is recipe quote divided by bottle count, rounded down (BYOND single-argument round). Unsealing a brewer bottle sets its sellprice to zero. Aging changes the reagent, not this price formula. These are source values, not guaranteed buyer payouts. Aging thresholds are measured after brewing when pouring. The bottling code resets age_start_time before reading it, so bottled maturity has an unresolved timing discrepancy.','An untapped keg is worth the recipe price plus 15 mammons for the keg; tapping it drops its price to zero. Each sealed bottle is worth the recipe price divided by the number of bottles, rounded down, and opening it drops its price to zero. Aging changes the drink, not its price, and payouts from buyers are not guaranteed.'],
   ['Finish the forging stages and quench the finished workpiece as prompted.','Keep hammering until it is finished, then quench it in water.'],
   ['Insert the item into a lit furnace. Right-click inserts for smelting instead of using a fuel item as fuel.','Right-click a lit furnace with the item to put it in for smelting.'],
   ['Wait for smelting to finish, then retrieve the output with empty tongs. One input produces one result; declared smelt_bar_num does not increase yield because multi-bar smelting is disabled.','When it is done, take the result out with empty tongs. Each item gives one result.'],
@@ -51,7 +53,7 @@ const LABEL=new Map([
   ['Base melee force','Damage'],['Wielded melee force override','Two-handed damage'],['Base thrown force','Thrown damage'],
   ['Strength requirement value','Strength needed'],['Base parry defense','Parry defense'],['Wielded defense bonus','Two-handed defense bonus'],
   ['Time to equip yourself','Time to put on'],['Time to remove yourself','Time to take off'],['Base movement slowdown','Movement slowdown'],
-  ['Reagent capacity (source units)','Capacity'],['Initial craftsmanship tier','Craftsmanship tier'],
+  ['Reagent capacity (source units)','Capacity'],['Initial craftsmanship tier','Craftsmanship tier'],['Source effect description','Effect'],
 ]);
 
 const SMALL=new Set(['a','an','and','as','at','by','de','des','du','for','in','la','le','of','on','or','the','to','with']);
@@ -59,7 +61,7 @@ const macros=s=>s.replace(/\\(improper|proper|the|a|an) ?/gi,'');
 function text(s){
   s=macros(s);
   if(REWRITE.has(s))return REWRITE.get(s);
-  return s.replace(/; wait for the preparation action to finish\./,'.');
+  return s.replace(/; wait for the preparation action to finish\./,'.').replace(/^The workbook specifies an empty pot on a hearth: add /,'Put an empty pot on a hearth and add ').replace(/^"([^"]*)"$/,'$1');
 }
 const keep=s=>!DROP.has(s)&&!MAINTAINER.test(s)&&!/^This assembly produces .*\.$/.test(s);
 
@@ -100,7 +102,7 @@ const titleCase=s=>s.split(' ').map((w,i)=>i&&(SMALL.has(w)||w.startsWith('w/'))
 // "floor (rogue / darkpath)" -> "floor (darkpath)". Words already in the name are dropped from the short form.
 const suffix=(title,level)=>title.replace(/\s*\(([^()]*\/[^()]*)\)/,(_,inner)=>{
   const parts=inner.split('/').map(p=>p.trim()).filter(Boolean),base=new Set(title.toLowerCase().split(/[\s(]+/));
-  const words=(level?parts.join(' '):parts.at(-1)).replace(/_/g,' ').split(' ').filter(w=>w&&(level||!base.has(w.toLowerCase())));
+  const words=(level?parts.join(' '):parts.at(-1)).replace(/_/g,' ').replace(/([a-z])(\d+)\b/gi,'$1 $2').split(' ').filter(w=>w&&w.toLowerCase()!=='roguetown'&&(level||!base.has(w.toLowerCase()))).map(w=>({r:'right',l:'left'})[w.toLowerCase()]||w);
   return words.length?' ('+words.join(' ')+')':'';
 });
 // The spreadsheet calls baked bookbread "pear-stuffed butterdough (BookBread)"; the game calls it pear bookbread.
@@ -108,7 +110,13 @@ const tidy=title=>macros(title).replace(/^(\w+)-stuffed butterdough\s*(\(Poisone
 function names(items){
   const canonical=require('./catalogue.cjs').canonical;
   // Try the short name, then the full path, then the original title (already unique) for anything that clashes.
-  const levels=[t=>suffix(tidy(t.title),0),t=>suffix(tidy(t.title),1),t=>macros(t.title)];
+  // The game's own crafting-recipe name ("left eye patch", "couch (right)") beats a code path; material counts are dropped.
+  const recipeName=t=>{
+    const named=[...new Set((t.preparationRoutes||[]).map(r=>r.recipeName).filter(Boolean).map(n=>tidy(n).replace(/\s*\((?:[+\d][^()]*)\)$/,'').replace(/^(\w+) - (.+)$/,'$2 $1').trim()))];
+    return named.length===1&&canonical(named[0])!==canonical(suffix(tidy(t.title),0))?named[0]:null;
+  };
+  const fromPath=t=>/\([^()]*\/[^()]*\)/.test(t.title);
+  const levels=[t=>fromPath(t)&&recipeName(t)||suffix(tidy(t.title),0),t=>recipeName(t)||suffix(tidy(t.title),1),t=>suffix(tidy(t.title),1),t=>macros(t.title)];
   const level=new Map(items.map(t=>[t,0]));
   // Items all get title case; reference names keep deliberate styling like "Servant (role)" unless lowercase or rewritten.
   const name=t=>{const raw=levels[level.get(t)](t);return t.section==='items'||/^[a-z\\]/.test(t.title)||raw!==tidy(t.title)?titleCase(raw):raw;};
@@ -117,7 +125,10 @@ function names(items){
     const clash=items.filter(t=>count.get(canonical(name(t)))>1&&level.get(t)<levels.length-1);
     if(!clash.length)break;clash.forEach(t=>level.set(t,level.get(t)+1));
   }
-  for(const t of items){const n=name(t);if(n!==t.title){t.aliases=[...new Set([...(t.aliases||[]),t.title])];t.title=n;}}
+  // "Shell Statue (Shell Statue)" only says its name twice; drop the echo when the short name is free
+  const taken=new Set(items.map(t=>canonical(name(t))));
+  const echo=t=>{const n=name(t),m=n.match(/^(.+) \((.+)\)$/);return m&&canonical(m[1])===canonical(m[2])&&!taken.has(canonical(m[1]))?m[1]:n;};
+  for(const t of items){const n=echo(t);if(n!==t.title){t.aliases=[...new Set([...(t.aliases||[]),t.title])];t.title=n;}}
 }
 
 function mergeStubs(data){
@@ -139,11 +150,22 @@ function sources(t){
   for(const s of t.sources)if(/does not establish/.test(s.note))delete s.note;
 }
 
+// Weapons usually list the same attacks for both grips; show the table once.
+function mergeGrips(t){
+  const cases=t.itemProperties?.useCases;if(!cases)return;
+  const plain=g=>JSON.stringify(g.attacks,(k,v)=>k==='source'?undefined:v);
+  const standard=cases.find(g=>g.id==='possible_item_intents'),wielded=cases.find(g=>g.id==='gripped_intents');
+  if(!standard||!wielded||plain(standard)!==plain(wielded))return;
+  standard.title='Attacks — either grip';t.itemProperties.useCases=cases.filter(g=>g!==wielded);
+}
 function apply(data){
   for(const t of data.topics){
-    sources(t);
+    sources(t);mergeGrips(t);
     clean(t);
     relabel(t.itemProperties);
+    // a readable "Cooldown" already covers the raw recharge setting
+    if((t.facts||[]).some(f=>f.label==='Cooldown'))for(const g of t.itemProperties?.useCases||[])g.facts=(g.facts||[]).filter(f=>!/^Base recharge setting/.test(f.label)&&!(f.label==='Charge system'&&f.value==='recharge'));
+    if(t.section!=='items'&&t.gaps)t.gaps=t.gaps.filter(g=>g!=='No recipe is listed for this item yet.'); // item wording, wrong on creatures and guides
     if(t.relationships?.usedIn)t.relationships.usedIn=t.relationships.usedIn.filter(id=>id!=='item-ash');
   }
   mergeStubs(data);

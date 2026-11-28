@@ -45,7 +45,8 @@ test('articles use one compact recipe panel with collapsed prerequisites and foo
     assert.ok(html.indexOf('entry-lead')<html.indexOf('recipe-panel'),'one-line description leads');
     if(html.includes('<h2>At a glance</h2>'))assert.ok(html.indexOf('recipe-panel')<html.indexOf('<h2>At a glance</h2>'),'recipe comes before specifications');
     assert.doesNotMatch(html,/<dt>Yield<\/dt><dd>1 item\(s\)<\/dd>/);
-    for(const label of ['Tools & requirements','Yield'])assert.ok(html.includes('<dt>'+core.escapeHTML(label)+'</dt>'),label);
+    assert.ok(html.includes('<dt>'+core.escapeHTML('Tools & requirements')+'</dt>'));
+    assert.doesNotMatch(html,/<dt>Yield<\/dt><dd>Not stated/,'an unknown yield is not shown');
     assert.doesNotMatch(html,/Not fixed/,'unknown preparation time is hidden');
     assert.match(html,/recipe-diagram/);assert.match(html,/data-prerequisite=/);
     assert.doesNotMatch(html,/<details class="ingredient-card"[^>]* open/);
@@ -107,4 +108,10 @@ test('variant families fold only three or more look-alike entries and keep each 
   const out=core.groupVariants(rows);
   assert.deepEqual(out.map(r=>r.members?'family:'+r.family:r.title),['Bread','family:Pie','Cake','Curtain (Red)','Curtain (Blue)']);
   assert.equal(out[1].members.length,3);
+});
+
+test('requirement lists do not repeat a skill already named',()=>{
+  const sword=topics.find(t=>t.title==='Arming Sword'),route=core.recipeRoutes(sword)[0];
+  const tools=core.routeSummary(sword,route).tools;
+  assert.ok(tools.includes('Skill: Weaponsmithing'));assert.ok(!tools.includes('Weaponsmithing'),tools.join(' · '));
 });

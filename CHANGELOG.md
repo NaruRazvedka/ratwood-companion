@@ -1,5 +1,16 @@
 # Changes
 
+## 2026-11-28 · Faster browsing, variant families, tidier entries
+
+- Search shows the top six matches under the box as you type; arrow keys and Enter open one, Esc closes or clears. The start page lists what you viewed recently.
+- The sidebar groups categories into a few folding sections. Filters open from one Filters button. Search always covers the whole guide.
+- Look-alike variants (fillings, colours, designs) fold into one tile while browsing, with poisoned versions marked; any search still lists every entry.
+- Recipes read left to right: ingredients, the workplace, the result. Connections are small sprite chips.
+- A clicked sprite glides into the entry's title in browsers that support it. Pages also open faster: going back went from about 240 ms to 40 ms.
+- The floating window has compact controls and keeps search at the top.
+- Removed repeated or empty information: skills named twice, unknown yields and placeholder rows, identical attack tables for both grips, repeated reference rows and related links.
+- Items the game names twice now use the game's own crafting-recipe names ("Left Eye Patch", "Couch (Right)") instead of code paths. The wine price note is in plain words.
+
 ## 2026-11-28 · Start page, bigger sprites, recipe first
 
 - The guide now opens on a start page: one search box, six goal cards (cooking, brewing and alchemy, gear, gathering, wounds, magic and faith) with their guides, your bookmarks, and a short "First time in Rockhill?" panel you can hide.

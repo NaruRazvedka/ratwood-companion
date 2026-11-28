@@ -6707,7 +6707,7 @@
   },
   {
     "id": "prep-27038b7b6249",
-    "title": "Bedsheet (Rogue Double Pelt)",
+    "title": "Bedsheet, Double Pelt",
     "type": "/obj/item/bedsheet/rogue/double_pelt",
     "status": "empty",
     "mechanics": 0
@@ -6721,14 +6721,14 @@
   },
   {
     "id": "prep-f23e13ca2262",
-    "title": "Bedsheet (Double)",
+    "title": "Bedsheet, Double Fabric",
     "type": "/obj/item/bedsheet/rogue/fabric_double",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-0e15f2d6b761",
-    "title": "Bedsheet (Rogue Pelt)",
+    "title": "Bedsheet (Pelt)",
     "type": "/obj/item/bedsheet/rogue/pelt",
     "status": "empty",
     "mechanics": 0
@@ -6861,7 +6861,7 @@
   },
   {
     "id": "prep-e9468a724be8",
-    "title": "Grapeshot",
+    "title": "Grapeshot Shell",
     "type": "/obj/item/cannon_shell/grapeshot",
     "status": "description",
     "mechanics": 0
@@ -6924,7 +6924,7 @@
   },
   {
     "id": "prep-df0018ee80f3",
-    "title": "Caparison (Fogbeast)",
+    "title": "Fogbeast Caparison",
     "type": "/obj/item/caparison/fogbeast",
     "status": "description",
     "mechanics": 0
@@ -7652,14 +7652,14 @@
   },
   {
     "id": "prep-6ce9cb0720b2",
-    "title": "Shell Statue",
+    "title": "Shell Obelisk",
     "type": "/obj/item/carvedgem/shell/obelisk",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-65ebed4bd349",
-    "title": "Shell Statue (Shell Statue)",
+    "title": "Shell Statue",
     "type": "/obj/item/carvedgem/shell/statue",
     "status": "description",
     "mechanics": 0
@@ -7813,7 +7813,7 @@
   },
   {
     "id": "prep-e51fccea92cd",
-    "title": "Chair (Crafted)",
+    "title": "Fancy Wooden Chair",
     "type": "/obj/item/chair/rogue/fancy/crafted",
     "status": "empty",
     "mechanics": 0
@@ -7883,7 +7883,7 @@
   },
   {
     "id": "prep-788dece5e107",
-    "title": "Chainmail Barding (Chain)",
+    "title": "Fogbeast Barding, Chainmail",
     "type": "/obj/item/clothing/barding/fogbeast/chain",
     "status": "description",
     "mechanics": 0
@@ -7988,7 +7988,7 @@
   },
   {
     "id": "prep-b36569e7a085",
-    "title": "Cape (Puritan)",
+    "title": "Puritan's Cape",
     "type": "/obj/item/clothing/cloak/cape/puritan",
     "status": "description",
     "mechanics": 1
@@ -9178,7 +9178,7 @@
   },
   {
     "id": "prep-be415902ea57",
-    "title": "Barbute (Heavy Barbute)",
+    "title": "Barbute, Steel",
     "type": "/obj/item/clothing/head/roguetown/helmet/heavy/barbute",
     "status": "description",
     "mechanics": 1
@@ -9640,7 +9640,7 @@
   },
   {
     "id": "prep-8234bd38c113",
-    "title": "Sack Hood (Bandit)",
+    "title": "Free Man's Shroud",
     "type": "/obj/item/clothing/head/roguetown/menacing/bandit",
     "status": "description",
     "mechanics": 1
@@ -9864,7 +9864,7 @@
   },
   {
     "id": "prep-9ab65fa58260",
-    "title": "Scarf (Roguetown Scarf)",
+    "title": "Scarf (Scarf)",
     "type": "/obj/item/clothing/head/roguetown/scarf",
     "status": "description",
     "mechanics": 1
@@ -9955,28 +9955,28 @@
   },
   {
     "id": "prep-c9d33dadc3da",
-    "title": "Wizard Hat (Black)",
+    "title": "Black Wizard Hat",
     "type": "/obj/item/clothing/head/roguetown/wizhat/black",
     "status": "description",
     "mechanics": 1
   },
   {
     "id": "prep-08e1df1dd9d2",
-    "title": "Wizard Hat (Green)",
+    "title": "Green Wizard Hat",
     "type": "/obj/item/clothing/head/roguetown/wizhat/green",
     "status": "description",
     "mechanics": 1
   },
   {
     "id": "prep-a410b31e34d4",
-    "title": "Wizard Hat (Red)",
+    "title": "Red Wizard Hat",
     "type": "/obj/item/clothing/head/roguetown/wizhat/red",
     "status": "description",
     "mechanics": 1
   },
   {
     "id": "prep-8ec70d7e891d",
-    "title": "Wizard Hat (Yellow)",
+    "title": "Yellow Wizard Hat",
     "type": "/obj/item/clothing/head/roguetown/wizhat/yellow",
     "status": "description",
     "mechanics": 1
@@ -9990,7 +9990,7 @@
   },
   {
     "id": "prep-909a98b86b32",
-    "title": "Jacksberries Cheroot",
+    "title": "Abyss Cheroot",
     "type": "/obj/item/clothing/mask/cigarette/rollie/abyss/cheroot",
     "status": "description",
     "mechanics": 0
@@ -10046,14 +10046,14 @@
   },
   {
     "id": "prep-f9fe3530c3e0",
-    "title": "Jacksberries Cheroot (Jacksberries Cheroot)",
+    "title": "Jacksberries Cheroot",
     "type": "/obj/item/clothing/mask/cigarette/rollie/jacksberries/cheroot",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-734227651833",
-    "title": "Jacksberries Cheroot (Jacksberriespoison Cheroot)",
+    "title": "Jacksberries Poison Cheroot",
     "type": "/obj/item/clothing/mask/cigarette/rollie/jacksberriespoison/cheroot",
     "status": "description",
     "mechanics": 0
@@ -10151,28 +10151,28 @@
   },
   {
     "id": "prep-e28315fd264b",
-    "title": "Eyepatch",
+    "title": "Right Eye Patch",
     "type": "/obj/item/clothing/mask/rogue/eyepatch",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-bec2af46af53",
-    "title": "Eyepatch (Eyepatch Fake)",
+    "title": "Eyepatch",
     "type": "/obj/item/clothing/mask/rogue/eyepatch/fake",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-aebe9113fee7",
-    "title": "Eyepatch (Left)",
+    "title": "Left Eye Patch",
     "type": "/obj/item/clothing/mask/rogue/eyepatch/left",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-65f84e73bc33",
-    "title": "Eyepatch (Left Fake)",
+    "title": "Eyepatch (Fake)",
     "type": "/obj/item/clothing/mask/rogue/eyepatch/left/fake",
     "status": "description",
     "mechanics": 0
@@ -11439,7 +11439,7 @@
   },
   {
     "id": "prep-4830f0e286d0",
-    "title": "Corset (Colored)",
+    "title": "Colorable Corset",
     "type": "/obj/item/clothing/suit/roguetown/armor/corset/colored",
     "status": "description",
     "mechanics": 0
@@ -11551,7 +11551,7 @@
   },
   {
     "id": "prep-8632d1e3647a",
-    "title": "Blacksteel Half-plate (Ancient)",
+    "title": "Ancient Blacksteel Half Plate Armor",
     "type": "/obj/item/clothing/suit/roguetown/armor/plate/blacksteel_halfplate/ancient",
     "status": "description",
     "mechanics": 0
@@ -11831,7 +11831,7 @@
   },
   {
     "id": "prep-79306b2c0bfd",
-    "title": "Dress (Gen)",
+    "title": "Simple Dress",
     "type": "/obj/item/clothing/suit/roguetown/shirt/dress/gen",
     "status": "description",
     "mechanics": 0
@@ -12097,7 +12097,7 @@
   },
   {
     "id": "prep-004a0a5fe18d",
-    "title": "Explorer's Vest (Explorer)",
+    "title": "Explorer's Vest (Shirt Explorer)",
     "type": "/obj/item/clothing/suit/roguetown/shirt/explorer",
     "status": "description",
     "mechanics": 0
@@ -12272,14 +12272,14 @@
   },
   {
     "id": "prep-09ef0dc7cd7c",
-    "title": "Eoran Robe",
+    "title": "Eora Robes",
     "type": "/obj/item/clothing/suit/roguetown/shirt/robe/eora",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-48595f23f351",
-    "title": "Eoran Robe (Resprite)",
+    "title": "Eoran Robe",
     "type": "/obj/item/clothing/suit/roguetown/shirt/robe/eora/resprite",
     "status": "description",
     "mechanics": 0
@@ -12349,7 +12349,7 @@
   },
   {
     "id": "prep-d63c11fb81c3",
-    "title": "Moon Robe",
+    "title": "Noc Robes",
     "type": "/obj/item/clothing/suit/roguetown/shirt/robe/noc",
     "status": "empty",
     "mechanics": 0
@@ -12412,7 +12412,7 @@
   },
   {
     "id": "prep-d0adc216084e",
-    "title": "Moon Robe (Selune)",
+    "title": "Moon Robe",
     "type": "/obj/item/clothing/suit/roguetown/shirt/robe/selune",
     "status": "description",
     "mechanics": 0
@@ -12461,7 +12461,7 @@
   },
   {
     "id": "prep-3c6fe9c59ea2",
-    "title": "Fancy Coat (Noblecoat)",
+    "title": "Fancy Coat (Tunic Noblecoat)",
     "type": "/obj/item/clothing/suit/roguetown/shirt/tunic/noblecoat",
     "status": "description",
     "mechanics": 0
@@ -12496,7 +12496,7 @@
   },
   {
     "id": "prep-f4fde9b894fa",
-    "title": "Velvet Dress (Three)",
+    "title": "Velvet Dress (Rosa Three)",
     "type": "/obj/item/clothing/suit/roguetown/shirt/tunic/rosa/three",
     "status": "description",
     "mechanics": 0
@@ -12671,14 +12671,14 @@
   },
   {
     "id": "prep-f5b5a1f830f1",
-    "title": "Large Loincloth (Brown)",
+    "title": "Brown Loincloth",
     "type": "/obj/item/clothing/under/roguetown/loincloth/brown",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-ecac6fb44a34",
-    "title": "Large Loincloth (Deprived)",
+    "title": "Large Loincloth (Loincloth Deprived)",
     "type": "/obj/item/clothing/under/roguetown/loincloth/deprived",
     "status": "empty",
     "mechanics": 0
@@ -12755,14 +12755,14 @@
   },
   {
     "id": "prep-31cf96069d1f",
-    "title": "Knee-high Skirt (Knee)",
+    "title": "Knee-high Skirt (Skirt Knee)",
     "type": "/obj/item/clothing/under/roguetown/skirt/knee",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-299744c15e2c",
-    "title": "Knee-high Skirt (Colored)",
+    "title": "Knee-high Skirt (Colorable)",
     "type": "/obj/item/clothing/under/roguetown/skirt/knee/colored",
     "status": "description",
     "mechanics": 0
@@ -13154,7 +13154,7 @@
   },
   {
     "id": "prep-58d1dcf9ce89",
-    "title": "Desert Cushion (Desert2)",
+    "title": "Desert Cushion (Grey)",
     "type": "/obj/item/cushion/desert2",
     "status": "unmatched",
     "mechanics": 0
@@ -13469,98 +13469,98 @@
   },
   {
     "id": "prep-fc464c40be3f",
-    "title": "Herb Seeds (Atropa)",
+    "title": "Herb Seed (Atropa)",
     "type": "/obj/item/herbseed/atropa",
     "status": "unmatched",
     "mechanics": 0
   },
   {
     "id": "prep-656ef23faff8",
-    "title": "Herb Seeds (Benedictus)",
+    "title": "Herb Seed (Benedictus)",
     "type": "/obj/item/herbseed/benedictus",
     "status": "unmatched",
     "mechanics": 0
   },
   {
     "id": "prep-1d07ce2f7a3e",
-    "title": "Herb Seeds (Calendula)",
+    "title": "Herb Seed (Calendula)",
     "type": "/obj/item/herbseed/calendula",
     "status": "unmatched",
     "mechanics": 0
   },
   {
     "id": "prep-3a9bdc081eea",
-    "title": "Herb Seeds (Euphrasia)",
+    "title": "Herb Seed (Euphrasia)",
     "type": "/obj/item/herbseed/euphrasia",
     "status": "unmatched",
     "mechanics": 0
   },
   {
     "id": "prep-a7d7de6e16ec",
-    "title": "Herb Seeds (Hypericum)",
+    "title": "Herb Seed (Hypericum)",
     "type": "/obj/item/herbseed/hypericum",
     "status": "unmatched",
     "mechanics": 0
   },
   {
     "id": "prep-d90489eab568",
-    "title": "Herb Seeds (Matricaria)",
+    "title": "Herb Seed (Matricaria)",
     "type": "/obj/item/herbseed/matricaria",
     "status": "unmatched",
     "mechanics": 0
   },
   {
     "id": "prep-49164888ebcb",
-    "title": "Herb Seeds (Mentha)",
+    "title": "Herb Seed (Mentha)",
     "type": "/obj/item/herbseed/mentha",
     "status": "unmatched",
     "mechanics": 0
   },
   {
     "id": "prep-c35dfe03d3a2",
-    "title": "Herb Seeds (Paris)",
+    "title": "Herb Seed (Paris)",
     "type": "/obj/item/herbseed/paris",
     "status": "unmatched",
     "mechanics": 0
   },
   {
     "id": "prep-7f5ad2186dfc",
-    "title": "Herb Seeds (Rosa)",
+    "title": "Herb Seed (Rosa)",
     "type": "/obj/item/herbseed/rosa",
     "status": "unmatched",
     "mechanics": 0
   },
   {
     "id": "prep-4bd7c1e4f839",
-    "title": "Herb Seeds (Salvia)",
+    "title": "Herb Seed (Salvia)",
     "type": "/obj/item/herbseed/salvia",
     "status": "unmatched",
     "mechanics": 0
   },
   {
     "id": "prep-7d073f314c32",
-    "title": "Herb Seeds (Symphitum)",
+    "title": "Herb Seed (Symphitum)",
     "type": "/obj/item/herbseed/symphitum",
     "status": "unmatched",
     "mechanics": 0
   },
   {
     "id": "prep-9b1735e1bf21",
-    "title": "Herb Seeds (Taraxacum)",
+    "title": "Herb Seed (Taraxacum)",
     "type": "/obj/item/herbseed/taraxacum",
     "status": "unmatched",
     "mechanics": 0
   },
   {
     "id": "prep-be18c975d7db",
-    "title": "Herb Seeds (Urtica)",
+    "title": "Herb Seed (Urtica)",
     "type": "/obj/item/herbseed/urtica",
     "status": "unmatched",
     "mechanics": 0
   },
   {
     "id": "prep-b97cf68c66f2",
-    "title": "Herb Seeds (Valeriana)",
+    "title": "Herb Seed (Valeriana)",
     "type": "/obj/item/herbseed/valeriana",
     "status": "unmatched",
     "mechanics": 0
@@ -14428,7 +14428,7 @@
   },
   {
     "id": "prep-79ada61abdf1",
-    "title": "Needle (Thorn)",
+    "title": "Sewing Needle",
     "type": "/obj/item/needle/thorn",
     "status": "description",
     "mechanics": 0
@@ -14540,7 +14540,7 @@
   },
   {
     "id": "prep-334d2a50d0fb",
-    "title": "Westleach Leaf (Pipeweeddry)",
+    "title": "Dry Westleach Leaf",
     "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/pipeweeddry",
     "status": "description",
     "mechanics": 0
@@ -14554,7 +14554,7 @@
   },
   {
     "id": "prep-7ff6f19c7552",
-    "title": "Swampweed (Swampweeddry)",
+    "title": "Dry Swampweed",
     "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/swampweeddry",
     "status": "description",
     "mechanics": 0
@@ -15149,14 +15149,14 @@
   },
   {
     "id": "prep-64e6b7baff54",
-    "title": "Alchemical Vial (Rotcure)",
+    "title": "Alchemical Vial (Rogue Rotcure)",
     "type": "/obj/item/reagent_containers/glass/bottle/alchemical/rogue/rotcure",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-5324ce4b2021",
-    "title": "Alchemical Vial (Paralytic)",
+    "title": "Paralytic Venom Activation",
     "type": "/obj/item/reagent_containers/glass/bottle/alchemical/spidervenom_paralytic",
     "status": "description",
     "mechanics": 0
@@ -15184,7 +15184,7 @@
   },
   {
     "id": "prep-137ccfd50a7e",
-    "title": "Bottle (Water)",
+    "title": "Bottle (Rogue Water)",
     "type": "/obj/item/reagent_containers/glass/bottle/rogue/water",
     "status": "description",
     "mechanics": 0
@@ -15737,28 +15737,28 @@
   },
   {
     "id": "prep-da92a6fd8c2d",
-    "title": "Ceramic Statue (Design2)",
+    "title": "Clay Statue (Style II)",
     "type": "/obj/item/roguestatue/clay/design2",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-f984d1de1c93",
-    "title": "Ceramic Statue (Design3)",
+    "title": "Clay Statue (Style III)",
     "type": "/obj/item/roguestatue/clay/design3",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-f5153a60e1ec",
-    "title": "Ceramic Statue (Design4)",
+    "title": "Clay Statue (Style IV)",
     "type": "/obj/item/roguestatue/clay/design4",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-067e4bbe1a1b",
-    "title": "Ceramic Statue (Design5)",
+    "title": "Clay Statue (Style V)",
     "type": "/obj/item/roguestatue/clay/design5",
     "status": "description",
     "mechanics": 0
@@ -15779,28 +15779,28 @@
   },
   {
     "id": "prep-a87e624bbbf8",
-    "title": "Glass Statue (Design2)",
+    "title": "Glass Statue (Style II)",
     "type": "/obj/item/roguestatue/glass/design2",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-737589cfef97",
-    "title": "Glass Statue (Design3)",
+    "title": "Glass Statue (Style III)",
     "type": "/obj/item/roguestatue/glass/design3",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-6c92fb924b9a",
-    "title": "Glass Statue (Design4)",
+    "title": "Glass Statue (Style IV)",
     "type": "/obj/item/roguestatue/glass/design4",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-709413aa5e44",
-    "title": "Glass Statue (Design5)",
+    "title": "Glass Statue (Style V)",
     "type": "/obj/item/roguestatue/glass/design5",
     "status": "description",
     "mechanics": 0
@@ -15954,7 +15954,7 @@
   },
   {
     "id": "prep-0f0c8391fbb1",
-    "title": "Flail (Sflail)",
+    "title": "Flail, Steel",
     "type": "/obj/item/rogueweapon/flail/sflail",
     "status": "description",
     "mechanics": 0
@@ -17025,7 +17025,7 @@
   },
   {
     "id": "prep-c9c8d65ccb4f",
-    "title": "Golden Shield (King)",
+    "title": "Golden Shield, Royal",
     "type": "/obj/item/rogueweapon/shield/tower/metal/gold/king",
     "status": "description",
     "mechanics": 0
@@ -17606,7 +17606,7 @@
   },
   {
     "id": "prep-3474a1f206a1",
-    "title": "Berserkers Sword (Dragonslayer)",
+    "title": "Daemonslayer (Secret!)",
     "type": "/obj/item/rogueweapon/sword/long/exe/berserk/dragonslayer",
     "status": "description",
     "mechanics": 0
@@ -17620,7 +17620,7 @@
   },
   {
     "id": "prep-52e5fea9b3fc",
-    "title": "Executioners Sword (Cloth)",
+    "title": "Terminus Est",
     "type": "/obj/item/rogueweapon/sword/long/exe/cloth",
     "status": "description",
     "mechanics": 0
@@ -17781,7 +17781,7 @@
   },
   {
     "id": "prep-ae8cda939049",
-    "title": "Sabre (Dec)",
+    "title": "Sabre, Decorated",
     "type": "/obj/item/rogueweapon/sword/sabre/dec",
     "status": "description",
     "mechanics": 0
@@ -18131,7 +18131,7 @@
   },
   {
     "id": "prep-3de0b9ee16b8",
-    "title": "Grand Staff (Riddle)",
+    "title": "Grand Staff (Riddle of Steel)",
     "type": "/obj/item/rogueweapon/woodstaff/implement/grand/riddle",
     "status": "description",
     "mechanics": 0
@@ -18145,21 +18145,21 @@
   },
   {
     "id": "prep-20400c8ae577",
-    "title": "Greater Staff (Quartz)",
+    "title": "Greater Staff (Blortz)",
     "type": "/obj/item/rogueweapon/woodstaff/implement/greater/quartz",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-2486bd7ce7a6",
-    "title": "Greater Staff (Ruby)",
+    "title": "Greater Staff (Rontz)",
     "type": "/obj/item/rogueweapon/woodstaff/implement/greater/ruby",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-583380b030ad",
-    "title": "Greater Staff (Sapphire)",
+    "title": "Greater Staff (Saffira)",
     "type": "/obj/item/rogueweapon/woodstaff/implement/greater/sapphire",
     "status": "description",
     "mechanics": 0
@@ -18474,7 +18474,7 @@
   },
   {
     "id": "prep-d621008a453b",
-    "title": "Cloth Sash",
+    "title": "Cloth Belt",
     "type": "/obj/item/storage/belt/rogue/leather/cloth",
     "status": "description",
     "mechanics": 0
@@ -18544,7 +18544,7 @@
   },
   {
     "id": "prep-f75a2387cd50",
-    "title": "Plaque Belt (Plaquesilver)",
+    "title": "Plated Belt, Silver",
     "type": "/obj/item/storage/belt/rogue/leather/plaquesilver",
     "status": "description",
     "mechanics": 0
@@ -18565,7 +18565,7 @@
   },
   {
     "id": "prep-38f47d3bee09",
-    "title": "Cloth Sash (Maid)",
+    "title": "Cloth Sash",
     "type": "/obj/item/storage/belt/rogue/leather/sash/maid",
     "status": "description",
     "mechanics": 0
@@ -18593,7 +18593,7 @@
   },
   {
     "id": "prep-dd43db5ce757",
-    "title": "Suspenders (Colored)",
+    "title": "Suspenders (Colorable)",
     "type": "/obj/item/storage/belt/rogue/leather/suspenders/butler/colored",
     "status": "description",
     "mechanics": 0
@@ -18614,7 +18614,7 @@
   },
   {
     "id": "prep-6e5cf267cb41",
-    "title": "Surgeon's Bag (Full)",
+    "title": "Surgeon's Bag (Surgery Bag Full)",
     "type": null,
     "status": "unmatched",
     "mechanics": 0
@@ -18775,7 +18775,7 @@
   },
   {
     "id": "prep-5c3494809e3f",
-    "title": "Campfire (Densefire)",
+    "title": "Greater Campfire",
     "type": "/obj/machinery/light/rogue/campfire/densefire",
     "status": "description",
     "mechanics": 0
@@ -18789,7 +18789,7 @@
   },
   {
     "id": "prep-ea37ddf331f8",
-    "title": "Fireplace (Blue)",
+    "title": "Blue Fireplace (North)",
     "type": "/obj/machinery/light/rogue/campfire/fireplace/crafted/blue",
     "status": "description",
     "mechanics": 0
@@ -18810,35 +18810,35 @@
   },
   {
     "id": "prep-4836e65a2bbb",
-    "title": "Candles (Blue)",
+    "title": "Wall Candles Blue",
     "type": "/obj/machinery/light/rogue/candle/blue",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-a8cb0b4d8bbd",
-    "title": "Candles (Floorcandle)",
+    "title": "Floor Candles",
     "type": "/obj/machinery/light/rogue/candle/floorcandle",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-0c276221287a",
-    "title": "Candles (Alt)",
+    "title": "Alt Floor Candles",
     "type": "/obj/machinery/light/rogue/candle/floorcandle/alt",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-b0756251db49",
-    "title": "Candles (Alt Pink)",
+    "title": "Alt Eoran Floor Candles",
     "type": "/obj/machinery/light/rogue/candle/floorcandle/alt/pink",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-28f9d247ec3a",
-    "title": "Candles (Floorcandle Pink)",
+    "title": "Eoran Floor Candles",
     "type": "/obj/machinery/light/rogue/candle/floorcandle/pink",
     "status": "description",
     "mechanics": 0
@@ -18852,7 +18852,7 @@
   },
   {
     "id": "prep-4f755c20d964",
-    "title": "Standing Fire (Blue)",
+    "title": "Standing Blue Fire",
     "type": "/obj/machinery/light/rogue/firebowl/standing/blue",
     "status": "description",
     "mechanics": 0
@@ -18964,7 +18964,7 @@
   },
   {
     "id": "prep-53ee23471d6f",
-    "title": "Bars (Cemetery)",
+    "title": "Cemetery Bars",
     "type": "/obj/structure/bars/cemetery",
     "status": "empty",
     "mechanics": 0
@@ -18978,21 +18978,21 @@
   },
   {
     "id": "prep-446c9ffa71cd",
-    "title": "Bars (Passage)",
+    "title": "Passage",
     "type": "/obj/structure/bars/passage",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-ac5eb36d626d",
-    "title": "Bars (Shutter)",
+    "title": "Shutters",
     "type": "/obj/structure/bars/passage/shutter",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-16536600b1b9",
-    "title": "Bars (Shop)",
+    "title": "Shop Bars",
     "type": "/obj/structure/bars/shop",
     "status": "empty",
     "mechanics": 0
@@ -19013,21 +19013,21 @@
   },
   {
     "id": "prep-d221b3334a8d",
-    "title": "Bed (Double)",
+    "title": "Bed, Double Nice",
     "type": "/obj/structure/bed/rogue/inn/double",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-29a1c951de1d",
-    "title": "Bed (Wool)",
+    "title": "Bed, Wood",
     "type": "/obj/structure/bed/rogue/inn/wool",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-e3d87dde1652",
-    "title": "Bed (Wooldouble)",
+    "title": "Bed, Double Wool",
     "type": "/obj/structure/bed/rogue/inn/wooldouble",
     "status": "description",
     "mechanics": 0
@@ -19104,63 +19104,63 @@
   },
   {
     "id": "prep-d57af6f79240",
-    "title": "Bench (Couch R)",
+    "title": "Couch (Right)",
     "type": "/obj/structure/chair/bench/couch/r",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-9ae28020325c",
-    "title": "Bench (Coucha)",
+    "title": "Couch Alt (Left)",
     "type": "/obj/structure/chair/bench/coucha",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-ea04d81e571b",
-    "title": "Bench (Coucha R)",
+    "title": "Couch Alt (Right)",
     "type": "/obj/structure/chair/bench/coucha/r",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-9cc59dcec13c",
-    "title": "Bench (Couchablack)",
+    "title": "Black Couch (Left)",
     "type": "/obj/structure/chair/bench/couchablack",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-4150b2e0819a",
-    "title": "Bench (Couchablack R)",
+    "title": "Black Couch (Right)",
     "type": "/obj/structure/chair/bench/couchablack/r",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-baa7f4f1c04f",
-    "title": "Bench (Couchamagenta)",
+    "title": "Magenta Couch (Left)",
     "type": "/obj/structure/chair/bench/couchamagenta",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-061f54f83482",
-    "title": "Bench (Couchamagenta R)",
+    "title": "Magenta Couch (Right)",
     "type": "/obj/structure/chair/bench/couchamagenta/r",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-c916f8d12b0f",
-    "title": "Bench (Ultimacouch)",
+    "title": "Ultima Couch (Left)",
     "type": "/obj/structure/chair/bench/ultimacouch",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-7eed86b99ebf",
-    "title": "Bench (Ultimacouch R)",
+    "title": "Ultima Couch (Right)",
     "type": "/obj/structure/chair/bench/ultimacouch/r",
     "status": "empty",
     "mechanics": 0
@@ -19174,7 +19174,7 @@
   },
   {
     "id": "prep-6c7291b9933f",
-    "title": "Chair (Throne)",
+    "title": "Small Throne",
     "type": "/obj/structure/chair/wood/rogue/throne",
     "status": "empty",
     "mechanics": 0
@@ -19223,21 +19223,21 @@
   },
   {
     "id": "prep-e3faae70807c",
-    "title": "Drawer (Drawer2)",
+    "title": "Drawer (2)",
     "type": "/obj/structure/closet/crate/drawer/drawer2",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-96507628cf1a",
-    "title": "Drawer (Drawer3)",
+    "title": "Tall and Long Dresser",
     "type": "/obj/structure/closet/crate/drawer/drawer3",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-13b8a2dff514",
-    "title": "Drawer (Drawer4)",
+    "title": "Tall and Skinny Dresser",
     "type": "/obj/structure/closet/crate/drawer/drawer4",
     "status": "description",
     "mechanics": 0
@@ -19293,7 +19293,7 @@
   },
   {
     "id": "prep-5d277cd39a95",
-    "title": "Curtain (Crafted)",
+    "title": "Curtain (Directional)",
     "type": "/obj/structure/curtain/directional/crafted",
     "status": "empty",
     "mechanics": 0
@@ -19398,35 +19398,35 @@
   },
   {
     "id": "prep-3295e5426d31",
-    "title": "Canopy (Booth)",
+    "title": "Canopy (Canopy Booth)",
     "type": "/obj/structure/fluff/canopy/booth",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-92510e715b6d",
-    "title": "Canopy (Booth02)",
+    "title": "Canopy (Booth Booth 02)",
     "type": "/obj/structure/fluff/canopy/booth/booth02",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-1f758e7cf187",
-    "title": "Canopy (Booth Booth Green)",
+    "title": "Green Market Booth",
     "type": "/obj/structure/fluff/canopy/booth/booth_green",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-d9e9cde52d31",
-    "title": "Canopy (Green02)",
+    "title": "Green Market Booth02",
     "type": "/obj/structure/fluff/canopy/booth/booth_green02",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-c2a2da3b74ae",
-    "title": "Canopy (Canopy Green)",
+    "title": "Display Booth Green",
     "type": "/obj/structure/fluff/canopy/green",
     "status": "empty",
     "mechanics": 0
@@ -19531,35 +19531,35 @@
   },
   {
     "id": "prep-eeb8ff6cabba",
-    "title": "Hanging Little Banners (Bluered)",
+    "title": "Fair Banners Blue-red",
     "type": "/obj/structure/fluff/littlebanners/bluered",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-a4c93f1877ff",
-    "title": "Hanging Little Banners (Bluewhite)",
+    "title": "Fair Banners Blue-white",
     "type": "/obj/structure/fluff/littlebanners/bluewhite",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-342d5292e329",
-    "title": "Hanging Little Banners (Greenblue)",
+    "title": "Fair Banners Green-blue",
     "type": "/obj/structure/fluff/littlebanners/greenblue",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-2a6a073f0df1",
-    "title": "Hanging Little Banners (Greenred)",
+    "title": "Fair Banners Green-red",
     "type": "/obj/structure/fluff/littlebanners/greenred",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-118eb7708e78",
-    "title": "Hanging Little Banners (Greenwhite)",
+    "title": "Fair Banners Green-white",
     "type": "/obj/structure/fluff/littlebanners/greenwhite",
     "status": "empty",
     "mechanics": 0
@@ -19573,42 +19573,42 @@
   },
   {
     "id": "prep-966b31905869",
-    "title": "Pillows (Blue)",
+    "title": "Blue Pillows",
     "type": "/obj/structure/fluff/pillow/blue",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-9ee4ab449695",
-    "title": "Pillows (Brown)",
+    "title": "Brown Pillows",
     "type": "/obj/structure/fluff/pillow/brown",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-b32535cc19c0",
-    "title": "Pillows (Green)",
+    "title": "Green Pillows",
     "type": "/obj/structure/fluff/pillow/green",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-78bdfef83c0d",
-    "title": "Pillows (Magenta)",
+    "title": "Magenta Pillows",
     "type": "/obj/structure/fluff/pillow/magenta",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-86e603713724",
-    "title": "Pillows (Purple)",
+    "title": "Purple Pillows",
     "type": "/obj/structure/fluff/pillow/purple",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-1c63b24e06fd",
-    "title": "Pillows (Red)",
+    "title": "Red Pillows",
     "type": "/obj/structure/fluff/pillow/red",
     "status": "description",
     "mechanics": 0
@@ -19706,7 +19706,7 @@
   },
   {
     "id": "prep-96fb7255c2de",
-    "title": "Railing",
+    "title": "Border Corner",
     "type": "/obj/structure/fluff/railing/corner",
     "status": "description",
     "mechanics": 0
@@ -19720,7 +19720,7 @@
   },
   {
     "id": "prep-e03aef24206d",
-    "title": "Railing (Wood)",
+    "title": "Railing",
     "type": "/obj/structure/fluff/railing/wood",
     "status": "description",
     "mechanics": 0
@@ -19748,7 +19748,7 @@
   },
   {
     "id": "prep-342dd141a9ae",
-    "title": "Abyssor Statue (Dolomite)",
+    "title": "Statue (Grand, Abyssor (Dolomite))",
     "type": "/obj/structure/fluff/statue/abyssor/dolomite",
     "status": "description",
     "mechanics": 0
@@ -19790,7 +19790,7 @@
   },
   {
     "id": "prep-b326b8724ce5",
-    "title": "Templar Statue (R)",
+    "title": "Statue (Knight, Facing Right)",
     "type": "/obj/structure/fluff/statue/knight/r",
     "status": "description",
     "mechanics": 0
@@ -19804,7 +19804,7 @@
   },
   {
     "id": "prep-d7a7c7b5ae1c",
-    "title": "Knight Statue (R)",
+    "title": "Statue (Knight, Tall, Facing Right)",
     "type": "/obj/structure/fluff/statue/knightalt/r",
     "status": "description",
     "mechanics": 0
@@ -19839,7 +19839,7 @@
   },
   {
     "id": "prep-fdb606e4f4e0",
-    "title": "Clock (Wallclock)",
+    "title": "Wall Clock (North)",
     "type": "/obj/structure/fluff/wallclock",
     "status": "empty",
     "mechanics": 0
@@ -19944,35 +19944,35 @@
   },
   {
     "id": "prep-f09bdbc2004f",
-    "title": "Door (Deadbolt)",
+    "title": "Wooden Door (Deadbolt)",
     "type": "/obj/structure/mineral_door/wood/deadbolt",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-e74dbd06d319",
-    "title": "Door (Donjon)",
+    "title": "Metal Door",
     "type": "/obj/structure/mineral_door/wood/donjon",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-9572a30069a1",
-    "title": "Door (Stone)",
+    "title": "Stone Door",
     "type": "/obj/structure/mineral_door/wood/donjon/stone",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-e6875927454e",
-    "title": "Door (Fancywood)",
+    "title": "Fancy Door",
     "type": "/obj/structure/mineral_door/wood/fancywood",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-2ecc8ff04d0a",
-    "title": "Door (Window)",
+    "title": "Wooden Glass Door",
     "type": "/obj/structure/mineral_door/wood/window",
     "status": "empty",
     "mechanics": 0
@@ -19986,7 +19986,7 @@
   },
   {
     "id": "prep-0117c663b6c6",
-    "title": "Mirror (Fancy)",
+    "title": "Fancy Mirror (North)",
     "type": "/obj/structure/mirror/fancy",
     "status": "description",
     "mechanics": 0
@@ -20049,7 +20049,7 @@
   },
   {
     "id": "prep-c0363e400d9a",
-    "title": "Rack (Shelf)",
+    "title": "Wall Shelf",
     "type": "/obj/structure/rack/rogue/shelf",
     "status": "empty",
     "mechanics": 0
@@ -20091,7 +20091,7 @@
   },
   {
     "id": "prep-aa5e37852cdb",
-    "title": "Tent Flap (Leather)",
+    "title": "Leather Tent Door",
     "type": "/obj/structure/roguetent/leather",
     "status": "unmatched",
     "mechanics": 0
@@ -20119,7 +20119,7 @@
   },
   {
     "id": "prep-aac5dc4fb02a",
-    "title": "Window (Brick)",
+    "title": "Reinforced Window (Brick)",
     "type": "/obj/structure/roguewindow/openclose/reinforced/brick",
     "status": "description",
     "mechanics": 0
@@ -20175,7 +20175,7 @@
   },
   {
     "id": "prep-db129626f1f3",
-    "title": "Wooden Table (Wood)",
+    "title": "Metallic Wooden Table",
     "type": "/obj/structure/table/wood",
     "status": "empty",
     "mechanics": 0
@@ -20189,84 +20189,84 @@
   },
   {
     "id": "prep-e097ebf1a00b",
-    "title": "Fancy Table (Blue)",
+    "title": "Fancy Wooden Table (Blue)",
     "type": "/obj/structure/table/wood/fancy/blue",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-e182b198c5f1",
-    "title": "Fancy Table (Cyan)",
+    "title": "Fancy Wooden Table (Cyan)",
     "type": "/obj/structure/table/wood/fancy/cyan",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-e7950e868c85",
-    "title": "Fancy Table (Green)",
+    "title": "Fancy Wooden Table (Green)",
     "type": "/obj/structure/table/wood/fancy/green",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-7a3efe4d998a",
-    "title": "Fancy Table (Orange)",
+    "title": "Fancy Wooden Table (Orange)",
     "type": "/obj/structure/table/wood/fancy/orange",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-5a9ca41f4c9a",
-    "title": "Fancy Table (Purple)",
+    "title": "Fancy Wooden Table (Purple)",
     "type": "/obj/structure/table/wood/fancy/purple",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-6c5000030417",
-    "title": "Fancy Table (Red)",
+    "title": "Fancy Wooden Table (Red)",
     "type": "/obj/structure/table/wood/fancy/red",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-10508217cd84",
-    "title": "Fancy Table (Royalblack)",
+    "title": "Fancy Wooden Table (Royal Black)",
     "type": "/obj/structure/table/wood/fancy/royalblack",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-8c82e18a0a22",
-    "title": "Fancy Table (Royalblue)",
+    "title": "Fancy Wooden Table (Royal Blue)",
     "type": "/obj/structure/table/wood/fancy/royalblue",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-b4405faceb33",
-    "title": "Wooden Table (Wood Large Table)",
+    "title": "Large Table",
     "type": "/obj/structure/table/wood/large_table",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-ee63d57b4907",
-    "title": "Wooden Table (Wood Long Table)",
+    "title": "Nice Long Table",
     "type": "/obj/structure/table/wood/long_table",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-2c64f34a01ef",
-    "title": "Wooden Table (Alt)",
+    "title": "Nice Long Table (Middle)",
     "type": "/obj/structure/table/wood/long_table/mid/alt",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-41bfece0394a",
-    "title": "Wooden Table (Poor Alt Alt)",
+    "title": "Wooden Table (Alt)",
     "type": "/obj/structure/table/wood/poor/alt_alt",
     "status": "empty",
     "mechanics": 0
@@ -20322,7 +20322,7 @@
   },
   {
     "id": "prep-06f854011af3",
-    "title": "Wooden Saiga (Iron)",
+    "title": "Static Wooden Horse (Iron)",
     "type": "/obj/structure/wooden_horse/iron",
     "status": "description",
     "mechanics": 0
@@ -20336,7 +20336,7 @@
   },
   {
     "id": "prep-1d2a445ba252",
-    "title": "Wooden Saiga (Small)",
+    "title": "Static Wooden Horse (Small)",
     "type": "/obj/structure/wooden_horse/small",
     "status": "description",
     "mechanics": 0
@@ -20392,7 +20392,7 @@
   },
   {
     "id": "prep-6523648c0988",
-    "title": "Stone Wall (Rogue Stone)",
+    "title": "Wall (Stone)",
     "type": "/turf/closed/wall/mineral/rogue/stone",
     "status": "description",
     "mechanics": 0
@@ -20406,7 +20406,7 @@
   },
   {
     "id": "prep-310db218903f",
-    "title": "Brick Wall (Stonebrick)",
+    "title": "Wall (Stonebrick)",
     "type": "/turf/closed/wall/mineral/rogue/stonebrick",
     "status": "description",
     "mechanics": 0
@@ -20427,7 +20427,7 @@
   },
   {
     "id": "prep-040397a021bf",
-    "title": "Tent (Leather)",
+    "title": "Leather Tent Wall",
     "type": "/turf/closed/wall/mineral/rogue/tent/leather",
     "status": "description",
     "mechanics": 0
@@ -20518,14 +20518,14 @@
   },
   {
     "id": "prep-f0682b22dacc",
-    "title": "Stone Flooring (Bluestone)",
+    "title": "Bluestone Slabs",
     "type": "/turf/open/floor/rogue/blocks/bluestone",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-ce35ad409ade",
-    "title": "Stone Flooring (Alt)",
+    "title": "Floor (Newstone)",
     "type": "/turf/open/floor/rogue/blocks/newstone/alt",
     "status": "description",
     "mechanics": 0
@@ -20588,7 +20588,7 @@
   },
   {
     "id": "prep-695aa06cf79a",
-    "title": "Floor (Darkpath)",
+    "title": "Dark Sandbrick Floor",
     "type": "/turf/open/floor/rogue/darkpath",
     "status": "empty",
     "mechanics": 0
@@ -20679,28 +20679,28 @@
   },
   {
     "id": "prep-e367b3ba931c",
-    "title": "Platform (Ruinedwood Platform)",
+    "title": "Platform (Wood)",
     "type": "/turf/open/floor/rogue/ruinedwood/platform",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-98638a90dbb3",
-    "title": "Wooden Floorboards (Spiral)",
+    "title": "Floor (Slanted)",
     "type": "/turf/open/floor/rogue/ruinedwood/spiral",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-050120bf07b6",
-    "title": "Floor (Sandbrick)",
+    "title": "Sandbrick Floor",
     "type": "/turf/open/floor/rogue/sandbrick",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-106db69ac0aa",
-    "title": "Floor (Bfloorz)",
+    "title": "Blue Large Tiles",
     "type": "/turf/open/floor/rogue/tile/bfloorz",
     "status": "description",
     "mechanics": 0
@@ -20714,42 +20714,42 @@
   },
   {
     "id": "prep-f29b9ac9578a",
-    "title": "Floor (Harem)",
+    "title": "Harem Red Bricks",
     "type": "/turf/open/floor/rogue/tile/harem",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-88ab5fbdd145",
-    "title": "Floor (Harem1)",
+    "title": "Harem Green Bricks",
     "type": "/turf/open/floor/rogue/tile/harem1",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-68fd2d700a65",
-    "title": "Floor (Harem2)",
+    "title": "Harem Pink Bricks",
     "type": "/turf/open/floor/rogue/tile/harem2",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-a14021c193a6",
-    "title": "Floor (Masonic)",
+    "title": "Masonic Decorative Floor",
     "type": "/turf/open/floor/rogue/tile/masonic",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-27e0b3f755c0",
-    "title": "Floor (Inverted)",
+    "title": "Masonic Inverse Decorative Floor",
     "type": "/turf/open/floor/rogue/tile/masonic/inverted",
     "status": "description",
     "mechanics": 0
   },
   {
     "id": "prep-2e075abd43bc",
-    "title": "Floor (Spiral)",
+    "title": "Masonic Spiral Decorative Floor",
     "type": "/turf/open/floor/rogue/tile/masonic/spiral",
     "status": "description",
     "mechanics": 0

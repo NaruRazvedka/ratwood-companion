@@ -80,7 +80,7 @@
     const r=selected||recipeRoutes(topic)[0],s=recipeSummary(topic);
     if(!r)return s;
     const readable=value=>String(value).replace(/^\/datum\/skill\/[^/]+\//,'').replace(/SKILL_LEVEL_([A-Z_]+)/g,(_,v)=>v.toLowerCase().replaceAll('_',' '));
-    return {...s,ingredients:r.groups.filter(g=>!g.tool).map(g=>g.label),tools:[...new Set([r.station,...r.requirements,...r.groups.filter(g=>g.tool).map(g=>g.label),r.skill].filter(Boolean).map(readable))],yield:r.outputLabel||(r.outputQuantity!=null?r.outputQuantity+' '+(r.outputType?.startsWith('/datum/reagent/')?'source reagent units':'item(s)'):s.yield),time:r.timeLabel||(r.secondsPerStep!=null?r.secondsPerStep+' seconds per added ingredient before skill modifiers; heating extra':r.seconds!=null?r.seconds+' seconds':s.time)};
+    return {...s,ingredients:r.groups.filter(g=>!g.tool).map(g=>g.label),tools:withoutRepeats([...new Set([r.station,...r.requirements,...r.groups.filter(g=>g.tool).map(g=>g.label),r.skill].filter(Boolean).map(readable))]),yield:r.outputLabel||(r.outputQuantity!=null?r.outputQuantity+' '+(r.outputType?.startsWith('/datum/reagent/')?'source reagent units':'item(s)'):s.yield),time:r.timeLabel||(r.secondsPerStep!=null?r.secondsPerStep+' seconds per added ingredient before skill modifiers; heating extra':r.seconds!=null?r.seconds+' seconds':s.time)};
   }
   function recipeProfile(topic){
     const methods=new Set(),skills=new Set(),methodSkills={};
@@ -105,11 +105,13 @@
     const stepTimes=[...new Set((topic.sourceRecipeVariants||[]).map(r=>r.baseSecondsPerStep).filter(s=>s!=null))];
     const timeText=b?.brewSeconds!=null?`${b.brewSeconds} seconds brewing; aging is separate`:times.length?`${times.join(' / ')} seconds per pot ingredient`:stepTimes.length?`${stepTimes.join(' / ')} seconds per added ingredient before skill modifiers; heating extra`:primary?.seconds!=null?`${primary.seconds} seconds`:'Not fixed; see steps and skill requirements';
     const readable=value=>String(value).replace(/SKILL_LEVEL_([A-Z_]+)/g,(_,word)=>word.toLowerCase().replaceAll('_',' '));
-    const tools=[...new Set([...(topic.station||'').split(' · '),...(primary?.requirements||[]),...(topic.ingredients||[]).filter(g=>g.tool).map(g=>g.label)].filter(Boolean).map(readable))];
+    const tools=withoutRepeats([...new Set([...(topic.station||'').split(' · '),...(primary?.requirements||[]),...(topic.ingredients||[]).filter(g=>g.tool).map(g=>g.label)].filter(Boolean).map(readable))]);
     const ingredients=(topic.ingredients||[]).filter(g=>!g.tool).map(g=>g.options?.length>1?g.options.map(o=>o.name).join(' / ')+' (choose one)':g.label);
     if(topic.potRecipes?.length)ingredients.unshift('Water — 30 drams per pot ingredient');
     return {ingredients,tools,yield:yieldText,time:timeText,shelfLife:p?.shelfLife?.label||'Not stated',quality:p?.quality?.label||'Not specified',value:p?.value?.label||'No verified fixed value',alternative:routes.length>1||topic.sourceRecipeVariants?.length>1||topic.potRecipes?.length>1||topic.heatingRoutes?.length>1};
   }
+  // "Skill: Alchemy" and "Apprentice Alchemy" already say "Alchemy"
+  const withoutRepeats=list=>list.filter(v=>!list.some(o=>o!==v&&new RegExp('(^|[ :])'+v.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'$').test(o)));
   function filterOptions(topics,options={}){
     const items=topics.filter(t=>t.section==='items');
     const values={quality:p=>[p.quality],method:p=>p.methods.filter(method=>!options.skill||p.methodSkills[method]?.includes(options.skill)),skill:p=>options.method?p.methodSkills[options.method]||[]:p.skills,evidence:p=>[p.evidence]};
