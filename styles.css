@@ -195,3 +195,4 @@ main{max-width:1760px}
 .palette-swatch{aspect-ratio:1;min-height:0;padding:0;border:2px solid transparent;border-radius:6px;box-shadow:inset 0 0 0 1px #0004;cursor:pointer}
 .palette-swatch[aria-pressed="true"]{border-color:#fff;box-shadow:0 0 0 1px #000}
 @media(max-width:800px){.image-dialog-body{grid-template-columns:1fr}.pick-panel{border-left:0;border-top:1px solid var(--line)}}
+.wip-tag{font-size:10px;letter-spacing:1px;padding:1px 5px;margin-left:4px;border:1px solid #6d4c5a;border-radius:3px;color:#c9a184;vertical-align:middle;text-decoration:none;display:inline-block}
