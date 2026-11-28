@@ -66,6 +66,7 @@
 							src.reagents.remove_reagent(/datum/reagent/water, in_cauldron)
 						for(var/obj/item/ing in src.ingredients)
 							qdel(ing)
+						ingredients = list()
 						src.reagents.add_reagent(/datum/reagent/yuck, in_cauldron) // 1 to 1 transmutation of yuck
 						// Learn from your failure (Yeah you can technically still grind this way you just blow through a lot of ingredients)
 						lastuser?.adjust_experience(/datum/skill/craft/alchemy, amt2raise, FALSE) 
@@ -182,8 +183,8 @@
 #define DBLOCK_BSTEEL		4	// Blacksteel, antagonist.
 
 // Damage reduction tiers (0-5). Used by blunt (absorb), fire, acid (pierce).
-// Note that blunt by default have 1.6x Integrity Multiplier.
-// Damage multiplier = 1 / (1 + 0.2 * tier)
+// Blunt intents have a 2x integrity factor; blunt DR still reduces the final damage to armor.
+// Fire/Acid damage multiplier = 1 / (1 + 0.2 * tier); blunt integrity uses BLUNT_DR_COEFFICIENT.
 // Blunt: all damage absorbed by armor. Fire/Acid: reduced damage still hits HP.
 #define DR_NONE				0	// Nothing. 100% damage. EDPS: 160%
 #define DR_LIGHT			1	// Plate / Metal. 20% EHP increase. EDPS: 133%
@@ -193,13 +194,17 @@
 #define DR_ULTRA			5	// Best quality light armor. 100% EHP increase. EDPS: 80%
 
 // Armor damage type categories
-// DR Absorb: damage reduced by tier, ALL damage goes to armor integrity (none to HP). Blunt.
-// DR Pierce: damage reduced by tier, reduced damage STILL hits HP. Armor also takes integrity damage. Fire, acid, bullet
+// DR Absorb: damage reduced by tier, ALL damage goes to armor integrity (none to HP). Blunt, fire.
+// DR Pierce: damage reduced by tier, reduced damage STILL hits HP. Armor also takes integrity damage. Acid, bullet
 // DBLOCK: tier pass/fail penetration system. Slash, stab, piercing.
 #define BLUNT_DR_COEFFICIENT 0.3 // Blunt only: 1 / (1 + 0.3 * tier) = 60% reduction at tier 5
 #define ARMOR_DR_ABSORB_TYPES list("blunt")
-#define ARMOR_DR_PIERCE_TYPES list("fire", "acid", "bullet")
+#define ARMOR_DR_PIERCE_TYPES list("acid", "bullet")
 #define ARMOR_DR_TYPES list("blunt", "fire", "acid", "bullet")
+// Resist DR types: worn real armor absorbs these even at a 0 rating (metal shows no fire pips but still
+#define ARMOR_DR_RESIST_TYPES list("fire")
+// DR types that land on a single armor layer instead of distributing across every worn layer. Blunt still distributes.
+#define ARMOR_DR_SINGLE_LAYER_TYPES list("fire")
 #define ARMOR_DBLOCK_TYPES list("slash", "stab", "piercing")
 
 // Penetration passthrough fractions
@@ -241,7 +246,7 @@
 
 
 /mob/living/proc/run_armor_check(def_zone = null, attack_flag = "blunt", absorb_text = null, soften_text = null, armor_penetration = PEN_NONE, penetrated_text, damage, blade_dulling, intdamfactor, used_weapon = null, pen_info, no_debuff = FALSE)
-	var/armor_tier = getarmor(def_zone, attack_flag, damage, armor_penetration, blade_dulling, intdamfactor, used_weapon, pen_info)
+	var/armor_tier = getarmor(def_zone, attack_flag, damage, armor_penetration, blade_dulling, intdamfactor, used_weapon, pen_info, no_debuff)
 
 	// Tier-based armor system.
 	// armor_tier and armor_penetration are both tier values (0-4).
@@ -256,21 +261,21 @@
 	// don't feed it into checkarmor (which already ran above and handles null damage fine).
 	var/block_damage = damage || 999
 	var/blocked = 0
-	if(attack_flag in ARMOR_DR_ABSORB_TYPES)
-		// Blunt: armor absorbs all HP damage. DR reduces integrity damage to armor (in checkarmor).
-		if(armor_tier > 0)
-			blocked = block_damage
-	else if(attack_flag in ARMOR_DR_PIERCE_TYPES)
-		// Fire/Acid: DR reduces damage, but reduced damage still reaches HP.
+	if(attack_flag in ARMOR_DR_PIERCE_TYPES)
+		// Acid/Bullet: DR reduces damage, but reduced damage still reaches HP.
 		if(armor_tier > 0)
 			var/dr_mult = 1 / (1 + 0.2 * armor_tier)
 			blocked = block_damage * (1 - dr_mult)
+	else if(attack_flag in ARMOR_DR_TYPES)
+		// Blunt/Fire: armor absorbs all HP damage. DR reduces integrity damage to armor (in checkarmor).
+		if(armor_tier > 0)
+			blocked = block_damage
 	else
 		// Penetration: tier comparison
 		if(attack_flag != "piercing")
 			if(armor_tier > 0)
 				if(armor_penetration >= armor_tier)
-					if(used_weapon)
+					if(isitem(used_weapon)) // projectiles lack sharpness var due to not being items
 						var/obj/item/I = used_weapon
 						if(I.sharpness)
 							if((I.blade_int / I.max_blade_int) <= SHARPNESS_TIER2_THRESHOLD) // Our sharpness is 'chunked' (<20%), so we do not pen at all.
@@ -291,7 +296,7 @@
 					if(penetrated_text)
 						to_chat(src, span_danger("[penetrated_text]"))
 				else if(armor_penetration > armor_tier)
-					blocked = block_damage * (1 - PEN_PASSTHROUGH_PROJ_EQUAL) // We block 80% of the damage, letting 20% through to body / into integ.
+					blocked = block_damage * (1 - PEN_PASSTHROUGH_PROJ_MORE) // We block 20% of the damage, letting 80% through to body / into integ.
 					if(penetrated_text)
 						to_chat(src, span_danger("[penetrated_text]"))
 				else
@@ -303,7 +308,7 @@
 	if(used_weapon)
 		if(isitem(used_weapon))
 			var/obj/item/I = used_weapon
-			if(I.sharpness && I.max_blade_int && !(attack_flag in ARMOR_DR_ABSORB_TYPES))
+			if(I.sharpness && I.max_blade_int && !(attack_flag in ARMOR_DR_TYPES))
 				var/dullness_ratio = I.blade_int / I.max_blade_int
 				if(dullness_ratio <= SHARPNESS_TIER2_THRESHOLD)	//Our weapon is CHUNKED. What are we PENNING WITH.
 					blocked = block_damage * 10
