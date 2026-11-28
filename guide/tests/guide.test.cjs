@@ -36,8 +36,8 @@ test('topic IDs, categories, related links and provenance are valid',()=>{
 test('every requested beginner system is represented',()=>{
   const corpus=topics.filter(t=>t.kind==='guide').map(t=>t.searchKey).join(' ');
   for(const term of ['crafting','carpentry','masonry','smithing','mining','medicine','farming','cooking','sewing','skincraft','butchery','fishing','reading','alchemy','stamina','armor','devotion','spellbook','heartbeast','wood'])assert.ok(corpus.includes(term),term);
-  assert.ok(topics.some(t=>t.title==='Fish stew'));
-  assert.ok(topics.some(t=>t.title==='Poisoned Berry stew'));
+  assert.ok(topics.some(t=>t.title==='Fish Stew'));
+  assert.ok(topics.some(t=>t.title==='Poisoned Berry Stew'));
   const flour=topics.find(t=>t.title==='Flour');assert.ok(flour.steps.length);assert.ok(flour.related.includes('guide-plants'));
 });
 test('search uses aliases, all query words and filters with useful ordering',()=>{

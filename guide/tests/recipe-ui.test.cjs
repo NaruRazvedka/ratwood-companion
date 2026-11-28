@@ -43,7 +43,8 @@ test('articles use one compact recipe panel with collapsed prerequisites and foo
   for(const compact of [false,true]){
     const html=ui.articleHTML(t,compact);
     assert.ok(html.indexOf('<h2>Description</h2>')<html.indexOf('recipe-panel'));
-    for(const label of ['Tools & requirements','Yield','Preparation time'])assert.ok(html.includes('<dt>'+core.escapeHTML(label)+'</dt>'),label);
+    for(const label of ['Tools & requirements','Yield'])assert.ok(html.includes('<dt>'+core.escapeHTML(label)+'</dt>'),label);
+    assert.doesNotMatch(html,/Not fixed/,'unknown preparation time is hidden');
     assert.match(html,/recipe-diagram/);assert.match(html,/data-prerequisite=/);
     assert.doesNotMatch(html,/<details class="ingredient-card"[^>]* open/);
     assert.doesNotMatch(html,/source-details|Other preparation routes|Source preparation routes/);

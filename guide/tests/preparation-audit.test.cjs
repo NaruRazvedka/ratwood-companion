@@ -34,7 +34,7 @@ test('hardtack chain includes table rolling, sharp-tool scoring, two slabs, and 
   const tree=core.preparationTree(hardtack.id,byId),names=[];
   function visit(n){names.push(byId.get(n.id)?.title);for(const g of n.groups)for(const o of g.options)if(o.node)visit(o.node);}
   visit(tree);
-  for(const name of ['FlatDough','Dough','unfinished dough','Flour'])assert.ok(names.includes(name),name);
+  for(const name of ['FlatDough','Dough','Unfinished Dough','Flour'])assert.ok(names.includes(name),name);
   assert.ok(core.search(core.indexTopics(data.topics),{section:'items',query:'slab of dough'}).some(t=>t.id===slab.id));
 });
 
@@ -51,7 +51,7 @@ test('wine values distinguish untapped keg, sealed bottle, and variable appraisa
   const wine=data.topics.find(t=>t.title==='Wine-Raspberry').itemProperties;
   assert.equal(wine.brewing.recipeQuote,50);assert.equal(wine.brewing.barrelValue,65);assert.equal(wine.brewing.bottleValue,8);
   assert.match(wine.value.conditions,/tapping.*zero/i);assert.match(wine.value.conditions,/not guaranteed/);
-  assert.match(data.topics.find(t=>t.title==='Dough').itemProperties.value.label,/No fixed base value/);
+  assert.match(data.topics.find(t=>t.title==='Dough').itemProperties.value.label,/No fixed price/);
   for(const title of ['Aqua Vitae','Aqua Vitae-Pear','Rice Spirits'])assert.ok(data.topics.find(t=>t.title===title).itemProperties?.brewing,title);
 });
 

@@ -107,6 +107,7 @@ function main(){
     data.nativeEvidence=evidence.revision===data.currentSource?.revision&&evidence.passed===evidence.total?{revision:evidence.revision,engine:evidence.byondVersion,passed:evidence.passed,total:evidence.total,kind:evidence.evidenceKind,recorded:evidence.recordedAtUtc,limitations:evidence.limitations}:null;
   }
   const clean=sanitize(data);
+  require('./readability.cjs').apply(clean);
   clean.updated=clean.currentSource?.reviewed||clean.updated;
   const audit=require('./recipe-audit.cjs');
   const declarations=fs.existsSync(path.join(root,'sources/ratwood2-preparation-routes.json'))?load('ratwood2-preparation-routes.json'):[];

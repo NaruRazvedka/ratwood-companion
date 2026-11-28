@@ -102,12 +102,12 @@ function audit(topics){
     const count=(t.preparationRoutes?.length||0)+(t.sourceRecipeVariants?.length||0)+(t.potRecipes?.length||0)+(t.heatingRoutes?.length||0)+(t.recipeRoutes?.length||0);
     const state=t.availability?.state||(count?'source-procedure':t.steps?.length?'community-procedure':t.itemInfo?.mechanics?.length?'mechanics-only':'acquisition-gap');
     const notes={
-      'source-procedure':'A source procedure is attached. Review alternative routes, tool requirements and yields below; deployment is unverified.',
-      'community-procedure':'Written preparation is retained from community material. A complete matching procedure was not traced in the audited source.',
-      'mechanics-only':'Source examine hints are available, but a complete acquisition or preparation procedure has not been matched.',
-      'acquisition-gap':'No complete preparation or acquisition procedure was matched. This does not mean the item is unavailable.',
-      'historical-unconfirmed':'Historical preparation retained; no active source route was confirmed.',
-      'conflicting-route':'The source preparation is conflicting; follow the warning rather than treating it as a working recipe.'
+      'source-procedure':'Recipe from the game source.',
+      'community-procedure':'These steps come from the community guide and may be out of date.',
+      'mechanics-only':'No recipe is listed yet, only the game’s usage hints.',
+      'acquisition-gap':'No recipe is listed for this item yet.',
+      'historical-unconfirmed':'Old recipe. It may no longer work.',
+      'conflicting-route':'The game has conflicting recipes for this. Read the warning before following it.'
     };
     t.recipeAudit={state,procedures:count,note:notes[state]||notes['acquisition-gap']};
     return {id:t.id,title:t.title,type:t.sourceObjectType||t.itemInfo?.type||null,...t.recipeAudit};
