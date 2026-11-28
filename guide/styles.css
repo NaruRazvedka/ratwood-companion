@@ -276,3 +276,14 @@ button.item-tile{width:100%;font:inherit;color:#ead9d3;cursor:pointer}
   details[open]>:not(summary){animation:none}
 }
 .ingredient-card>summary::before,.chain-node>summary:before{display:inline-block;transition:transform var(--fast) var(--ease)}
+
+/* guides: steps read as a numbered flow; each section is a compact card */
+.guide-section{border:1px solid var(--line);border-top:1px solid var(--line);border-radius:8px;background:#1f171d;padding:14px 18px 12px;margin:12px 0}
+.guide-section>h2{font-size:21px;margin:0 0 8px}
+.guide-section>p{margin:6px 0}
+.guide-section .written-steps{list-style:none;counter-reset:step;padding:0;margin:10px 0}
+.guide-section .written-steps>li{counter-increment:step;position:relative;padding:4px 0 10px 40px;margin:0}
+.guide-section .written-steps>li::before{content:counter(step);position:absolute;left:0;top:2px;width:26px;height:26px;border-radius:50%;display:grid;place-content:center;font:600 14px var(--body);color:#1f171d;background:var(--gold)}
+.guide-section .written-steps>li:not(:last-child)::after{content:'';position:absolute;left:12px;top:30px;bottom:-2px;width:2px;background:linear-gradient(var(--gold),#6c4855)}
+.guide-section .compact-facts{margin:10px 0 4px}
+.guide-links{margin-top:10px}

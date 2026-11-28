@@ -125,7 +125,10 @@
     const value=v=>titled.has(String(v).toLowerCase())?link(titled.get(String(v).toLowerCase()),v):esc(v);
     return `<dl class="compact-facts">${rows.map(r=>`<div><dt>${esc(r.values.length>1&&!/s$/.test(r.label)?r.label+'s':r.label)}</dt><dd>${r.values.map(value).join(' · ')}</dd></div>`).join('')}</dl>`;
   }
-  function sectionsHTML(sections){return (sections||[]).map(s=>`<section class="guide-section"><h2>${esc(s.title)}</h2>${s.text?`<p>${esc(s.text)}</p>`:''}${(s.paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${writtenSteps(s.steps)}${factsHTML(s.facts)}</section>`).join('');}
+  // guides name the stations, tools and ingredients they use; titles resolve to entries at render time
+  const byTitle=new Map(topics.map(t=>[t.title.toLowerCase(),t.id]));
+  const guideLinks=names=>{const ids=(names||[]).map(n=>byTitle.get(n.toLowerCase())).filter(Boolean);return ids.length?`<div class="chips guide-links">${ids.map(id=>chipHTML(byId.get(id))).join('')}</div>`:'';};
+  function sectionsHTML(sections){return (sections||[]).map(s=>`<section class="guide-section"><h2>${esc(s.title)}</h2>${s.text&&s.steps?.length?'':s.text?`<p>${esc(s.text)}</p>`:''}${(s.paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${writtenSteps(s.steps)}${s.text&&s.steps?.length?`<p>${esc(s.text)}</p>`:''}${factsHTML(s.facts)}${guideLinks(s.links)}</section>`).join('');}
   function articleHTML(t,compact){
     const titled=new Map((t.related||[]).filter(id=>byId.has(id)).map(id=>[byId.get(id).title.toLowerCase(),id]));
     const named=new Set((t.facts||[]).map(f=>String(f.value).toLowerCase()).filter(v=>titled.has(v)));
