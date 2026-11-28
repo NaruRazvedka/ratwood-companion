@@ -84,6 +84,11 @@
             <button id="pick-screen" hidden title="Pick a color from anywhere on screen">Pick from screen</button>
             <label class="file-button">Pick from image<input id="pick-image" type="file" accept="image/*"></label>
           </div>
+          <details id="symbols" class="symbols-panel">
+            <summary>Symbols &amp; templates</summary>
+            <div id="symbol-tabs" class="symbol-tabs" role="group" aria-label="Symbol groups"></div>
+            <div id="symbol-grid" class="symbol-grid"></div>
+          </details>
           <div id="image-picker" class="image-picker" hidden>
             <p class="small-label">Click the image for the start color, right-click for the gradient end. You can also paste or drop an image here.</p>
             <canvas id="pick-canvas"></canvas>

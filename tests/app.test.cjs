@@ -38,7 +38,7 @@ function setup({ stored = null, records = new Map(), storageError = false, write
     context.Blob = Blob;
     context.URL = { createObjectURL: blob => { downloadBlob = blob; return 'blob:backup'; }, revokeObjectURL() {} };
     context.document.body = { append() {} };
-    context.document.createElement = () => ({ click() { downloadName = this.download; }, remove() {} });
+    context.document.createElement = tag => tag === 'a' ? { click() { downloadName = this.download; }, remove() {} } : new Element();
     context.window.setTimeout = fn => fn();
   }
   vm.runInNewContext(fs.readFileSync(require.resolve('../app.js'), 'utf8'), context);
@@ -350,4 +350,18 @@ test('applied colors join a recent list that survives reloads and fills either p
   assert.equal(again.get('hex-color').value, '112233');
   await first.fire('contextmenu');
   assert.equal(again.get('gradient-hex').value, 'FFAA00');
+});
+
+test('symbols insert at the caret and templates use the current start color', async () => {
+  const app = setup();
+  await app.type('ab');
+  await app.select(1, 1);
+  const star = app.get('symbol-grid').children.find(b => b.textContent === '✦');
+  await star.fire('click');
+  assert.equal(app.editor.value, 'a✦b');
+  const templatesTab = app.get('symbol-tabs').children.find(b => b.textContent === 'Templates');
+  await templatesTab.fire('click');
+  app.get('hex-color').value = '112233';
+  await app.get('symbol-grid').children.find(b => b.textContent === 'Section label').fire('click');
+  assert.match(app.editor.value, /\|-=112233\[Label\]=-\|/);
 });

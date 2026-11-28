@@ -181,6 +181,61 @@
       updateGradientSwatch();
     });
   }
+  // Symbols and templates. Characters come from standard Unicode symbol ranges; templates use the current start color.
+  const symbolGroups = {
+    'Stars': '★☆✦✧✩✪✫✬✭✮✯✰⋆✶✷✸✹✺✻✼✽✾✿❀❁❂❃❇❈❉❊❋⁂',
+    'Hearts': '♥♡❤❥❣❦❧ღ♥︎',
+    'Lines': '─━│┃┄┅┈┉═║╌╍―‐‒–—⎯〰～~⸻',
+    'Frames': '┌┐└┘├┤┬┴┼╔╗╚╝╠╣╦╩╬╭╮╯╰【】〖〗『』「」〔〕《》〈〉⟨⟩❨❩❪❫❬❭❮❯❰❱⦅⦆',
+    'Dots': '･｡ﾟ゜°•◦∙⋅·∘○●◌◍◎◉⦿⊙⊚◯⁘⁙⁛⁜※',
+    'Shapes': '◆◇◈◊■□▪▫▲△▴▵▶▷▸▹►▻▼▽▾▿◀◁◂◃◄◅⬥⬦⬧⬨',
+    'Arrows': '←↑→↓↔↕↖↗↘↙⇐⇒⇔➤➢➣➳➵➸➺➻⟵⟶⟷↩↪⤴⤵',
+    'Faith & court': '✝✞✟✠☦☨☩☥☧⚜♔♕♖♗♘♙♚♛♜♝♞♟⚔⚖⚚⚕☬',
+    'Sky & nature': '☀☼☁☂☃☄☾☽✺❄❅❆☘⚘❦✾❀✿❁⸙ϟ',
+    'Marks': '✓✔✗✘⛌☐☑☒✕✖⚠‼⁉❗❓❔❕♪♫♬♩§¶†‡',
+    'Accents': '彡ミ乂丨ノヽ〆〇ᐟᐠᐡᐢᐣ꒰꒱˚˖ˎˏ˗ˋˊ'
+  };
+  const templates = () => {
+    const c = /^[0-9a-f]{6}$/i.test($('hex-color').value) ? $('hex-color').value.toUpperCase() : 'E0B87C';
+    return {
+      'Divider': `|-=${c}彡★ ───── ｡･ﾟ･｡ ───── ✧ ───── ｡･ﾟ･｡ ───── ★彡=-|`,
+      'Header with quote': `# |((-=${c}彡★ ───── ✧ ───── ★彡=-))|\n|((-=${c}"A line your character might say."=-))|\n---`,
+      'Section label': `|-=${c}[Label]=-|`,
+      'Simple rule': '---',
+      'OOC note': `**-=${c}A note for other players.=-**`,
+      'Preference lists': `|-=${c}♥ Favorites=-\n-=${c}Item - ((note))=-|\n\n|-=${c}♡ Depends=-\n-=${c}Item - ((note))=-|\n\n|-=${c}⛌ No.=-\n-=${c}Item=-|`
+    };
+  };
+  function insertText(text) {
+    const [start, end] = selection;
+    editor.focus();
+    editor.setSelectionRange(start, end);
+    editor.setRangeText(text, start, end, 'end');
+    editor.setSelectionRange(start + text.length, start + text.length);
+    rememberSelection();
+    commit();
+  }
+  let symbolGroup = 'Stars';
+  function renderSymbols() {
+    const names = [...Object.keys(symbolGroups), 'Templates'];
+    $('symbol-tabs').replaceChildren(...names.map(name => {
+      const b = document.createElement('button');
+      b.textContent = name; b.setAttribute('aria-pressed', String(name === symbolGroup));
+      b.addEventListener('click', () => { symbolGroup = name; renderSymbols(); });
+      return b;
+    }));
+    const items = symbolGroup === 'Templates' ? Object.entries(templates()) : [...new Intl.Segmenter().segment(symbolGroups[symbolGroup])].map(s => [s.segment, s.segment]);
+    $('symbol-grid').className = symbolGroup === 'Templates' ? 'symbol-grid template-grid' : 'symbol-grid';
+    $('symbol-grid').replaceChildren(...items.map(([label, text]) => {
+      const b = document.createElement('button');
+      b.textContent = label; b.title = text.replaceAll('\n', ' ⏎ ');
+      b.setAttribute('aria-label', symbolGroup === 'Templates' ? 'Insert ' + label + ' template' : 'Insert ' + label);
+      // templates are rebuilt on click so they pick up a start color chosen after the tab opened
+      b.addEventListener('click', () => insertText(symbolGroup === 'Templates' ? templates()[label] : text));
+      return b;
+    }));
+  }
+  renderSymbols();
   // Recent colors: the last 16 applied, newest first; kept per browser, harmless when storage is blocked.
   const recentKey = 'ratwood-flavor-colors-v1';
   let recent = [];
