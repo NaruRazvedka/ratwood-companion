@@ -267,3 +267,12 @@ button.item-tile{width:100%;font:inherit;color:#ead9d3;cursor:pointer}
 .family-back{border:0;background:none;color:var(--gold);padding:0;margin:0 0 4px;font-size:14px}
 .category-group[open]>*,.bookmark-tools[open]>*{animation:none} /* the sidebar redraws on every keystroke */
 .compact-inline .diagram-result{flex-direction:row;padding:8px}.compact-inline .diagram-result .item-sprite{width:32px;height:32px}
+
+/* disclosures open and close by height where the browser supports animating to auto */
+:root{interpolate-size:allow-keywords}
+@supports selector(::details-content){
+  details::details-content{block-size:0;overflow-y:clip;transition:block-size var(--med) var(--ease),content-visibility var(--med) allow-discrete}
+  details[open]::details-content{block-size:auto}
+  details[open]>:not(summary){animation:none}
+}
+.ingredient-card>summary::before,.chain-node>summary:before{display:inline-block;transition:transform var(--fast) var(--ease)}

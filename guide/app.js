@@ -235,6 +235,8 @@
       const t=doc.startViewTransition(()=>{from.style.viewTransitionName='';update();to=view.querySelector(toSelector());if(to)to.style.viewTransitionName='guide-sprite';});
       t.finished.catch(()=>{}).then(()=>{if(to)to.style.viewTransitionName='';});
     }
+    // switching lists crossfades briefly; typing never does, so search stays instant
+    function fade(update){if(!doc.startViewTransition||win.matchMedia?.('(prefers-reduced-motion: reduce)').matches)return update();doc.startViewTransition(update).finished.catch(()=>{});}
     function activate(id,options={}){morph(()=>activateNow(id,options),options.sprite,()=>'.entry-title .item-sprite');}
     function activateNow(id,{push=true,focus=true}={}){const t=byId.get(resolve(id));state.id=resolve(id);closeQuick();if(t&&!compact)remember(t.id);if(t)state.section=t.section;render();if(push)saveHistory(true);win.scrollTo({top:0});if(focus)view.querySelector('.entry')?.focus({preventScroll:true});if(!compact)floating.update?.(state.id);}
     function navigate(id,options={}){
@@ -287,14 +289,14 @@
         dialog.querySelector('[data-close-preview]').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{dialog.remove();target.focus();},{once:true});
         if(dialog.showModal)dialog.showModal();else{dialog.setAttribute('open','');}
       }
-      else if(target.dataset.mode){state.section=target.dataset.mode;state.scope='';home();}
-      else if(target.hasAttribute('data-category')){state.start=false;state.family='';state.category=target.dataset.category;state.scope=state.section;state.id='';state.limit=96;clearRoute();render();[...host.querySelectorAll('[data-category]')].find(b=>b.dataset.category===state.category)?.focus();}
+      else if(target.dataset.mode){fade(()=>{state.section=target.dataset.mode;state.scope='';home();});}
+      else if(target.hasAttribute('data-category')){fade(()=>{state.start=false;state.family='';state.category=target.dataset.category;state.scope=state.section;state.id='';state.limit=96;clearRoute();render();[...host.querySelectorAll('[data-category]')].find(b=>b.dataset.category===state.category)?.focus();});}
       else if(target.hasAttribute('data-back'))back();
-      else if(target.hasAttribute('data-family')){const from=state.family;state.family=target.dataset.family;state.limit=96;clearRoute();saveHistory(true);render();win.scrollTo({top:0});(from?view.querySelector(`[data-family="${CSS.escape(from)}"]`):view.querySelector('.family-back'))?.focus({preventScroll:true});}
+      else if(target.hasAttribute('data-family')){fade(()=>{const from=state.family;state.family=target.dataset.family;state.limit=96;clearRoute();saveHistory(true);render();win.scrollTo({top:0});(from?view.querySelector(`[data-family="${CSS.escape(from)}"]`):view.querySelector('.family-back'))?.focus({preventScroll:true});});}
       else if(target.hasAttribute('data-toggle-filters')){filtersOpen=filterBar.hidden;render();if(filtersOpen)filterBar.querySelector('select:not([hidden])')?.focus();else view.querySelector('[data-toggle-filters]')?.focus();}
-      else if(target.dataset.door){const [section,category]=target.dataset.door.split('|');Object.assign(state,{start:false,section,category,scope:section,id:'',query:'',limit:96,family:''});clearRoute();render();win.scrollTo({top:0});view.querySelector('#guide-content')?.focus({preventScroll:true});}
+      else if(target.dataset.door){fade(()=>{const [section,category]=target.dataset.door.split('|');Object.assign(state,{start:false,section,category,scope:section,id:'',query:'',limit:96,family:''});clearRoute();render();win.scrollTo({top:0});view.querySelector('#guide-content')?.focus({preventScroll:true});});}
       else if(target.dataset.welcome){welcomeChoice=target.dataset.welcome==='hide';try{if(target.dataset.welcome==='hide')storage.setItem(welcomeKey,'hidden');else storage.removeItem?.(welcomeKey);}catch{}render();host.querySelector(target.dataset.welcome==='hide'?'[data-welcome="show"]':'[data-welcome="hide"]')?.focus();}
-      else if(target.hasAttribute('data-saved')){state.start=false;state.bookmarksOnly=!state.bookmarksOnly;state.id='';state.category='';clearRoute();render();}
+      else if(target.hasAttribute('data-saved')){fade(()=>{state.start=false;state.bookmarksOnly=!state.bookmarksOnly;state.id='';state.category='';clearRoute();render();});}
       else if(target.dataset.bookmark){const id=target.dataset.bookmark;bookmarks.has(id)?bookmarks.delete(id):bookmarks.add(id);if(storageAvailable&&!core.writeBookmarks(storage,bookmarks))storageAvailable=false;panels.forEach(p=>p.refresh());host.querySelector('[data-bookmark]')?.focus({preventScroll:true});}
       else if(target.hasAttribute('data-more')){const previous=state.limit;state.limit+=96;render();const links=[...view.querySelectorAll('[data-topic]')];links[previous]?.focus({preventScroll:true});}
       else if(target.hasAttribute('data-clear-filters')){for(const key of ['quality','method','skill','evidence'])state[key]='';state.limit=96;render();filterBar.querySelector('[data-filter]')?.focus();}
