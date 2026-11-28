@@ -1,5 +1,5 @@
 {
-  "revision": "2d61e02c69520dacb0f4edc1d269395713cbeafb",
+  "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
   "evidenceKind": "native-isolated-handler",
   "sourceBlocks": [
     {
@@ -11,10 +11,10 @@
     },
     {
       "path": "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm",
-      "sourceSha256": "841ab3beed8dc0dad94b89891628dac6362a27e49bc1a6b8c02973d5260ba020",
+      "sourceSha256": "d706c58a96d2b001b28e08b60718d0e7e22bedd61f91c9c76561d46b3eb79d57",
       "firstLine": 56,
-      "lastLine": 134,
-      "normalizedBlockSha256": "8a923cc3de79a847a2a905482dba655648beca90a99e75b2d86314c364adb620"
+      "lastLine": 135,
+      "normalizedBlockSha256": "83b077a8993e430b8d269c340358348e28d03b40437993f9a8fef113edb098ae"
     },
     {
       "path": "code/datums/armor.dm",
@@ -25,24 +25,24 @@
     },
     {
       "path": "code/__DEFINES/roguetown/armor_defines.dm",
-      "sourceSha256": "86ac7eee60df955c98d4e48eb374045e0a14f1fa2c623a9a4bdc9990ba565563",
+      "sourceSha256": "8368b7911d5596fe4685ab34caf6e2ae48cb47462decf806bdf219881e155ab9",
       "firstLine": 13,
-      "lastLine": 80,
-      "normalizedBlockSha256": "7130874f7f2823985220dbb826756646a18c4b9283b0226b8b58b9128c2b9d4c"
+      "lastLine": 84,
+      "normalizedBlockSha256": "e0e9ca661b137455f371efb909eb218325c31ed5c4ef4d826d81ce9b9afc80da"
     },
     {
       "path": "code/__DEFINES/combat.dm",
-      "sourceSha256": "41b40e9149c3de77a501246be99d7f53047d74f8dafa32029b13db5cf5966d57",
-      "firstLine": 411,
-      "lastLine": 412,
+      "sourceSha256": "fc6e78e8e0e007dc7e728b6191f1e3554f9d397049a03b3e6a51223665bb4ef1",
+      "firstLine": 412,
+      "lastLine": 413,
       "normalizedBlockSha256": "56b7983fc7eaa35d05edde8cf297f18fcdf3afaed0a4d1117006b782e6c088b5"
     },
     {
       "path": "code/modules/mob/living/living_defense.dm",
-      "sourceSha256": "5204d2503593c5cfb3d4d7d1f7b1c8c925c3a5abb7efc15ba631f7cc5e970807",
+      "sourceSha256": "ad7539dc18a3e45742530b7d323fad6b19aa7dd2cfc92a5f38b1db8c8fd23dc3",
       "firstLine": 12,
       "lastLine": 84,
-      "normalizedBlockSha256": "7ebd65613879686dcbe5bda19bf88aeca14afc472b898cb1c0ce2bd1b96ab622"
+      "normalizedBlockSha256": "00e3a64f9c25edfe88267e0cbf50a8a6c2b3208b25e7f3480291b58978beada9"
     },
     {
       "path": "modular/Neu_Food/code/raw/raw_dough.dm",
@@ -97,7 +97,7 @@
   "harnessFiles": [
     {
       "path": "prepare.py",
-      "sha256": "5601b09d8eef90ab175278e9c7f1d55ea084b10ca05d52734d46d9ad10de9f32"
+      "sha256": "bb099ef2d0e1f04805c63ef1d5b12438fd700b4e705d19d7409a1fa237019e5f"
     },
     {
       "path": "scaffold.dm",
@@ -105,7 +105,7 @@
     },
     {
       "path": "checks.dm",
-      "sha256": "fc6815b63c32607401a8011a56c4c4b9f8b3421a5843bb65106b957f74d04d0d"
+      "sha256": "9da7c4ed2d7294e5c994fe3fe1ae904afdbb5a925096519cc04d3de51aa8d93e"
     },
     {
       "path": "mechanics.dme",

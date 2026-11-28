@@ -35,9 +35,10 @@ test('current recipes retain ordered preparation and separate public/private his
 });
 test('guide corrections cover source-confirmed changes without upgrading all evidence',()=>{
   const text=id=>JSON.stringify(data.topics.find(t=>t.id===id).sections);
-  assert.match(text('guide-magic'),/aspect menu/);assert.match(text('guide-magic'),/Clean, Spark, Light and Sense/);
-  assert.match(text('guide-alchemy'),/at least 5/);assert.match(text('guide-alchemy'),/Duplicate ingredient types/);
-  assert.match(text('guide-heartbeasts'),/Twenty points passes/);
+  assert.match(text('guide-magic'),/aspect menu/);assert.match(text('guide-magic'),/Clean.*Spark.*Light.*Sense/);
+  assert.match(text('guide-alchemy'),/reaches 5/);assert.match(text('guide-alchemy'),/Duplicates are refused/);
+  assert.match(text('guide-heartbeasts'),/To pass.*20 points/);
+  for(const t of data.topics.filter(t=>t.section==='guides'))assert.doesNotMatch(text(t.id),/workbook|wiki|older (source|guide)|not rechecked|historical/i,t.id);
   for(const t of data.topics.filter(t=>t.sourceRevision)){assert.match(t.sourceRevision,/^[a-f0-9]{40}$/);assert.ok(t.sources.some(s=>s.url.includes('Ratwood-2.0')),t.id);assert.ok(Array.isArray(t.gaps),t.id);}
   assert.ok(data.currentSource?.revision);
   assert.ok(data.topics.some(t=>t.status==='unverified'&&t.gaps.length),'Unresolved information must remain explicit.');
@@ -57,4 +58,12 @@ test('bundled historical sprites retain pinned object definitions and original s
     sheets.add(a.sheet);
   }
   for(const sheet of sheets){const file=path.join(root,'assets/sprites/ratwood-2',tree[sheet]+'.dmi');if(!fs.existsSync(file)){assert.ok(data.publicEdition,'Personal source sheets must not silently disappear.');continue;}const bytes=fs.readFileSync(file);assert.equal(crypto.createHash('sha1').update(Buffer.from('blob '+bytes.length+'\0')).update(bytes).digest('hex'),tree[sheet]);}
+});
+
+test('every guide link names a real entry and every guide cites the current source',()=>{
+  const titles=new Set(data.topics.map(t=>t.title.toLowerCase()));
+  for(const g of data.topics.filter(t=>t.section==='guides')){
+    assert.equal(g.sourceRevision,data.currentSource.revision,g.id);
+    for(const s of g.sections)for(const name of s.links||[])assert.ok(titles.has(name.toLowerCase()),g.id+': '+name);
+  }
 });

@@ -1,0 +1,5458 @@
+{
+  "from": "2d61e02c69520dacb0f4edc1d269395713cbeafb",
+  "to": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+  "changes": [
+    {
+      "state": "M",
+      "path": ".github/workflows/ci_suite.yml",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": ".github/workflows/run_linters.yml",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "_maps/map_files/dun_world/dun_world.dmm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/DNA.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/atom_hud.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "code/__DEFINES/card_table.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "code/__DEFINES/character_gallery.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/combat.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/components.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/economy/pricing_defines.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/inventory.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/jobs.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/medical.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/obj_flags.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/preferences.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "code/__DEFINES/quirks.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/roguetown.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/roguetown/armor_defines.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/role_preferences.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/sexcon_defines.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/__DEFINES/traits.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/_compile_options.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/_globalvars/traits.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/_onclick/hud/screen_objects.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/_onclick/item_attack.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/_onclick/other_mobs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "code/controllers/subsystem/economy.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/familytree.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/fire_burning.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/nightshift.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/point_ambience/bulk.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/point_ambience/hearing.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/rogue/crediticons.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "code/controllers/subsystem/rogue/economy/_treasury_bridge.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/rogue/miscprocs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/controllers/subsystem/rogue/triumphs/triumph_sinks.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/rogue/triumphs/triumphs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/throwing.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/tracks.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/villains.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/actions/action_cooldown.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/antag_retainer.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/character_flaw/_character_flaw.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/datums/components/crafting/recipes.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/datums/components/creamed.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/components/footstep.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/components/riding.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/components/rotting.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/components/storage/storage.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/datums/elements/one_time_poison.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/elements/tipped_item.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/forecast/_base.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/_curses.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/_patron.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/xylix.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/inhumen/matthios.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/inhumen/zizo.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/heritage.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/hud.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/keybinding/living.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/migrants/migrant_waves/grenzel_noble_roles.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/migrants/migrant_waves/runaway_prisoners.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/mind.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/mob_descriptors/descriptors/other.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/outdoor_datum.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/player_card.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/pollutant.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/pollution.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sex_action.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/datums/sexcon/sex_actions/deviant/cockslap.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "code/datums/sexcon/sex_actions/deviant/facesitting.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "code/datums/sexcon/sex_actions/deviant/force_thighjob.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "code/datums/sexcon/sex_actions/deviant/force_titjob.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sex_actions/sex/anal_sex.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sex_actions/sex/double_penetration.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sex_actions/sex/slit_sex.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sex_actions/sex/throat_sex.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sex_actions/sex/vaginal_sex.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sexcon.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sexcon_helpers.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sexcon_knotting.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/datums/sexcon/sexcon_massive_pintle.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/status_effects/buffs.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/datums/status_effects/debuffs.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/datums/status_effects/firestacker.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/datums/status_effects/rogue/debuff.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/datums/status_effects/rogue/roguebuff.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/datums/status_effects/status_effect.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/datums/stress/negative_events.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/world_traits/gods_boons.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/wounds/_wound.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/wounds/types/punctures.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/wounds/types/slashes.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/wounds/types/special.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/effects/decals/cleanable/humans.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/effects/effect_system/effects_smoke.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/effects/glowshroom.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/effects/gods/unassuming_fluff.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/effects/temporary_visuals/cult.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/devices/flashlight.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueitems/necro_relics.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueitems/needle.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/integrity.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/intents.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/axe/axe_intents.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/blunt.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/flail.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/special.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/mmb/jump.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/mmb/kick.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/ranged/ammo.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/rmb_intents.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/rogueweapon.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/soap.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/storage/new_storage/tetris.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/lighting/_base_light.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/lighting/_base_roguestreet.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/obj_defense.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/objs.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/structures/fluff.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/structures/mineral_doors.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/structures/roguetown/gate.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/structures/roguetown/newtree.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/structures/roguetown/newtreealt.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/structures/roguetown/rogueflora.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/structures/rune_ward_structure.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/structures/traps.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/structures/walldeco.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/say.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/game/turfs/closed/_closed.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/turfs/closed/walls.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/turfs/open/openspace.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/admin.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/admin_verbs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/player_curses.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/sql_ban_system.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/topic.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/verbs/adminsay.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/gnoll/gnoll.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/zombie/zombie.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/antagonists/roguetown/villain/zzizocult/aspect_rituals.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/antagonists/roguetown/villain/zzizocult/rituals.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/antagonists/roguetown/villain/zzizocult/zizo_ascendant.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/antagonists/roguetown/villain/zzizocult/zizocult.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/buildmode/submodes/area_edit.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/cargo/packsrogue/bandit/classes/Knave.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/cargo/packsrogue/bandit/classes/Pioneer.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/character_gallery.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/character_gallery_images.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/character_gallery_prefs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/character_gallery_undo.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/character_gallery_url_editor.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/client_procs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/customizer/customizer_choice.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/customizer/customizers/bodypart_feature/hair.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/customizer/customizers/organ/ears.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/customizer/customizers/organ/genitals.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/customizer/customizers/organ/tail.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/customizer/customizers/organ/taur_genitals.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/gnoll_prefs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences_customizers.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/preferences_family.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences_loadout.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences_menu.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences_savefile.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences_toggles.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/round_end_panel.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/clothing.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/_armor.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/armordress.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/chainmail.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/gambeson.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/leather.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "code/modules/clothing/rogueclothes/armor/manual.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/misc.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/plate.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/regenerating.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/unique.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/dummy_items.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/feet.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/gloves/angle.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/gloves/chain.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/gloves/leather.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/gloves/plate.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/gloves/unique.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/neck.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/pants/leather.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/rings.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/storage/pouch.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/storage/storage.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/wrists.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/droning/droning.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "code/modules/economy/account.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/events/antagonist/solo/masquerade.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/events/antagonist/solo/vampires.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/events/antagonist/solo/vampires_and_werewolves.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/events/antagonist/solo/zizo_cult.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/farming/soil.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/farming/tools.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/flufftext/Hallucination.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/_job.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/absolutionist.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/adjudicator.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/arbalist.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/confessor.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/disciple.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/psyalmist.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/sojourner.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/_advclass.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/Iconoclast.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/gnoll.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/hedgeknight.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/hedgemage.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/pioneer.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/cleric.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/avar.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/naledi.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/mage.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/spellblade_chant.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/retinue/heartfeltprior.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/knightly_journey/kj_chaplain.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/slavers/slaver_slave.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/mistwalker.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/thug.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/townelder.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/berserker.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/blackoak.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic_spellblade.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic_spellfist.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/necromancer.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/roguemage.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/vigilante.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/wretch.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/church/druid.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/church/keeper.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/church/martyr/martyr.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/church/martyr/martyr_items.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "code/modules/jobs/job_types/roguetown/church/martyr/martyr_summon.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/church/monk.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/church/priest.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/church/templar.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "code/modules/jobs/job_types/roguetown/church/templar/templar_spellblade.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/courtier/apothecary.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/courtier/chaplain.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/courtier/mage_associate.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_foot.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_heavy.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_mounted.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/rookie.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/squire.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/atgervi.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/desertrider.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/ferentia.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/grenzelhoft.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/hangyaku.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/newmoon.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/oathmarked.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/rumaclan.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/warscholar.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/mercenary.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/nobility/bailiff.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/nobility/prince.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/peasants/bathmaid.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/peasants/soilson.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/trader/scholar.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/yeomen/archivist.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/yeomen/nightmaster.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/youngfolk/churchling.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/youngfolk/shophand.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/youngfolk/smith_apprentice.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/youngfolk/vagabond/excommunicado.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/youngfolk/vagabond/failed_apprentice.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/dead/new_player/new_player.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/dead/new_player/preferences_setup.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/dead/new_player/sprite_accessory/_sprite_accessory.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/dead/new_player/sprite_accessory/ears.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/dead/new_player/sprite_accessory/genitals.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/dead/new_player/sprite_accessory/hair.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/dead/new_player/sprite_accessory/tails.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/mob/dead/new_player/sprite_accessory/taur_genitals.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/emote.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/inventory.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/blood.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/carbon.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/death.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/examine.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/examine_tgui.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/exercise.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/human.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/human_defense.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/human_defines.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/human_helpers.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/human_movement.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/human_topic.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/inventory.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/life.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/akula.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/anthromorph.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/anthromorphsmall.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/arachnid.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/demihuman.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/dracon.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/harpy.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/kobold.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/lamia.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/lizardfolk.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/lupian.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/moth.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/tabaxi.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/vulpkanin.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/construct/constructm.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/dullahan/dullahan.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/dwarf/dwarfm.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/dwarf/gnome.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/elf/elfd.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/elf/elfs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/goblin/goblinp.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/human/humen.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/other/aasimar.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/other/gnoll.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/other/halfelf.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/other/halforc.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/other/ooze.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/other/tiefling.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/bear.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/cabbit.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/cat.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/dendormole.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/mirecrawler.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/spider.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/vernard.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/volf.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/temporary_flavortext.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/voicepacks/genfemale.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/voicepacks/genmale.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/stress.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/combat/parry.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/combat/shared.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/emote.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/grabbing.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/living.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/living_defense.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/living_defines.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/living_movement.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/living_wounds.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/simple_animal/animal_defense.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/simple_animal/hostile/deepone.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/simple_animal/hostile/retaliate/bat.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/simple_animal/rogue/creacher/boar.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/simple_animal/rogue/creacher/white_stag.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/special_intents.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/stats.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/update_icons.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/mob.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/mob_movement.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/paperwork/paper.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/projectiles/projectile.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/projectiles/projectile/magic.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/reagents/chemistry/reagents/other_reagents.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/reagents/reagent_containers/powderspice.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguecrafting/fleshcrafting.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguecrafting/leather/leather_armor_recipes.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/armor.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/kazengunite.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/weapons.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/blacksmith/tools.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/engineer/anvil_recipes/mechanical.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/engineer/grappler.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/fisher/leeches.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/gravedigger/hole.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/gravedigger/tools.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/mages/enchanting_scrolls.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/miner/tools.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguemachine/bounty.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguemachine/heartbeast/fleshcrafting/flesh_tick.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguemachine/heartbeast/research_subsystem/heart_tech_node.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguemachine/inqports/inqshop.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguemachine/merchant/navigator.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguemachine/merchant/trade/realms/realm_etrusca.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguemachine/merchant/trade/realms/realm_grenzelhoft.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguemachine/merchant/trade/realms/realm_gronn.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguemachine/merchant/trade/realms/realm_hammerhold.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "D",
+      "path": "code/modules/roguetown/roguemachine/money.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguemachine/zadcote/zadcote.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/wanted_posters.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/round_modifier/antagonist.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/roguetown/acolyte/dendor.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/roguetown/acolyte/pestra.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/roguetown/acolyte/pestra/pestra_fleshcraft.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/roguetown/acolyte/ravox.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/roguetown/acolyte/xylix.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/roguetown/necromancer.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/roguetown/oldgod.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_cooldown.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_cooldown_projectile.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/bardic/vicious_mockery.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/classunique/berserker/berserkrage.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/classunique/spellblade/advance.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/classunique/spellblade/recall_weapon.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/skills/invoked_single_target/takeapprentice.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/wizard/conjure/conjure_arcyne_ward.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "code/modules/spells/spell_types/wizard/cryomancy/seal.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/wizard/ferramancy/blade_form_spells.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/wizard/geomancy/_geomancy_shared.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/wizard/geomancy/menhir.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/wizard/geomancy/meteor_storm.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/wizard/geomancy/tumult.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/wizard/magic_aspect.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "code/modules/spells/spell_types/wizard/misc/magicians_brick.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/wizard/misc/shadowstep.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/wizard/projectiles_single/repel.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/wizard/spell_list.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/wizard/telomancy/arcyne_volley.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/wizard/utility/mindlink.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/wizard/utility/mirror_transform.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/surgery/bodyparts/_bodyparts.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/surgery/bodyparts/bodypart_dismemberment.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/surgery/bodyparts/bodypart_wounds.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/surgery/bodyparts/head.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/surgery/organs/feature_organs/genitals.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/surgery/organs/feature_organs/souls.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/surgery/organs/organ_internal.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/surgery/surgeries/organic_steps.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/surgery/surgeries_hearth/extract_lux.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/surgery/surgery_tools_rogue.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/unit_tests/_unit_tests.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/unit_tests/customizer_availability.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/unit_tests/mountable_climb_clicks.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/unit_tests/mountable_followup.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/unit_tests/mountable_movement.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/unit_tests/mountable_piloting.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/unit_tests/scabbard_sprites.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/unit_tests/taur_genitals.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/vampire_neu/vampire_sight.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "code/testing.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "goon/browserassets/css/browserOutput.css",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "html/changelogs/AutoChangeLog-pr-3001.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "D",
+      "path": "html/changelogs/AutoChangeLog-pr-3122.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "D",
+      "path": "html/changelogs/AutoChangeLog-pr-3201.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "D",
+      "path": "html/changelogs/AutoChangeLog-pr-3343.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "D",
+      "path": "html/changelogs/AutoChangeLog-pr-3346.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "D",
+      "path": "html/changelogs/AutoChangeLog-pr-3349.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "D",
+      "path": "html/changelogs/AutoChangeLog-pr-3351.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "D",
+      "path": "html/changelogs/AutoChangeLog-pr-3354.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "D",
+      "path": "html/changelogs/AutoChangeLog-pr-3355.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "D",
+      "path": "html/changelogs/AutoChangeLog-pr-3357.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3411.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3415.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3424.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3427.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3436.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3452.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3454.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3456.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3459.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3461.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "html/changelogs/archive/2026-11.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "icons/effects/beam96x96.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/effects/cult_effects.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/effects/effects.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/effects/eldritch.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/effects/zizo_gazer_orb.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/effects/zizo_star_ball.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/mob/actions/martyr.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/actions/zizomiracles.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/hud.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/mob.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/rogueintents.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/sprite_accessory/ears/ears.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/sprite_accessory/ears/ears_big.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/mob/sprite_accessory/genitals/taur_penis_onmob.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/mob/sprite_accessory/genitals/taur_testicles_onmob.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/sprite_accessory/hair/human_hair.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/sprite_accessory/tails/tails.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/mob/zizo_gazer.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/obj/sigils.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/clothing/armor.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/clothing/onmob/armor.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/blightfloor.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/blightwall.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/cultsprites.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/cultweapons32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/cultweapons64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/halo.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/ravermeat.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/zizohead.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/items/misc.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/misc/doors.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/blunt64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/daggers32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/misc32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/polearms64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/paint.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/guinefort_the_dog.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/guinefort_the_dog_annoyed_blink_half.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/guinefort_the_dog_annoyed_blink_shut.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/guinefort_the_dog_annoyed_face.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/guinefort_the_dog_blink_half.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/guinefort_the_dog_blink_shut.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/guinefort_the_dog_mouth_level.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/mammon_the_cat.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/mammon_the_cat_blink_half.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/mammon_the_cat_blink_shut.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/mammon_the_cat_judging_blink_half.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/mammon_the_cat_judging_blink_shut.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/mammon_the_cat_judging_face.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/mammon_the_cat_mouth_level.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/room.jpg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/table.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "interface/stylesheet.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "modular/Mapping/icons/Mapping_aides.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular/Neu_Food/code/raw/raw_fish.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular/churchloop/churchquests.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular/churchloop/churchresearch.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "modular/code/datums/sexcon/sex_actions/perverse/_perverse.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "modular/code/datums/sexcon/sex_actions/perverse/perverse_earfuck.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/_quirk.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/code/datums/loadout.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "modular_azurepeak/code/game/objects/items/holster_component.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/code/game/objects/items/quicksilver.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/code/game/objects/items/ritualcircles.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/code/game/objects/items/scabbard.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/code/game/objects/weapons/axes.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/code/modules/spells/pantheon/inhumen/zizo.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/quirks/quirks.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/virtues/combat.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/virtues/saddleborn.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_deserttown/icons/clothing/onmob/shadowcloak.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "modular_deserttown/icons/clothing/shadowcloak.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "modular_helmsguard/code/modules/mobs/farm/horse.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_helmsguard/code/modules/mobs/farm/wraiths.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "D",
+      "path": "modular_twilight_axis/code/cards/card_table/card_games/_defines.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "D",
+      "path": "modular_twilight_axis/code/cards/card_table/card_games/_undefs.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "modular_twilight_axis/code/cards/card_table/gwynt/deck_settings.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "D",
+      "path": "modular_twilight_axis/code/cards/card_table/gwynt/settings.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "roguetown.dme",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "sound/items/hit_chainobj.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/items/hit_normalobj.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/items/hit_plateobj1.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/items/hit_plateobj2.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/items/hit_plateobj3.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/magic/cosmic_energy.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/magic/stargazer/beam_loop_one.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/magic/stargazer/beam_open.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/misc/duckhonk.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/misc/gallery_card.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/misc/gallery_tick.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/misc/vines.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/music/cmode/antag/combat_cult.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/vo/cult/praise.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/vo/cult/skvor.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/vo/cult/tesa.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "strings/brazillian_replacement.json",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/styles/tgchat/chat-dark.scss",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/GalleryEditorGeometry.test.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/backend.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/drag.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ArtworkEditorPreview.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/CropEditor.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/CropStage.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/CropZoomSlider.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/EditorMagnifier.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/FramingHelp.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/cropGeometry.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/cropText.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/useCropDrag.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtSection.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtViewControls.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtworkSettings.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/BackdropSection.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/CardBackgroundControl.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/CropPanel.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/SidePreview.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/SourceRow.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/UrlEditor.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/saveUrlsPayload.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/useArtworkPopup.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/useFocusTrap.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/useSourceDrafts.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/FrameHint.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/GalleryEditorGeometry.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/GalleryLedger.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/GallerySelect.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/Headshot/ChatAppearance.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/Headshot/FramingCanvas.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/Headshot/HeadshotEditor.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/Headshot/framing.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/Headshot/useFramingDraft.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ImageGuidelines.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/LinkRow.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/Thumbnail.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/buttonSemantics.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/clipboard.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/editorPointer.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/galleryBackend.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/index.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/nativeSelect.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/slots.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/types.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/useMediaStatus.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/useWindowWidening.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/ArtworkViewport.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Backdrop/SceneBackdrop.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Backdrop/backdrops.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Backdrop/figureFace.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Backdrop/useCandleFlicker.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Backdrop/useFigureBlink.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/MainPicture.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/PictureCards.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/ReadingView.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/readingGeometry.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/readingState.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/useAdvanceClick.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/useDealTiming.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/useElementSize.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/useReaderDrag.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/useReaderScroll.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/useTilt.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/useZoomLimits.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Thumbs/PlainThumbs.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Thumbs/SealNumbers.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Thumbs/StillThumb.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Thumbs/ThumbStrip.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Thumbs/WheelThumb.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Thumbs/galleryWheel.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Thumbs/useThumbWheel.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Tray/MouseHints.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Tray/TrayControls.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Tray/ViewControls.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Tray/usePanelDismiss.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Tray/useTrayReveal.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/effects.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/gallerySession.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/gallerySounds.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/index.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/pictureChange.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/useArrowNavigation.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/useGallerySounds.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/useGalleryWheel.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/useOpeningDeal.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/usePictures.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/useSettleAnimations.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ExaminePanel.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ExaminePanelData.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExaminePanelLayout.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ExaminePanelPages.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ToggleOptionsMenu.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ZizoResearch.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/CardBackground.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/HeadshotFrame.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/MouseControlIcon.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/artViewSettings.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/cardLayout.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/gallerySlots.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/layoutScale.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/pictureSize.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/useNativeWheel.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/layouts/Window.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/styles/components/CardBackground.scss",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/styles/interfaces/CharacterGallery.scss",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/styles/interfaces/ExamineGallery.scss",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/styles/interfaces/ExamineGalleryArt.scss",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/styles/interfaces/_galleryKeys.scss",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/styles/main.scss",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/windowWorkArea.test.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/windowWorkArea.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tools/ci/validate_dme.py",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tools/ticked_file_enforcement/schemas/roguetown_dme.json",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tools/ticked_file_enforcement/schemas/tgstation_dme.json",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tools/ticked_file_enforcement/schemas/unit_tests.json",
+      "inSnapshot": false
+    }
+  ],
+  "outsideSnapshot": [
+    {
+      "state": "M",
+      "path": ".github/workflows/ci_suite.yml",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": ".github/workflows/run_linters.yml",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "_maps/map_files/dun_world/dun_world.dmm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/_compile_options.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/_globalvars/traits.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/_onclick/hud/screen_objects.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/_onclick/item_attack.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/_onclick/other_mobs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "code/controllers/subsystem/economy.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/familytree.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/fire_burning.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/nightshift.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/point_ambience/bulk.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/point_ambience/hearing.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/rogue/crediticons.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "code/controllers/subsystem/rogue/economy/_treasury_bridge.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/rogue/miscprocs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/controllers/subsystem/rogue/triumphs/triumph_sinks.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/rogue/triumphs/triumphs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/throwing.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/tracks.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/villains.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/actions/action_cooldown.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/antag_retainer.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/components/creamed.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/components/footstep.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/components/riding.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/components/rotting.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/elements/one_time_poison.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/elements/tipped_item.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/forecast/_base.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/_curses.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/_patron.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/xylix.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/inhumen/matthios.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/inhumen/zizo.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/heritage.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/hud.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/keybinding/living.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/migrants/migrant_waves/grenzel_noble_roles.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/migrants/migrant_waves/runaway_prisoners.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/mind.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/mob_descriptors/descriptors/other.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/outdoor_datum.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/player_card.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/pollutant.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/pollution.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sex_action.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/datums/sexcon/sex_actions/deviant/cockslap.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "code/datums/sexcon/sex_actions/deviant/facesitting.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "code/datums/sexcon/sex_actions/deviant/force_thighjob.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "code/datums/sexcon/sex_actions/deviant/force_titjob.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sex_actions/sex/anal_sex.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sex_actions/sex/double_penetration.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sex_actions/sex/slit_sex.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sex_actions/sex/throat_sex.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sex_actions/sex/vaginal_sex.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sexcon.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sexcon_helpers.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sexcon_knotting.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/datums/sexcon/sexcon_massive_pintle.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/stress/negative_events.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/world_traits/gods_boons.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/wounds/_wound.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/wounds/types/punctures.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/wounds/types/slashes.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/wounds/types/special.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/game/say.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/admin.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/admin_verbs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/player_curses.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/sql_ban_system.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/topic.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/verbs/adminsay.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/gnoll/gnoll.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/zombie/zombie.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/antagonists/roguetown/villain/zzizocult/aspect_rituals.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/antagonists/roguetown/villain/zzizocult/rituals.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/antagonists/roguetown/villain/zzizocult/zizo_ascendant.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/antagonists/roguetown/villain/zzizocult/zizocult.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/buildmode/submodes/area_edit.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/cargo/packsrogue/bandit/classes/Knave.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/cargo/packsrogue/bandit/classes/Pioneer.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/character_gallery.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/character_gallery_images.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/character_gallery_prefs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/character_gallery_undo.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/character_gallery_url_editor.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/client_procs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/customizer/customizer_choice.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/customizer/customizers/bodypart_feature/hair.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/customizer/customizers/organ/ears.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/customizer/customizers/organ/genitals.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/customizer/customizers/organ/tail.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/customizer/customizers/organ/taur_genitals.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/gnoll_prefs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences_customizers.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/preferences_family.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences_loadout.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences_menu.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences_savefile.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences_toggles.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/round_end_panel.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/droning/droning.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "code/modules/economy/account.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/events/antagonist/solo/masquerade.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/events/antagonist/solo/vampires.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/events/antagonist/solo/vampires_and_werewolves.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/events/antagonist/solo/zizo_cult.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/flufftext/Hallucination.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/_job.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/dead/new_player/new_player.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/dead/new_player/preferences_setup.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/dead/new_player/sprite_accessory/_sprite_accessory.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/dead/new_player/sprite_accessory/ears.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/dead/new_player/sprite_accessory/genitals.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/dead/new_player/sprite_accessory/hair.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/dead/new_player/sprite_accessory/tails.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/mob/dead/new_player/sprite_accessory/taur_genitals.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/emote.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/inventory.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/blood.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/carbon.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/death.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/examine.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/examine_tgui.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/exercise.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/human.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/human_defines.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/human_helpers.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/human_movement.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/human_topic.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/inventory.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/life.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/akula.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/anthromorph.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/anthromorphsmall.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/arachnid.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/demihuman.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/dracon.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/harpy.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/kobold.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/lamia.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/lizardfolk.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/lupian.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/moth.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/tabaxi.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/vulpkanin.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/dullahan/dullahan.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/dwarf/dwarfm.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/dwarf/gnome.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/elf/elfd.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/elf/elfs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/goblin/goblinp.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/human/humen.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/other/aasimar.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/other/gnoll.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/other/halfelf.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/other/halforc.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/other/ooze.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/other/tiefling.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/bear.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/cabbit.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/cat.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/dendormole.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/mirecrawler.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/spider.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/vernard.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/volf.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/temporary_flavortext.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/voicepacks/genfemale.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/voicepacks/genmale.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/stress.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/combat/shared.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/emote.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/grabbing.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/living_defines.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/living_movement.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/living_wounds.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/simple_animal/animal_defense.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/simple_animal/hostile/deepone.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/simple_animal/hostile/retaliate/bat.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/special_intents.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/stats.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/update_icons.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/mob.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/mob_movement.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/paperwork/paper.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/round_modifier/antagonist.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/surgery/surgeries_hearth/extract_lux.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/unit_tests/_unit_tests.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/unit_tests/customizer_availability.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/unit_tests/mountable_climb_clicks.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/unit_tests/mountable_followup.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/unit_tests/mountable_movement.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/unit_tests/mountable_piloting.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/unit_tests/scabbard_sprites.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/unit_tests/taur_genitals.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/vampire_neu/vampire_sight.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "code/testing.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "goon/browserassets/css/browserOutput.css",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/effects/beam96x96.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/effects/cult_effects.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/effects/effects.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/effects/eldritch.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/effects/zizo_gazer_orb.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/effects/zizo_star_ball.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/mob/actions/martyr.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/actions/zizomiracles.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/hud.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/mob.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/rogueintents.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/sprite_accessory/ears/ears.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/sprite_accessory/ears/ears_big.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/mob/sprite_accessory/genitals/taur_penis_onmob.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/mob/sprite_accessory/genitals/taur_testicles_onmob.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/sprite_accessory/hair/human_hair.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/mob/sprite_accessory/tails/tails.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/mob/zizo_gazer.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/obj/sigils.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/clothing/armor.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/clothing/onmob/armor.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/blightfloor.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/blightwall.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/cultsprites.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/cultweapons32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/cultweapons64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/halo.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/ravermeat.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/cult/zizohead.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/items/misc.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/misc/doors.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/blunt64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/daggers32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/misc32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/polearms64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/paint.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/guinefort_the_dog.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/guinefort_the_dog_annoyed_blink_half.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/guinefort_the_dog_annoyed_blink_shut.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/guinefort_the_dog_annoyed_face.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/guinefort_the_dog_blink_half.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/guinefort_the_dog_blink_shut.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/guinefort_the_dog_mouth_level.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/mammon_the_cat.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/mammon_the_cat_blink_half.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/mammon_the_cat_blink_shut.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/mammon_the_cat_judging_blink_half.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/mammon_the_cat_judging_blink_shut.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/mammon_the_cat_judging_face.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/mammon_the_cat_mouth_level.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/room.jpg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/tgui/gallery/tavern/table.png",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "interface/stylesheet.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "modular/code/datums/sexcon/sex_actions/perverse/_perverse.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "modular/code/datums/sexcon/sex_actions/perverse/perverse_earfuck.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "modular_deserttown/icons/clothing/onmob/shadowcloak.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "modular_deserttown/icons/clothing/shadowcloak.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/items/hit_chainobj.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/items/hit_normalobj.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/items/hit_plateobj1.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/items/hit_plateobj2.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/items/hit_plateobj3.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/magic/cosmic_energy.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/magic/stargazer/beam_loop_one.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/magic/stargazer/beam_open.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/misc/duckhonk.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/misc/gallery_card.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/misc/gallery_tick.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/misc/vines.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/music/cmode/antag/combat_cult.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/vo/cult/praise.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/vo/cult/skvor.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "sound/vo/cult/tesa.ogg",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "strings/brazillian_replacement.json",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/styles/tgchat/chat-dark.scss",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/GalleryEditorGeometry.test.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/backend.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/drag.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ArtworkEditorPreview.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/CropEditor.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/CropStage.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/CropZoomSlider.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/EditorMagnifier.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/FramingHelp.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/cropGeometry.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/cropText.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtCrop/useCropDrag.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtSection.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtViewControls.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ArtworkSettings.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/BackdropSection.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/CardBackgroundControl.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/CropPanel.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/SidePreview.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/SourceRow.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/UrlEditor.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/saveUrlsPayload.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/useArtworkPopup.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/useFocusTrap.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/EditDialog/useSourceDrafts.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/FrameHint.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/GalleryEditorGeometry.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/GalleryLedger.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/GallerySelect.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/Headshot/ChatAppearance.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/Headshot/FramingCanvas.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/Headshot/HeadshotEditor.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/Headshot/framing.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/Headshot/useFramingDraft.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/ImageGuidelines.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/LinkRow.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/Thumbnail.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/buttonSemantics.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/clipboard.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/editorPointer.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/galleryBackend.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/index.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/nativeSelect.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/slots.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/types.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/useMediaStatus.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/CharacterGallery/useWindowWidening.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/ArtworkViewport.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Backdrop/SceneBackdrop.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Backdrop/backdrops.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Backdrop/figureFace.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Backdrop/useCandleFlicker.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Backdrop/useFigureBlink.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/MainPicture.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/PictureCards.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/ReadingView.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/readingGeometry.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/readingState.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/useAdvanceClick.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/useDealTiming.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/useElementSize.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/useReaderDrag.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/useReaderScroll.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/useTilt.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Reader/useZoomLimits.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Thumbs/PlainThumbs.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Thumbs/SealNumbers.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Thumbs/StillThumb.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Thumbs/ThumbStrip.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Thumbs/WheelThumb.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Thumbs/galleryWheel.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Thumbs/useThumbWheel.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Tray/MouseHints.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Tray/TrayControls.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Tray/ViewControls.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Tray/usePanelDismiss.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/Tray/useTrayReveal.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/effects.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/gallerySession.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/gallerySounds.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/index.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/pictureChange.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/useArrowNavigation.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/useGallerySounds.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/useGalleryWheel.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/useOpeningDeal.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/usePictures.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExamineGallery/useSettleAnimations.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ExaminePanel.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ExaminePanelData.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ExaminePanelLayout.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ExaminePanelPages.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ToggleOptionsMenu.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/ZizoResearch.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/CardBackground.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/HeadshotFrame.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/MouseControlIcon.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/artViewSettings.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/cardLayout.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/gallerySlots.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/layoutScale.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/pictureSize.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/interfaces/common/useNativeWheel.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/layouts/Window.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/styles/components/CardBackground.scss",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/styles/interfaces/CharacterGallery.scss",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/styles/interfaces/ExamineGallery.scss",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/styles/interfaces/ExamineGalleryArt.scss",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/styles/interfaces/_galleryKeys.scss",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/styles/main.scss",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/windowWorkArea.test.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/windowWorkArea.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tools/ci/validate_dme.py",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tools/ticked_file_enforcement/schemas/roguetown_dme.json",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tools/ticked_file_enforcement/schemas/tgstation_dme.json",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tools/ticked_file_enforcement/schemas/unit_tests.json",
+      "inSnapshot": false
+    }
+  ]
+}

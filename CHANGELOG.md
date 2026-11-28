@@ -1,5 +1,13 @@
 # Changes
 
+## 2026-11-28 · Current game source, rewritten guides, smoother disclosures
+
+- Refreshed every entry to Ratwood 2.0 revision 7685503 (was 2d61e02 from 17 November): 39 entries added, 42 removed, 1563 changed.
+- Armor follows the new rules: fire is absorbed by armor like blunt, and projectiles with higher penetration than the armor pass 80%. The One armor channel tool uses them.
+- All twelve guides were rewritten against the current source and the game's own help text. Wiki, workbook and "older source" material is gone; each guide explains the workflow, shows key tables and numbered steps, and links the stations, tools and ingredients it uses.
+- New in the guides: scythe reaping, the stockpile and NERVELOCK accounts, chop parries damaging shields, and flesh-node research for heartbeasts.
+- Collapsible sections open and close smoothly, and switching categories, sections or families crossfades. Typing stays instant.
+
 ## 2026-11-28 · Faster browsing, variant families, tidier entries
 
 - Search shows the top six matches under the box as you type; arrow keys and Enter open one, Esc closes or clears. The start page lists what you viewed recently.

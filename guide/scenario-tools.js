@@ -1,7 +1,7 @@
 /* SPDX-License-Identifier: AGPL-3.0-or-later */
 (function(root){
   'use strict';
-  const revision='2d61e02c69520dacb0f4edc1d269395713cbeafb';
+  const revision='7685503bd357b95bd5c50379fb5edfd7f1cbf047';
   const source=file=>`https://github.com/Rotwood-Vale/Ratwood-2.0/blob/${revision}/${file}`;
   function number(value,name,min=0,max=Infinity){if(value===null||value===''||typeof value==='boolean'||!Number.isFinite(Number(value))||Number(value)<min||Number(value)>max)throw Error(`${name} must be a number between ${min} and ${max===Infinity?'no upper limit':max}.`);return Number(value);}
   const facts=t=>(t?.itemProperties?.useCases||[]).flatMap(g=>g.facts||[]);
@@ -55,12 +55,13 @@
     damage=number(damage,'Incoming damage');tier=number(tier,'Armor tier',0,10);penetration=number(penetration,'Penetration tier',0,10);
     if(!['blunt','slash','stab','piercing','fire','acid','bullet'].includes(channel))throw Error('Choose a supported armor channel.');
     let passed=damage,blocked=0;
-    if(channel==='blunt'&&tier>0)blocked=damage;
-    else if(['fire','acid','bullet'].includes(channel)&&tier>0)blocked=damage*(1-1/(1+.2*tier));
-    else if(tier>0){if(channel==='piercing')blocked=penetration>=tier?damage*.8:damage*10;else blocked=penetration>=tier&&penetration>0?damage*(1-(.4+penetration*.1)):damage*10;}
-    if(chunked&&channel!=='blunt')blocked=damage*10;
+    // acid and bullet are reduced but still hit; blunt and fire are absorbed whole; the rest compare penetration with tier
+    if(['acid','bullet'].includes(channel)&&tier>0)blocked=damage*(1-1/(1+.2*tier));
+    else if(['blunt','fire'].includes(channel)&&tier>0)blocked=damage;
+    else if(tier>0){if(channel==='piercing')blocked=penetration===tier?damage*.8:penetration>tier?damage*.2:damage*10;else blocked=penetration>=tier&&penetration>0?damage*(1-(.4+penetration*.1)):damage*10;}
+    if(chunked&&!['blunt','fire','acid','bullet'].includes(channel))blocked=damage*10;
     passed=Math.max(0,damage-blocked);
-    return {blocked,passed,note:'Single run_armor_check branch with a supplied effective tier. No equipment coverage, layers, destruction, integrity overflow, debuffs, resistance or final HP application is simulated. Projectile piercing uses 20% passage at equal OR greater penetration in this handler.'};
+    return {blocked,passed,note:'Single run_armor_check branch with a supplied effective tier. No equipment coverage, layers, destruction, integrity overflow, debuffs, resistance or final HP application is simulated. Projectiles pass 20% at equal penetration and 80% at greater penetration.'};
   }
   const api={revision,source,facts,fact,cauldron,smelting,farming,brewing,weaponAttack,armor};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;root.GuideScenarioTools=api;

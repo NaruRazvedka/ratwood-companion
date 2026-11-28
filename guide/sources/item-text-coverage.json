@@ -22008,6 +22008,104 @@
     "mechanics": 6
   },
   {
+    "id": "prep-2b6294be0258",
+    "title": "Head",
+    "type": "/obj/item/bodypart/head/filled",
+    "status": "empty",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-92d18e862a8f",
+    "title": "Left Arm",
+    "type": "/obj/item/bodypart/l_arm",
+    "status": "empty",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-bb05b7f927cd",
+    "title": "Left Leg",
+    "type": "/obj/item/bodypart/l_leg",
+    "status": "empty",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-3752a3b03774",
+    "title": "Right Arm",
+    "type": "/obj/item/bodypart/r_arm",
+    "status": "empty",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-7c02ab831699",
+    "title": "Right Leg",
+    "type": "/obj/item/bodypart/r_leg",
+    "status": "empty",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-67dd0d4bfe0a",
+    "title": "Kabuto",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/kabuto",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-837a69b1f387",
+    "title": "Samsibsa Scaleplate (Brigandine Samsibsa)",
+    "type": "/obj/item/clothing/suit/roguetown/armor/brigandine/samsibsa",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-8810cb7b52dd",
+    "title": "Steel Poleyns",
+    "type": "/obj/item/clothing/under/roguetown/splintlegs/kneelpad",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-ea0d2f5930b8",
+    "title": "Leather Poleyns",
+    "type": "/obj/item/clothing/under/roguetown/trou/leathertights/kneelpads",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-98c92ef059ea",
+    "title": "Copper Dolabra",
+    "type": "/obj/item/rogueweapon/pick/woodcutter/dolabra/copper",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-b4c7d9a8ff05",
+    "title": "Gold Dolabra",
+    "type": "/obj/item/rogueweapon/pick/woodcutter/dolabra/gold",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-727d3f7d60a0",
+    "title": "Iron Dolabra",
+    "type": "/obj/item/rogueweapon/pick/woodcutter/dolabra/iron",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-5ba4bcaf66fa",
+    "title": "Silver Dolabra",
+    "type": "/obj/item/rogueweapon/pick/woodcutter/dolabra/silver",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-a5264ab1633f",
+    "title": "Steel Dolabra",
+    "type": "/obj/item/rogueweapon/pick/woodcutter/dolabra/steel",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "prep-17c7046c7678",
     "title": "Mince",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince",

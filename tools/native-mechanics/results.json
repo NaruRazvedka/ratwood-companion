@@ -1,0 +1,536 @@
+{
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "evidenceKind": "native-isolated-handler",
+    "byondVersion": "516.1688",
+    "passed": 75,
+    "total": 75,
+    "checks": [
+        {
+            "id": "furnace-bars-1-output-count",
+            "passed": 1,
+            "actual": 1,
+            "expected": 1,
+            "tolerance": 0
+        },
+        {
+            "id": "furnace-bars-1-quality",
+            "passed": 1,
+            "actual": 6,
+            "expected": 6,
+            "tolerance": 0
+        },
+        {
+            "id": "furnace-bars-1-input-deleted",
+            "passed": 1,
+            "actual": 1,
+            "expected": 1,
+            "tolerance": 0
+        },
+        {
+            "id": "furnace-bars-1-progress",
+            "passed": 1,
+            "actual": 21,
+            "expected": 21,
+            "tolerance": 0
+        },
+        {
+            "id": "furnace-bars-4-output-count",
+            "passed": 1,
+            "actual": 1,
+            "expected": 1,
+            "tolerance": 0
+        },
+        {
+            "id": "furnace-bars-4-quality",
+            "passed": 1,
+            "actual": 6,
+            "expected": 6,
+            "tolerance": 0
+        },
+        {
+            "id": "furnace-bars-4-input-deleted",
+            "passed": 1,
+            "actual": 1,
+            "expected": 1,
+            "tolerance": 0
+        },
+        {
+            "id": "furnace-bars-4-progress",
+            "passed": 1,
+            "actual": 21,
+            "expected": 21,
+            "tolerance": 0
+        },
+        {
+            "id": "furnace-bars-10-output-count",
+            "passed": 1,
+            "actual": 1,
+            "expected": 1,
+            "tolerance": 0
+        },
+        {
+            "id": "furnace-bars-10-quality",
+            "passed": 1,
+            "actual": 6,
+            "expected": 6,
+            "tolerance": 0
+        },
+        {
+            "id": "furnace-bars-10-input-deleted",
+            "passed": 1,
+            "actual": 1,
+            "expected": 1,
+            "tolerance": 0
+        },
+        {
+            "id": "furnace-bars-10-progress",
+            "passed": 1,
+            "actual": 21,
+            "expected": 21,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-half-blunt",
+            "passed": 1,
+            "actual": 5,
+            "expected": 5,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-attach-detach-blunt",
+            "passed": 1,
+            "actual": 10,
+            "expected": 10,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-half-slash",
+            "passed": 1,
+            "actual": 10,
+            "expected": 10,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-attach-detach-slash",
+            "passed": 1,
+            "actual": 20,
+            "expected": 20,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-half-stab",
+            "passed": 1,
+            "actual": 15,
+            "expected": 15,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-attach-detach-stab",
+            "passed": 1,
+            "actual": 30,
+            "expected": 30,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-half-piercing",
+            "passed": 1,
+            "actual": 20,
+            "expected": 20,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-attach-detach-piercing",
+            "passed": 1,
+            "actual": 40,
+            "expected": 40,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-half-fire",
+            "passed": 1,
+            "actual": 25,
+            "expected": 25,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-attach-detach-fire",
+            "passed": 1,
+            "actual": 50,
+            "expected": 50,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-half-acid",
+            "passed": 1,
+            "actual": 30,
+            "expected": 30,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-attach-detach-acid",
+            "passed": 1,
+            "actual": 60,
+            "expected": 60,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-half-magic",
+            "passed": 1,
+            "actual": 35,
+            "expected": 35,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-attach-detach-magic",
+            "passed": 1,
+            "actual": 70,
+            "expected": 70,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-half-bullet",
+            "passed": 1,
+            "actual": 40,
+            "expected": 40,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-attach-detach-bullet",
+            "passed": 1,
+            "actual": 80,
+            "expected": 80,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-set-zero",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-set-preserves-omitted",
+            "passed": 1,
+            "actual": 20,
+            "expected": 20,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-set-magic",
+            "passed": 1,
+            "actual": 99,
+            "expected": 99,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-block-blunt-tier3-damage100",
+            "passed": 1,
+            "actual": 100,
+            "expected": 100,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-block-fire-tier3-damage100",
+            "passed": 1,
+            "actual": 100,
+            "expected": 100,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-block-acid-tier3-damage100",
+            "passed": 1,
+            "actual": 37.5,
+            "expected": 37.5,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-block-bullet-tier3-damage100",
+            "passed": 1,
+            "actual": 37.5,
+            "expected": 37.5,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-block-slash-pen2-tier3",
+            "passed": 1,
+            "actual": 1000,
+            "expected": 1000,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-block-slash-pen3-tier3",
+            "passed": 1,
+            "actual": 30,
+            "expected": 30,
+            "tolerance": 0.0001
+        },
+        {
+            "id": "armor-block-slash-pen4-tier3",
+            "passed": 1,
+            "actual": 20,
+            "expected": 20,
+            "tolerance": 0.0001
+        },
+        {
+            "id": "armor-block-piercing-pen3-tier3",
+            "passed": 1,
+            "actual": 80,
+            "expected": 80,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-block-piercing-pen4-tier3",
+            "passed": 1,
+            "actual": 20,
+            "expected": 20,
+            "tolerance": 0.0001
+        },
+        {
+            "id": "armor-block-piercing-pen2-tier3",
+            "passed": 1,
+            "actual": 1000,
+            "expected": 1000,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-block-stab-pen3-tier3",
+            "passed": 1,
+            "actual": 30,
+            "expected": 30,
+            "tolerance": 0.0001
+        },
+        {
+            "id": "armor-chunked-blade-no-penetration",
+            "passed": 1,
+            "actual": 1000,
+            "expected": 1000,
+            "tolerance": 0
+        },
+        {
+            "id": "armor-unarmored-blunt",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-90-twenty-progress",
+            "passed": 1,
+            "actual": 20,
+            "expected": 20,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-90-not-yet-output",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-90-fixed-output",
+            "passed": 1,
+            "actual": 100,
+            "expected": 100,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-90-water-consumed",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-90-ingredients-cleared",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-90-finished",
+            "passed": 1,
+            "actual": 21,
+            "expected": 21,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-180-twenty-progress",
+            "passed": 1,
+            "actual": 20,
+            "expected": 20,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-180-not-yet-output",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-180-fixed-output",
+            "passed": 1,
+            "actual": 100,
+            "expected": 100,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-180-water-consumed",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-180-ingredients-cleared",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-180-finished",
+            "passed": 1,
+            "actual": 21,
+            "expected": 21,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-below-water-no-progress",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-score-four-rejected",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-score-four-retains-water",
+            "passed": 1,
+            "actual": 90,
+            "expected": 90,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-missing-lastuser-reset",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-missing-lastuser-retains-ingredients",
+            "passed": 1,
+            "actual": 2,
+            "expected": 2,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-missing-lastuser-no-output",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-skill-below-yuck",
+            "passed": 1,
+            "actual": 90,
+            "expected": 90,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-skill-below-no-antidote",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "cauldron-unlit-no-progress",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "dough-roll-without-table-no-output",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "dough-roll-without-table-preserves-input",
+            "passed": 1,
+            "actual": 1,
+            "expected": 1,
+            "tolerance": 0
+        },
+        {
+            "id": "dough-roll-cancel-preserves-input",
+            "passed": 1,
+            "actual": 1,
+            "expected": 1,
+            "tolerance": 0
+        },
+        {
+            "id": "dough-roll-cancel-no-output",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "dough-roll-success-input-deleted",
+            "passed": 1,
+            "actual": 1,
+            "expected": 1,
+            "tolerance": 0
+        },
+        {
+            "id": "dough-roll-success-one-flatdough",
+            "passed": 1,
+            "actual": 1,
+            "expected": 1,
+            "tolerance": 0
+        },
+        {
+            "id": "flatdough-cut-cancel-no-output",
+            "passed": 1,
+            "actual": 0,
+            "expected": 0,
+            "tolerance": 0
+        },
+        {
+            "id": "flatdough-cut-two-crackerdough",
+            "passed": 1,
+            "actual": 2,
+            "expected": 2,
+            "tolerance": 0
+        },
+        {
+            "id": "flatdough-cut-input-deleted",
+            "passed": 1,
+            "actual": 1,
+            "expected": 1,
+            "tolerance": 0
+        },
+        {
+            "id": "dough-tools-retained",
+            "passed": 1,
+            "actual": 1,
+            "expected": 1,
+            "tolerance": 0
+        }
+    ],
+    "manifestSha256": "ab2028ef1efade35b32d6f7a20cb25ebba57432d9da582070c5335572d38fd4d",
+    "recordedAtUtc": "2026-11-28T19:30:43.501541Z"
+}

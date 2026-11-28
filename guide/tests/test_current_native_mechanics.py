@@ -41,7 +41,7 @@ class NativeMechanicsEvidenceTests(unittest.TestCase):
             'cauldron-missing-lastuser-no-output': 0,
             'cauldron-skill-below-yuck': 90,
             'armor-block-slash-pen3-tier3': 30,
-            'armor-block-piercing-pen4-tier3': 80,
+            'armor-block-piercing-pen4-tier3': 20,  # higher penetration passes 80% since 7685503
             'dough-roll-cancel-no-output': 0,
             'flatdough-cut-two-crackerdough': 2,
         }.items():

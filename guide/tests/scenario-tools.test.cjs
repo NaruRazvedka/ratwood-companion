@@ -70,10 +70,11 @@ test('weapon comparison respects zero wield override and rejects missing force o
 test('armor matches native actual run_armor_check branches, including projectile asymmetry',()=>{
   const hit={damage:100,tier:3};
   assert.equal(s.armor({...hit,channel:'blunt'}).blocked,100);
-  for(const channel of ['fire','acid','bullet'])close(s.armor({...hit,channel}).blocked,37.5);
+  assert.equal(s.armor({...hit,channel:'fire'}).blocked,100,'fire is absorbed like blunt');
+  for(const channel of ['acid','bullet'])close(s.armor({...hit,channel}).blocked,37.5);
   assert.equal(s.armor({...hit,channel:'slash',penetration:2}).blocked,1000);
   close(s.armor({...hit,channel:'slash',penetration:3}).blocked,30);close(s.armor({...hit,channel:'stab',penetration:4}).blocked,20);
-  for(const penetration of [3,4])assert.equal(s.armor({...hit,channel:'piercing',penetration}).blocked,80);
+  assert.equal(s.armor({...hit,channel:'piercing',penetration:3}).blocked,80);close(s.armor({...hit,channel:'piercing',penetration:4}).blocked,20);
   assert.equal(s.armor({...hit,channel:'piercing',penetration:2}).passed,0);
   assert.equal(s.armor({...hit,channel:'slash',penetration:4,chunked:true}).blocked,1000);
   assert.equal(s.armor({...hit,tier:0,channel:'blunt'}).passed,100);
