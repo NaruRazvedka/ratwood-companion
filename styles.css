@@ -157,10 +157,9 @@ main{max-width:1760px}
 .save-template{border-style:dashed!important;color:#e1c4bd!important}
 
 /* gradients: a calm list, name beside a smooth bar */
-.gradient-presets{display:flex;flex-direction:column;gap:3px}
-.gradient-preset{display:grid;grid-template-columns:72px 1fr;align-items:center;gap:10px;min-height:0;padding:5px 6px;border:1px solid transparent;border-radius:5px;background:transparent;color:#d1b9b8;font-size:12px;text-align:left;cursor:pointer}
-.gradient-preset:hover{background:#251b22;border-color:#3d2931}
-.gradient-bar{display:block;height:10px;border-radius:5px;box-shadow:inset 0 0 0 1px #ffffff14}
+.gradient-presets{display:flex;flex-direction:column;gap:7px}
+.gradient-preset{display:block;width:100%;height:12px;min-height:0;padding:0;border:0;border-radius:6px;box-shadow:inset 0 0 0 1px #ffffff14;cursor:pointer;transition:transform var(--fast,140ms),box-shadow var(--fast,140ms)}
+.gradient-preset:hover{transform:scaleY(1.35);box-shadow:inset 0 0 0 1px #ffffff40}
 .save-gradient{margin-top:4px;min-height:0;padding:6px;border:1px dashed #6d4c5a;border-radius:5px;background:transparent;color:#c9a184;font-size:12px}
 /* decorations */
 .deco-grid{display:flex;flex-direction:column;gap:3px;max-height:260px;overflow-y:auto;scrollbar-width:thin}
