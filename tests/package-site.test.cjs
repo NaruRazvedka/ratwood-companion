@@ -16,3 +16,10 @@ test('runtime and repository packaging use separate explicit allowlists',()=>{
     assert.ok(permitted(name,true),name);assert.equal(permitted(name),false,name);
   }
 });
+test('the workshop page gets versioned asset links so a deploy is never served stale scripts',()=>{
+  const {stampWorkshop}=require('../tools/package-site.cjs');
+  const html='<link rel="stylesheet" href="styles.css"><script defer src="parser.js"></script><script defer src="app.js?v=old"></script><a href="guide/app.js">x</a>';
+  const out=stampWorkshop(html,'abc123');
+  assert.match(out,/href="styles\.css\?v=abc123"/);assert.match(out,/src="parser\.js\?v=abc123"/);assert.match(out,/src="app\.js\?v=abc123"/);
+  assert.match(out,/href="guide\/app\.js"/,'links into the guide are left alone');
+});

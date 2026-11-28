@@ -32,6 +32,8 @@ function files(dir=root,prefix=''){
   }
   return out;
 }
+const workshopAssets=['styles.css','parser.js','gradient.js','app.js'];
+const stampWorkshop=(html,version)=>workshopAssets.reduce((out,asset)=>out.replace(new RegExp('((?:src|href)="'+asset.replaceAll('.','\\.')+')(?:\\?v=[^"]*)?"','g'),'$1?v='+version+'"'),html);
 function stage(output,{repository=false}={}){
   const target=path.resolve(root,output),relative=path.relative(root,target);
   if(!relative||relative.startsWith('..')||path.isAbsolute(relative))throw Error('Output must be a new directory inside this project.');
@@ -49,7 +51,11 @@ function stage(output,{repository=false}={}){
   });
   for(const name of selected){
     const destination=path.join(target,name);fs.mkdirSync(path.dirname(destination),{recursive:true});
-    if(name==='styles.css'){
+    if(name==='index.html'){
+      // The workshop page has no build of its own; stamp its assets here so browsers fetch new copies after each deploy.
+      const version=require('node:crypto').createHash('sha256').update(workshopAssets.map(asset=>fs.readFileSync(path.join(root,asset))).join('\0')).digest('hex').slice(0,12);
+      fs.writeFileSync(destination,stampWorkshop(fs.readFileSync(path.join(root,name),'utf8'),version));
+    }else if(name==='styles.css'){
       const css=fs.readFileSync(path.join(root,name),'utf8').replace(/@font-face\s*\{[^}]*Pterra[^}]*\}/gi,'').replace(/\bPterra\s*,?/g,'');
       fs.writeFileSync(destination,css);
     }else fs.copyFileSync(path.join(root,name),destination);
@@ -62,4 +68,4 @@ function stage(output,{repository=false}={}){
   console.log(JSON.stringify({output:target,files:selected.length,repository}));return selected;
 }
 if(require.main===module){const args=process.argv.slice(2);const at=args.indexOf('--output');stage(at<0?'dist':args[at+1],{repository:args.includes('--repository')});}
-module.exports={permitted,stage};
+module.exports={permitted,stage,stampWorkshop};
