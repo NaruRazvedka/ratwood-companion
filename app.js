@@ -282,17 +282,15 @@
   let mine = stored(mineKey).filter(t => t && typeof t.name === 'string' && typeof t.text === 'string');
   // Gradient presets: click to load both ends; save the current pair as your own.
   // Softer pairs, several taken from the example flavor text; each reads as one hue family rather than a jump.
-  const presets = [['Honey', 'E0B87C', 'F8DFC0'], ['Rosewood', '8A3B4F', 'E8A0A8'], ['Lilac', '6F4A8E', 'E3C9F0'], ['Ember', 'F57A7A', 'AC0F69'],
-    ['Amethyst', 'BF4AAB', 'F1E7DE'], ['Blood', 'BF1717', 'E0B87C'], ['Frost', 'E6F0F7', '7FA6C9'], ['Moss', 'B8C98A', '4A6B35'], ['Gilded', 'F8E3A0', 'B8862E'], ['Dusk', '2B1340', 'A721BF']];
+  // Softer pairs, several taken from the example flavor text; each reads as one hue family rather than a jump.
+  const presets = [['E0B87C', 'F8DFC0'], ['8A3B4F', 'E8A0A8'], ['6F4A8E', 'E3C9F0'], ['F57A7A', 'AC0F69'], ['BF4AAB', 'F1E7DE'],
+    ['BF1717', 'E0B87C'], ['E6F0F7', '7FA6C9'], ['B8C98A', '4A6B35'], ['F8E3A0', 'B8862E'], ['2B1340', 'A721BF']];
   let myGradients = stored(gradientKey).filter(g => Array.isArray(g) && g.every(c => /^[0-9A-F]{6}$/.test(c))).slice(0, 20);
   function renderGradients() {
-    const swatch = ([name, a, b], own) => {
+    const swatch = ([a, b], own) => {
       const el = document.createElement('button');
-      el.className = 'gradient-preset';
-      const label = document.createElement('span'), bar = document.createElement('span');
-      label.textContent = name || '#' + a; bar.className = 'gradient-bar'; bar.style.background = `linear-gradient(to right,#${a},#${b})`;
-      el.replaceChildren(label, bar);
-      el.title = (name || `#${a} → #${b}`) + (own ? ' · right-click to delete' : ''); el.setAttribute('aria-label', 'Use gradient ' + el.title);
+      el.className = 'gradient-preset'; el.style.background = `linear-gradient(to right,#${a},#${b})`;
+      el.title = `#${a} → #${b}` + (own ? ' · right-click to delete' : ''); el.setAttribute('aria-label', 'Use gradient ' + el.title);
       el.addEventListener('click', () => { setColor(a, 'start'); setColor(b, 'end'); });
       if (own) el.addEventListener('contextmenu', event => { event.preventDefault(); myGradients = myGradients.filter(g => g.join() !== [a, b].join()); keep(gradientKey, myGradients); renderGradients(); });
       return el;
@@ -304,7 +302,7 @@
       const pair = [$('hex-color').value.toUpperCase(), $('gradient-hex').value.toUpperCase()];
       myGradients = [pair, ...myGradients.filter(g => g.join() !== pair.join())].slice(0, 20); keep(gradientKey, myGradients); renderGradients();
     });
-    $('gradient-presets').replaceChildren(...presets.map(p => swatch(p, false)), ...myGradients.map(([a, b]) => swatch(['', a, b], true)), save);
+    $('gradient-presets').replaceChildren(...presets.map(p => swatch(p, false)), ...myGradients.map(g => swatch(g, true)), save);
   }
   renderSymbols();
   renderDecor();
