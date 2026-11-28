@@ -42,7 +42,7 @@ var/global/passed = 0
 	..()
 	world.OpenPort("none")
 	run_checks()
-	var/list/result = list("revision"="2d61e02c69520dacb0f4edc1d269395713cbeafb", "evidenceKind"="native-isolated-handler", "byondVersion"="[world.byond_version].[world.byond_build]", "passed"=passed, "total"=checks.len, "checks"=checks)
+	var/list/result = list("revision"="7685503bd357b95bd5c50379fb5edfd7f1cbf047", "evidenceKind"="native-isolated-handler", "byondVersion"="[world.byond_version].[world.byond_build]", "passed"=passed, "total"=checks.len, "checks"=checks)
 	text2file(json_encode(result), "results.json")
 	del(world)
 /proc/run_checks()
@@ -80,7 +80,7 @@ var/global/passed = 0
 	check("armor-block-slash-pen3-tier3", target.run_armor_check(attack_flag="slash", damage=100, armor_penetration=3), 30, 0.0001)
 	check("armor-block-slash-pen4-tier3", target.run_armor_check(attack_flag="slash", damage=100, armor_penetration=4), 20, 0.0001)
 	check("armor-block-piercing-pen3-tier3", target.run_armor_check(attack_flag="piercing", damage=100, armor_penetration=3), 80)
-	check("armor-block-piercing-pen4-tier3", target.run_armor_check(attack_flag="piercing", damage=100, armor_penetration=4), 20)
+	check("armor-block-piercing-pen4-tier3", target.run_armor_check(attack_flag="piercing", damage=100, armor_penetration=4), 20, 0.0001)
 	check("armor-block-piercing-pen2-tier3", target.run_armor_check(attack_flag="piercing", damage=100, armor_penetration=2), 1000)
 	check("armor-block-stab-pen3-tier3", target.run_armor_check(attack_flag="stab", damage=100, armor_penetration=3), 30, 0.0001)
 	var/obj/item/chunked = new
