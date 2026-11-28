@@ -153,3 +153,13 @@ main{max-width:1760px}
 .template-grid{grid-template-columns:1fr}
 .template-grid button{font-size:13px;height:auto;min-height:34px;padding:6px 10px;text-align:left}
 @media(max-width:1250px){.studio{grid-template-columns:minmax(0,1fr);grid-template-areas:"rail" "heading" "panel"}.tool-rail{position:static;max-height:none;margin-bottom:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.rail-block{border-bottom:0;border-right:1px solid var(--line)}.symbol-grid{grid-template-columns:repeat(auto-fill,minmax(34px,1fr));max-height:150px;overflow-y:auto}}
+.gradient-presets{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+.gradient-preset,.save-gradient{height:22px;min-height:0;padding:0;border:1px solid #0006;border-radius:4px;box-shadow:inset 0 0 0 1px #fff2;cursor:pointer;transition:transform .14s}
+.gradient-preset:hover{transform:translateY(-1px);box-shadow:inset 0 0 0 1px #fff6}
+.save-gradient{background:#251b22;border:1px dashed #6d4c5a;color:#e1c4bd;font-size:13px;line-height:1}
+.save-template{border-style:dashed!important;color:#e1c4bd!important}
+.gradient-presets{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+.gradient-preset,.save-gradient{height:22px;min-height:0;padding:0;border:1px solid #0006;border-radius:4px;box-shadow:inset 0 0 0 1px #fff2;cursor:pointer;transition:transform .14s}
+.gradient-preset:hover{transform:translateY(-1px);box-shadow:inset 0 0 0 1px #fff6}
+.save-gradient{background:#251b22;border:1px dashed #6d4c5a;color:#e1c4bd;font-size:13px;line-height:1}
+.save-template{border-style:dashed!important;color:#e1c4bd!important}

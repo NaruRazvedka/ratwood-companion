@@ -44,7 +44,7 @@ function setup({ stored = null, records = new Map(), storageError = false, write
   vm.runInNewContext(fs.readFileSync(require.resolve('../app.js'), 'utf8'), context);
   const editor = get('editor');
   return {
-    get, tabs, formats, editor, saved: () => records.get(key) ?? null, records, copied: () => copied, downloaded: async () => ({ name: downloadName, text: await downloadBlob?.text() }),
+    get, tabs, formats, editor, context, saved: () => records.get(key) ?? null, records, copied: () => copied, downloaded: async () => ({ name: downloadName, text: await downloadBlob?.text() }),
     pageshow: () => lifecycle.fire('pageshow'), flushFrames: () => { while (frames.length) frames.shift()(); },
     type: async text => { await editor.fire('beforeinput', { inputType: 'insertFromPaste' }); editor.value = text; editor.setSelectionRange(text.length, text.length); await editor.fire('input', { inputType: 'insertFromPaste' }); },
     select: async (start, end) => { editor.setSelectionRange(start, end); await editor.fire('select'); },
@@ -364,4 +364,29 @@ test('symbols insert at the caret and templates use the current start color', as
   app.get('hex-color').value = '112233';
   await app.get('symbol-grid').children.find(b => b.textContent === 'Section label').fire('click');
   assert.match(app.editor.value, /\|-=112233\[Label\]=-\|/);
+});
+
+test('gradient presets load both ends; saved gradients and templates persist and can be deleted', async () => {
+  const records = new Map();
+  const app = setup({ records });
+  const [honey] = app.get('gradient-presets').children;
+  await honey.fire('click');
+  assert.deepEqual([app.get('hex-color').value, app.get('gradient-hex').value], ['E0B87C', 'F8DFC0']);
+  app.get('hex-color').value = '112233'; app.get('gradient-hex').value = '445566';
+  await app.get('gradient-presets').children.at(-1).fire('click');
+  assert.deepEqual(JSON.parse(records.get('ratwood-flavor-gradients-v1')), [['112233', '445566']]);
+  await app.type('-=AA0000Tail=-');
+  await app.select(0, 14);
+  await app.get('symbol-tabs').children.find(b => b.textContent === 'Templates').fire('click');
+  app.context.window.prompt = () => 'Red tail';
+  await app.get('symbol-grid').children.at(-1).fire('click');
+  assert.deepEqual(JSON.parse(records.get('ratwood-flavor-templates-v1')), [{ name: 'Red tail', text: '-=AA0000Tail=-' }]);
+  const again = setup({ records });
+  await again.get('symbol-tabs').children.find(b => b.textContent === 'Templates').fire('click');
+  const mine = again.get('symbol-grid').children.find(b => b.textContent === '★ Red tail');
+  const before = again.editor.value;
+  await mine.fire('click');
+  assert.equal(again.editor.value, before + '-=AA0000Tail=-', 'the saved draft is kept and the template is added at the caret');
+  await mine.fire('contextmenu');
+  assert.deepEqual(JSON.parse(records.get('ratwood-flavor-templates-v1')), []);
 });

@@ -224,16 +224,59 @@
       b.addEventListener('click', () => { symbolGroup = name; renderSymbols(); });
       return b;
     }));
-    const items = symbolGroup === 'Templates' ? Object.entries(templates()) : [...new Intl.Segmenter().segment(symbolGroups[symbolGroup])].map(s => [s.segment, s.segment]);
-    $('symbol-grid').className = symbolGroup === 'Templates' ? 'symbol-grid template-grid' : 'symbol-grid';
-    $('symbol-grid').replaceChildren(...items.map(([label, text]) => {
+    const isTemplates = symbolGroup === 'Templates';
+    const items = isTemplates ? [...Object.entries(templates()), ...mine.map(t => [t.name, t.text, true])] : [...new Intl.Segmenter().segment(symbolGroups[symbolGroup])].map(s => [s.segment, s.segment]);
+    $('symbol-grid').className = isTemplates ? 'symbol-grid template-grid' : 'symbol-grid';
+    const buttons = items.map(([label, text, own]) => {
       const b = document.createElement('button');
-      b.textContent = label; b.title = text.replaceAll('\n', ' ⏎ ');
-      b.setAttribute('aria-label', symbolGroup === 'Templates' ? 'Insert ' + label + ' template' : 'Insert ' + label);
-      // templates are rebuilt on click so they pick up a start color chosen after the tab opened
-      b.addEventListener('click', () => insertText(symbolGroup === 'Templates' ? templates()[label] : text));
+      b.textContent = own ? '★ ' + label : label; b.title = text.replaceAll('\n', ' ⏎ ') + (own ? '\nRight-click to delete.' : '');
+      b.setAttribute('aria-label', isTemplates ? 'Insert ' + label + ' template' : 'Insert ' + label);
+      // built-in templates are rebuilt on click so they pick up a start color chosen after the tab opened
+      b.addEventListener('click', () => insertText(isTemplates && !own ? templates()[label] : text));
+      if (own) b.addEventListener('contextmenu', event => { event.preventDefault(); if (window.confirm?.(`Delete the template "${label}"?`) === false) return; mine = mine.filter(t => t.name !== label); keep(mineKey, mine); renderSymbols(); });
       return b;
-    }));
+    });
+    if (isTemplates) {
+      const save = document.createElement('button');
+      save.className = 'save-template'; save.textContent = '＋ Save selection as template';
+      save.addEventListener('click', () => {
+        const [start, end] = selection, text = editor.value.slice(start, end);
+        if (!text.trim()) { $('gradient-status').textContent = 'Select the text you want to save as a template first.'; return; }
+        const name = (window.prompt?.('Name this template', 'My template') || '').trim().slice(0, 40);
+        if (!name) return;
+        mine = [...mine.filter(t => t.name !== name), { name, text }].slice(-30);
+        keep(mineKey, mine); renderSymbols();
+      });
+      buttons.push(save);
+    }
+    $('symbol-grid').replaceChildren(...buttons);
+  }
+  // Personal templates and gradients live in this browser only; blocked storage just means they are not kept.
+  function stored(key) { try { return JSON.parse(localStorage.getItem(key) || '[]'); } catch { return []; } }
+  function keep(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch {} }
+  const mineKey = 'ratwood-flavor-templates-v1', gradientKey = 'ratwood-flavor-gradients-v1';
+  let mine = stored(mineKey).filter(t => t && typeof t.name === 'string' && typeof t.text === 'string');
+  // Gradient presets: click to load both ends; save the current pair as your own.
+  const presets = [['Honey', 'E0B87C', 'F8DFC0'], ['Plum dusk', '492233', 'E0B87C'], ['Rose petal', 'FFFFFF', '351927'], ['Ember', 'F57A7A', 'AC0F69'],
+    ['Violet bloom', 'BF4AAB', 'F1E7DE'], ['Blood', 'BF1717', 'E0B87C'], ['Frost', 'DCE9F5', '6A8CB8'], ['Moss', 'C9D8A0', '3E5A2E'], ['Gilded', 'FFE29A', 'B8860B'], ['Nightshade', 'A721BF', '2B1340']];
+  let myGradients = stored(gradientKey).filter(g => Array.isArray(g) && g.every(c => /^[0-9A-F]{6}$/.test(c))).slice(0, 20);
+  function renderGradients() {
+    const swatch = ([name, a, b], own) => {
+      const el = document.createElement('button');
+      el.className = 'gradient-preset'; el.style.background = `linear-gradient(to right,#${a},#${b})`;
+      el.title = (name || `#${a} → #${b}`) + (own ? ' · right-click to delete' : ''); el.setAttribute('aria-label', 'Use gradient ' + el.title);
+      el.addEventListener('click', () => { setColor(a, 'start'); setColor(b, 'end'); });
+      if (own) el.addEventListener('contextmenu', event => { event.preventDefault(); myGradients = myGradients.filter(g => g.join() !== [a, b].join()); keep(gradientKey, myGradients); renderGradients(); });
+      return el;
+    };
+    const save = document.createElement('button');
+    save.className = 'save-gradient'; save.textContent = '＋'; save.title = 'Save the current start and end colors'; save.setAttribute('aria-label', save.title);
+    save.addEventListener('click', () => {
+      if (!validColor() || !validColor('gradient-hex', 'gradient-status')) return;
+      const pair = [$('hex-color').value.toUpperCase(), $('gradient-hex').value.toUpperCase()];
+      myGradients = [pair, ...myGradients.filter(g => g.join() !== pair.join())].slice(0, 20); keep(gradientKey, myGradients); renderGradients();
+    });
+    $('gradient-presets').replaceChildren(...presets.map(p => swatch(p, false)), ...myGradients.map(([a, b]) => swatch(['', a, b], true)), save);
   }
   renderSymbols();
   // Recent colors: the last 16 applied, newest first; kept per browser, harmless when storage is blocked.
@@ -261,6 +304,7 @@
     renderRecent();
   }
   renderRecent();
+  renderGradients();
   // Color from an image: draw it on a canvas and read the clicked pixel.
   const canvas = $('pick-canvas'), context = canvas.getContext('2d', { willReadFrequently: true });
   function showImage(file) {
