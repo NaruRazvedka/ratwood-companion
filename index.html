@@ -37,6 +37,30 @@
       <nav class="project-nav" aria-label="Companion websites"><a href="guide/index.html">Player guide</a><span class="local-badge">Drafts stay in this browser</span></nav>
     </header>
 
+    <div class="studio">
+      <aside class="tool-rail" aria-label="Color and symbol tools">
+        <section class="rail-block">
+          <h3 class="small-label">RECENT COLORS</h3>
+          <div id="recent-colors" class="recent-colors" role="group" aria-label="Recent colors. Click for start color, right-click for gradient end."></div>
+        </section>
+        <section class="rail-block">
+          <h3 class="small-label">PICK A COLOR</h3>
+          <div class="rail-buttons">
+            <button id="pick-screen" hidden title="Pick a color from anywhere on screen. Hold Shift for the gradient end.">From screen</button>
+            <label class="file-button">From image<input id="pick-image" type="file" accept="image/*"></label>
+          </div>
+          <div id="image-picker" class="image-picker" hidden>
+            <p class="rail-hint">Click for the start color, right-click for the gradient end. Paste or drop an image anytime.</p>
+            <canvas id="pick-canvas"></canvas>
+            <button id="close-image">Close image</button>
+          </div>
+        </section>
+        <section class="rail-block rail-symbols">
+          <h3 class="small-label">SYMBOLS &amp; TEMPLATES</h3>
+          <div id="symbol-tabs" class="symbol-tabs" role="group" aria-label="Symbol groups"></div>
+          <div id="symbol-grid" class="symbol-grid"></div>
+        </section>
+      </aside>
     <div class="workspace-heading">
       <div role="tablist" aria-label="Character text" class="tabs">
         <button id="tab-sfw" role="tab" aria-selected="true" aria-controls="draft-panel" data-tab="sfw">SFW <span>Appearance</span></button>
@@ -78,22 +102,6 @@
             <span id="gradient-swatch" aria-hidden="true"></span>
             <span id="gradient-status" role="status">Select text. Gradient runs from the start color above to this end color.</span>
           </div>
-          <div class="color-toolbar picker-toolbar">
-            <span class="small-label">RECENT</span>
-            <div id="recent-colors" class="recent-colors" role="group" aria-label="Recent colors. Click for start color, right-click for gradient end."></div>
-            <button id="pick-screen" hidden title="Pick a color from anywhere on screen">Pick from screen</button>
-            <label class="file-button">Pick from image<input id="pick-image" type="file" accept="image/*"></label>
-          </div>
-          <details id="symbols" class="symbols-panel">
-            <summary>Symbols &amp; templates</summary>
-            <div id="symbol-tabs" class="symbol-tabs" role="group" aria-label="Symbol groups"></div>
-            <div id="symbol-grid" class="symbol-grid"></div>
-          </details>
-          <div id="image-picker" class="image-picker" hidden>
-            <p class="small-label">Click the image for the start color, right-click for the gradient end. You can also paste or drop an image here.</p>
-            <canvas id="pick-canvas"></canvas>
-            <button id="close-image">Close image</button>
-          </div>
           <label class="sr-only" for="editor">Flavor text source</label>
           <textarea id="editor" autocomplete="off" spellcheck="false" placeholder="Describe your character here…&#10;&#10;Select a word or phrase, then apply a color." aria-describedby="preview-status"></textarea>
           <div class="editor-footer"><span>Source size, including markup.</span><span id="count">0 bytes</span></div>
@@ -114,6 +122,7 @@
         <button id="copy" class="primary-button"><span aria-hidden="true">⧉</span> Copy for game</button>
       </div>
     </section>
+    </div>
 
     <details class="draft-backups" id="draft-backups">
       <summary>Back up, import & recover drafts</summary>

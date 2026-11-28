@@ -287,8 +287,8 @@
   document.addEventListener('paste', event => { const file = [...(event.clipboardData?.files || [])].find(f => f.type.startsWith('image/')); if (file) { event.preventDefault(); showImage(file); } });
   $('image-picker').addEventListener('dragover', event => event.preventDefault());
   $('image-picker').addEventListener('drop', event => { event.preventDefault(); showImage(event.dataTransfer.files[0]); });
-  document.querySelector('.picker-toolbar').addEventListener('drop', event => { event.preventDefault(); showImage(event.dataTransfer.files[0]); });
-  document.querySelector('.picker-toolbar').addEventListener('dragover', event => event.preventDefault());
+  document.querySelector('.tool-rail').addEventListener('drop', event => { event.preventDefault(); showImage(event.dataTransfer.files[0]); });
+  document.querySelector('.tool-rail').addEventListener('dragover', event => event.preventDefault());
   // Chromium's EyeDropper samples anywhere on screen, including the game window.
   if (window.EyeDropper) {
     $('pick-screen').hidden = false;
