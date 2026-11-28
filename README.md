@@ -1,7 +1,6 @@
 # Ratwood Companion
 
-<!-- AI disclosure: written by the project owner. Rewrite it in your own words whenever you like. -->
-> **AI disclosure.** This project was built with the help of AI assistants, ChatGPT (OpenAI) and Claude (Anthropic), which wrote much of the code and drafted guide text under my direction and review. Guide entries are generated from the Ratwood source by scripts; see [credits](credits.html) for details.
+> **AI disclosure.** This project was built with the help of AI assistants, ChatGPT (OpenAI) and Claude (Anthropic), which wrote much of the code and drafted guide text under my direction and review, I prefer human-made art and writing, so I don’t endorse AI for image or content generation as an artist myself; I am slowly replacing every placeholder text for the entries I find important as I try to approach a point where I'm satisfied with the amount of content available. I’m fine with AI helping me write and maintain code, but that's as far as I will go for this project; do not credit or congratulate me for something I did not make; this was simply a pass-time, originally meant for myself, but ended up wanting to share.
 
 ![Ratwood Companion: a Flavor Text Workshop and a work-in-progress player's field guide](docs/readme/banner.webp)
 
