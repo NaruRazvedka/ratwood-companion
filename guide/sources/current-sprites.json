@@ -63685,5 +63685,511 @@
     ],
     "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
     "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Chastity Insertable"
+    ],
+    "topicIds": [
+      "prep-c31353bed1db"
+    ],
+    "type": "/obj/item/chastity/chastity_belt",
+    "path": "assets/sprites/current/1afc1a1889bb11cd684b.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/chastity.dmi",
+    "sheet": "modular/icons/obj/lewd/chastity.dmi",
+    "state": "cage_insert",
+    "initialState": "cage_insert",
+    "sha": "71460c9ad8f51525dcc0cec67c91bab5374318fb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L73",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Chastity Insertable with Anal Shield"
+    ],
+    "topicIds": [
+      "prep-643eb0c54b23"
+    ],
+    "type": "/obj/item/chastity/chastity_belt/anal",
+    "path": "assets/sprites/current/14c188ea078aa5bd1f04.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/chastity.dmi",
+    "sheet": "modular/icons/obj/lewd/chastity.dmi",
+    "state": "cage_insert_shield",
+    "initialState": "cage_insert_shield",
+    "sha": "71460c9ad8f51525dcc0cec67c91bab5374318fb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L84",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Spiked Chastity Insertable"
+    ],
+    "topicIds": [
+      "prep-b0713212c7dd"
+    ],
+    "type": "/obj/item/chastity/chastity_belt/spiked",
+    "path": "assets/sprites/current/e45fdc6967e6a7df47c8.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/chastity.dmi",
+    "sheet": "modular/icons/obj/lewd/chastity.dmi",
+    "state": "cage_insert_spiked",
+    "initialState": "cage_insert_spiked",
+    "sha": "71460c9ad8f51525dcc0cec67c91bab5374318fb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L93",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Spiked Chastity Insertable with Anal Shield"
+    ],
+    "topicIds": [
+      "prep-ceeffcfce573"
+    ],
+    "type": "/obj/item/chastity/chastity_belt/spiked_anal",
+    "path": "assets/sprites/current/a8ca4fd0d4ba5bfec764.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/chastity.dmi",
+    "sheet": "modular/icons/obj/lewd/chastity.dmi",
+    "state": "cage_insert_spikeshield",
+    "initialState": "cage_insert_spikeshield",
+    "sha": "71460c9ad8f51525dcc0cec67c91bab5374318fb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L102",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Chastity Cage"
+    ],
+    "topicIds": [
+      "prep-bf2f25833361"
+    ],
+    "type": "/obj/item/chastity/chastity_cage",
+    "path": "assets/sprites/current/ef0c3f33f74dc74cafc6.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/chastity.dmi",
+    "sheet": "modular/icons/obj/lewd/chastity.dmi",
+    "state": "cage_standard",
+    "initialState": "cage_standard",
+    "sha": "71460c9ad8f51525dcc0cec67c91bab5374318fb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L3",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Chastity Cage with Anal Shield"
+    ],
+    "topicIds": [
+      "prep-be79e358a9c7"
+    ],
+    "type": "/obj/item/chastity/chastity_cage/anal",
+    "path": "assets/sprites/current/c3d15f22c6dee6548275.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/chastity.dmi",
+    "sheet": "modular/icons/obj/lewd/chastity.dmi",
+    "state": "cage_standard_shield",
+    "initialState": "cage_standard_shield",
+    "sha": "71460c9ad8f51525dcc0cec67c91bab5374318fb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L14",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Flat Chastity Cage"
+    ],
+    "topicIds": [
+      "prep-c0d257947a1d"
+    ],
+    "type": "/obj/item/chastity/chastity_cage/flat",
+    "path": "assets/sprites/current/3f4bd95774843de0c247.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/chastity.dmi",
+    "sheet": "modular/icons/obj/lewd/chastity.dmi",
+    "state": "cage_flat",
+    "initialState": "cage_flat",
+    "sha": "71460c9ad8f51525dcc0cec67c91bab5374318fb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L40",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Flat Chastity Cage with Anal Shield"
+    ],
+    "topicIds": [
+      "prep-d278f09d0bfd"
+    ],
+    "type": "/obj/item/chastity/chastity_cage/flat/anal",
+    "path": "assets/sprites/current/615e480ac79276362c9f.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/chastity.dmi",
+    "sheet": "modular/icons/obj/lewd/chastity.dmi",
+    "state": "cage_flat_shield",
+    "initialState": "cage_flat_shield",
+    "sha": "71460c9ad8f51525dcc0cec67c91bab5374318fb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L49",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Spiked Flat Chastity Cage"
+    ],
+    "topicIds": [
+      "prep-083d2cd4170d"
+    ],
+    "type": "/obj/item/chastity/chastity_cage/flat/spiked",
+    "path": "assets/sprites/current/aabcec6fce8b72c4f1d4.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/chastity.dmi",
+    "sheet": "modular/icons/obj/lewd/chastity.dmi",
+    "state": "cage_flat_spiked",
+    "initialState": "cage_flat_spiked",
+    "sha": "71460c9ad8f51525dcc0cec67c91bab5374318fb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L57",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Spiked Flat Chastity Cage with Anal Shield"
+    ],
+    "topicIds": [
+      "prep-614c3575122a"
+    ],
+    "type": "/obj/item/chastity/chastity_cage/flat/spiked_anal",
+    "path": "assets/sprites/current/8b21b94fd102341a6338.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/chastity.dmi",
+    "sheet": "modular/icons/obj/lewd/chastity.dmi",
+    "state": "cage_flat_spikeshield",
+    "initialState": "cage_flat_spikeshield",
+    "sha": "71460c9ad8f51525dcc0cec67c91bab5374318fb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L65",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Spiked Chastity Cage"
+    ],
+    "topicIds": [
+      "prep-45ca34b5f72b"
+    ],
+    "type": "/obj/item/chastity/chastity_cage/spiked",
+    "path": "assets/sprites/current/5f5ede71ad6c8f315f2f.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/chastity.dmi",
+    "sheet": "modular/icons/obj/lewd/chastity.dmi",
+    "state": "cage_standard_spiked",
+    "initialState": "cage_standard_spiked",
+    "sha": "71460c9ad8f51525dcc0cec67c91bab5374318fb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L22",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Spiked Chastity Cage with Anal Shield"
+    ],
+    "topicIds": [
+      "prep-b89bce381c7e"
+    ],
+    "type": "/obj/item/chastity/chastity_cage/spiked_anal",
+    "path": "assets/sprites/current/d552af1574f205ee5a53.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/chastity.dmi",
+    "sheet": "modular/icons/obj/lewd/chastity.dmi",
+    "state": "cage_standard_spikeshield",
+    "initialState": "cage_standard_spikeshield",
+    "sha": "71460c9ad8f51525dcc0cec67c91bab5374318fb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L31",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Intersex Chastity Device"
+    ],
+    "topicIds": [
+      "prep-3693b19cd88e"
+    ],
+    "type": "/obj/item/chastity/intersex",
+    "path": "assets/sprites/current/32ca58d927046b2d1937.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/chastity.dmi",
+    "sheet": "modular/icons/obj/lewd/chastity.dmi",
+    "state": "cage_belt",
+    "initialState": "cage_belt",
+    "sha": "71460c9ad8f51525dcc0cec67c91bab5374318fb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L111",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Spiked Intersex Chastity Device"
+    ],
+    "topicIds": [
+      "prep-afe26f55d853"
+    ],
+    "type": "/obj/item/chastity/intersex/spiked",
+    "path": "assets/sprites/current/32ca58d927046b2d1937.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/chastity.dmi",
+    "sheet": "modular/icons/obj/lewd/chastity.dmi",
+    "state": "cage_belt",
+    "initialState": "cage_belt",
+    "sha": "71460c9ad8f51525dcc0cec67c91bab5374318fb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/chastity/chastity_variants.dm#L122",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Unfinished Dildo"
+    ],
+    "topicIds": [
+      "prep-939f5267b790"
+    ],
+    "type": "/obj/item/dildo/blacksteel",
+    "path": "assets/sprites/current/e1cca6d5b6ea440cca59.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/dildo.dmi",
+    "sheet": "modular/icons/obj/lewd/dildo.dmi",
+    "state": "unfinished",
+    "initialState": "unfinished",
+    "sha": "d9b797febb8a2163376f4b93ce0f76ec4f8ef2b6",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L133",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Dildo, Bronze (X3)"
+    ],
+    "topicIds": [
+      "prep-cb789156e1db"
+    ],
+    "type": "/obj/item/dildo/bronze",
+    "path": "assets/sprites/current/e1cca6d5b6ea440cca59.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/dildo.dmi",
+    "sheet": "modular/icons/obj/lewd/dildo.dmi",
+    "state": "unfinished",
+    "initialState": "unfinished",
+    "sha": "d9b797febb8a2163376f4b93ce0f76ec4f8ef2b6",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L117",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Dildo, Copper (X3)"
+    ],
+    "topicIds": [
+      "prep-a31d4bdcfe30"
+    ],
+    "type": "/obj/item/dildo/copper",
+    "path": "assets/sprites/current/e1cca6d5b6ea440cca59.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/dildo.dmi",
+    "sheet": "modular/icons/obj/lewd/dildo.dmi",
+    "state": "unfinished",
+    "initialState": "unfinished",
+    "sha": "d9b797febb8a2163376f4b93ce0f76ec4f8ef2b6",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L107",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Dildo, Gold (X3)"
+    ],
+    "topicIds": [
+      "prep-d20527fbdedf"
+    ],
+    "type": "/obj/item/dildo/gold",
+    "path": "assets/sprites/current/e1cca6d5b6ea440cca59.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/dildo.dmi",
+    "sheet": "modular/icons/obj/lewd/dildo.dmi",
+    "state": "unfinished",
+    "initialState": "unfinished",
+    "sha": "d9b797febb8a2163376f4b93ce0f76ec4f8ef2b6",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L128",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Dildo, Iron (X3)"
+    ],
+    "topicIds": [
+      "prep-0ed0d93414ce"
+    ],
+    "type": "/obj/item/dildo/iron",
+    "path": "assets/sprites/current/e1cca6d5b6ea440cca59.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/dildo.dmi",
+    "sheet": "modular/icons/obj/lewd/dildo.dmi",
+    "state": "unfinished",
+    "initialState": "unfinished",
+    "sha": "d9b797febb8a2163376f4b93ce0f76ec4f8ef2b6",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L102",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Dildo, Silver (X3)"
+    ],
+    "topicIds": [
+      "prep-a29a3534ef38"
+    ],
+    "type": "/obj/item/dildo/silver",
+    "path": "assets/sprites/current/e1cca6d5b6ea440cca59.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/dildo.dmi",
+    "sheet": "modular/icons/obj/lewd/dildo.dmi",
+    "state": "unfinished",
+    "initialState": "unfinished",
+    "sha": "d9b797febb8a2163376f4b93ce0f76ec4f8ef2b6",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L122",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Dildo, Steel (X3)"
+    ],
+    "topicIds": [
+      "prep-8fbe96532ac2"
+    ],
+    "type": "/obj/item/dildo/steel",
+    "path": "assets/sprites/current/e1cca6d5b6ea440cca59.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/dildo.dmi",
+    "sheet": "modular/icons/obj/lewd/dildo.dmi",
+    "state": "unfinished",
+    "initialState": "unfinished",
+    "sha": "d9b797febb8a2163376f4b93ce0f76ec4f8ef2b6",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L112",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Wooden Dildo"
+    ],
+    "topicIds": [
+      "prep-323facf6da1d"
+    ],
+    "type": "/obj/item/dildo/wood",
+    "path": "assets/sprites/current/e1cca6d5b6ea440cca59.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/obj/lewd/dildo.dmi",
+    "sheet": "modular/icons/obj/lewd/dildo.dmi",
+    "state": "unfinished",
+    "initialState": "unfinished",
+    "sha": "d9b797febb8a2163376f4b93ce0f76ec4f8ef2b6",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/code/game/objects/items/lewd/dildo.dm#L96",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
   }
 ]
