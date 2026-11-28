@@ -1,5 +1,13 @@
 # Changes
 
+## 2026-11-28 · Start page, bigger sprites, recipe first
+
+- The guide now opens on a start page: one search box, six goal cards (cooking, brewing and alchemy, gear, gathering, wounds, magic and faith) with their guides, your bookmarks, and a short "First time in Rockhill?" panel you can hide.
+- Item sprites draw at exactly twice their size on tiles and item pages, so each item is recognisable at a glance.
+- Item pages show the name, description and preparation first; specifications and behaviour notes follow, collapsed where long. "Yield: 1 item(s)" is no longer shown.
+- Bundled the open-licensed Alegreya and Alegreya Sans typefaces, so pages look the same on every system and offline.
+- The search bar stays at the top while scrolling, buttons and tiles respond to hover and clicks, and pages fade in once. Reduced-motion settings turn all of this off.
+
 ## 2026-11-19 · Processing, navigation and scenario tools
 
 - Added the action-based spell family alongside proc-holder spells, with aspect/role grant links, casting requirements, precise potion effects and Residual Focus.
