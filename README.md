@@ -4,6 +4,8 @@ Two browser tools for Ratwood: a Flavor Text Workshop and a searchable player's 
 
 This is an independent player project, unaffiliated with the Ratwood maintainers. See [credits and sources](credits.html), [source notices](NOTICE.md), and the [guide instructions](guide/README.md).
 
+**Content notice.** Ratwood is a game for adults. The field guide documents its adult items, traits and status effects by name, with the game's own short descriptions, for players who need them. These entries are hidden unless a reader turns on **Show adult content (18+)**. The guide does not include the game's sexual interaction system or explicit descriptions of sexual acts.
+
 ## Open the websites
 
 Public addresses after a successful GitHub Pages deployment:
