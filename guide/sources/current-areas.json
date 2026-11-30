@@ -1,0 +1,1430 @@
+[
+ {
+  "type": "/area/rogue/dietroyt",
+  "name": "dungeoneer's labor camp",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area",
+   "cell_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L246"
+ },
+ {
+  "type": "/area/rogue/indoors/banditcamp",
+  "name": "Bandit Camp",
+  "file": "roguetownareas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L73"
+ },
+ {
+  "type": "/area/rogue/indoors/banditcamp/byos",
+  "name": "Pirate's Ship",
+  "file": "byos.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/byos.dm#L82"
+ },
+ {
+  "type": "/area/rogue/indoors/banditcamp/hoardmaster",
+  "name": "The Hoard",
+  "file": "roguetownareas.dm",
+  "effects": [
+   "hoardmaster_protected"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L79"
+ },
+ {
+  "type": "/area/rogue/indoors/cave",
+  "name": "The Undercoast",
+  "file": "undercoast.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/undercoast.dm#L1"
+ },
+ {
+  "type": "/area/rogue/indoors/cave/central",
+  "name": "Central Undercoast",
+  "file": "undercoast.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/undercoast.dm#L22"
+ },
+ {
+  "type": "/area/rogue/indoors/cave/east",
+  "name": "Eastern Undercoast",
+  "file": "undercoast.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/undercoast.dm#L18"
+ },
+ {
+  "type": "/area/rogue/indoors/cave/northern",
+  "name": "Northern Undercoast",
+  "file": "undercoast.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/undercoast.dm#L26"
+ },
+ {
+  "type": "/area/rogue/indoors/cave/southern",
+  "name": "Southern Undercoast",
+  "file": "undercoast.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/undercoast.dm#L30"
+ },
+ {
+  "type": "/area/rogue/indoors/cave/underhamlet",
+  "name": "The Underhamlet",
+  "file": "undercoast.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/undercoast.dm#L10"
+ },
+ {
+  "type": "/area/rogue/indoors/cave/west",
+  "name": "Western Undercoast",
+  "file": "undercoast.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/undercoast.dm#L14"
+ },
+ {
+  "type": "/area/rogue/indoors/deathsedge",
+  "name": "Death's Precipice",
+  "file": "roguetownareas.dm",
+  "effects": [
+   "necra_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L117"
+ },
+ {
+  "type": "/area/rogue/indoors/inq",
+  "name": "The Inquisition",
+  "file": "town/town.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L353"
+ },
+ {
+  "type": "/area/rogue/indoors/inq/basement",
+  "name": "The Inquisition's Basement",
+  "file": "town/town.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L363"
+ },
+ {
+  "type": "/area/rogue/indoors/inq/boat",
+  "name": "The Purity",
+  "file": "byos.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/byos.dm#L123"
+ },
+ {
+  "type": "/area/rogue/indoors/inq/boat/office",
+  "name": "The Inquisitor's Office",
+  "file": "byos.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/byos.dm#L130"
+ },
+ {
+  "type": "/area/rogue/indoors/inq/import",
+  "name": "foreign imports",
+  "file": "town/town.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L371"
+ },
+ {
+  "type": "/area/rogue/indoors/lich_start",
+  "name": "Lich Lair",
+  "file": "roguetownareas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L319"
+ },
+ {
+  "type": "/area/rogue/indoors/ravoxarena",
+  "name": "Ravox's Arena",
+  "file": "roguetownareas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L105"
+ },
+ {
+  "type": "/area/rogue/indoors/shelter/woods",
+  "name": "woodland shelter",
+  "file": "woods.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/woods.dm#L30"
+ },
+ {
+  "type": "/area/rogue/indoors/town/academy",
+  "name": "Academy",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L192"
+ },
+ {
+  "type": "/area/rogue/indoors/town/bath",
+  "name": "Baths",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L200"
+ },
+ {
+  "type": "/area/rogue/indoors/town/cell",
+  "name": "dungeon cell",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area",
+   "cell_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L232"
+ },
+ {
+  "type": "/area/rogue/indoors/town/church",
+  "name": "church",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area",
+   "holy_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L293"
+ },
+ {
+  "type": "/area/rogue/indoors/town/dwarfin",
+  "name": "The Guild of Craft",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L392"
+ },
+ {
+  "type": "/area/rogue/indoors/town/engineerworkshop",
+  "name": "The Engineer's Workshop",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L432"
+ },
+ {
+  "type": "/area/rogue/indoors/town/garrison",
+  "name": "Garrison",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L222"
+ },
+ {
+  "type": "/area/rogue/indoors/town/grove",
+  "name": "druid's grove indoors",
+  "file": "basingrove.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/basingrove.dm#L39"
+ },
+ {
+  "type": "/area/rogue/indoors/town/magician",
+  "name": "University of The Vale",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L134"
+ },
+ {
+  "type": "/area/rogue/indoors/town/magician/arcynefortress",
+  "name": "arcyne fortress",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L147"
+ },
+ {
+  "type": "/area/rogue/indoors/town/magician/rockhill",
+  "name": "Wizard's Tower",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L151"
+ },
+ {
+  "type": "/area/rogue/indoors/town/manor",
+  "name": "Manor",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L80"
+ },
+ {
+  "type": "/area/rogue/indoors/town/physician",
+  "name": "Physician",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L184"
+ },
+ {
+  "type": "/area/rogue/indoors/town/shop",
+  "name": "Shop",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L164"
+ },
+ {
+  "type": "/area/rogue/indoors/town/steward",
+  "name": "Steward",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L177"
+ },
+ {
+  "type": "/area/rogue/indoors/town/tailor",
+  "name": "Tailor's Shop",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L440"
+ },
+ {
+  "type": "/area/rogue/indoors/town/tavern",
+  "name": "tavern",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area",
+   "tavern_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L266"
+ },
+ {
+  "type": "/area/rogue/indoors/town/vault",
+  "name": "vault",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L378"
+ },
+ {
+  "type": "/area/rogue/indoors/town/warden",
+  "name": "warden fort",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area",
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L342"
+ },
+ {
+  "type": "/area/rogue/indoors/town/warehouse",
+  "name": "warehouse import",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L326"
+ },
+ {
+  "type": "/area/rogue/indoors/vampire_manor",
+  "name": "Vampire Manor",
+  "file": "roguetownareas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L86"
+ },
+ {
+  "type": "/area/rogue/outdoors/abisland",
+  "name": "abyssors grasp",
+  "file": "miscareas.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/miscareas.dm#L2"
+ },
+ {
+  "type": "/area/rogue/outdoors/banditcamp/exterior",
+  "name": "bandit camp outdoors",
+  "file": "roguetownareas.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/roguetownareas.dm#L157"
+ },
+ {
+  "type": "/area/rogue/outdoors/beach",
+  "name": "Central Coast",
+  "file": "actualcoast.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/actualcoast.dm#L2"
+ },
+ {
+  "type": "/area/rogue/outdoors/beach/byos",
+  "name": "Island Coast",
+  "file": "byos.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/byos.dm#L146"
+ },
+ {
+  "type": "/area/rogue/outdoors/beach/forest",
+  "name": "Rotwood Coast",
+  "file": "northcoast.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/northcoast.dm#L2"
+ },
+ {
+  "type": "/area/rogue/outdoors/beach/forest/hamlet",
+  "name": "The Rotwood Coast - Hamlet",
+  "file": "northcoast.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/northcoast.dm#L32"
+ },
+ {
+  "type": "/area/rogue/outdoors/beach/forest/north",
+  "name": "The Rotwood Coast - North",
+  "file": "northcoast.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/northcoast.dm#L39"
+ },
+ {
+  "type": "/area/rogue/outdoors/beach/forest/south",
+  "name": "The Rotwood Coast - South",
+  "file": "northcoast.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/northcoast.dm#L43"
+ },
+ {
+  "type": "/area/rogue/outdoors/beach/harbor",
+  "name": "harbor",
+  "file": "actualcoast.dm",
+  "effects": [
+   "town_area",
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/actualcoast.dm#L13"
+ },
+ {
+  "type": "/area/rogue/outdoors/beach/north",
+  "name": "Northern Coast",
+  "file": "actualcoast.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/actualcoast.dm#L22"
+ },
+ {
+  "type": "/area/rogue/outdoors/beach/south",
+  "name": "Southern Coast",
+  "file": "actualcoast.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/actualcoast.dm#L32"
+ },
+ {
+  "type": "/area/rogue/outdoors/bog",
+  "name": "The Terrorbog",
+  "file": "terrorbog.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/terrorbog.dm#L1"
+ },
+ {
+  "type": "/area/rogue/outdoors/bog/north",
+  "name": "Northern Terrorbog",
+  "file": "terrorbog.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/terrorbog.dm#L37"
+ },
+ {
+  "type": "/area/rogue/outdoors/bog/south",
+  "name": "Southern Terrorbog",
+  "file": "terrorbog.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/terrorbog.dm#L40"
+ },
+ {
+  "type": "/area/rogue/outdoors/bograt",
+  "name": "Rockhill Bog",
+  "file": "bogrockhill.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/bogrockhill.dm#L3"
+ },
+ {
+  "type": "/area/rogue/outdoors/bograt/above",
+  "name": "Terrorbog Above",
+  "file": "bogrockhill.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/bogrockhill.dm#L118"
+ },
+ {
+  "type": "/area/rogue/outdoors/bograt/safe",
+  "name": "Terrorbog Pass",
+  "file": "bogrockhill.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/bogrockhill.dm#L112"
+ },
+ {
+  "type": "/area/rogue/outdoors/bograt/south",
+  "name": "Central Terrorbog",
+  "file": "bogrockhill.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/bogrockhill.dm#L54"
+ },
+ {
+  "type": "/area/rogue/outdoors/bograt/sunken",
+  "name": "Cursed Mire",
+  "file": "bogrockhill.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/bogrockhill.dm#L93"
+ },
+ {
+  "type": "/area/rogue/outdoors/bograt/west",
+  "name": "Western Terrorbog",
+  "file": "bogrockhill.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/bogrockhill.dm#L74"
+ },
+ {
+  "type": "/area/rogue/outdoors/byos",
+  "name": "New-Kingsfield wilderness",
+  "file": "byos.dm",
+  "effects": [
+   "town_area",
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/byos.dm#L37"
+ },
+ {
+  "type": "/area/rogue/outdoors/dungeon1",
+  "name": "smalldungeonoutdoors",
+  "file": "roguetownareas.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/roguetownareas.dm#L283"
+ },
+ {
+  "type": "/area/rogue/outdoors/exposed/bath/vault",
+  "name": "Bathmaster vault",
+  "file": "town/town.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/town/town.dm#L217"
+ },
+ {
+  "type": "/area/rogue/outdoors/exposed/town/keep",
+  "name": "Keep",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area",
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/town/town.dm#L66"
+ },
+ {
+  "type": "/area/rogue/outdoors/jungle",
+  "name": "The Jungle of Dread",
+  "file": "byos.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/byos.dm#L1"
+ },
+ {
+  "type": "/area/rogue/outdoors/mountains",
+  "name": "Mountains",
+  "file": "roguetownareas.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/roguetownareas.dm#L168"
+ },
+ {
+  "type": "/area/rogue/outdoors/mountains/decap",
+  "name": "Mount Decapitation",
+  "file": "mountdecap.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/mountdecap.dm#L2"
+ },
+ {
+  "type": "/area/rogue/outdoors/mountains/decap/gunduzirak",
+  "name": "Gundu Zirak",
+  "file": "mountdecap.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/mountdecap.dm#L59"
+ },
+ {
+  "type": "/area/rogue/outdoors/mountains/decap/gunduzirak/bossarena",
+  "name": "Baronness Boss Arena",
+  "file": "mountdecap.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/mountdecap.dm#L76"
+ },
+ {
+  "type": "/area/rogue/outdoors/mountains/decap/minotaurfort",
+  "name": "Ancient Dwarven Forge",
+  "file": "mountdecap.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/mountdecap.dm#L127"
+ },
+ {
+  "type": "/area/rogue/outdoors/mountains/decap/stepbelow",
+  "name": "Tarichea - Valley of Loss",
+  "file": "mountdecap.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/mountdecap.dm#L37"
+ },
+ {
+  "type": "/area/rogue/outdoors/mountains/deception",
+  "name": "deception",
+  "file": "roguetownareas.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/roguetownareas.dm#L187"
+ },
+ {
+  "type": "/area/rogue/outdoors/rtfield",
+  "name": "Rotwood Basin",
+  "file": "basingrove.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/basingrove.dm#L1"
+ },
+ {
+  "type": "/area/rogue/outdoors/rtfield/abandonedhotsprings",
+  "name": "Abandoned Hot Springs",
+  "file": "hotsprings.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/hotsprings.dm#L15"
+ },
+ {
+  "type": "/area/rogue/outdoors/rtfield/eora",
+  "name": "Eoran Shrine",
+  "file": "hotsprings.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/hotsprings.dm#L1"
+ },
+ {
+  "type": "/area/rogue/outdoors/rtfield/rockhill",
+  "name": "Rockhill Basin",
+  "file": "basingrove.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/basingrove.dm#L22"
+ },
+ {
+  "type": "/area/rogue/outdoors/town/church",
+  "name": "outdoors church district",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/town/town.dm#L35"
+ },
+ {
+  "type": "/area/rogue/outdoors/town/graveyard",
+  "name": "town graveyard",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area",
+   "warden_area",
+   "holy_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/town/town.dm#L22"
+ },
+ {
+  "type": "/area/rogue/outdoors/town/grove",
+  "name": "druid's grove",
+  "file": "basingrove.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/basingrove.dm#L54"
+ },
+ {
+  "type": "/area/rogue/outdoors/town/outskirts",
+  "name": "city outskirts",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area",
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/town/town.dm#L427"
+ },
+ {
+  "type": "/area/rogue/outdoors/town/rockhill",
+  "name": "outdoors rockhill",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/town/town.dm#L30"
+ },
+ {
+  "type": "/area/rogue/outdoors/woods",
+  "name": "The Vale",
+  "file": "woods.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/woods.dm#L3"
+ },
+ {
+  "type": "/area/rogue/outdoors/woods/above",
+  "name": "Woods above",
+  "file": "woods.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/woods.dm#L108"
+ },
+ {
+  "type": "/area/rogue/outdoors/woods/north",
+  "name": "Rotwood Vale - North",
+  "file": "woods.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/woods.dm#L36"
+ },
+ {
+  "type": "/area/rogue/outdoors/woods/northeast",
+  "name": "Rotwood Vale - Northeast",
+  "file": "woods.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/woods.dm#L49"
+ },
+ {
+  "type": "/area/rogue/outdoors/woods/northwest",
+  "name": "Rotwood Vale - Northwest",
+  "file": "woods.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/woods.dm#L97"
+ },
+ {
+  "type": "/area/rogue/outdoors/woods/south",
+  "name": "Rotwood Vale - South",
+  "file": "woods.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/woods.dm#L75"
+ },
+ {
+  "type": "/area/rogue/outdoors/woods/southeast",
+  "name": "Rotwood Vale - Southeast",
+  "file": "woods.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/woods.dm#L63"
+ },
+ {
+  "type": "/area/rogue/outdoors/woods/southwest",
+  "name": "Rotwood Vale - Southwest",
+  "file": "woods.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/woods.dm#L86"
+ },
+ {
+  "type": "/area/rogue/outdoors/woodsafe",
+  "name": "Rockhill Woods Pass",
+  "file": "woodsrockhill.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/woodsrockhill.dm#L93"
+ },
+ {
+  "type": "/area/rogue/outdoors/woodsrat",
+  "name": "Rockhill Woods",
+  "file": "woodsrockhill.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/woodsrockhill.dm#L3"
+ },
+ {
+  "type": "/area/rogue/outdoors/woodsrat/north",
+  "name": "Rockhill Woods - North",
+  "file": "woodsrockhill.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/woodsrockhill.dm#L34"
+ },
+ {
+  "type": "/area/rogue/outdoors/woodsrat/river",
+  "name": "river",
+  "file": "woodsrockhill.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/woodsrockhill.dm#L84"
+ },
+ {
+  "type": "/area/rogue/outdoors/woodsrat/south",
+  "name": "Rockhill Woods - South",
+  "file": "woodsrockhill.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/woodsrockhill.dm#L50"
+ },
+ {
+  "type": "/area/rogue/outdoors/wretch",
+  "name": "WRETCHED GHROTTO",
+  "file": "random_dungeons/wretch_areas.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": true,
+  "source": "code/game/area/random_dungeons/wretch_areas.dm#L10"
+ },
+ {
+  "type": "/area/rogue/under",
+  "name": "basement",
+  "file": "roguetownareas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L195"
+ },
+ {
+  "type": "/area/rogue/under/cave/dragonden",
+  "name": "Den of Dragons",
+  "file": "mountdecap.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/mountdecap.dm#L85"
+ },
+ {
+  "type": "/area/rogue/under/cave/dukecourt",
+  "name": "Mad Duke's Manor",
+  "file": "northcoast.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/northcoast.dm#L47"
+ },
+ {
+  "type": "/area/rogue/under/cave/dungeon1",
+  "name": "smalldungeon1",
+  "file": "roguetownareas.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L246"
+ },
+ {
+  "type": "/area/rogue/under/cave/dungeon1/gethsmane",
+  "name": "The Spillway",
+  "file": "random_dungeons/gethsmane.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/gethsmane.dm#L1"
+ },
+ {
+  "type": "/area/rogue/under/cave/dungeon1/gethsmane/inner",
+  "name": "Gethsmane",
+  "file": "random_dungeons/gethsmane.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/gethsmane.dm#L10"
+ },
+ {
+  "type": "/area/rogue/under/cave/fishmandungeon",
+  "name": "deep ones lair",
+  "file": "random_dungeons/fishman_dungeon.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/fishman_dungeon.dm#L1"
+ },
+ {
+  "type": "/area/rogue/under/cave/goblindungeon",
+  "name": "Goblin Camp",
+  "file": "undergrove.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/undergrove.dm#L54"
+ },
+ {
+  "type": "/area/rogue/under/cave/goblinfort",
+  "name": "Goblin Fortress",
+  "file": "mountdecap.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/mountdecap.dm#L101"
+ },
+ {
+  "type": "/area/rogue/under/cave/his_vault",
+  "name": "his vault",
+  "file": "random_dungeons/his_vault.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/his_vault.dm#L1"
+ },
+ {
+  "type": "/area/rogue/under/cave/inferno",
+  "name": "inferno",
+  "file": "roguetownareas.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L273"
+ },
+ {
+  "type": "/area/rogue/under/cave/licharena",
+  "name": "lich's domain",
+  "file": "roguetownareas.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L254"
+ },
+ {
+  "type": "/area/rogue/under/cave/licharena/bossroom",
+  "name": "the lich's lair",
+  "file": "roguetownareas.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L265"
+ },
+ {
+  "type": "/area/rogue/under/cave/mazedungeon",
+  "name": "Temple of the Shattered God",
+  "file": "undercoast.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/undercoast.dm#L34"
+ },
+ {
+  "type": "/area/rogue/under/cave/orcdungeon",
+  "name": "Old Ruin",
+  "file": "undercoast.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/undercoast.dm#L46"
+ },
+ {
+  "type": "/area/rogue/under/cave/scarymaze",
+  "name": "Necran Labyrinth",
+  "file": "mountdecap.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/mountdecap.dm#L114"
+ },
+ {
+  "type": "/area/rogue/under/cave/skeletoncrypt",
+  "name": "Skeleton Crypt",
+  "file": "undergrove.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/undergrove.dm#L66"
+ },
+ {
+  "type": "/area/rogue/under/cave/tribeden",
+  "name": "tribal hideout",
+  "file": "byos.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/byos.dm#L160"
+ },
+ {
+  "type": "/area/rogue/under/cavelava",
+  "name": "cavelava",
+  "file": "roguetownareas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L213"
+ },
+ {
+  "type": "/area/rogue/under/cavewet",
+  "name": "The Undergrove",
+  "file": "undergrove.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/undergrove.dm#L1"
+ },
+ {
+  "type": "/area/rogue/under/cavewet/bogcaves/camp",
+  "name": "Undergrove Camp",
+  "file": "undergrove.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/undergrove.dm#L37"
+ },
+ {
+  "type": "/area/rogue/under/cavewet/bogcaves/central",
+  "name": "Central Undergrove",
+  "file": "undergrove.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/undergrove.dm#L33"
+ },
+ {
+  "type": "/area/rogue/under/cavewet/bogcaves/coastcaves",
+  "name": "South Coast Caves",
+  "file": "undergrove.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/undergrove.dm#L50"
+ },
+ {
+  "type": "/area/rogue/under/cavewet/bogcaves/north",
+  "name": "Northern Undergrove",
+  "file": "undergrove.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/undergrove.dm#L46"
+ },
+ {
+  "type": "/area/rogue/under/cavewet/bogcaves/south",
+  "name": "Southern Undergrove",
+  "file": "undergrove.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/undergrove.dm#L42"
+ },
+ {
+  "type": "/area/rogue/under/cavewet/bogcaves/west",
+  "name": "Western Undergrove",
+  "file": "undergrove.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/undergrove.dm#L29"
+ },
+ {
+  "type": "/area/rogue/under/cavewet/river",
+  "name": "Cave River",
+  "file": "undergrove.dm",
+  "effects": [
+   "warden_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/undergrove.dm#L85"
+ },
+ {
+  "type": "/area/rogue/under/dungeon",
+  "name": "dungeon",
+  "file": "random_dungeons/dungeons.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/dungeons.dm#L1"
+ },
+ {
+  "type": "/area/rogue/under/dungeon/drowfort",
+  "name": "Drow Outpost",
+  "file": "random_dungeons/dungeons.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/dungeons.dm#L46"
+ },
+ {
+  "type": "/area/rogue/under/dungeon/oldgoblincamp",
+  "name": "goblin encampment",
+  "file": "random_dungeons/dungeons.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/dungeons.dm#L51"
+ },
+ {
+  "type": "/area/rogue/under/dungeon/orcfort",
+  "name": "orc encampment",
+  "file": "random_dungeons/dungeons.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/dungeons.dm#L57"
+ },
+ {
+  "type": "/area/rogue/under/dungeon/sunkenchurch",
+  "name": "Sunken Church",
+  "file": "random_dungeons/dungeons.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/dungeons.dm#L25"
+ },
+ {
+  "type": "/area/rogue/under/dungeon/tricksntraps",
+  "name": "Tricky Dungeon",
+  "file": "random_dungeons/dungeons.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/dungeons.dm#L32"
+ },
+ {
+  "type": "/area/rogue/under/dungeon/wizarddungeon",
+  "name": "Abandoned Wizard Tower",
+  "file": "random_dungeons/dungeons.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/dungeons.dm#L38"
+ },
+ {
+  "type": "/area/rogue/under/lake",
+  "name": "underground lake",
+  "file": "roguetownareas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L238"
+ },
+ {
+  "type": "/area/rogue/under/spiderbase",
+  "name": "spiderbase",
+  "file": "generic_caves.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/generic_caves.dm#L52"
+ },
+ {
+  "type": "/area/rogue/under/tomb",
+  "name": "Tomb of Alotheos",
+  "file": "areas/ruins/tomb.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/areas/ruins/tomb.dm#L6"
+ },
+ {
+  "type": "/area/rogue/under/town/basement/keep",
+  "name": "keep basement",
+  "file": "town/undertown.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/undertown.dm#L72"
+ },
+ {
+  "type": "/area/rogue/under/town/basement/tavern",
+  "name": "tavern basement",
+  "file": "town/town.dm",
+  "effects": [
+   "town_area",
+   "tavern_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L285"
+ },
+ {
+  "type": "/area/rogue/under/town/caverogue",
+  "name": "town cave",
+  "file": "town/undertown.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/undertown.dm#L39"
+ },
+ {
+  "type": "/area/rogue/under/town/sewer",
+  "name": "sewer",
+  "file": "town/undertown.dm",
+  "effects": [
+   "town_area"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/town/undertown.dm#L17"
+ },
+ {
+  "type": "/area/rogue/under/underdark",
+  "name": "Central Underdark",
+  "file": "underdark.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/underdark.dm#L1"
+ },
+ {
+  "type": "/area/rogue/under/underdark/north",
+  "name": "Melted Undercity",
+  "file": "underdark.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/underdark.dm#L32"
+ },
+ {
+  "type": "/area/rogue/under/underdark/rockhill/east",
+  "name": "Eastern Underdark",
+  "file": "underdark.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/underdark.dm#L56"
+ },
+ {
+  "type": "/area/rogue/under/underdark/rockhill/west",
+  "name": "Western Underdark",
+  "file": "underdark.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/underdark.dm#L59"
+ },
+ {
+  "type": "/area/rogue/under/underdark/south",
+  "name": "Southern Underdark",
+  "file": "underdark.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/underdark.dm#L27"
+ },
+ {
+  "type": "/area/rogue/under/wretch",
+  "name": "WRETCHED CAMP",
+  "file": "random_dungeons/wretch_areas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/wretch_areas.dm#L24"
+ },
+ {
+  "type": "/area/rogue/under/wretch/cavern",
+  "name": "WRETCHED CAVERN",
+  "file": "random_dungeons/wretch_areas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/wretch_areas.dm#L44"
+ },
+ {
+  "type": "/area/rogue/under/wretch/gnollcavern",
+  "name": "GNOLL CAVERN",
+  "file": "random_dungeons/wretch_areas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/wretch_areas.dm#L66"
+ },
+ {
+  "type": "/area/rogue/under/wretch/graggarena",
+  "name": "GRAGGITE ARENA",
+  "file": "random_dungeons/wretch_areas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/wretch_areas.dm#L56"
+ },
+ {
+  "type": "/area/rogue/under/wretch/temple",
+  "name": "WRETCHED TEMPLE",
+  "file": "random_dungeons/wretch_areas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/random_dungeons/wretch_areas.dm#L34"
+ },
+ {
+  "type": "/area/rogue/underworld",
+  "name": "underworld",
+  "file": "roguetownareas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L330"
+ },
+ {
+  "type": "/area/rogue/underworld/adventurespawn",
+  "name": "wayfarer's dream",
+  "file": "roguetownareas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L343"
+ },
+ {
+  "type": "/area/rogue/underworld/dream",
+  "name": "dream realm",
+  "file": "roguetownareas.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L338"
+ }
+]

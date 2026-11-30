@@ -56,3 +56,13 @@ test('recipe text lists needs, tools and numbered steps',()=>{
   const text=core.recipeText(topic);
   assert.match(text,/^Bread\n/);assert.match(text,/1\. Bake the dough\./);
 });
+
+test('places group areas by region and name outdoor warden areas once',()=>{
+  const {apply,ID}=require('../tools/areas-content.cjs');
+  const data={topics:[]};
+  apply(data,[{name:'tavern',file:'town/town.dm',effects:['town_area','tavern_area'],outdoors:false},{name:'The Vale',file:'woods.dm',effects:['warden_area'],outdoors:true}]);
+  const page=data.topics.find(t=>t.id===ID);
+  assert.deepStrictEqual(page.sections.map(s=>s.title),['Town','The Vale woods']);
+  assert.deepStrictEqual(page.sections[1].facts,[]);
+  assert.ok(page.sections[0].facts.some(f=>f.label.startsWith('Tavern fighters')&&f.value==='tavern'));
+});
