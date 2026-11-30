@@ -65,7 +65,8 @@ def main():
     base = ROOT / 'sources/ratwood-current'
     manifest = json.loads((base / 'manifest.json').read_text())
     revision = manifest['revision']
-    definitions = HELP['definitions'](base / 'definition-index.json', base)
+    # Floors and walls sold as construction entries are turfs, not objects.
+    definitions = HELP['definitions'](base / 'definition-index.json', base) + HELP['definitions'](base / 'definition-index.json', base, root_type='/turf')
     topics = HELP['topics']()
     candidates, gaps = typed_candidates(topics, definitions)
     tree_text = subprocess.check_output(['git', '-C', str(args.checkout), 'ls-tree', '-r', revision], text=True)

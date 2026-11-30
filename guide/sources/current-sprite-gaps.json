@@ -1,10 +1,10 @@
 {
-  "revision": "2d61e02c69520dacb0f4edc1d269395713cbeafb",
-  "items": 3190,
-  "typedCandidates": 2791,
-  "matched": 2769,
-  "newlyMatched": 44,
-  "downloadedSheets": 0,
+  "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+  "items": 3225,
+  "typedCandidates": 2888,
+  "matched": 2864,
+  "newlyMatched": 74,
+  "downloadedSheets": 253,
   "downloadErrors": [],
   "gaps": [
     {
@@ -699,11 +699,6 @@
     },
     {
       "id": "sheet-9-r131",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r132",
       "type": null,
       "reason": "No exact object definition in the current snapshot."
     },
@@ -1528,6 +1523,11 @@
       "reason": "Excluded artwork license directory."
     },
     {
+      "id": "prep-c2c12cd11206",
+      "type": "/obj/item/clothing/suit/roguetown/armor/plate/full/samsibsa",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
       "id": "prep-b79b5016dee0",
       "type": "/obj/item/clothing/suit/roguetown/shirt/dress/thawb/beige",
       "reason": "Excluded artwork license directory."
@@ -1630,316 +1630,6 @@
     {
       "id": "prep-6e5cf267cb41",
       "type": "/obj/item/storage/belt/rogue/surgery_bag/full",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-7c99813ad0b5",
-      "type": "/turf/closed/wall/mineral/rogue/brick",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-30a613a1f0ff",
-      "type": "/turf/closed/wall/mineral/rogue/brick/window",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-85f475e6f6af",
-      "type": "/turf/closed/wall/mineral/rogue/craftstone",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-d3dc17cf698c",
-      "type": "/turf/closed/wall/mineral/rogue/decostone",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-6311bd3c3eab",
-      "type": "/turf/closed/wall/mineral/rogue/decowood",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-36f395320d2a",
-      "type": "/turf/closed/wall/mineral/rogue/sandbrick",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-efe980bd72af",
-      "type": "/turf/closed/wall/mineral/rogue/sandstone",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-6523648c0988",
-      "type": "/turf/closed/wall/mineral/rogue/stone",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-9bc15ee35d57",
-      "type": "/turf/closed/wall/mineral/rogue/stone/window",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-310db218903f",
-      "type": "/turf/closed/wall/mineral/rogue/stonebrick",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-f43572a5a2f2",
-      "type": "/turf/closed/wall/mineral/rogue/stonebrick/stonebricklight",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-de50bc6e0ee5",
-      "type": "/turf/closed/wall/mineral/rogue/tent",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-040397a021bf",
-      "type": "/turf/closed/wall/mineral/rogue/tent/leather",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-4227ac3ade6a",
-      "type": "/turf/closed/wall/mineral/rogue/wood",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-ca5fa1899b67",
-      "type": "/turf/closed/wall/mineral/rogue/wood/window",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-07b9c4ec6b63",
-      "type": "/turf/closed/wall/mineral/rogue/wooddark",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-7d1c665b3236",
-      "type": "/turf/closed/wall/mineral/rogue/wooddark/horizontal",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-2d9e509f17d3",
-      "type": "/turf/closed/wall/mineral/rogue/wooddark/vertical",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-75aa4f887efb",
-      "type": "/turf/closed/wall/mineral/rogue/wooddark/window",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-e69a32a37d37",
-      "type": "/turf/open/floor/carpet/inn",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-f3df7d95e548",
-      "type": "/turf/open/floor/carpet/purple",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-8e80d1649bab",
-      "type": "/turf/open/floor/carpet/red",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-3a967b38ee70",
-      "type": "/turf/open/floor/carpet/royalblack",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-176b1c04992d",
-      "type": "/turf/open/floor/carpet/stellar",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-b193dcef0174",
-      "type": "/turf/open/floor/rogue/blocks",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-f0682b22dacc",
-      "type": "/turf/open/floor/rogue/blocks/bluestone",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-ce35ad409ade",
-      "type": "/turf/open/floor/rogue/blocks/newstone/alt",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-c8f4f2c1db84",
-      "type": "/turf/open/floor/rogue/blocks/platform",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-373adde2391b",
-      "type": "/turf/open/floor/rogue/blocks/stonered",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-d4907cf71474",
-      "type": "/turf/open/floor/rogue/blocks/stonered/tiny",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-b87c2a75ff96",
-      "type": "/turf/open/floor/rogue/churchbrick",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-59419a268f9b",
-      "type": "/turf/open/floor/rogue/churchmarble",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-2dd36523e59d",
-      "type": "/turf/open/floor/rogue/cobble",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-4cab6d7aa2f0",
-      "type": "/turf/open/floor/rogue/cobblerock",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-7d1e349ae426",
-      "type": "/turf/open/floor/rogue/concrete",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-695aa06cf79a",
-      "type": "/turf/open/floor/rogue/darkpath",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-eb18812c9a26",
-      "type": "/turf/open/floor/rogue/desert_grass",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-4f5249801398",
-      "type": "/turf/open/floor/rogue/grass",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-cc4c5af20d0f",
-      "type": "/turf/open/floor/rogue/grasscold",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-8ab5f1553dd0",
-      "type": "/turf/open/floor/rogue/grasspurple",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-99bcbce73cf5",
-      "type": "/turf/open/floor/rogue/grassred",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-bb4c7f75a28e",
-      "type": "/turf/open/floor/rogue/grassyel",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-6fdb07c6407a",
-      "type": "/turf/open/floor/rogue/hay",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-27e945a90d4f",
-      "type": "/turf/open/floor/rogue/herringbone",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-ce3c0e54be29",
-      "type": "/turf/open/floor/rogue/hexstone",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-ce784cad00dc",
-      "type": "/turf/open/floor/rogue/ruinedwood",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-c38fcb6369ab",
-      "type": "/turf/open/floor/rogue/ruinedwood/chevron",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-6bd9074f47e9",
-      "type": "/turf/open/floor/rogue/ruinedwood/herringbone",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-e367b3ba931c",
-      "type": "/turf/open/floor/rogue/ruinedwood/platform",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-98638a90dbb3",
-      "type": "/turf/open/floor/rogue/ruinedwood/spiral",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-050120bf07b6",
-      "type": "/turf/open/floor/rogue/sandbrick",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-106db69ac0aa",
-      "type": "/turf/open/floor/rogue/tile/bfloorz",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-08f0cbe36f49",
-      "type": "/turf/open/floor/rogue/tile/brick",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-f29b9ac9578a",
-      "type": "/turf/open/floor/rogue/tile/harem",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-88ab5fbdd145",
-      "type": "/turf/open/floor/rogue/tile/harem1",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-68fd2d700a65",
-      "type": "/turf/open/floor/rogue/tile/harem2",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-a14021c193a6",
-      "type": "/turf/open/floor/rogue/tile/masonic",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-27e0b3f755c0",
-      "type": "/turf/open/floor/rogue/tile/masonic/inverted",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-2e075abd43bc",
-      "type": "/turf/open/floor/rogue/tile/masonic/spiral",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-3b69c5d0d167",
-      "type": "/turf/open/floor/rogue/twig",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-1f6f84fcf7b1",
-      "type": "/turf/open/floor/rogue/twig/platform",
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "prep-f1b179e994dd",
-      "type": "/turf/open/floor/rogue/wood",
       "reason": "No exact object definition in the current snapshot."
     },
     {
@@ -2148,6 +1838,16 @@
       "sheet": "icons/roguetown/misc/roguewindow.dmi",
       "state": "brickwindowdir",
       "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "prep-b87c2a75ff96",
+      "type": "/turf/open/floor/rogue/churchbrick",
+      "reason": "Referenced icon sheet absent from the pinned Git tree."
+    },
+    {
+      "id": "prep-2dd36523e59d",
+      "type": "/turf/open/floor/rogue/cobble",
+      "reason": "Referenced icon sheet absent from the pinned Git tree."
     },
     {
       "id": "prep-8d1f761bbd3d",
