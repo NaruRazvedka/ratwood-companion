@@ -1,0 +1,24 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+const test=require('node:test'),assert=require('node:assert');
+const {apply}=require('../tools/creature-content.cjs');
+const rows=require('../sources/current-creatures.json');
+
+test('creature rows inherit parent stats and resolve named defines',()=>{
+  const wolf=rows.find(r=>r.type==='/mob/living/simple_animal/hostile/retaliate/rogue/wolf');
+  assert.strictEqual(wolf.maxHealth,120); // WOLF_HEALTH
+  const undead=rows.find(r=>r.type.endsWith('/wolf_undead'));
+  assert.strictEqual(undead.maxHealth,300); // WOLF_HEALTH_UNDEAD, set after a comment line
+  assert.deepStrictEqual(undead.faction,['zombie']);
+});
+
+test('creature stats reach the topic and drops add one entry per creature family',()=>{
+  const data={topics:[
+    {id:'c1',title:'horse',kind:'creature',related:[],sourceObjectType:'/a/horse'},
+    {id:'c2',title:'horse (male / black)',kind:'creature',related:[],sourceObjectType:'/a/horse/black'},
+    {id:'i1',title:'Hide',section:'items',sourceObjectType:'/obj/item/natural/hide'}]};
+  apply(data,[{type:'/a/horse',maxHealth:50,melee_damage_lower:2,melee_damage_upper:4,drops:{'/obj/item/natural/hide':2},source:'x.dm#L1'},
+    {type:'/a/horse/black',maxHealth:50,drops:{'/obj/item/natural/hide':2},source:'x.dm#L9'}]);
+  assert.deepStrictEqual(data.topics[0].facts.slice(0,2),[{label:'Health',value:'50'},{label:'Damage per hit',value:'2–4'}]);
+  assert.ok(data.topics[0].facts.some(f=>f.value==='Hide ×2'));
+  assert.deepStrictEqual(data.topics[2].acquisition,[{how:'Butchered from',title:'Horse',topicId:'c1'}]);
+});

@@ -1,10 +1,10 @@
 {
   "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
   "items": 3225,
-  "typedCandidates": 2888,
-  "matched": 2864,
-  "newlyMatched": 74,
-  "downloadedSheets": 253,
+  "typedCandidates": 3010,
+  "matched": 2985,
+  "newlyMatched": 121,
+  "downloadedSheets": 37,
   "downloadErrors": [],
   "gaps": [
     {
@@ -1683,9 +1683,24 @@
       "reason": "No exact object definition in the current snapshot."
     },
     {
+      "id": "current-cfa81926de7132",
+      "type": "/mob/living/simple_animal/hostile/retaliate/rogue/wolf_undead",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
       "id": "current-365ee1f26b0045",
       "type": "/obj/item/natural/head/dragon",
       "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "current-bd2acb8ef689eb",
+      "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mudcrab/frog",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-d6e0cd093354da",
+      "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mudcrab",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
       "id": "cookbook-8b8466046483",
@@ -1854,6 +1869,13 @@
       "type": "/obj/item/carvedgem/rose/rawrose",
       "sheet": "icons/roguetown/gems/gem_amber.dmi",
       "state": "raw_rose",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-16882efc59a135",
+      "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal",
+      "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+      "state": "foal",
       "reason": "The referenced state is absent from its sheet."
     }
   ]

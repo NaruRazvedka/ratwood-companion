@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
   "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
-  "reviewed": "2026-11-28",
+  "reviewed": "2026-11-30",
   "files": [
     {
       "path": "LICENSE",
@@ -1070,6 +1070,106 @@
     {
       "path": "code/datums/status_effects/status_effect.dm",
       "sha256": "5f666f13581b25a76cb1714c45147ceee03673536ebb09d5e291ffd719a0fb5a"
+    },
+    {
+      "path": "code/game/area/actualcoast.dm",
+      "sha256": "d803971c98662fcc595431ae2f9a9b23156861777aa6ad4258cabeecc0291779"
+    },
+    {
+      "path": "code/game/area/areas.dm",
+      "sha256": "9bb968b4137c4b8e1eb8284fb3a41a27c52ef33d73c6a762fbc684777421bd58"
+    },
+    {
+      "path": "code/game/area/areas/ruins/tomb.dm",
+      "sha256": "4e55a1c0a94176704ebf470a668e762ab6ec587861a2cf958c25e79303f04219"
+    },
+    {
+      "path": "code/game/area/basingrove.dm",
+      "sha256": "10584e6b0f7b42e757cdb925b3a27b83a61856511a5ac7efa9513bdee3ba2a6b"
+    },
+    {
+      "path": "code/game/area/bogrockhill.dm",
+      "sha256": "68285d6a4ebcceda1edf682d9cc86e4a9a810d6d5b596d992a01833c26998d2f"
+    },
+    {
+      "path": "code/game/area/byos.dm",
+      "sha256": "1b35e8a42b7f716d8eefca502fafd7e66121d8c42aa838164626f1c93e017242"
+    },
+    {
+      "path": "code/game/area/generic_caves.dm",
+      "sha256": "3b43060d55db8f58a187c312d1153b646ec1281fff8b2c3773546ad03efb7f9a"
+    },
+    {
+      "path": "code/game/area/hotsprings.dm",
+      "sha256": "c942f414fb8a13cb78edee27940854e19bbc442a72ac0ff89bfecfbd072d3282"
+    },
+    {
+      "path": "code/game/area/miscareas.dm",
+      "sha256": "aae444102890b2fae0bae5d7e845ddd9bc9d927722e27d3068e45fbec2aec647"
+    },
+    {
+      "path": "code/game/area/mountdecap.dm",
+      "sha256": "7f26d9b5e598758b1d16ce67721fdc77541a5a53488d40998a9a57d76d806029"
+    },
+    {
+      "path": "code/game/area/northcoast.dm",
+      "sha256": "217d2d7e4beb5de54a48d98a9cba0722a5fc7c181f1d9ae8c9e0ac1079cb70f9"
+    },
+    {
+      "path": "code/game/area/random_dungeons/dungeons.dm",
+      "sha256": "35dc6c7c76f465ecf86830c124c6dceed02f556f13bbf22fdd0dc05658b564d4"
+    },
+    {
+      "path": "code/game/area/random_dungeons/fishman_dungeon.dm",
+      "sha256": "1f86b5d5ab2fd807ae70e38dd70bb7e5dd1c06cf42ebb598d8ca9118f48def07"
+    },
+    {
+      "path": "code/game/area/random_dungeons/gethsmane.dm",
+      "sha256": "2f8fea02b41f2c9736d70584b2860a4f23be341273c9d970395716752f210921"
+    },
+    {
+      "path": "code/game/area/random_dungeons/his_vault.dm",
+      "sha256": "9f575827c0ae4d1618723f4a57f344384b20b76c9767b7deac4e45d499e52e16"
+    },
+    {
+      "path": "code/game/area/random_dungeons/wretch_areas.dm",
+      "sha256": "abc3e0c43d1531f75204b59338ddbda7e0357a50ead12bbe96a9b7db93d7c9de"
+    },
+    {
+      "path": "code/game/area/roguetownareas.dm",
+      "sha256": "27855318a4e857b3b035ce99b7fe449d702479da91edff45791351194175ec03"
+    },
+    {
+      "path": "code/game/area/terrorbog.dm",
+      "sha256": "e988eaeadebbb1651f4bc75025c59be4fce7340818d58adc65ea4a5d1cefdfe3"
+    },
+    {
+      "path": "code/game/area/town/town.dm",
+      "sha256": "cacb19eb000a76b596e9b22a272aed040db0e259e495ce719608168b90172eaa"
+    },
+    {
+      "path": "code/game/area/town/undertown.dm",
+      "sha256": "c6fbb9765739bff8c4c2021e09945ce94218d8c1f598ab8ad94d2581d7ac3904"
+    },
+    {
+      "path": "code/game/area/undercoast.dm",
+      "sha256": "a0d67cfcd5a4197e2bfcb50e66b9cd12bd94e39285293e77b84c3d50a31b83ba"
+    },
+    {
+      "path": "code/game/area/underdark.dm",
+      "sha256": "d73d9b276d3f0969fdaffacf4440ec67effc04bcaaecbb05cef895da97327318"
+    },
+    {
+      "path": "code/game/area/undergrove.dm",
+      "sha256": "6670de45d587a95343f528f33f99136aa5cfa5a01a1d82ad71d8800875dcaf21"
+    },
+    {
+      "path": "code/game/area/woods.dm",
+      "sha256": "e124eb5be89cde0e80949094470bbe592ab85112f223f206f05051f8bb5d5e54"
+    },
+    {
+      "path": "code/game/area/woodsrockhill.dm",
+      "sha256": "96dea5aeecfe8afacbd4dfc8f8587a17b964e7329d4881451ab554a4fd55b964"
     },
     {
       "path": "code/game/objects/buckling.dm",
@@ -2410,6 +2510,266 @@
     {
       "path": "code/modules/cargo/exports.dm",
       "sha256": "f04211ebec635a7c05e611ada67a3738875e7e4eaa72168590a9ceeb0a2a0916"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/_pack.dm",
+      "sha256": "1b27a094ffa37c7ad1addbf7dafbe3eb49d050c96064ff5204e13dd07e0e886c"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/_rogue.dm",
+      "sha256": "80d05af5256fa5465a901e5fc2d3ce7b67adc9475d8c4b63eaea5a1a4eb584a3"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bandit/Clothing.dm",
+      "sha256": "ae5d4a213e3063c0550f5e5a346a2254b5f9bb42073b8a08a8a9a4e008d3fe72"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bandit/Medicaments.dm",
+      "sha256": "10fdfdc5132195ed043baf7595c3478458aa2df6aa4eae944aaaed60a4a0b0ba"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bandit/Supplies.dm",
+      "sha256": "d19eaee13be940d7fe48c8f2606c4d4eb609bb76bd6328cd0c16e6221599037e"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bandit/classes/Brigand.dm",
+      "sha256": "03b728e1701c66342f7a1d546b0410ae9eb77695feced77f78c1b853ee6b895a"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bandit/classes/Iconoclast.dm",
+      "sha256": "5c0314123e1a9fa34b368e8799f918833e2cf3b13caee11e8bd1f229b7a434bb"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bandit/classes/Knave.dm",
+      "sha256": "d7e1e06501884cc9f1c81dd26d06c853e7bcb1fb9fea61d6705f9a605da058d8"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bandit/classes/Knight.dm",
+      "sha256": "86aa92b528a8e052fbba62d02a52bc85fb0f47dc04e794ce7ec6280f72e35fa2"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bandit/classes/Mage.dm",
+      "sha256": "5f2069587eff28e5db46c819cd15b8c2454914baeff9e79be7bc25875fd78692"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bandit/classes/Pioneer.dm",
+      "sha256": "f67d5462b0491a2b64e5e3c1806fc8efa7e1f47c71c784efbff307c8421f1037"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm",
+      "sha256": "a15a5b76fa933a268bd7ef760fdec41fb13819e25007288bddc89199c71b6335"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bandit/classes/Sellsword.dm",
+      "sha256": "c156534d8b6267c8b2f3e0a763570351b0d6e82728c0bd2dbb35777d46348efc"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bathmatron/bath_clothes.dm",
+      "sha256": "5ef3b25dabe8cd26b553f6e1c43383b78dfb1c368f1e880ccfc3e850cc073148"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bathmatron/bath_perfume.dm",
+      "sha256": "535333a7498804602c7297365f5b01d7c927a24317901894047f241471ea5353"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm",
+      "sha256": "985161bd0937a2ab155695b847b32419789c953b588f4525c69cacbb54ec42e5"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bathmatron/bath_toys.dm",
+      "sha256": "a84acdd54f2a87cc090a85d2cf46cfe2fc4774d146e7c4a3d7e5fac8741bd6ff"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/bathmatron/drugs.dm",
+      "sha256": "1f0cc127d162d434fde3ac331cb059573645a93f9987fb22b5e272bc3c260040"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/blackmarket/blackmarket_arms.dm",
+      "sha256": "fba72ed4095469ef95143d06eb9a6d8a2b6866c210f9cae31ddeec294057333d"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/blackmarket/blackmarket_diplomacy.dm",
+      "sha256": "5374f573876ee94f48d4eb81f3f67d4a7a010ab718e51fdb0481aa625cc9bc3d"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/blackmarket/blackmarket_drugs.dm",
+      "sha256": "bd4c9aa41bae39aa8b29cac7490f157e010538016fee3579371814afb19f2cc3"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/blackmarket/blackmarket_exotics.dm",
+      "sha256": "ac8e3f5095909a89d6fb2eeae3370e553bc45339db9fcd32c9aa9095b4838d32"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/blackmarket/blackmarket_potions.dm",
+      "sha256": "80628fac88a1f37d6edceec5fc2769a5bac7c460e257978ed864ecde9f8488fa"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/blackmarket/blackmarket_tools.dm",
+      "sha256": "8e017ece6e42a674ba19219f3ba60575d49995b42a869a3739f0ba5ac6c97a16"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/adventure_supplies.dm",
+      "sha256": "96e00f542ad163c3c7d176461a28de3b957c4eddf2cab92194731a7911e5b8e7"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/alcohols.dm",
+      "sha256": "c243aa67ed08b979da833e94c959a2a34381a334a8f6d30021550123eea5924f"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/apparel.dm",
+      "sha256": "d57e04864bfe50fa7ab6f8ff161f0b7278cab19d96e9d93df6b92d74e2ddd111"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_bronze.dm",
+      "sha256": "f3e3dcd2541ce9ceaaff86f08a3721c36e2af0196276a53d50be33023991a1f3"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_exotic.dm",
+      "sha256": "5b33982c7d9133cb7a04e23335dbdbb8d6ba0715cb7cd54618be6efb7481b2a1"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm",
+      "sha256": "082c84fdf7bf7260dc7205753d1d49c45ace00601a28704fec2d8a72213230c8"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm",
+      "sha256": "e07773b669ffe333bd84cd72884a7f3da95303a5d81304e9bee01c385dfd740a"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm",
+      "sha256": "c18f6ad0ddb69f0364375e705810448cc4aba3813146813e038e7b6946a4a24b"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/food.dm",
+      "sha256": "5d05b69bbb9ad59e83408689075c6514d5da950c39cd946a577af13f0ae0e3e9"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm",
+      "sha256": "51b8797a3fe9ac10e785597ab2973f18a60c417c3a0c9fbc1b4a3f885697191b"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm",
+      "sha256": "9e1450b5b306ca035b52d22ba59cf0a2bef0902bf32b4fa78952ceaaf4c70c74"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm",
+      "sha256": "1d25582f85c7dbeb4696b25cb77c72bbebd976dceb94e0a4979bcda2a4bcc16f"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm",
+      "sha256": "801be3f070cc4c5d6f5ba463a86c931f1f3d991df93196920d94300f6c931aee"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm",
+      "sha256": "8d98fea6cd1cb759d30ea74c7d17d6c49ca8874b8170bb73c296391669e2229e"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm",
+      "sha256": "467ea7895f852e3cb095ef9a77efe6f1e565783dfd3e6878bbe5b6a06d33bb24"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm",
+      "sha256": "2c333c991c59ed0b9617a8875e1cfd4f597a3bfd58bff01858a6afb39c5994ab"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm",
+      "sha256": "cd40aa701e3d47b25ab29d06e4cf2ef896cfcedc2b70c58740fa61971525300e"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm",
+      "sha256": "889da700d4e17f33cd864515ba31e3ce531d0bc426fe84c1f882b9d424b98316"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdark.dm",
+      "sha256": "f629fc89f83f501d486b6411952a6dc2aeffbf9199a80dadb5c0942a8e7f1bef"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm",
+      "sha256": "bbda9aa2d4847ef6d77bb11deda343826c7cbf98aee695a036f71478e225c889"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_vakra.dm",
+      "sha256": "1a3c89c4f63619b02c803dfa0fd81492be787b819d3c0eb83359afcc68988f55"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm",
+      "sha256": "abc44e215cee5e0650b7aa31fb74298424ae73eb1c96931ba65da2d6b6df1000"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/games.dm",
+      "sha256": "87cc4e657d63ba61c5fe01bd3a5ec3c05759ac61b8fe8f7f6144683d26f0d054"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/instruments.dm",
+      "sha256": "4915dd073c5174b184169224cad44f77b9e4ca3e728d534c4464146914814de3"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/livestock.dm",
+      "sha256": "2c85c66a30d61455e7316867ec3a062bf22581f07f8d681484f3276a3c5d9ffa"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/luxury.dm",
+      "sha256": "d59705dee78608fa5d8c3f7a20ba8d0714efecbaa320caf519d240964c9d630c"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/magic.dm",
+      "sha256": "2363459cba6f87fb82b438d881fb8f23769f8e9e4937b1bbc0ed9d075a8d2fdd"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/medicine.dm",
+      "sha256": "cc2f3e22dadf4eda11f3548f55614c3ebb8bd9659bedf5a61fc89bb96c22bff5"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/merchant_gems.dm",
+      "sha256": "65764d40ea733f016b124c515d7921dc470930ba33bbc757b732733dabb4b552"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/merchant_potions.dm",
+      "sha256": "02024dd052f29635b36ab0da06e0fc549673834f579407122d54f72c2a2b900f"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/rawmat.dm",
+      "sha256": "5b9f67d2393d9a00c4784ecb004047e600bc89cd7d5c5643f4adb45c58335487"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/seeds.dm",
+      "sha256": "e55d2255ab9217edcd7e7b6f3b6e91bc28c8e3d2975846c7968be6ab136f934f"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/substances.dm",
+      "sha256": "c7ad4721b6f6f88b864035c23ff2a25f0431084252bd3669c1d6e9693491cdb2"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/tools.dm",
+      "sha256": "4d14e75c75081c212811b9fe933a92ba54e15acacff993976f56eb660bce82bc"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/wardrobe.dm",
+      "sha256": "1ce541cde199f59be1fb45d1e73a31602df7191d6b5191e2897c7139714dfbeb"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_bronze.dm",
+      "sha256": "79941044abe83a835ed388ad53b5bf3686986c7e0ef134bedf02bbd6389d0713"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_foreign.dm",
+      "sha256": "9166dd9ba124f0441b77004d211eaabb3dafb2fed678ac5f78f0d7cc1a59275e"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_melee_iron.dm",
+      "sha256": "675dd504236c7c52d7cc566a7699c2453eb93aeb748f639e62bbb62879805a14"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_melee_steel.dm",
+      "sha256": "8c1796772f0a05325e7f76b8e6b57edd9ccb5e9312c1aea703b14d83c62796b3"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_ranged.dm",
+      "sha256": "42032cde5cae2205818c9e7c9e793b46303c065fa359f0f109465fbba4b4981a"
+    },
+    {
+      "path": "code/modules/cargo/packsrogue/merchant/zadpack.dm",
+      "sha256": "c2f2b3c967c44bdd7b4204020ba71fe6bdc77611aabe0e9bc30ee9e2079d5ff3"
     },
     {
       "path": "code/modules/clothing/adjustable_component.dm",
@@ -8417,15 +8777,96 @@
   "changes": {
     "previousRevision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
     "added": [
-      "modular/code/game/objects/items/lewd/chastity/chastity_core.dm",
-      "modular/code/game/objects/items/lewd/chastity/chastity_cursed.dm",
-      "modular/code/game/objects/items/lewd/chastity/chastity_equip.dm",
-      "modular/code/game/objects/items/lewd/chastity/chastity_variants.dm",
-      "modular/code/game/objects/items/lewd/chastity/strings/chastity_string_banks.dm",
-      "modular/code/game/objects/items/lewd/dildo.dm",
-      "modular/code/game/objects/items/lewd/dildo_belts.dm",
-      "modular/code/modules/crafting/lewd/chastity_crafting.dm",
-      "modular/code/modules/crafting/lewd/dildo_crafting.dm"
+      "code/game/area/actualcoast.dm",
+      "code/game/area/areas.dm",
+      "code/game/area/areas/ruins/tomb.dm",
+      "code/game/area/basingrove.dm",
+      "code/game/area/bogrockhill.dm",
+      "code/game/area/byos.dm",
+      "code/game/area/generic_caves.dm",
+      "code/game/area/hotsprings.dm",
+      "code/game/area/miscareas.dm",
+      "code/game/area/mountdecap.dm",
+      "code/game/area/northcoast.dm",
+      "code/game/area/random_dungeons/dungeons.dm",
+      "code/game/area/random_dungeons/fishman_dungeon.dm",
+      "code/game/area/random_dungeons/gethsmane.dm",
+      "code/game/area/random_dungeons/his_vault.dm",
+      "code/game/area/random_dungeons/wretch_areas.dm",
+      "code/game/area/roguetownareas.dm",
+      "code/game/area/terrorbog.dm",
+      "code/game/area/town/town.dm",
+      "code/game/area/town/undertown.dm",
+      "code/game/area/undercoast.dm",
+      "code/game/area/underdark.dm",
+      "code/game/area/undergrove.dm",
+      "code/game/area/woods.dm",
+      "code/game/area/woodsrockhill.dm",
+      "code/modules/cargo/packsrogue/_pack.dm",
+      "code/modules/cargo/packsrogue/_rogue.dm",
+      "code/modules/cargo/packsrogue/bandit/Clothing.dm",
+      "code/modules/cargo/packsrogue/bandit/Medicaments.dm",
+      "code/modules/cargo/packsrogue/bandit/Supplies.dm",
+      "code/modules/cargo/packsrogue/bandit/classes/Brigand.dm",
+      "code/modules/cargo/packsrogue/bandit/classes/Iconoclast.dm",
+      "code/modules/cargo/packsrogue/bandit/classes/Knave.dm",
+      "code/modules/cargo/packsrogue/bandit/classes/Knight.dm",
+      "code/modules/cargo/packsrogue/bandit/classes/Mage.dm",
+      "code/modules/cargo/packsrogue/bandit/classes/Pioneer.dm",
+      "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm",
+      "code/modules/cargo/packsrogue/bandit/classes/Sellsword.dm",
+      "code/modules/cargo/packsrogue/bathmatron/bath_clothes.dm",
+      "code/modules/cargo/packsrogue/bathmatron/bath_perfume.dm",
+      "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm",
+      "code/modules/cargo/packsrogue/bathmatron/bath_toys.dm",
+      "code/modules/cargo/packsrogue/bathmatron/drugs.dm",
+      "code/modules/cargo/packsrogue/blackmarket/blackmarket_arms.dm",
+      "code/modules/cargo/packsrogue/blackmarket/blackmarket_diplomacy.dm",
+      "code/modules/cargo/packsrogue/blackmarket/blackmarket_drugs.dm",
+      "code/modules/cargo/packsrogue/blackmarket/blackmarket_exotics.dm",
+      "code/modules/cargo/packsrogue/blackmarket/blackmarket_potions.dm",
+      "code/modules/cargo/packsrogue/blackmarket/blackmarket_tools.dm",
+      "code/modules/cargo/packsrogue/merchant/adventure_supplies.dm",
+      "code/modules/cargo/packsrogue/merchant/alcohols.dm",
+      "code/modules/cargo/packsrogue/merchant/apparel.dm",
+      "code/modules/cargo/packsrogue/merchant/armor/merch_armor_bronze.dm",
+      "code/modules/cargo/packsrogue/merchant/armor/merch_armor_exotic.dm",
+      "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm",
+      "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm",
+      "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm",
+      "code/modules/cargo/packsrogue/merchant/food.dm",
+      "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm",
+      "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm",
+      "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm",
+      "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm",
+      "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm",
+      "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm",
+      "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm",
+      "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm",
+      "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm",
+      "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdark.dm",
+      "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm",
+      "code/modules/cargo/packsrogue/merchant/foreign/cultural_vakra.dm",
+      "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm",
+      "code/modules/cargo/packsrogue/merchant/games.dm",
+      "code/modules/cargo/packsrogue/merchant/instruments.dm",
+      "code/modules/cargo/packsrogue/merchant/livestock.dm",
+      "code/modules/cargo/packsrogue/merchant/luxury.dm",
+      "code/modules/cargo/packsrogue/merchant/magic.dm",
+      "code/modules/cargo/packsrogue/merchant/medicine.dm",
+      "code/modules/cargo/packsrogue/merchant/merchant_gems.dm",
+      "code/modules/cargo/packsrogue/merchant/merchant_potions.dm",
+      "code/modules/cargo/packsrogue/merchant/rawmat.dm",
+      "code/modules/cargo/packsrogue/merchant/seeds.dm",
+      "code/modules/cargo/packsrogue/merchant/substances.dm",
+      "code/modules/cargo/packsrogue/merchant/tools.dm",
+      "code/modules/cargo/packsrogue/merchant/wardrobe.dm",
+      "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_bronze.dm",
+      "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_foreign.dm",
+      "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_melee_iron.dm",
+      "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_melee_steel.dm",
+      "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_ranged.dm",
+      "code/modules/cargo/packsrogue/merchant/zadpack.dm"
     ],
     "removed": [],
     "changed": []

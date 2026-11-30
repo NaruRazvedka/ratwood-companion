@@ -1,0 +1,3588 @@
+[
+ {
+  "type": "/mob/living/simple_animal",
+  "source": "code/game/objects/items/rogueitems/natural/animals.dm#L117"
+ },
+ {
+  "name": "flesh decoy",
+  "desc": "A fleshy, immoving golem with a nasty grin. You can clearly tell it isn't alive, yet the scent of its putrid flesh is strangely alluring. Can be picked up with middle click.",
+  "maxHealth": 100,
+  "type": "/mob/living/simple_animal/flesh_decoy",
+  "source": "code/modules/roguetown/roguemachine/heartbeast/fleshcrafting/flesh_decoy.dm#L1"
+ },
+ {
+  "faction": [
+   "rogueanimal"
+  ],
+  "maxHealth": 40,
+  "move_to_delay": 5,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue",
+  "source": "code/modules/mob/living/simple_animal/rogue/rogueanimals.dm#L4"
+ },
+ {
+  "faction": [
+   "antlion"
+  ],
+  "maxHealth": 660,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "antlion",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 3,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 60,
+  "melee_damage_upper": 90,
+  "retreat_health": 0.3,
+  "STASPD": 10,
+  "STACON": 15,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/antlion",
+  "source": "code/modules/mob/living/simple_animal/rogue/game/antlion.dm#L1"
+ },
+ {
+  "faction": [
+   "antlion"
+  ],
+  "maxHealth": 660,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "antlion",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 3,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 60,
+  "melee_damage_upper": 90,
+  "retreat_health": 0.3,
+  "STASPD": 10,
+  "STACON": 15,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/antlion/tame",
+  "source": "code/modules/mob/living/simple_animal/rogue/game/antlion.dm#L55"
+ },
+ {
+  "faction": [
+   "beetles"
+  ],
+  "maxHealth": 300,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "giant woolly chafer beetle",
+  "desc": "A massive beetle covered in thick, woolly fur-like bristles. These gentle giants often travel up from the underdeep in search of food, particularly sweet mushrooms and fungi.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/beetle": 4,
+   "/obj/item/natural/hide": 3,
+   "/obj/item/natural/fur": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/roguegem/chitin": 3
+  },
+  "melee_damage_lower": 20,
+  "melee_damage_upper": 35,
+  "STASPD": 10,
+  "STACON": 15,
+  "STASTR": 14,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/beetle",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/beetle.dm#L1"
+ },
+ {
+  "faction": [
+   "beetles"
+  ],
+  "maxHealth": 300,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "giant woolly chafer beetle",
+  "desc": "A massive beetle covered in thick, woolly fur-like bristles. These gentle giants often travel up from the underdeep in search of food, particularly sweet mushrooms and fungi.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/beetle": 4,
+   "/obj/item/natural/hide": 3,
+   "/obj/item/natural/fur": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/roguegem/chitin": 3
+  },
+  "melee_damage_lower": 20,
+  "melee_damage_upper": 35,
+  "STASPD": 10,
+  "STACON": 15,
+  "STASTR": 14,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/beetle/tame",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/beetle.dm#L109"
+ },
+ {
+  "faction": [
+   "rats"
+  ],
+  "maxHealth": 65,
+  "move_to_delay": 5,
+  "vision_range": 5,
+  "aggro_vision_range": 9,
+  "name": "rous",
+  "desc": "This is a big rat with beady red eyes, drawn to decay and filth.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/rat": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bone": 2,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/head/rous": 1
+  },
+  "melee_damage_lower": 17,
+  "melee_damage_upper": 21,
+  "STACON": 6,
+  "STASTR": 9,
+  "STASPD": 10,
+  "defprob": 40,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/bigrat",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/bigrat.dm#L1"
+ },
+ {
+  "faction": [
+   "rats"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 5,
+  "vision_range": 5,
+  "aggro_vision_range": 9,
+  "name": "fretensis",
+  "desc": "This is a big rat with beady red eyes, drawn to decay and filth.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/rat": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bone": 2,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/head/rous": 1
+  },
+  "melee_damage_lower": 17,
+  "melee_damage_upper": 21,
+  "STACON": 6,
+  "STASTR": 8,
+  "STASPD": 13,
+  "defprob": 20,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/bigrat/gethsmane",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/gethsmane.dm#L1"
+ },
+ {
+  "faction": [
+   "boars"
+  ],
+  "maxHealth": 600,
+  "move_to_delay": 5,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "bramblesnout",
+  "desc": "The ever terrifying bramblesnout. Not just large, but its many tusks hook into flesh to create grievous wounds. Being charged is a surefire way to perish. It is a hulking mass of muscle, yet still nimble. Oft hunted in pairs, with at least one hunter getting their stomach gouged...",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
+   "/obj/item/natural/hide": 2
+  },
+  "melee_damage_lower": 30,
+  "melee_damage_upper": 40,
+  "STASTR": 15,
+  "STASPD": 13,
+  "defprob": 40,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/boar",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/boar.dm#L1"
+ },
+ {
+  "faction": [
+   "cows"
+  ],
+  "maxHealth": 150,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "cow",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 50,
+  "STACON": 20,
+  "STASTR": 12,
+  "STASPD": 2,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/bull",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/cow.dm#L140"
+ },
+ {
+  "faction": [
+   "saiga"
+  ],
+  "maxHealth": 156,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "camel",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 3
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/camel",
+  "source": "modular_deserttown/camel.dm#L38"
+ },
+ {
+  "faction": [
+   "saiga"
+  ],
+  "maxHealth": 156,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "camel",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 3
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/camel/tame",
+  "source": "modular_deserttown/camel.dm#L108"
+ },
+ {
+  "faction": [
+   "rogueanimal"
+  ],
+  "maxHealth": 50,
+  "move_to_delay": 5,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "cat",
+  "desc": "A ferocious little beast.",
+  "melee_damage_lower": 5,
+  "melee_damage_upper": 10,
+  "obj_damage": 10,
+  "STACON": 8,
+  "STASTR": 6,
+  "STASPD": 12,
+  "defprob": 30,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat": 2
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/cat",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/cat.dm#L1"
+ },
+ {
+  "faction": [
+   "chickens"
+  ],
+  "maxHealth": 15,
+  "move_to_delay": 5,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "chicken",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/poultry": 1,
+   "/obj/item/natural/feather": 1,
+   "/obj/item/natural/bone": 2,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 8,
+  "STACON": 6,
+  "STASTR": 6,
+  "STASPD": 1,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/chicken",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/chicken.dm#L2"
+ },
+ {
+  "faction": [
+   "cows"
+  ],
+  "maxHealth": 80,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "cow",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 2,
+  "STACON": 20,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/cow",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/cow.dm#L2"
+ },
+ {
+  "faction": [
+   "cows"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "calf",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STASPD": 5,
+  "STACON": 5,
+  "STASTR": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/cow/bullet",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/cow.dm#L243"
+ },
+ {
+  "faction": [
+   "cows"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "calf",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STASPD": 5,
+  "STACON": 5,
+  "STASTR": 5,
+  "defprob": 50,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/cow/cowlet",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/cow.dm#L62"
+ },
+ {
+  "faction": [
+   "bears"
+  ],
+  "maxHealth": 500,
+  "move_to_delay": 5,
+  "vision_range": 6,
+  "aggro_vision_range": 8,
+  "name": "direbear",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/bear": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/fur/direbear": 1,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/natural/bone": 4
+  },
+  "melee_damage_lower": 50,
+  "melee_damage_upper": 60,
+  "STACON": 12,
+  "STASTR": 13,
+  "STASPD": 9,
+  "defprob": 40,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/direbear",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/direbear.dm#L1"
+ },
+ {
+  "faction": [
+   "rogueanimal"
+  ],
+  "maxHealth": 800,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "dragon",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 4,
+   "/obj/item/natural/head/dragon": 1
+  },
+  "melee_damage_lower": 50,
+  "melee_damage_upper": 70,
+  "STACON": 20,
+  "STASTR": 20,
+  "STASPD": 13,
+  "defprob": 40,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/dragon",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/dragon.dm#L1"
+ },
+ {
+  "faction": [
+   "rogueanimal"
+  ],
+  "maxHealth": 1600,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "dragon broodmother",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 4,
+   "/obj/item/natural/head/dragon/broodmother": 1
+  },
+  "melee_damage_lower": 50,
+  "melee_damage_upper": 70,
+  "STACON": 20,
+  "STASTR": 20,
+  "STASPD": 13,
+  "defprob": 40,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/dragon/broodmother",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/dragon.dm#L213"
+ },
+ {
+  "faction": [
+   "spider_lowers"
+  ],
+  "maxHealth": 660,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "drider spider",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 3,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 60,
+  "melee_damage_upper": 90,
+  "retreat_health": 0.3,
+  "STASPD": 18,
+  "STACON": 8,
+  "STASTR": 10,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/drider",
+  "source": "code/modules/mob/living/simple_animal/rogue/game/drider.dm#L1"
+ },
+ {
+  "faction": [
+   "spider_lowers"
+  ],
+  "maxHealth": 660,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "drider spider",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 3,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 60,
+  "melee_damage_upper": 90,
+  "retreat_health": 0.3,
+  "STASPD": 18,
+  "STACON": 8,
+  "STASTR": 10,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/drider/tame",
+  "source": "code/modules/mob/living/simple_animal/rogue/game/drider.dm#L43"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "foal",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STACON": 5,
+  "STASTR": 5,
+  "STASPD": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L124"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "foal",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STACON": 5,
+  "STASTR": 5,
+  "STASPD": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal/black_female",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L209"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "foal",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STACON": 5,
+  "STASTR": 5,
+  "STASPD": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal/black_male",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L198"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "foal",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STACON": 5,
+  "STASTR": 5,
+  "STASPD": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal/brown_female",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L188"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "foal",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STACON": 5,
+  "STASTR": 5,
+  "STASPD": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal/brown_male",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L177"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "foal",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STACON": 5,
+  "STASTR": 5,
+  "STASPD": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal/white_female",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L167"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "foal",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STACON": 5,
+  "STASTR": 5,
+  "STASPD": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal/white_male",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L156"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 380,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "fogbeast mare",
+  "desc": "A distant cousin to the saiga, hailing from the mysterious islands of Kaizoku - rarer, but more strongly valued. Extensively used in the Steppes of Aavnr as pack animals and combat mounts.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 50,
+  "melee_damage_upper": 70,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fogbeast",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/fogbeast.dm#L3"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "fogbeast filly",
+  "desc": "A young fogbeast, likely to be running around with its mother. Fogbeasts are a distant cousin to the saiga, hailing from the mysterious islands of Kaizoku - rarer, but more strongly valued. Extensively used in the Steppes of Aavnr as pack animals and combat mounts.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STASPD": 5,
+  "STACON": 5,
+  "STASTR": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fogbeast/kid",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/fogbeast.dm#L246"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "fogbeast colt",
+  "desc": "A young fogbeast, likely to be running around with its mother. Fogbeasts are a distant cousin to the saiga, hailing from the mysterious islands of Kaizoku - rarer, but more strongly valued. Extensively used in the Steppes of Aavnr as pack animals and combat mounts.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STASPD": 5,
+  "STACON": 5,
+  "STASTR": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fogbeast/kid/male",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/fogbeast.dm#L273"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 380,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "fogbeast stallion",
+  "desc": "A distant cousin to the saiga, hailing from the mysterious islands of Kaizoku - rarer, but more strongly valued. Extensively used in the Steppes of Aavnr as pack animals and combat mounts.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 50,
+  "melee_damage_upper": 70,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fogbeast/male",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/fogbeast.dm#L232"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 380,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "fogbeast stallion",
+  "desc": "A distant cousin to the saiga, hailing from the mysterious islands of Kaizoku - rarer, but more strongly valued. Extensively used in the Steppes of Aavnr as pack animals and combat mounts.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 50,
+  "melee_damage_upper": 70,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fogbeast/male/tame",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/fogbeast.dm#L236"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 380,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "fogbeast mare",
+  "desc": "A distant cousin to the saiga, hailing from the mysterious islands of Kaizoku - rarer, but more strongly valued. Extensively used in the Steppes of Aavnr as pack animals and combat mounts.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 50,
+  "melee_damage_upper": 70,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fogbeast/tame",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/fogbeast.dm#L67"
+ },
+ {
+  "faction": [
+   "wolfs",
+   "zombie"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "venard",
+  "desc": "A majestic beast of Dendor's realm, hopping through the local fauna.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/fur/fox": 1,
+   "/obj/item/natural/bone": 4
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 20,
+  "STACON": 6,
+  "STASTR": 5,
+  "STASPD": 13,
+  "defprob": 40,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fox",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/fox.dm#L2"
+ },
+ {
+  "faction": [
+   "wolfs",
+   "zombie"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "lesser vernard",
+  "desc": "A smaller, runtier variant of the sneaky vernards that skulk the woods nearby. Rarely seen around these parts, and doesn't look nearly as dangerous as its larger counterparts. This one has a peculiar intelligence in its yellow eyes...",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/fur/fox": 1,
+   "/obj/item/natural/bone": 4
+  },
+  "melee_damage_lower": 8,
+  "melee_damage_upper": 12,
+  "STACON": 4,
+  "STASTR": 2,
+  "STASPD": 18,
+  "defprob": 70,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fox/witch_shifted",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L299"
+ },
+ {
+  "faction": [
+   "goats"
+  ],
+  "maxHealth": 80,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "goat",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/fur/goat": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 10,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/goat",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/goat.dm#L56"
+ },
+ {
+  "faction": [
+   "goats"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "goatlet",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/fur/goat": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STASPD": 5,
+  "STACON": 5,
+  "STASTR": 5,
+  "defprob": 50,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/goat/goatlet",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/goat.dm#L126"
+ },
+ {
+  "faction": [
+   "goats"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "goatlet",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/fur/goat": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STASPD": 5,
+  "STACON": 5,
+  "STASTR": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/goat/goatletboy",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/goat.dm#L365"
+ },
+ {
+  "faction": [
+   "goats"
+  ],
+  "maxHealth": 80,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "goat",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/fur/goat": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 10,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/goat/tame",
+  "source": "modular_azurepeak/virtues/saddleborn.dm#L27"
+ },
+ {
+  "faction": [
+   "goats"
+  ],
+  "maxHealth": 150,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "goat",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/fur/goat": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 50,
+  "STACON": 7,
+  "STASTR": 12,
+  "STASPD": 14,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/goatmale",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/goat.dm#L194"
+ },
+ {
+  "faction": [
+   "goats"
+  ],
+  "maxHealth": 150,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "goat",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/fur/goat": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 50,
+  "STACON": 7,
+  "STASTR": 12,
+  "STASPD": 14,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/goatmale/tame",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/goat.dm#L252"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 70,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "goblin",
+  "desc": "",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 30,
+  "defprob": 50,
+  "obj_damage": 1,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/goblin",
+  "source": "modular_helmsguard/code/modules/mobs/farm/simple_gobs.dm#L2"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 70,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "goblin",
+  "desc": "",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 30,
+  "defprob": 50,
+  "obj_damage": 1,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/goblin/cave",
+  "source": "modular_helmsguard/code/modules/mobs/farm/simple_gobs.dm#L58"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 350,
+  "move_to_delay": 3,
+  "vision_range": 9,
+  "aggro_vision_range": 9,
+  "name": "headless",
+  "desc": "A horrible beast of gluttony. Its body is built like a barrel with a maw that opens only to darkness.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1
+  },
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 35,
+  "STACON": 6,
+  "STASTR": 13,
+  "STASPD": 10,
+  "defprob": 10,
+  "retreat_health": 0.1,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/headless",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/headless.dm#L2"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 180,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "horse",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L1"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 180,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "horse",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/black",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L108"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 180,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "horse",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/black/tame",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L263"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 180,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "horse",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/brown",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L85"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 180,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "horse",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/brown/tame",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L245"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 180,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "horse",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/male",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L48"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 180,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "horse",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/male/black",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L98"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 180,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "horse",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/male/black/tame",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L260"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 180,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "horse",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/male/brown",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L75"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 180,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "horse",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/male/brown/tame",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L242"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 180,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "horse",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/male/white",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L59"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 180,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "horse",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/male/white/tame",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L224"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 180,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "horse",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/white",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L62"
+ },
+ {
+  "faction": [
+   "horse"
+  ],
+  "maxHealth": 180,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "horse",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/white/tame",
+  "source": "modular_helmsguard/code/modules/mobs/farm/horse.dm#L227"
+ },
+ {
+  "faction": [
+   "orcs",
+   "wolfs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 2,
+  "vision_range": 9,
+  "aggro_vision_range": 9,
+  "name": "hyena",
+  "desc": "Usually content to leave menfolk alone if well-fed, but something in the wilds turns them hungry, persistent, and vicious.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/fur": 1
+  },
+  "melee_damage_lower": 15,
+  "melee_damage_upper": 20,
+  "STACON": 7,
+  "STASTR": 7,
+  "STASPD": 13,
+  "defprob": 35,
+  "retreat_health": 0.4,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/hyena",
+  "source": "modular_deserttown/hyena.dm#L1"
+ },
+ {
+  "faction": [
+   "ifrit"
+  ],
+  "maxHealth": 500,
+  "move_to_delay": 5,
+  "vision_range": 6,
+  "aggro_vision_range": 8,
+  "name": "ifrit",
+  "melee_damage_lower": 50,
+  "melee_damage_upper": 60,
+  "STACON": 12,
+  "STASTR": 13,
+  "STASPD": 9,
+  "defprob": 40,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/ifrit",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/ifrit.dm#L1"
+ },
+ {
+  "faction": [
+   "ifrit"
+  ],
+  "maxHealth": 8000,
+  "move_to_delay": 5,
+  "vision_range": 6,
+  "aggro_vision_range": 8,
+  "name": "ifrit Matriarch",
+  "melee_damage_lower": 50,
+  "melee_damage_upper": 60,
+  "STACON": 20,
+  "STASTR": 20,
+  "STASPD": 13,
+  "defprob": 40,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/ifrit/matriarch",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/ifrit.dm#L69"
+ },
+ {
+  "faction": [
+   "ifrit"
+  ],
+  "maxHealth": 8000,
+  "move_to_delay": 5,
+  "vision_range": 6,
+  "aggro_vision_range": 8,
+  "name": "ifrit Matriarch",
+  "melee_damage_lower": 50,
+  "melee_damage_upper": 60,
+  "STACON": 20,
+  "STASTR": 20,
+  "STASPD": 13,
+  "defprob": 40,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/ifrit/matriarch/boss",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/ifrit.dm#L122"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 200,
+  "move_to_delay": 2,
+  "vision_range": 9,
+  "aggro_vision_range": 9,
+  "name": "lamia",
+  "desc": "This slithering monstrosity has a human torso, a large snake tail, and four bladed arms.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1
+  },
+  "melee_damage_lower": 35,
+  "melee_damage_upper": 50,
+  "STACON": 6,
+  "STASTR": 11,
+  "STASPD": 12,
+  "defprob": 35,
+  "retreat_health": 0.1,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/lamia",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/lamia.dm#L1"
+ },
+ {
+  "faction": [
+   "mimic",
+   "hostile"
+  ],
+  "maxHealth": 700,
+  "move_to_delay": 5,
+  "vision_range": 5,
+  "aggro_vision_range": 2,
+  "name": "chest",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/effect/spawner/lootdrop/valuable_jewelry_spawner": 1
+  },
+  "melee_damage_lower": 30,
+  "melee_damage_upper": 40,
+  "STACON": 15,
+  "STASTR": 15,
+  "STASPD": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mimic",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/mimic.dm#L3"
+ },
+ {
+  "faction": [
+   "mimic",
+   "hostile"
+  ],
+  "maxHealth": 700,
+  "move_to_delay": 5,
+  "vision_range": 5,
+  "aggro_vision_range": 2,
+  "name": "chest",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/effect/spawner/lootdrop/valuable_jewelry_spawner": 1
+  },
+  "melee_damage_lower": 30,
+  "melee_damage_upper": 40,
+  "STACON": 15,
+  "STASTR": 15,
+  "STASPD": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mimic/gold",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/mimic.dm#L137"
+ },
+ {
+  "faction": [
+   "caves"
+  ],
+  "maxHealth": 600,
+  "move_to_delay": 3,
+  "vision_range": 3,
+  "aggro_vision_range": 8,
+  "name": "Minotaur",
+  "STACON": 19,
+  "STASTR": 16,
+  "STASPD": 5,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "melee_damage_lower": 55,
+  "melee_damage_upper": 80,
+  "obj_damage": 1,
+  "defprob": 40,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L1"
+ },
+ {
+  "faction": [
+   "caves"
+  ],
+  "maxHealth": 600,
+  "move_to_delay": 3,
+  "vision_range": 3,
+  "aggro_vision_range": 8,
+  "name": "Minotaur",
+  "STACON": 19,
+  "STASTR": 16,
+  "STASPD": 5,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "melee_damage_lower": 65,
+  "melee_damage_upper": 85,
+  "obj_damage": 1,
+  "defprob": 40,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur/axe",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L78"
+ },
+ {
+  "faction": [
+   "caves"
+  ],
+  "maxHealth": 600,
+  "move_to_delay": 3,
+  "vision_range": 3,
+  "aggro_vision_range": 8,
+  "name": "Minotaur",
+  "STACON": 19,
+  "STASTR": 16,
+  "STASPD": 5,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "melee_damage_lower": 65,
+  "melee_damage_upper": 85,
+  "obj_damage": 1,
+  "defprob": 40,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur/axe/female",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L87"
+ },
+ {
+  "faction": [
+   "caves"
+  ],
+  "maxHealth": 400,
+  "move_to_delay": 3,
+  "vision_range": 3,
+  "aggro_vision_range": 8,
+  "name": "Wounded Minotaur",
+  "STACON": 19,
+  "STASTR": 16,
+  "STASPD": 5,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "melee_damage_lower": 65,
+  "melee_damage_upper": 85,
+  "obj_damage": 1,
+  "defprob": 40,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur/axe/wounded",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L201"
+ },
+ {
+  "faction": [
+   "caves"
+  ],
+  "maxHealth": 600,
+  "move_to_delay": 3,
+  "vision_range": 3,
+  "aggro_vision_range": 8,
+  "name": "Minotaur",
+  "STACON": 19,
+  "STASTR": 16,
+  "STASPD": 5,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "melee_damage_lower": 55,
+  "melee_damage_upper": 80,
+  "obj_damage": 1,
+  "defprob": 40,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur/female",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L73"
+ },
+ {
+  "faction": [
+   "caves"
+  ],
+  "maxHealth": 600,
+  "move_to_delay": 3,
+  "vision_range": 3,
+  "aggro_vision_range": 8,
+  "name": "Minotaur",
+  "STACON": 19,
+  "STASTR": 16,
+  "STASPD": 5,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "melee_damage_lower": 55,
+  "melee_damage_upper": 80,
+  "obj_damage": 1,
+  "defprob": 40,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur/original",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L189"
+ },
+ {
+  "faction": [
+   "caves"
+  ],
+  "maxHealth": 400,
+  "move_to_delay": 3,
+  "vision_range": 3,
+  "aggro_vision_range": 8,
+  "name": "Wounded Minotaur",
+  "STACON": 19,
+  "STASTR": 16,
+  "STASPD": 5,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "melee_damage_lower": 55,
+  "melee_damage_upper": 80,
+  "obj_damage": 1,
+  "defprob": 40,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur/wounded",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L194"
+ },
+ {
+  "faction": [
+   "orcs",
+   "caves"
+  ],
+  "maxHealth": 400,
+  "move_to_delay": 3,
+  "vision_range": 3,
+  "aggro_vision_range": 8,
+  "name": "Chained Minotaur",
+  "STACON": 19,
+  "STASTR": 16,
+  "STASPD": 5,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "melee_damage_lower": 55,
+  "melee_damage_upper": 80,
+  "obj_damage": 1,
+  "defprob": 40,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur/wounded/chained",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L209"
+ },
+ {
+  "faction": [
+   "zombie",
+   "spiders"
+  ],
+  "maxHealth": 80,
+  "move_to_delay": 3,
+  "vision_range": 10,
+  "aggro_vision_range": 9,
+  "name": "mire crawler",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/silk": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/head/mirespider": 1
+  },
+  "melee_damage_lower": 17,
+  "melee_damage_upper": 26,
+  "STACON": 7,
+  "STASTR": 7,
+  "STASPD": 13,
+  "defprob": 40,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mirespider",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm#L1"
+ },
+ {
+  "faction": [
+   "mad",
+   "zombie"
+  ],
+  "maxHealth": 80,
+  "move_to_delay": 3,
+  "vision_range": 10,
+  "aggro_vision_range": 9,
+  "name": "mire crawler",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/silk": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/head/mirespider": 1
+  },
+  "melee_damage_lower": 17,
+  "melee_damage_upper": 26,
+  "STACON": 7,
+  "STASTR": 7,
+  "STASPD": 13,
+  "defprob": 40,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mirespider/angry",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm#L328"
+ },
+ {
+  "faction": [
+   "wolfs"
+  ],
+  "maxHealth": 340,
+  "move_to_delay": 5,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "mole",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/fur": 1,
+   "/obj/item/natural/bone": 3,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/head/mole": 1
+  },
+  "melee_damage_lower": 19,
+  "melee_damage_upper": 29,
+  "STACON": 7,
+  "STASTR": 20,
+  "STASPD": 13,
+  "defprob": 40,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mole",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/mole.dm#L1"
+ },
+ {
+  "faction": [
+   "crabs"
+  ],
+  "maxHealth": 200,
+  "move_to_delay": 3,
+  "vision_range": 4,
+  "aggro_vision_range": 3,
+  "name": "mossback",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/crab": 3,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 35,
+  "melee_damage_upper": 50,
+  "defprob": 40,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mossback",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/mossback.dm#L1"
+ },
+ {
+  "faction": [
+   "crabs"
+  ],
+  "maxHealth": 40,
+  "move_to_delay": 5,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "mudcrab",
+  "desc": "A mudcrab.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/crab": 2,
+   "/obj/item/alch/viscera": 2
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mudcrab",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/mudcrab.dm#L2"
+ },
+ {
+  "faction": [
+   "cabbits"
+  ],
+  "maxHealth": 40,
+  "move_to_delay": 5,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "cabbit",
+  "desc": "A cabbit, a particular favorite of local fauna; both as a pet and as a tasty meal.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/rabbit": 3,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/natural/fur/rabbit": 1
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mudcrab/cabbit",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/cabbit.dm#L1"
+ },
+ {
+  "faction": [
+   "cabbits"
+  ],
+  "maxHealth": 40,
+  "move_to_delay": 5,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "lesser cabbit",
+  "desc": "Seeing one of these quick beasts is said to bring Xylix's fortune, along with their feet. It looks weak and innocent, and incredibly adorable.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/rabbit": 3,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/natural/fur/rabbit": 1
+  },
+  "defprob": 90,
+  "STASPD": 20,
+  "STASTR": 1,
+  "STACON": 2,
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 2,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mudcrab/cabbit/witch_shifted",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L322"
+ },
+ {
+  "faction": [
+   "crabs"
+  ],
+  "maxHealth": 40,
+  "move_to_delay": 5,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "frog",
+  "desc": "Slimy creature of the bogs.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/crab": 2,
+   "/obj/item/alch/viscera": 2
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mudcrab/frog",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L362"
+ },
+ {
+  "faction": [
+   "zombie"
+  ],
+  "maxHealth": 120,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "ooze",
+  "desc": "A strange, amorphous animated blob of ooze.",
+  "drops": {},
+  "melee_damage_lower": 19,
+  "melee_damage_upper": 29,
+  "STACON": 13,
+  "STASTR": 7,
+  "STASPD": 9,
+  "defprob": 40,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/ooze_blob",
+  "source": "code/modules/mob/living/simple_animal/rogue/ooze_blob.dm#L3"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Savage Orc",
+  "desc": "A fierce, brutish looking creature.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 30,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L1"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Savage Orc",
+  "desc": "A fierce, brutish looking creature.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 30,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/event",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L243"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Savage Orc",
+  "desc": "A fierce, brutish looking creature.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 30,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc2",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L55"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Savage Orc",
+  "desc": "A fierce, brutish looking creature.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 30,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc2/event",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L245"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Orc Marauder",
+  "desc": "A fierce, brutish looking creature.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 30,
+  "melee_damage_upper": 35,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "armor_penetration": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc_marauder",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L63"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Orc Marauder",
+  "desc": "A fierce, brutish looking creature.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 30,
+  "melee_damage_upper": 35,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "armor_penetration": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc_marauder/event",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L247"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Orc Marauder",
+  "desc": "A fierce, brutish looking creature.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 40,
+  "melee_damage_upper": 50,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "armor_penetration": 3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc_marauder/ravager",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L89"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Orc Marauder",
+  "desc": "A fierce, brutish looking creature.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 40,
+  "melee_damage_upper": 50,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "armor_penetration": 3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc_marauder/ravager/event",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L251"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Orc Marauder",
+  "desc": "A fierce, brutish looking creature.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 30,
+  "melee_damage_upper": 35,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "armor_penetration": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc_marauder/spear",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L79"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Orc Marauder",
+  "desc": "A fierce, brutish looking creature.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 30,
+  "melee_damage_upper": 35,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "armor_penetration": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc_marauder/spear/event",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L249"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Savage Orc Archer",
+  "desc": "A fierce, brutish looking creature. This one has a bow.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 30,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/ranged",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L207"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Savage Orc Archer",
+  "desc": "A fierce, brutish looking creature. This one has a bow.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 30,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/ranged/event",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L258"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Savage Orc",
+  "desc": "A fierce, brutish looking creature.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 30,
+  "melee_damage_upper": 30,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "armor_penetration": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/spear",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L103"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Savage Orc",
+  "desc": "A fierce, brutish looking creature.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 30,
+  "melee_damage_upper": 30,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "armor_penetration": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/spear/event",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L253"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Savage Orc",
+  "desc": "A fierce, brutish looking creature.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 30,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/spear2",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L122"
+ },
+ {
+  "faction": [
+   "orcs"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "Savage Orc",
+  "desc": "A fierce, brutish looking creature.",
+  "STACON": 9,
+  "STASTR": 14,
+  "STASPD": 13,
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 30,
+  "defprob": 50,
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/spear2/event",
+  "source": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L255"
+ },
+ {
+  "faction": [
+   "saiga"
+  ],
+  "maxHealth": 156,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "saiga doe",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga",
+  "source": "code/modules/mob/living/simple_animal/rogue/game/saiga.dm#L3"
+ },
+ {
+  "faction": [
+   "saiga"
+  ],
+  "maxHealth": 156,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "saiga doe",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 1,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins": 0,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime": 0,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga/game",
+  "source": "code/modules/mob/living/simple_animal/rogue/game/saiga_game.dm#L1"
+ },
+ {
+  "faction": [
+   "saiga"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "saiga",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STASPD": 5,
+  "STACON": 5,
+  "STASTR": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga/saigaboy",
+  "source": "code/modules/mob/living/simple_animal/rogue/game/saiga.dm#L145"
+ },
+ {
+  "faction": [
+   "saiga"
+  ],
+  "maxHealth": 400,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "saiga buck",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 60,
+  "melee_damage_upper": 90,
+  "STASPD": 18,
+  "STACON": 15,
+  "STASTR": 12,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga/saigabuck",
+  "source": "code/modules/mob/living/simple_animal/rogue/game/saiga.dm#L109"
+ },
+ {
+  "faction": [
+   "saiga"
+  ],
+  "maxHealth": 400,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "saiga buck",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 60,
+  "melee_damage_upper": 90,
+  "STASPD": 18,
+  "STACON": 15,
+  "STASTR": 12,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga/saigabuck/tame",
+  "source": "code/modules/mob/living/simple_animal/rogue/game/saiga.dm#L177"
+ },
+ {
+  "faction": [
+   "saiga"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "saiga calf",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STASPD": 5,
+  "STACON": 5,
+  "STASTR": 5,
+  "defprob": 50,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga/saigakid",
+  "source": "code/modules/mob/living/simple_animal/rogue/game/saiga.dm#L80"
+ },
+ {
+  "faction": [
+   "saiga"
+  ],
+  "maxHealth": 156,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "saiga doe",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 25,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga/tame",
+  "source": "code/modules/mob/living/simple_animal/rogue/game/saiga.dm#L174"
+ },
+ {
+  "faction": [
+   "zombie"
+  ],
+  "maxHealth": 600,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "deadite saiga",
+  "desc": "A deadite saiga, its eyes glow with an eerie light.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_z": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_z": 1,
+   "/obj/item/natural/bone": 6,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 2,
+   "/obj/item/alch/viscera": 1
+  },
+  "melee_damage_lower": 60,
+  "melee_damage_upper": 90,
+  "STASPD": 15,
+  "STACON": 8,
+  "STASTR": 12,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga/undead",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/undead_saiga.dm#L1"
+ },
+ {
+  "faction": [
+   "sandworm"
+  ],
+  "maxHealth": 40,
+  "move_to_delay": 15,
+  "vision_range": 8,
+  "aggro_vision_range": 8,
+  "name": "sandworm",
+  "desc": "A monstrous worm that swims effortlessly through the desert.",
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/sandworm",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/sandworms.dm#L5"
+ },
+ {
+  "faction": [
+   "sandworm"
+  ],
+  "maxHealth": 620,
+  "move_to_delay": 12,
+  "vision_range": 8,
+  "aggro_vision_range": 8,
+  "name": "elder sandworm",
+  "desc": "A monstrous worm that swims effortlessly through the desert.",
+  "melee_damage_lower": 35,
+  "melee_damage_upper": 55,
+  "STASTR": 15,
+  "STACON": 12,
+  "STASPD": 8,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/sandworm/elder",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/sandworms.dm#L208"
+ },
+ {
+  "faction": [
+   "sandworm"
+  ],
+  "maxHealth": 400,
+  "move_to_delay": 10,
+  "vision_range": 8,
+  "aggro_vision_range": 8,
+  "name": "sand stalker",
+  "desc": "A monstrous worm that swims effortlessly through the desert.",
+  "melee_damage_lower": 22,
+  "melee_damage_upper": 32,
+  "STASTR": 12,
+  "STACON": 11,
+  "STASPD": 10,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/sandworm/stalker",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/sandworms.dm#L180"
+ },
+ {
+  "faction": [
+   "sandworm"
+  ],
+  "maxHealth": 65,
+  "move_to_delay": 8,
+  "vision_range": 8,
+  "aggro_vision_range": 8,
+  "name": "sand wormling",
+  "desc": "A monstrous worm that swims effortlessly through the desert.",
+  "melee_damage_lower": 8,
+  "melee_damage_upper": 14,
+  "STASPD": 11,
+  "STASTR": 6,
+  "STACON": 5,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/sandworm/wormling",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/sandworms.dm#L153"
+ },
+ {
+  "faction": [
+   "spiders"
+  ],
+  "maxHealth": 65,
+  "move_to_delay": 4,
+  "vision_range": 5,
+  "aggro_vision_range": 9,
+  "name": "beespider",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/silk": 2,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/head/honeyspider": 1
+  },
+  "melee_damage_lower": 17,
+  "melee_damage_upper": 21,
+  "STACON": 6,
+  "STASTR": 9,
+  "STASPD": 10,
+  "defprob": 40,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/spider",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/honeyspider.dm#L1"
+ },
+ {
+  "faction": [
+   "spiders"
+  ],
+  "maxHealth": 130,
+  "move_to_delay": 4,
+  "vision_range": 5,
+  "aggro_vision_range": 9,
+  "name": "skallax spider",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 1
+  },
+  "melee_damage_lower": 17,
+  "melee_damage_upper": 21,
+  "STACON": 6,
+  "STASTR": 9,
+  "STASPD": 10,
+  "defprob": 40,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/spider/mutated",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/honeyspider.dm#L59"
+ },
+ {
+  "faction": [
+   "spiders"
+  ],
+  "maxHealth": 65,
+  "move_to_delay": 4,
+  "vision_range": 5,
+  "aggro_vision_range": 9,
+  "name": "rockspider",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 1,
+   "/obj/item/natural/silk": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/honey/spider": 1,
+   "/obj/item/alch/viscera": 1
+  },
+  "melee_damage_lower": 17,
+  "melee_damage_upper": 21,
+  "STACON": 6,
+  "STASTR": 9,
+  "STASPD": 10,
+  "defprob": 40,
+  "retreat_health": 0.3,
+  "desc": "These beasts, native to rockhill, are similar in behaviour and tenacity to the beespider, differing in their recessed heads and hairy brown bodies.",
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/spider/rock",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/honeyspider.dm#L184"
+ },
+ {
+  "faction": [
+   "pigs"
+  ],
+  "maxHealth": 140,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "swine sow",
+  "desc": "A domesticated hog, won't be finding you any truffles.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 15,
+  "melee_damage_upper": 40,
+  "STACON": 15,
+  "STASTR": 12,
+  "STASPD": 8,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/swine",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L1"
+ },
+ {
+  "faction": [
+   "pigs"
+  ],
+  "maxHealth": 250,
+  "move_to_delay": 10,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "swine hog",
+  "desc": "A domesticated hog, won't be finding you any truffles. This one can even be saddled.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 35,
+  "melee_damage_upper": 60,
+  "STACON": 15,
+  "STASTR": 12,
+  "STASPD": 6,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/swine/hog",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L136"
+ },
+ {
+  "faction": [
+   "pigs"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 10,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "piglet",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STACON": 5,
+  "STASTR": 5,
+  "STASPD": 2,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/swine/hog/piglet",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L238"
+ },
+ {
+  "faction": [
+   "pigs"
+  ],
+  "maxHealth": 250,
+  "move_to_delay": 10,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "swine hog",
+  "desc": "A domesticated hog, won't be finding you any truffles. This one can even be saddled.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 35,
+  "melee_damage_upper": 60,
+  "STACON": 15,
+  "STASTR": 12,
+  "STASPD": 6,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/swine/hog/tame",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L293"
+ },
+ {
+  "faction": [
+   "pigs"
+  ],
+  "maxHealth": 20,
+  "move_to_delay": 8,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "piglet",
+  "desc": "",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 6,
+  "STACON": 5,
+  "STASTR": 5,
+  "STASPD": 2,
+  "defprob": 50,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/swine/piglet",
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L73"
+ },
+ {
+  "faction": [
+   "trolls"
+  ],
+  "maxHealth": 350,
+  "move_to_delay": 7,
+  "vision_range": 6,
+  "aggro_vision_range": 6,
+  "name": "troll",
+  "desc": "Elven legends say these monsters were servants of Dendor tasked to guard his realm; nowadays they are sometimes found in the company of orcs. It's said that fire curbs their almost magical regeneration.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/troll": 3,
+   "/obj/item/natural/hide": 3,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 5,
+   "/obj/item/alch/horn": 2,
+   "/obj/item/alch/viscera": 3,
+   "/obj/item/natural/head/troll": 1
+  },
+  "melee_damage_lower": 40,
+  "melee_damage_upper": 60,
+  "STACON": 16,
+  "STASTR": 16,
+  "STASPD": 2,
+  "defprob": 20,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/troll",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/trolls/troll.dm#L1"
+ },
+ {
+  "faction": [
+   "trolls"
+  ],
+  "maxHealth": 650,
+  "move_to_delay": 7,
+  "vision_range": 6,
+  "aggro_vision_range": 6,
+  "name": "troll skull-splitter",
+  "desc": "This one seems smarter than the rest... And its axe could cut a man in two.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/troll": 3,
+   "/obj/item/natural/hide": 3,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 5,
+   "/obj/item/alch/horn": 2,
+   "/obj/item/alch/viscera": 3,
+   "/obj/item/natural/head/troll": 1
+  },
+  "melee_damage_lower": 55,
+  "melee_damage_upper": 70,
+  "STACON": 16,
+  "STASTR": 16,
+  "STASPD": 2,
+  "defprob": 20,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/troll/axe",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/trolls/trollaxe.dm#L1"
+ },
+ {
+  "faction": [
+   "trolls"
+  ],
+  "maxHealth": 350,
+  "move_to_delay": 7,
+  "vision_range": 6,
+  "aggro_vision_range": 6,
+  "name": "bog troll",
+  "desc": "Elven legends say these monsters were servants of Dendor tasked to guard his realm; nowadays they are sometimes found in the company of orcs. It's said that fire curbs their almost magical regeneration.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/troll": 3,
+   "/obj/item/natural/hide": 3,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 5,
+   "/obj/item/alch/horn": 2,
+   "/obj/item/alch/viscera": 3,
+   "/obj/item/natural/head/troll": 1
+  },
+  "melee_damage_lower": 30,
+  "melee_damage_upper": 50,
+  "STACON": 16,
+  "STASTR": 16,
+  "STASPD": 3,
+  "defprob": 30,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/troll/bog",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/trolls/trollbog.dm#L1"
+ },
+ {
+  "faction": [
+   "trolls"
+  ],
+  "maxHealth": 650,
+  "move_to_delay": 7,
+  "vision_range": 6,
+  "aggro_vision_range": 6,
+  "name": "cave troll",
+  "desc": "Dwarven tales of giants and trolls often contain these creatures, horrifying amalgamations of flesh and crystal who have long since abandoned Malum's ways.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/troll": 3,
+   "/obj/item/natural/hide": 3,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 5,
+   "/obj/item/alch/horn": 2,
+   "/obj/item/alch/viscera": 3,
+   "/obj/item/natural/head/troll": 1
+  },
+  "melee_damage_lower": 40,
+  "melee_damage_upper": 60,
+  "STACON": 16,
+  "STASTR": 16,
+  "STASPD": 2,
+  "defprob": 15,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/troll/cave",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/trolls/trollcave.dm#L2"
+ },
+ {
+  "faction": [
+   "pigs"
+  ],
+  "maxHealth": 80,
+  "move_to_delay": 7,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "truffle pig",
+  "desc": "A hairy pig, bred for finding truffles in the bog.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 1
+  },
+  "melee_damage_lower": 8,
+  "melee_damage_upper": 14,
+  "STASPD": 2,
+  "STACON": 8,
+  "STASTR": 12,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/trufflepig",
+  "source": "modular/Creechers/code/trufflepig.dm#L81"
+ },
+ {
+  "faction": [
+   "rogueanimal"
+  ],
+  "maxHealth": 1,
+  "move_to_delay": 5,
+  "vision_range": 5,
+  "aggro_vision_range": 18,
+  "name": "White Stag",
+  "desc": "A creature of legend, now slain.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_w": 10,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_w": 5,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins_w": 3,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime_w": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 6,
+   "/obj/item/natural/hide": 10,
+   "/obj/item/natural/bundle/bone/full": 10,
+   "/obj/item/alch/sinew": 5,
+   "/obj/item/alch/viscera": 3,
+   "/obj/item/natural/head/white_stag": 1
+  },
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/white_stag_corpse",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/white_stag.dm#L189"
+ },
+ {
+  "faction": [
+   "wolfs",
+   "zombie"
+  ],
+  "maxHealth": 120,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "volf",
+  "desc": "A snarling beast of mangy fur and yellowed teeth. Volves are known to attack hapless travelers in the deep forests when prey is scarce.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/wolf": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/fur/wolf": 1,
+   "/obj/item/natural/bone": 3,
+   "/obj/item/natural/head/volf": 1
+  },
+  "melee_damage_lower": 19,
+  "melee_damage_upper": 29,
+  "STACON": 7,
+  "STASTR": 7,
+  "STASPD": 12,
+  "defprob": 40,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/wolf",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/volf.dm#L3"
+ },
+ {
+  "faction": [
+   "wolfs",
+   "zombie"
+  ],
+  "maxHealth": 90,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "bauson",
+  "desc": "A hostile little thing, it can put some volfs to shame with it's aggression.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/bone": 2
+  },
+  "melee_damage_lower": 15,
+  "melee_damage_upper": 22,
+  "STACON": 6,
+  "STASTR": 7,
+  "STASPD": 16,
+  "defprob": 40,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/wolf/badger",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/badger.dm#L2"
+ },
+ {
+  "faction": [
+   "wolfs",
+   "zombie"
+  ],
+  "maxHealth": 100,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "lynx",
+  "desc": "An adorable albeit hated creacher of the vale's northern coast, hunting livestock and vulnerable people alike..",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/bone": 2
+  },
+  "melee_damage_lower": 15,
+  "melee_damage_upper": 25,
+  "STACON": 6,
+  "STASTR": 6,
+  "STASPD": 15,
+  "defprob": 40,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/wolf/bobcat",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/bobcat.dm#L2"
+ },
+ {
+  "faction": [
+   "wolfs",
+   "zombie"
+  ],
+  "maxHealth": 85,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "rakun",
+  "desc": "An adorable albeit dangerous creacher, known to steal food from bins or eat small game.",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/bone": 2
+  },
+  "melee_damage_lower": 10,
+  "melee_damage_upper": 15,
+  "STACON": 4,
+  "STASTR": 4,
+  "STASPD": 18,
+  "defprob": 40,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/wolf/raccoon",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/raccoon.dm#L2"
+ },
+ {
+  "faction": [
+   "wolfs",
+   "zombie"
+  ],
+  "maxHealth": 120,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "lesser volf",
+  "desc": "A smaller, runtier variant of the classic volf that hounds the woods nearby. Rarely seen around these parts, and doesn't look nearly as dangerous as its larger counterparts. This one has a peculiar intelligence in its yellow eyes...",
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/wolf": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/fur/wolf": 1,
+   "/obj/item/natural/bone": 3,
+   "/obj/item/natural/head/volf": 1
+  },
+  "melee_damage_lower": 9,
+  "melee_damage_upper": 14,
+  "STACON": 5,
+  "STASTR": 3,
+  "STASPD": 15,
+  "defprob": 70,
+  "retreat_health": 0.3,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/wolf/witch_shifted",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L243"
+ },
+ {
+  "faction": [
+   "zombie"
+  ],
+  "maxHealth": 300,
+  "move_to_delay": 3,
+  "vision_range": 7,
+  "aggro_vision_range": 9,
+  "name": "deadite volf",
+  "desc": "A volf that was claimed for undeath, defiantly snarling with a hunger for fresh meat.",
+  "drops": {
+   "/obj/item/natural/hide": 1,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/bone": 3
+  },
+  "melee_damage_lower": 24,
+  "melee_damage_upper": 34,
+  "STACON": 7,
+  "STASTR": 7,
+  "STASPD": 12,
+  "defprob": 40,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/retaliate/rogue/wolf_undead",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/undead_wolf.dm#L3"
+ },
+ {
+  "name": "rat",
+  "desc": "",
+  "maxHealth": 15,
+  "melee_damage_lower": 5,
+  "melee_damage_upper": 5,
+  "faction": [
+   "hostile"
+  ],
+  "type": "/mob/living/simple_animal/hostile/retaliate/smallrat",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/smallrat.dm#L2"
+ },
+ {
+  "name": "small rous",
+  "desc": "Supposedly sacred to Pestra, these small and occasionally pestilent creachurs are commonly found in pantries and ships. This one seems to be a bit more smarter than the others...",
+  "maxHealth": 15,
+  "melee_damage_lower": 1,
+  "melee_damage_upper": 2,
+  "faction": [
+   "hostile"
+  ],
+  "defprob": 90,
+  "STASPD": 18,
+  "STASTR": 1,
+  "STACON": 1,
+  "type": "/mob/living/simple_animal/hostile/retaliate/smallrat/witch_shifted",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L311"
+ },
+ {
+  "name": "dragger",
+  "desc": "A husk of the once-dead.",
+  "maxHealth": 215,
+  "move_to_delay": 5,
+  "obj_damage": 1,
+  "melee_damage_lower": 30,
+  "melee_damage_upper": 45,
+  "faction": [
+   "undead"
+  ],
+  "defprob": 50,
+  "type": "/mob/living/simple_animal/hostile/rogue/dragger",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/dragger.dm#L1"
+ },
+ {
+  "name": "FLESH HOMUNCULUS",
+  "desc": "A husk of the once-dead.",
+  "maxHealth": 666,
+  "move_to_delay": 5,
+  "obj_damage": 1,
+  "melee_damage_lower": 33,
+  "melee_damage_upper": 66,
+  "faction": [
+   "undead"
+  ],
+  "defprob": 50,
+  "STACON": 15,
+  "STASTR": 16,
+  "STASPD": 2,
+  "type": "/mob/living/simple_animal/hostile/rogue/dragger/flesh",
+  "source": "code/modules/mob/living/simple_animal/rogue/creacher/dragger.dm#L161"
+ },
+ {
+  "name": "minor dream fiend",
+  "faction": [
+   "dream",
+   "crabs"
+  ],
+  "maxHealth": 225,
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 40,
+  "type": "/mob/living/simple_animal/hostile/rogue/dreamfiend",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/abyssal_monsters.dm#L1"
+ },
+ {
+  "name": "ancient dream fiend",
+  "faction": [
+   "dream",
+   "crabs"
+  ],
+  "maxHealth": 1500,
+  "melee_damage_lower": 40,
+  "melee_damage_upper": 120,
+  "desc": "A truly horrifying creature. It makes you dizzy just looking at it.",
+  "STACON": 20,
+  "STASTR": 20,
+  "STAPER": 20,
+  "type": "/mob/living/simple_animal/hostile/rogue/dreamfiend/ancient",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/abyssal_monsters.dm#L52"
+ },
+ {
+  "name": "ancient dream fiend",
+  "faction": [
+   "dream",
+   "crabs"
+  ],
+  "maxHealth": 1500,
+  "melee_damage_lower": 40,
+  "melee_damage_upper": 120,
+  "desc": "A truly horrifying creature. It makes you dizzy just looking at it.",
+  "STACON": 20,
+  "STASTR": 20,
+  "STAPER": 20,
+  "type": "/mob/living/simple_animal/hostile/rogue/dreamfiend/ancient/unbound",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/abyssal_monsters.dm#L230"
+ },
+ {
+  "name": "major dream fiend",
+  "faction": [
+   "dream",
+   "crabs"
+  ],
+  "maxHealth": 750,
+  "melee_damage_lower": 50,
+  "melee_damage_upper": 90,
+  "STACON": 15,
+  "STASTR": 15,
+  "STAPER": 15,
+  "type": "/mob/living/simple_animal/hostile/rogue/dreamfiend/major",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/abyssal_monsters.dm#L34"
+ },
+ {
+  "name": "major dream fiend",
+  "faction": [
+   "dream",
+   "crabs"
+  ],
+  "maxHealth": 750,
+  "melee_damage_lower": 50,
+  "melee_damage_upper": 90,
+  "STACON": 15,
+  "STASTR": 15,
+  "STAPER": 15,
+  "type": "/mob/living/simple_animal/hostile/rogue/dreamfiend/major/unbound",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/abyssal_monsters.dm#L217"
+ },
+ {
+  "name": "minor dream fiend",
+  "faction": [
+   "dream",
+   "crabs"
+  ],
+  "maxHealth": 225,
+  "melee_damage_lower": 25,
+  "melee_damage_upper": 40,
+  "type": "/mob/living/simple_animal/hostile/rogue/dreamfiend/unbound",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/abyssal_monsters.dm#L213"
+ },
+ {
+  "name": "wraith",
+  "desc": "The vengeful spirit of a woman, ever seeking to feast upon the essence of the living.",
+  "type": "/mob/living/simple_animal/hostile/rogue/ghost/wraith",
+  "source": "modular_helmsguard/code/modules/mobs/farm/wraiths.dm#L1"
+ },
+ {
+  "name": "Mimic",
+  "move_to_delay": 3,
+  "faction": [
+   "undead"
+  ],
+  "maxHealth": 200,
+  "melee_damage_lower": 35,
+  "melee_damage_upper": 45,
+  "vision_range": 3,
+  "aggro_vision_range": 8,
+  "obj_damage": 1,
+  "STACON": 12,
+  "STASTR": 5,
+  "STASPD": 15,
+  "defprob": 40,
+  "retreat_health": 0,
+  "type": "/mob/living/simple_animal/hostile/rogue/mimic",
+  "source": "modular_helmsguard/code/modules/mobs/farm/mimic.dm#L1"
+ },
+ {
+  "name": "mire lurker",
+  "faction": [
+   "zombie",
+   "spiders"
+  ],
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 4,
+   "/obj/item/natural/hide": 3,
+   "/obj/item/natural/silk": 3,
+   "/obj/item/alch/viscera": 4,
+   "/obj/item/natural/head/mirelurker": 1
+  },
+  "maxHealth": 200,
+  "melee_damage_lower": 35,
+  "melee_damage_upper": 70,
+  "STACON": 9,
+  "STASTR": 9,
+  "STASPD": 14,
+  "STAPER": 15,
+  "type": "/mob/living/simple_animal/hostile/rogue/mirespider_lurker",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm#L147"
+ },
+ {
+  "name": "mire lurker",
+  "faction": [
+   "mad",
+   "zombie"
+  ],
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 4,
+   "/obj/item/natural/hide": 3,
+   "/obj/item/natural/silk": 3,
+   "/obj/item/alch/viscera": 4,
+   "/obj/item/natural/head/mirelurker": 1
+  },
+  "maxHealth": 200,
+  "melee_damage_lower": 35,
+  "melee_damage_upper": 70,
+  "STACON": 9,
+  "STASTR": 9,
+  "STASPD": 14,
+  "STAPER": 15,
+  "type": "/mob/living/simple_animal/hostile/rogue/mirespider_lurker/angry",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm#L334"
+ },
+ {
+  "name": "mire lurker?",
+  "faction": [
+   "zombie",
+   "spiders"
+  ],
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 4,
+   "/obj/item/natural/hide": 3,
+   "/obj/item/natural/silk": 3,
+   "/obj/item/reagent_containers/powder/ozium": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/honey/spider": 1,
+   "/obj/item/alch/viscera": 4
+  },
+  "maxHealth": 400,
+  "melee_damage_lower": 35,
+  "melee_damage_upper": 70,
+  "STACON": 9,
+  "STASTR": 9,
+  "STASPD": 14,
+  "STAPER": 15,
+  "type": "/mob/living/simple_animal/hostile/rogue/mirespider_lurker/mushroom",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm#L195"
+ },
+ {
+  "name": "aragn",
+  "faction": [
+   "zombie",
+   "spiders"
+  ],
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/silk": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/reagent_containers/spidervenom_inert": 1,
+   "/obj/item/natural/head/mirespider_paralytic": 1
+  },
+  "maxHealth": 140,
+  "melee_damage_lower": 21,
+  "melee_damage_upper": 42,
+  "STACON": 9,
+  "STASTR": 9,
+  "STASPD": 12,
+  "STAPER": 7,
+  "type": "/mob/living/simple_animal/hostile/rogue/mirespider_paralytic",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm#L262"
+ },
+ {
+  "name": "aragn",
+  "faction": [
+   "mad",
+   "zombie"
+  ],
+  "drops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/silk": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/reagent_containers/spidervenom_inert": 1,
+   "/obj/item/natural/head/mirespider_paralytic": 1
+  },
+  "maxHealth": 140,
+  "melee_damage_lower": 21,
+  "melee_damage_upper": 42,
+  "STACON": 9,
+  "STASTR": 9,
+  "STASPD": 12,
+  "STAPER": 7,
+  "type": "/mob/living/simple_animal/hostile/rogue/mirespider_paralytic/angry",
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm#L331"
+ },
+ {
+  "name": "Xylixian Double - You shouldnt be seeing this.",
+  "desc": "",
+  "maxHealth": 20,
+  "defprob": 50,
+  "type": "/mob/living/simple_animal/hostile/rogue/xylixdouble",
+  "source": "code/modules/spells/roguetown/acolyte/xylix.dm#L93"
+ },
+ {
+  "name": "voidblack cat",
+  "desc": "Supposedly sacred to Necra, and just as interested in rats as their lesser counterparts. This one has a strange intelligence behind its dark, wide eyes...",
+  "defprob": 90,
+  "STASPD": 18,
+  "STASTR": 1,
+  "STACON": 3,
+  "melee_damage_lower": 2,
+  "melee_damage_upper": 5,
+  "type": "/mob/living/simple_animal/pet/cat/rogue/black/witch_shifted",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L265"
+ },
+ {
+  "name": "aloof cat",
+  "desc": "A bored-seeming feline. This one has a peculiar intelligence in its green eyes...",
+  "defprob": 90,
+  "STASPD": 18,
+  "STASTR": 1,
+  "STACON": 3,
+  "melee_damage_lower": 2,
+  "melee_damage_upper": 5,
+  "type": "/mob/living/simple_animal/pet/cat/witch_shifted",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L254"
+ }
+]

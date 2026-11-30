@@ -5,7 +5,7 @@ function sanitize(data){
   const clone=structuredClone(data);
   clone.publicEdition=true;
   clone.topics=clone.topics.filter(t=>t.section!=='sources'&&t.kind!=='source');
-    const sourceFields=['id','title','kind','section','category','aliases','related','sources','status','sourceRevision','sourceType','sourceObjectType','sprite','spriteEvidence','itemInfo','itemProperties','preparationRoutes','sourceRecipeVariants','potRecipes','heatingRoutes','recipeRoutes','ingredients','availability','station','recipe','publicContent','traitClass','traitClasses','choiceType','relationships','stationTools','browseTags'];
+    const sourceFields=['id','title','kind','section','category','aliases','related','sources','status','sourceRevision','sourceType','sourceObjectType','sprite','spriteEvidence','itemInfo','itemProperties','preparationRoutes','sourceRecipeVariants','potRecipes','heatingRoutes','recipeRoutes','ingredients','availability','station','recipe','publicContent','traitClass','traitClasses','choiceType','relationships','stationTools','browseTags','acquisition'];
   clone.topics=clone.topics.map(t=>{
     const out=Object.fromEntries(sourceFields.filter(k=>t[k]!==undefined).map(k=>[k,t[k]]));
     if(out.category==='Armor')out.category='Clothing & armor';
@@ -84,6 +84,8 @@ function main(){
   if(fs.existsSync(current))require('./current-content.cjs').apply(data,JSON.parse(fs.readFileSync(current)));
   const heartbeasts=path.join(root,'sources/current-heartbeasts.json');
   if(fs.existsSync(heartbeasts))require('./heartbeast-content.cjs').apply(data,JSON.parse(fs.readFileSync(heartbeasts)));
+  const creatures=path.join(root,'sources/current-creatures.json');
+  if(fs.existsSync(creatures))require('./creature-content.cjs').apply(data,JSON.parse(fs.readFileSync(creatures)));
   const cookbook=path.join(root,'sources/cookbook-ledger.json');
   if(fs.existsSync(cookbook))require('./cookbook-content.cjs').apply(data,JSON.parse(fs.readFileSync(cookbook)));
   const textPath=path.join(root,'sources/ratwood2-item-text.json');

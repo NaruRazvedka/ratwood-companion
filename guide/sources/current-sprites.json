@@ -63297,6 +63297,52 @@
   },
   {
     "names": [
+      "Chicken"
+    ],
+    "topicIds": [
+      "current-9f9af3dabccc85"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/chicken",
+    "path": "assets/sprites/current/298ae1607899d86204f8.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/chicken.dmi",
+    "sheet": "icons/roguetown/mob/monster/chicken.dmi",
+    "state": "chicken_brown",
+    "initialState": "chicken_brown",
+    "sha": "96af6450e459fa5f24230bfdd690f06593c93efa",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/chicken.dm#L2",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Cow"
+    ],
+    "topicIds": [
+      "current-45d4468f98a77c"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/cow",
+    "path": "assets/sprites/current/a7ab45bf19a516d70344.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/cow.dmi",
+    "sheet": "icons/roguetown/mob/monster/cow.dmi",
+    "state": "cow",
+    "initialState": "cow",
+    "sha": "5ab0c9f34f795dff778fdd64b9ac04b3e6e08bb5",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/cow.dm#L2",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
       "Stack of Bones"
     ],
     "topicIds": [
@@ -63311,6 +63357,52 @@
     "sha": "89719cbed7a4fd464dddd94565d3ee9527f1d4ce",
     "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
     "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/objects/items/rogueitems/natural/clothfibersthorn.dm#L522",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Cow (Bull)"
+    ],
+    "topicIds": [
+      "current-4c577cbbe7e399"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/bull",
+    "path": "assets/sprites/current/2d8f6a8eb4bfb22f8080.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/cow.dmi",
+    "sheet": "icons/roguetown/mob/monster/cow.dmi",
+    "state": "bull",
+    "initialState": "bull",
+    "sha": "5ab0c9f34f795dff778fdd64b9ac04b3e6e08bb5",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/cow.dm#L140",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Goat"
+    ],
+    "topicIds": [
+      "current-09fb0de8e4150d"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/goat",
+    "path": "assets/sprites/current/9399bd413ef1db10a712.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/gote.dmi",
+    "sheet": "icons/roguetown/mob/monster/gote.dmi",
+    "state": "goat",
+    "initialState": "goat",
+    "sha": "80c8a28abe5511149c38856bd556dde3bf1cb037",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/goat.dm#L56",
     "nativeSize": [
       32,
       32
@@ -63343,6 +63435,75 @@
   },
   {
     "names": [
+      "Goat (Goatmale)"
+    ],
+    "topicIds": [
+      "current-672b4778b96b8c"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/goatmale",
+    "path": "assets/sprites/current/2e45bad84655d27f594a.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/gote.dmi",
+    "sheet": "icons/roguetown/mob/monster/gote.dmi",
+    "state": "goatmale",
+    "initialState": "goatmale",
+    "sha": "80c8a28abe5511149c38856bd556dde3bf1cb037",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/goat.dm#L194",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Goat (Goatmale Tame)"
+    ],
+    "topicIds": [
+      "current-99cf78c48b9116"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/goatmale/tame",
+    "path": "assets/sprites/current/2e45bad84655d27f594a.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/gote.dmi",
+    "sheet": "icons/roguetown/mob/monster/gote.dmi",
+    "state": "goatmale",
+    "initialState": "goatmale",
+    "sha": "80c8a28abe5511149c38856bd556dde3bf1cb037",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/goat.dm#L252",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Goat (Goat Tame)"
+    ],
+    "topicIds": [
+      "current-aa73920d374580"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/goat/tame",
+    "path": "assets/sprites/current/9399bd413ef1db10a712.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/gote.dmi",
+    "sheet": "icons/roguetown/mob/monster/gote.dmi",
+    "state": "goat",
+    "initialState": "goat",
+    "sha": "80c8a28abe5511149c38856bd556dde3bf1cb037",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/virtues/saddleborn.dm#L27",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
       "Goat Head"
     ],
     "topicIds": [
@@ -63357,6 +63518,75 @@
     "sha": "42ad43669a8bd41c0f86c182bb70037b41a689a8",
     "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
     "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/objects/items/rogueitems/natural/heads.dm#L18",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Goatlet"
+    ],
+    "topicIds": [
+      "current-c828c5ef0256c8"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/goat/goatlet",
+    "path": "assets/sprites/current/e7b8141173b82f27ffc9.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/gote.dmi",
+    "sheet": "icons/roguetown/mob/monster/gote.dmi",
+    "state": "goatlet",
+    "initialState": "goatlet",
+    "sha": "80c8a28abe5511149c38856bd556dde3bf1cb037",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/goat.dm#L126",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Goatlet (Goatletboy)"
+    ],
+    "topicIds": [
+      "current-5dc406a4dc1921"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/goat/goatletboy",
+    "path": "assets/sprites/current/b72e33edac71a64cefe2.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/gote.dmi",
+    "sheet": "icons/roguetown/mob/monster/gote.dmi",
+    "state": "goatletboy",
+    "initialState": "goatletboy",
+    "sha": "80c8a28abe5511149c38856bd556dde3bf1cb037",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/goat.dm#L365",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Swine Hog"
+    ],
+    "topicIds": [
+      "current-00ffc94ab458a6"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/swine/hog",
+    "path": "assets/sprites/current/c521ef08b99c22c74a0f.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/Creechers/icons/piggie.dmi",
+    "sheet": "modular/Creechers/icons/piggie.dmi",
+    "state": "piggie_m",
+    "initialState": "piggie_m",
+    "sha": "d8ad6d65d89fe3351b474293307911103cd1158a",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L136",
     "nativeSize": [
       32,
       32
@@ -63389,6 +63619,75 @@
   },
   {
     "names": [
+      "Swine Hog (Tame)"
+    ],
+    "topicIds": [
+      "current-513afcb2f5d1bc"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/swine/hog/tame",
+    "path": "assets/sprites/current/c521ef08b99c22c74a0f.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/Creechers/icons/piggie.dmi",
+    "sheet": "modular/Creechers/icons/piggie.dmi",
+    "state": "piggie_m",
+    "initialState": "piggie_m",
+    "sha": "d8ad6d65d89fe3351b474293307911103cd1158a",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L293",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Swine Sow"
+    ],
+    "topicIds": [
+      "current-d2b189c79bf6f3"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/swine",
+    "path": "assets/sprites/current/b94a8dbd7493227d335a.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/Creechers/icons/piggie.dmi",
+    "sheet": "modular/Creechers/icons/piggie.dmi",
+    "state": "piggie_f",
+    "initialState": "piggie_f",
+    "sha": "d8ad6d65d89fe3351b474293307911103cd1158a",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L1",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Chained Minotaur"
+    ],
+    "topicIds": [
+      "current-5a7fe008de814d"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur/wounded/chained",
+    "path": "assets/sprites/current/7cc58485ccc5a7734105.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/newminotaur.dmi",
+    "sheet": "modular_hearthstone/icons/mob/newminotaur.dmi",
+    "state": "chainedminotaur",
+    "initialState": "chainedminotaur",
+    "sha": "de048580b7708bdf24285a56f7a578f2af2e6d5d",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L209",
+    "nativeSize": [
+      64,
+      64
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
       "Minotaur Head"
     ],
     "topicIds": [
@@ -63403,6 +63702,489 @@
     "sha": "42ad43669a8bd41c0f86c182bb70037b41a689a8",
     "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
     "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/objects/items/rogueitems/natural/heads.dm#L86",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Minotaur"
+    ],
+    "topicIds": [
+      "current-157aaa2a9509de"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur",
+    "path": "assets/sprites/current/676fe8ecc98c3249f760.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/newminotaur.dmi",
+    "sheet": "modular_hearthstone/icons/mob/newminotaur.dmi",
+    "state": "MinotaurMale",
+    "initialState": "MinotaurMale",
+    "sha": "de048580b7708bdf24285a56f7a578f2af2e6d5d",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L1",
+    "nativeSize": [
+      64,
+      64
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Minotaur (Minotaur Female)"
+    ],
+    "topicIds": [
+      "current-6d7ca375e9d81e"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur/female",
+    "path": "assets/sprites/current/894f849abbe594579ded.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/newminotaur.dmi",
+    "sheet": "modular_hearthstone/icons/mob/newminotaur.dmi",
+    "state": "MinotaurFem",
+    "initialState": "MinotaurFem",
+    "sha": "de048580b7708bdf24285a56f7a578f2af2e6d5d",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L73",
+    "nativeSize": [
+      64,
+      64
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Minotaur (Axe)"
+    ],
+    "topicIds": [
+      "current-ff782d0d28901a"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur/axe",
+    "path": "assets/sprites/current/c1e17f7b6d4db5c2154f.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/newminotaur.dmi",
+    "sheet": "modular_hearthstone/icons/mob/newminotaur.dmi",
+    "state": "MinotaurMale_Axe",
+    "initialState": "MinotaurMale_Axe",
+    "sha": "de048580b7708bdf24285a56f7a578f2af2e6d5d",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L78",
+    "nativeSize": [
+      64,
+      64
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Minotaur (Axe Female)"
+    ],
+    "topicIds": [
+      "current-3d635cda21b4ce"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur/axe/female",
+    "path": "assets/sprites/current/d18892d00ed41bfe59d7.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/newminotaur.dmi",
+    "sheet": "modular_hearthstone/icons/mob/newminotaur.dmi",
+    "state": "MinotaurFem_Axe",
+    "initialState": "MinotaurFem_Axe",
+    "sha": "de048580b7708bdf24285a56f7a578f2af2e6d5d",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L87",
+    "nativeSize": [
+      64,
+      64
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Minotaur (Original)"
+    ],
+    "topicIds": [
+      "current-d40dcdd6c7e001"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur/original",
+    "path": "assets/sprites/current/676fe8ecc98c3249f760.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/newminotaur.dmi",
+    "sheet": "modular_hearthstone/icons/mob/newminotaur.dmi",
+    "state": "MinotaurMale",
+    "initialState": "MinotaurMale",
+    "sha": "de048580b7708bdf24285a56f7a578f2af2e6d5d",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L189",
+    "nativeSize": [
+      64,
+      64
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Orc Marauder"
+    ],
+    "topicIds": [
+      "current-e7a82a3b013582"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc_marauder",
+    "path": "assets/sprites/current/b7443b19bed859229349.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "orcmarauder",
+    "initialState": "orcmarauder",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L63",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Orc Marauder (Spear)"
+    ],
+    "topicIds": [
+      "current-f9f4ebca1b7f40"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc_marauder/spear",
+    "path": "assets/sprites/current/37e75c6b16e19a057c55.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "orcmarauder_spear",
+    "initialState": "orcmarauder_spear",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L79",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Orc Marauder (Ravager)"
+    ],
+    "topicIds": [
+      "current-bfcd263559e8d8"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc_marauder/ravager",
+    "path": "assets/sprites/current/8c9d8631107fa94e0860.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "orcravager",
+    "initialState": "orcravager",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L89",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Orc Marauder (Orc Marauder Event)"
+    ],
+    "topicIds": [
+      "current-9292d50585a8cd"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc_marauder/event",
+    "path": "assets/sprites/current/b7443b19bed859229349.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "orcmarauder",
+    "initialState": "orcmarauder",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L247",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Orc Marauder (Spear Event)"
+    ],
+    "topicIds": [
+      "current-b6b4a0c61380aa"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc_marauder/spear/event",
+    "path": "assets/sprites/current/37e75c6b16e19a057c55.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "orcmarauder_spear",
+    "initialState": "orcmarauder_spear",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L249",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Orc Marauder (Ravager Event)"
+    ],
+    "topicIds": [
+      "current-e076f61e20a635"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc_marauder/ravager/event",
+    "path": "assets/sprites/current/8c9d8631107fa94e0860.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "orcravager",
+    "initialState": "orcravager",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L251",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Savage Orc"
+    ],
+    "topicIds": [
+      "current-4c7fc87045a2ea"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc",
+    "path": "assets/sprites/current/fbf805d9fd474fba139d.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "savageorc",
+    "initialState": "savageorc",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L1",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Savage Orc (2)"
+    ],
+    "topicIds": [
+      "current-ca88913f2624a1"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc2",
+    "path": "assets/sprites/current/c1e58d191bec4fa723c9.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "savageorc2",
+    "initialState": "savageorc2",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L55",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Savage Orc (Spear)"
+    ],
+    "topicIds": [
+      "current-fd5681c98adfd5"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/spear",
+    "path": "assets/sprites/current/d42cfb9109088e1a31dd.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "savageorc_spear",
+    "initialState": "savageorc_spear",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L103",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Savage Orc (Spear 2)"
+    ],
+    "topicIds": [
+      "current-6f6325881923bf"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/spear2",
+    "path": "assets/sprites/current/e1a5aba05ffe53f250b0.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "savageorc_spear2",
+    "initialState": "savageorc_spear2",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L122",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Savage Orc (Orc Event)"
+    ],
+    "topicIds": [
+      "current-c81919b0e15f17"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/event",
+    "path": "assets/sprites/current/fbf805d9fd474fba139d.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "savageorc",
+    "initialState": "savageorc",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L243",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Savage Orc (Orc 2 Event)"
+    ],
+    "topicIds": [
+      "current-98cad57428ea72"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/orc2/event",
+    "path": "assets/sprites/current/c1e58d191bec4fa723c9.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "savageorc2",
+    "initialState": "savageorc2",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L245",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Savage Orc (Spear Event)"
+    ],
+    "topicIds": [
+      "current-977f290d4d36ee"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/spear/event",
+    "path": "assets/sprites/current/d42cfb9109088e1a31dd.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "savageorc_spear",
+    "initialState": "savageorc_spear",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L253",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Savage Orc (Spear 2 Event)"
+    ],
+    "topicIds": [
+      "current-23638012608b13"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/spear2/event",
+    "path": "assets/sprites/current/e1a5aba05ffe53f250b0.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "savageorc_spear2",
+    "initialState": "savageorc_spear2",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L255",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Savage Orc Archer"
+    ],
+    "topicIds": [
+      "current-9290ad432d27c0"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/ranged",
+    "path": "assets/sprites/current/7370194a0ebc6709dbfc.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "orcbow",
+    "initialState": "orcbow",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L207",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Savage Orc Archer (Event)"
+    ],
+    "topicIds": [
+      "current-ed8d1e38f54878"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/orc/ranged/event",
+    "path": "assets/sprites/current/7370194a0ebc6709dbfc.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "sheet": "modular_hearthstone/icons/mob/simple_orcs.dmi",
+    "state": "orcbow",
+    "initialState": "orcbow",
+    "sha": "996781cc147722a51d49109c1833f2a2b878111b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm#L258",
     "nativeSize": [
       32,
       32
@@ -63429,6 +64211,29 @@
     "nativeSize": [
       32,
       32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "White Stag"
+    ],
+    "topicIds": [
+      "current-0ca738c87c7ac1"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/white_stag_corpse",
+    "path": "assets/sprites/current/b44d20b5e69372e4d906.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/mob/unique_shapeshifts/white_stag_shape.dmi",
+    "sheet": "icons/mob/unique_shapeshifts/white_stag_shape.dmi",
+    "state": "stag",
+    "initialState": "stag",
+    "sha": "c577702af41089f4ddbb60b1905121fc6581cd99",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/white_stag.dm#L189",
+    "nativeSize": [
+      96,
+      96
     ],
     "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
     "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
@@ -63527,6 +64332,121 @@
   },
   {
     "names": [
+      "Wounded Minotaur"
+    ],
+    "topicIds": [
+      "current-28ad1674d1d1bb"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur/wounded",
+    "path": "assets/sprites/current/c5eb59819db1289bcda9.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/newminotaur.dmi",
+    "sheet": "modular_hearthstone/icons/mob/newminotaur.dmi",
+    "state": "wminotaur",
+    "initialState": "wminotaur",
+    "sha": "de048580b7708bdf24285a56f7a578f2af2e6d5d",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L194",
+    "nativeSize": [
+      64,
+      64
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Wounded Minotaur (Axe Wounded)"
+    ],
+    "topicIds": [
+      "current-d5fd3a0412f8cb"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/minotaur/axe/wounded",
+    "path": "assets/sprites/current/df504113906a041132eb.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/newminotaur.dmi",
+    "sheet": "modular_hearthstone/icons/mob/newminotaur.dmi",
+    "state": "wminotaur_axe",
+    "initialState": "wminotaur_axe",
+    "sha": "de048580b7708bdf24285a56f7a578f2af2e6d5d",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/minotaur.dm#L201",
+    "nativeSize": [
+      64,
+      64
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Antlion"
+    ],
+    "topicIds": [
+      "current-dbc1b18dc3f170"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/antlion",
+    "path": "assets/sprites/current/041df6a8a0939bbc1dd8.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/antlion.dmi",
+    "sheet": "icons/roguetown/mob/monster/antlion.dmi",
+    "state": "antlion",
+    "initialState": "antlion",
+    "sha": "8a6a0d2846699ab9d093e0cf37882960caee59b6",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/game/antlion.dm#L1",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Antlion (Tame)"
+    ],
+    "topicIds": [
+      "current-64735e533b76d2"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/antlion/tame",
+    "path": "assets/sprites/current/041df6a8a0939bbc1dd8.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/antlion.dmi",
+    "sheet": "icons/roguetown/mob/monster/antlion.dmi",
+    "state": "antlion",
+    "initialState": "antlion",
+    "sha": "8a6a0d2846699ab9d093e0cf37882960caee59b6",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/game/antlion.dm#L55",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Aragn"
+    ],
+    "topicIds": [
+      "current-502423703cc2fe"
+    ],
+    "type": "/mob/living/simple_animal/hostile/rogue/mirespider_paralytic",
+    "path": "assets/sprites/current/90264eec7c55e7847c8e.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/mirespider_small.dmi",
+    "sheet": "modular_hearthstone/icons/mob/mirespider_small.dmi",
+    "state": "aragn",
+    "initialState": "aragn",
+    "sha": "2c1407c9ef6f0a1298aecf101d28d51bbe0ef475",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm#L262",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
       "Aragn Head"
     ],
     "topicIds": [
@@ -63541,6 +64461,75 @@
     "sha": "42ad43669a8bd41c0f86c182bb70037b41a689a8",
     "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
     "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/objects/items/rogueitems/natural/heads.dm#L146",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Aragn (Angry)"
+    ],
+    "topicIds": [
+      "current-99af6473e61421"
+    ],
+    "type": "/mob/living/simple_animal/hostile/rogue/mirespider_paralytic/angry",
+    "path": "assets/sprites/current/90264eec7c55e7847c8e.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/mirespider_small.dmi",
+    "sheet": "modular_hearthstone/icons/mob/mirespider_small.dmi",
+    "state": "aragn",
+    "initialState": "aragn",
+    "sha": "2c1407c9ef6f0a1298aecf101d28d51bbe0ef475",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm#L331",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Bauson"
+    ],
+    "topicIds": [
+      "current-3ffc2d4e969af6"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/wolf/badger",
+    "path": "assets/sprites/current/edb78ab30c13ee6436b3.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/badger.dmi",
+    "sheet": "icons/roguetown/mob/monster/badger.dmi",
+    "state": "badger",
+    "initialState": "badger",
+    "sha": "0d96ab621eb06b6a69a3267baf469494d44c7fb4",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/badger.dm#L2",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Beespider"
+    ],
+    "topicIds": [
+      "current-bf44832781b952"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/spider",
+    "path": "assets/sprites/current/d9dbeb3526b99b4dce91.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/spider.dmi",
+    "sheet": "icons/roguetown/mob/monster/spider.dmi",
+    "state": "honeys",
+    "initialState": "honeys",
+    "sha": "b07ed97fcd107fcad7dc25510e30495b1b8e5b18",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/honeyspider.dm#L1",
     "nativeSize": [
       32,
       32
@@ -63596,6 +64585,29 @@
   },
   {
     "names": [
+      "Bog Troll"
+    ],
+    "topicIds": [
+      "current-3d39437410ec51"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/troll/bog",
+    "path": "assets/sprites/current/4240b49670d5de8b052b.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/trolls/trolls.dmi",
+    "sheet": "icons/roguetown/mob/monster/trolls/trolls.dmi",
+    "state": "troll",
+    "initialState": "troll",
+    "sha": "498e3ff3021135953c1742ee6eabe78b5211b059",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/trolls/trollbog.dm#L1",
+    "nativeSize": [
+      64,
+      64
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
       "Troll Head"
     ],
     "topicIds": [
@@ -63619,6 +64631,29 @@
   },
   {
     "names": [
+      "Bramblesnout"
+    ],
+    "topicIds": [
+      "current-dbba7e77dec1a4"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/boar",
+    "path": "assets/sprites/current/f40501365812a234c8bc.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/boar.dmi",
+    "sheet": "icons/roguetown/mob/monster/boar.dmi",
+    "state": "boar",
+    "initialState": "boar",
+    "sha": "7c812c41a18f4b4a6a68c9b0a78df582af5d1659",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/boar.dm#L1",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
       "Boar Head"
     ],
     "topicIds": [
@@ -63633,6 +64668,29 @@
     "sha": "42ad43669a8bd41c0f86c182bb70037b41a689a8",
     "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
     "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/objects/items/rogueitems/natural/heads.dm#L56",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Cabbit"
+    ],
+    "topicIds": [
+      "current-1414fff7d6c6cf"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mudcrab/cabbit",
+    "path": "assets/sprites/current/1062254b6aead5526e5b.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/cabbit.dmi",
+    "sheet": "icons/roguetown/mob/cabbit.dmi",
+    "state": "cabbit",
+    "initialState": "cabbit",
+    "sha": "f2aa71920c7ad45899f1dde912f119db906417cb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/cabbit.dm#L1",
     "nativeSize": [
       32,
       32
@@ -63665,6 +64723,167 @@
   },
   {
     "names": [
+      "Calf"
+    ],
+    "topicIds": [
+      "current-a265486131c5cb"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/cow/cowlet",
+    "path": "assets/sprites/current/276bce12c236e99d926f.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/cow.dmi",
+    "sheet": "icons/roguetown/mob/monster/cow.dmi",
+    "state": "cowlet",
+    "initialState": "cowlet",
+    "sha": "5ab0c9f34f795dff778fdd64b9ac04b3e6e08bb5",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/cow.dm#L62",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Calf (Bullet)"
+    ],
+    "topicIds": [
+      "current-e0e065d2f46934"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/cow/bullet",
+    "path": "assets/sprites/current/8fea872a37061f12db17.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/cow.dmi",
+    "sheet": "icons/roguetown/mob/monster/cow.dmi",
+    "state": "bullet",
+    "initialState": "bullet",
+    "sha": "5ab0c9f34f795dff778fdd64b9ac04b3e6e08bb5",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/cow.dm#L243",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Camel"
+    ],
+    "topicIds": [
+      "current-c0298feaa8c291"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/camel",
+    "path": "assets/sprites/current/e7fecd31a6b722b50b54.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_deserttown/icons/camel.dmi",
+    "sheet": "modular_deserttown/icons/camel.dmi",
+    "state": "camel",
+    "initialState": "camel",
+    "sha": "8aa3be72e727d3aaf590357f23de1fa2f8f5c6e2",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_deserttown/camel.dm#L38",
+    "nativeSize": [
+      48,
+      48
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Camel (Tame)"
+    ],
+    "topicIds": [
+      "current-cb0f5d608dffd7"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/camel/tame",
+    "path": "assets/sprites/current/e7fecd31a6b722b50b54.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_deserttown/icons/camel.dmi",
+    "sheet": "modular_deserttown/icons/camel.dmi",
+    "state": "camel",
+    "initialState": "camel",
+    "sha": "8aa3be72e727d3aaf590357f23de1fa2f8f5c6e2",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_deserttown/camel.dm#L108",
+    "nativeSize": [
+      48,
+      48
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Cat"
+    ],
+    "topicIds": [
+      "current-66fdc94800300a"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/cat",
+    "path": "assets/sprites/current/b44b059f50ae54a45c38.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/mob/pets.dmi",
+    "sheet": "icons/mob/pets.dmi",
+    "state": "cat",
+    "initialState": "cat",
+    "sha": "2589c7ff8e45d5e56dedd3ca64003d9d4bed1ae9",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/cat.dm#L1",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Cave Troll"
+    ],
+    "topicIds": [
+      "current-c08755d65bdf1a"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/troll/cave",
+    "path": "assets/sprites/current/19245904c45d3c31b396.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/trolls/troll_cave.dmi",
+    "sheet": "icons/roguetown/mob/monster/trolls/troll_cave.dmi",
+    "state": "troll",
+    "initialState": "troll",
+    "sha": "a12420f7b9c2252573487321a63ec29058f33e54",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/trolls/trollcave.dm#L2",
+    "nativeSize": [
+      64,
+      64
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Chest (Mimic)"
+    ],
+    "topicIds": [
+      "current-4860f188011d32"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mimic",
+    "path": "assets/sprites/current/0517d9136b42328b443f.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/mimic.dmi",
+    "sheet": "icons/roguetown/mob/monster/mimic.dmi",
+    "state": "mimicopen",
+    "initialState": "mimicopen",
+    "sha": "f91056310ec6bcca1aea2ae79f5fef83712481aa",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/mimic.dm#L3",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
       "Valuable Jewelry Spawner"
     ],
     "topicIds": [
@@ -63688,6 +64907,121 @@
   },
   {
     "names": [
+      "Chest (Gold)"
+    ],
+    "topicIds": [
+      "current-a690cce4b3ae67"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mimic/gold",
+    "path": "assets/sprites/current/0517d9136b42328b443f.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/mimic.dmi",
+    "sheet": "icons/roguetown/mob/monster/mimic.dmi",
+    "state": "mimicopen",
+    "initialState": "mimicopen",
+    "sha": "f91056310ec6bcca1aea2ae79f5fef83712481aa",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/mimic.dm#L137",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Deadite Saiga"
+    ],
+    "topicIds": [
+      "current-5f9ae286b52187"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga/undead",
+    "path": "assets/sprites/current/eb28f68060d4dcc71439.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/saiga_undead.dmi",
+    "sheet": "modular_hearthstone/icons/mob/saiga_undead.dmi",
+    "state": "saiga",
+    "initialState": "saiga",
+    "sha": "7424b6450c796bdffd8f722dc3b596ea52581051",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/undead_saiga.dm#L1",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Direbear"
+    ],
+    "topicIds": [
+      "current-a4387bf42bad17"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/direbear",
+    "path": "assets/sprites/current/81705c0491d3fed8b7b4.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/direbear.dmi",
+    "sheet": "icons/roguetown/mob/monster/direbear.dmi",
+    "state": "direbear",
+    "initialState": "direbear",
+    "sha": "2646b598bcd5b67ee7ed6743641a1eb63df27aaa",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/direbear.dm#L1",
+    "nativeSize": [
+      64,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Dragon"
+    ],
+    "topicIds": [
+      "current-5affeff253e348"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/dragon",
+    "path": "assets/sprites/current/b3e8bff0aa7e3f7faf1b.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/mob/96x96/ratwood_dragon.dmi",
+    "sheet": "modular/icons/mob/96x96/ratwood_dragon.dmi",
+    "state": "dragon",
+    "initialState": "dragon",
+    "sha": "de530847d1ea893e94797739689cf3e7d7c8c41c",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/dragon.dm#L1",
+    "nativeSize": [
+      96,
+      96
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Dragon Broodmother"
+    ],
+    "topicIds": [
+      "current-41e74efd167d33"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/dragon/broodmother",
+    "path": "assets/sprites/current/b3e8bff0aa7e3f7faf1b.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/icons/mob/96x96/ratwood_dragon.dmi",
+    "sheet": "modular/icons/mob/96x96/ratwood_dragon.dmi",
+    "state": "dragon",
+    "initialState": "dragon",
+    "sha": "de530847d1ea893e94797739689cf3e7d7c8c41c",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/dragon.dm#L213",
+    "nativeSize": [
+      96,
+      96
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
       "Broodmother Head"
     ],
     "topicIds": [
@@ -63704,6 +65038,351 @@
     "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/objects/items/rogueitems/natural/heads.dm#L105",
     "nativeSize": [
       32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Drider Spider"
+    ],
+    "topicIds": [
+      "current-259d5a975ddf65"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/drider",
+    "path": "assets/sprites/current/acefb758aa411b41703b.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/drider.dmi",
+    "sheet": "icons/roguetown/mob/monster/drider.dmi",
+    "state": "drider",
+    "initialState": "drider",
+    "sha": "c68955b554249a4673cdc75faa74a79a70465457",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/game/drider.dm#L1",
+    "nativeSize": [
+      64,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Drider Spider (Tame)"
+    ],
+    "topicIds": [
+      "current-6a37f62fcf6860"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/drider/tame",
+    "path": "assets/sprites/current/acefb758aa411b41703b.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/drider.dmi",
+    "sheet": "icons/roguetown/mob/monster/drider.dmi",
+    "state": "drider",
+    "initialState": "drider",
+    "sha": "c68955b554249a4673cdc75faa74a79a70465457",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/game/drider.dm#L43",
+    "nativeSize": [
+      64,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Foal (Foal White Male)"
+    ],
+    "topicIds": [
+      "current-3a6ae833b15386"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal/white_male",
+    "path": "assets/sprites/current/f85c11f174ce3cc6c282.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "foalwhite",
+    "initialState": "foalwhite",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L156",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Foal (Foal White Female)"
+    ],
+    "topicIds": [
+      "current-74c851220e1cdd"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal/white_female",
+    "path": "assets/sprites/current/f85c11f174ce3cc6c282.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "foalwhite",
+    "initialState": "foalwhite",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L167",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Foal (Foal Brown Male)"
+    ],
+    "topicIds": [
+      "current-e1a2339920d53c"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal/brown_male",
+    "path": "assets/sprites/current/29470b2674136d49cd99.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "foalbrown",
+    "initialState": "foalbrown",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L177",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Foal (Foal Brown Female)"
+    ],
+    "topicIds": [
+      "current-44ec3b1a5e32a5"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal/brown_female",
+    "path": "assets/sprites/current/29470b2674136d49cd99.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "foalbrown",
+    "initialState": "foalbrown",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L188",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Foal (Foal Black Male)"
+    ],
+    "topicIds": [
+      "current-307ba043b26e3c"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal/black_male",
+    "path": "assets/sprites/current/6987c1ce0e18fa08a38c.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "foalblack",
+    "initialState": "foalblack",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L198",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Foal (Foal Black Female)"
+    ],
+    "topicIds": [
+      "current-e27fc968084963"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal/black_female",
+    "path": "assets/sprites/current/6987c1ce0e18fa08a38c.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "foalblack",
+    "initialState": "foalblack",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L209",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Fogbeast Colt"
+    ],
+    "topicIds": [
+      "current-359d8a5f70b255"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fogbeast/kid/male",
+    "path": "assets/sprites/current/f6137205a8a3520edeac.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/fogbeast.dmi",
+    "sheet": "icons/roguetown/mob/monster/fogbeast.dmi",
+    "state": "foggie",
+    "initialState": "foggie",
+    "sha": "492f17630c70466c1cf2fb58a82825be068935be",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/fogbeast.dm#L273",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Fogbeast Filly"
+    ],
+    "topicIds": [
+      "current-04e5591857bd87"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fogbeast/kid",
+    "path": "assets/sprites/current/f6137205a8a3520edeac.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/fogbeast.dmi",
+    "sheet": "icons/roguetown/mob/monster/fogbeast.dmi",
+    "state": "foggie",
+    "initialState": "foggie",
+    "sha": "492f17630c70466c1cf2fb58a82825be068935be",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/fogbeast.dm#L246",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Fogbeast Mare"
+    ],
+    "topicIds": [
+      "current-4c3f70e47a0823"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fogbeast",
+    "path": "assets/sprites/current/eef557e27be5152432b0.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/fogbeast.dmi",
+    "sheet": "icons/roguetown/mob/monster/fogbeast.dmi",
+    "state": "fogbeast",
+    "initialState": "fogbeast",
+    "sha": "492f17630c70466c1cf2fb58a82825be068935be",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/fogbeast.dm#L3",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Fogbeast Mare (Tame)"
+    ],
+    "topicIds": [
+      "current-b24824e53068ce"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fogbeast/tame",
+    "path": "assets/sprites/current/eef557e27be5152432b0.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/fogbeast.dmi",
+    "sheet": "icons/roguetown/mob/monster/fogbeast.dmi",
+    "state": "fogbeast",
+    "initialState": "fogbeast",
+    "sha": "492f17630c70466c1cf2fb58a82825be068935be",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/fogbeast.dm#L67",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Fogbeast Stallion"
+    ],
+    "topicIds": [
+      "current-b388c18cff0853"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fogbeast/male",
+    "path": "assets/sprites/current/eef557e27be5152432b0.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/fogbeast.dmi",
+    "sheet": "icons/roguetown/mob/monster/fogbeast.dmi",
+    "state": "fogbeast",
+    "initialState": "fogbeast",
+    "sha": "492f17630c70466c1cf2fb58a82825be068935be",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/fogbeast.dm#L232",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Fogbeast Stallion (Tame)"
+    ],
+    "topicIds": [
+      "current-2dffb9aa658dea"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fogbeast/male/tame",
+    "path": "assets/sprites/current/eef557e27be5152432b0.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/fogbeast.dmi",
+    "sheet": "icons/roguetown/mob/monster/fogbeast.dmi",
+    "state": "fogbeast",
+    "initialState": "fogbeast",
+    "sha": "492f17630c70466c1cf2fb58a82825be068935be",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/fogbeast.dm#L236",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Fretensis"
+    ],
+    "topicIds": [
+      "current-31fc955445fede"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/bigrat/gethsmane",
+    "path": "assets/sprites/current/be340edd72ef4cc94413.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/bigrat.dmi",
+    "sheet": "icons/roguetown/mob/monster/bigrat.dmi",
+    "state": "rat",
+    "initialState": "rat",
+    "sha": "7287dd83c326e5f1dca58780694415bb65ce9e2b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/gethsmane.dm#L1",
+    "nativeSize": [
+      64,
       32
     ],
     "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
@@ -63757,6 +65436,29 @@
   },
   {
     "names": [
+      "Giant Woolly Chafer Beetle"
+    ],
+    "topicIds": [
+      "current-b458b0766be20c"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/beetle",
+    "path": "assets/sprites/current/f17395ca50bf9124e186.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/beetle.dmi",
+    "sheet": "icons/roguetown/mob/monster/beetle.dmi",
+    "state": "cuddlebug",
+    "initialState": "cuddlebug",
+    "sha": "0f473af60a87e3203d96c7b0639fbcbf74b22fad",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/beetle.dm#L1",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
       "Beetle Chitin Plate"
     ],
     "topicIds": [
@@ -63771,6 +65473,535 @@
     "sha": "d71c1358cbb6b0db08d93a39949d89a28c73e834",
     "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
     "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/objects/items/rogueitems/gems.dm#L145",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Giant Woolly Chafer Beetle (Tame)"
+    ],
+    "topicIds": [
+      "current-3362c449c7c08d"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/beetle/tame",
+    "path": "assets/sprites/current/f17395ca50bf9124e186.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/beetle.dmi",
+    "sheet": "icons/roguetown/mob/monster/beetle.dmi",
+    "state": "cuddlebug",
+    "initialState": "cuddlebug",
+    "sha": "0f473af60a87e3203d96c7b0639fbcbf74b22fad",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/beetle.dm#L109",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Headless"
+    ],
+    "topicIds": [
+      "current-37b953df86cf0f"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/headless",
+    "path": "assets/sprites/current/c25e793c8c07e19f5664.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/lamia.dmi",
+    "sheet": "icons/roguetown/mob/monster/lamia.dmi",
+    "state": "headless",
+    "initialState": "headless",
+    "sha": "9c47d6455d2b5673d32b472bde4cd2566708cc19",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/headless.dm#L2",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Horse"
+    ],
+    "topicIds": [
+      "current-6a392ccaca357f"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse",
+    "path": "assets/sprites/current/5851f2cb4effb900b6e4.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "horsewhite",
+    "initialState": "horsewhite",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L1",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Horse (Male)"
+    ],
+    "topicIds": [
+      "current-ddf4b80016da0e"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/male",
+    "path": "assets/sprites/current/5851f2cb4effb900b6e4.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "horsewhite",
+    "initialState": "horsewhite",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L48",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Horse (Male White)"
+    ],
+    "topicIds": [
+      "current-4b70dae03706c8"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/male/white",
+    "path": "assets/sprites/current/5851f2cb4effb900b6e4.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "horsewhite",
+    "initialState": "horsewhite",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L59",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Horse (Horse White)"
+    ],
+    "topicIds": [
+      "current-5cd10f40984e0c"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/white",
+    "path": "assets/sprites/current/5851f2cb4effb900b6e4.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "horsewhite",
+    "initialState": "horsewhite",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L62",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Horse (Male Brown)"
+    ],
+    "topicIds": [
+      "current-11951982783471"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/male/brown",
+    "path": "assets/sprites/current/b26ac5a29f17f56abf84.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "horsebrown",
+    "initialState": "horsebrown",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L75",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Horse (Horse Brown)"
+    ],
+    "topicIds": [
+      "current-a939115ffd766e"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/brown",
+    "path": "assets/sprites/current/b26ac5a29f17f56abf84.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "horsebrown",
+    "initialState": "horsebrown",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L85",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Horse (Male Black)"
+    ],
+    "topicIds": [
+      "current-3d1b33873e1f2a"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/male/black",
+    "path": "assets/sprites/current/6fd823f7604c649dd1f9.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "horseblack",
+    "initialState": "horseblack",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L98",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Horse (Horse Black)"
+    ],
+    "topicIds": [
+      "current-1e3fd6dfe76c94"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/black",
+    "path": "assets/sprites/current/6fd823f7604c649dd1f9.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "horseblack",
+    "initialState": "horseblack",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L108",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Horse (White / Tame)"
+    ],
+    "topicIds": [
+      "current-9c78ffb7728f7b"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/male/white/tame",
+    "path": "assets/sprites/current/5851f2cb4effb900b6e4.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "horsewhite",
+    "initialState": "horsewhite",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L224",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Horse (White / Tame)"
+    ],
+    "topicIds": [
+      "current-b66fa7304ffbae"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/white/tame",
+    "path": "assets/sprites/current/5851f2cb4effb900b6e4.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "horsewhite",
+    "initialState": "horsewhite",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L227",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Horse (Brown / Tame)"
+    ],
+    "topicIds": [
+      "current-23b7d2ca24baca"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/male/brown/tame",
+    "path": "assets/sprites/current/b26ac5a29f17f56abf84.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "horsebrown",
+    "initialState": "horsebrown",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L242",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Horse (Brown / Tame)"
+    ],
+    "topicIds": [
+      "current-7bb293fecd9bdf"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/brown/tame",
+    "path": "assets/sprites/current/b26ac5a29f17f56abf84.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "horsebrown",
+    "initialState": "horsebrown",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L245",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Horse (Black / Tame)"
+    ],
+    "topicIds": [
+      "current-a459f95adbd90f"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/male/black/tame",
+    "path": "assets/sprites/current/6fd823f7604c649dd1f9.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "horseblack",
+    "initialState": "horseblack",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L260",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Horse (Black / Tame)"
+    ],
+    "topicIds": [
+      "current-145e6118fc2f56"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/horse/black/tame",
+    "path": "assets/sprites/current/6fd823f7604c649dd1f9.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/icons/mob/horse.dmi",
+    "sheet": "modular_helmsguard/icons/mob/horse.dmi",
+    "state": "horseblack",
+    "initialState": "horseblack",
+    "sha": "3f60222d1bfe33d4f4b84dabc2bde68dfdf1276e",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_helmsguard/code/modules/mobs/farm/horse.dm#L263",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Hyena"
+    ],
+    "topicIds": [
+      "current-dced3eb05597b4"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/hyena",
+    "path": "assets/sprites/current/4ef6a23a418f158b5dee.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_deserttown/icons/Hyena.dmi",
+    "sheet": "modular_deserttown/icons/Hyena.dmi",
+    "state": "yeen",
+    "initialState": "yeen",
+    "sha": "c1f235c0d6feabaaf974915c783141893a0390ed",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_deserttown/hyena.dm#L1",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Lamia"
+    ],
+    "topicIds": [
+      "current-03436cb9d24a25"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/lamia",
+    "path": "assets/sprites/current/f7458d3973d0a29d11d5.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/lamia.dmi",
+    "sheet": "icons/roguetown/mob/monster/lamia.dmi",
+    "state": "lamia_f",
+    "initialState": "lamia_f",
+    "sha": "9c47d6455d2b5673d32b472bde4cd2566708cc19",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/lamia.dm#L1",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Lesser Cabbit"
+    ],
+    "topicIds": [
+      "current-4626ef1af1bfff"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mudcrab/cabbit/witch_shifted",
+    "path": "assets/sprites/current/1062254b6aead5526e5b.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/cabbit.dmi",
+    "sheet": "icons/roguetown/mob/cabbit.dmi",
+    "state": "cabbit",
+    "initialState": "cabbit",
+    "sha": "f2aa71920c7ad45899f1dde912f119db906417cb",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L322",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Lesser Vernard"
+    ],
+    "topicIds": [
+      "current-1cafb27391f520"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fox/witch_shifted",
+    "path": "assets/sprites/current/a60c9ce23a266b3d1944.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/fox.dmi",
+    "sheet": "icons/roguetown/mob/monster/fox.dmi",
+    "state": "fox",
+    "initialState": "fox",
+    "sha": "134349993dcef67f9282b46da18e85131f5bcd27",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L299",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Lesser Volf"
+    ],
+    "topicIds": [
+      "current-584d49692e08a8"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/wolf/witch_shifted",
+    "path": "assets/sprites/current/85fe628c7e3582ff8407.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/vol.dmi",
+    "sheet": "icons/roguetown/mob/monster/vol.dmi",
+    "state": "vv",
+    "initialState": "vv",
+    "sha": "c9ee0b78ce88e9fe27ceeeab9cfb0a421ea54cdd",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L243",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Lynx"
+    ],
+    "topicIds": [
+      "current-c2cb5fa9512c6e"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/wolf/bobcat",
+    "path": "assets/sprites/current/b51d678a63de29cff0bf.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/bobcat.dmi",
+    "sheet": "icons/roguetown/mob/monster/bobcat.dmi",
+    "state": "bobcat",
+    "initialState": "bobcat",
+    "sha": "f15f3e4529d16269a7520ff032976f20aac0e14a",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/bobcat.dm#L2",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Mire Crawler"
+    ],
+    "topicIds": [
+      "current-ef9d1cf3ea1eb9"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mirespider",
+    "path": "assets/sprites/current/4ee345941de961bdb5d4.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/mirespider_small.dmi",
+    "sheet": "modular_hearthstone/icons/mob/mirespider_small.dmi",
+    "state": "crawler",
+    "initialState": "crawler",
+    "sha": "2c1407c9ef6f0a1298aecf101d28d51bbe0ef475",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm#L1",
     "nativeSize": [
       32,
       32
@@ -63803,6 +66034,52 @@
   },
   {
     "names": [
+      "Mire Crawler (Angry)"
+    ],
+    "topicIds": [
+      "current-5403dbd77e2de3"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mirespider/angry",
+    "path": "assets/sprites/current/4ee345941de961bdb5d4.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/mirespider_small.dmi",
+    "sheet": "modular_hearthstone/icons/mob/mirespider_small.dmi",
+    "state": "crawler",
+    "initialState": "crawler",
+    "sha": "2c1407c9ef6f0a1298aecf101d28d51bbe0ef475",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm#L328",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Mire Lurker"
+    ],
+    "topicIds": [
+      "current-f22da967c1f0cc"
+    ],
+    "type": "/mob/living/simple_animal/hostile/rogue/mirespider_lurker",
+    "path": "assets/sprites/current/0530878f42ae2aa0ff96.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/mirespider_big.dmi",
+    "sheet": "modular_hearthstone/icons/mob/mirespider_big.dmi",
+    "state": "lurker",
+    "initialState": "lurker",
+    "sha": "81bb30b98ffbb82b4139d80dce7e16a1bb701159",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm#L147",
+    "nativeSize": [
+      40,
+      40
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
       "Mire Lurker Head"
     ],
     "topicIds": [
@@ -63820,6 +66097,52 @@
     "nativeSize": [
       32,
       32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Mire Lurker (Angry)"
+    ],
+    "topicIds": [
+      "current-f5c3781c0a61f4"
+    ],
+    "type": "/mob/living/simple_animal/hostile/rogue/mirespider_lurker/angry",
+    "path": "assets/sprites/current/0530878f42ae2aa0ff96.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_hearthstone/icons/mob/mirespider_big.dmi",
+    "sheet": "modular_hearthstone/icons/mob/mirespider_big.dmi",
+    "state": "lurker",
+    "initialState": "lurker",
+    "sha": "81bb30b98ffbb82b4139d80dce7e16a1bb701159",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm#L334",
+    "nativeSize": [
+      40,
+      40
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Mire Lurker? (Mushroom)"
+    ],
+    "topicIds": [
+      "current-78ec2b52b1e35c"
+    ],
+    "type": "/mob/living/simple_animal/hostile/rogue/mirespider_lurker/mushroom",
+    "path": "assets/sprites/current/4086d3a75879e77ef4ad.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/mob/mirespider_shroom.dmi",
+    "sheet": "icons/mob/mirespider_shroom.dmi",
+    "state": "mushroom",
+    "initialState": "mushroom",
+    "sha": "bbdc7b6c2ac7d6e11af67027ef369e58b5492087",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm#L195",
+    "nativeSize": [
+      48,
+      40
     ],
     "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
     "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
@@ -63849,6 +66172,29 @@
   },
   {
     "names": [
+      "Mole"
+    ],
+    "topicIds": [
+      "current-87c097c6aeeafe"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mole",
+    "path": "assets/sprites/current/f1608c89d5f5b690d9b3.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/mole.dmi",
+    "sheet": "icons/roguetown/mob/monster/mole.dmi",
+    "state": "mole",
+    "initialState": "mole",
+    "sha": "95e5977afb543f75b44d43e3f50eb12057342a18",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/mole.dm#L1",
+    "nativeSize": [
+      78,
+      44
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
       "Mole Head"
     ],
     "topicIds": [
@@ -63863,6 +66209,98 @@
     "sha": "42ad43669a8bd41c0f86c182bb70037b41a689a8",
     "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
     "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/objects/items/rogueitems/natural/heads.dm#L49",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Mossback"
+    ],
+    "topicIds": [
+      "current-c2f1def07f348f"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mossback",
+    "path": "assets/sprites/current/904d60e1fc50a819f4b1.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/boglobster.dmi",
+    "sheet": "icons/roguetown/mob/monster/boglobster.dmi",
+    "state": "mossback",
+    "initialState": "mossback",
+    "sha": "1dcf28d0c2899d7271b226abf46d7a94fb60c39b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/mossback.dm#L1",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Piglet"
+    ],
+    "topicIds": [
+      "current-286eb4596b3f44"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/swine/piglet",
+    "path": "assets/sprites/current/f79fd44cde262a0b4d49.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/Creechers/icons/piggie.dmi",
+    "sheet": "modular/Creechers/icons/piggie.dmi",
+    "state": "piggie_piglin",
+    "initialState": "piggie_piglin",
+    "sha": "d8ad6d65d89fe3351b474293307911103cd1158a",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L73",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Piglet (Hog Piglet)"
+    ],
+    "topicIds": [
+      "current-722dd9313b4a7d"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/swine/hog/piglet",
+    "path": "assets/sprites/current/f79fd44cde262a0b4d49.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/Creechers/icons/piggie.dmi",
+    "sheet": "modular/Creechers/icons/piggie.dmi",
+    "state": "piggie_piglin",
+    "initialState": "piggie_piglin",
+    "sha": "d8ad6d65d89fe3351b474293307911103cd1158a",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L238",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Rakun"
+    ],
+    "topicIds": [
+      "current-0c48f9a0b60fcf"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/wolf/raccoon",
+    "path": "assets/sprites/current/508467b840a081100496.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/raccoon.dmi",
+    "sheet": "icons/roguetown/mob/monster/raccoon.dmi",
+    "state": "raccoon",
+    "initialState": "raccoon",
+    "sha": "b8cee65b03cc1921c093ad485db5a489cf790e8b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/raccoon.dm#L2",
     "nativeSize": [
       32,
       32
@@ -63895,6 +66333,75 @@
   },
   {
     "names": [
+      "Rockspider"
+    ],
+    "topicIds": [
+      "current-783aaae734924a"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/spider/rock",
+    "path": "assets/sprites/current/d80f10dc4945f7bcb8d8.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/spider.dmi",
+    "sheet": "icons/roguetown/mob/monster/spider.dmi",
+    "state": "spiderrock",
+    "initialState": "spiderrock",
+    "sha": "b07ed97fcd107fcad7dc25510e30495b1b8e5b18",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/honeyspider.dm#L184",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Rous"
+    ],
+    "topicIds": [
+      "current-98c606fd7ea07e"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/bigrat",
+    "path": "assets/sprites/current/be340edd72ef4cc94413.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/bigrat.dmi",
+    "sheet": "icons/roguetown/mob/monster/bigrat.dmi",
+    "state": "rat",
+    "initialState": "rat",
+    "sha": "7287dd83c326e5f1dca58780694415bb65ce9e2b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/bigrat.dm#L1",
+    "nativeSize": [
+      64,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Saiga"
+    ],
+    "topicIds": [
+      "current-f4de48556a328a"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga/saigaboy",
+    "path": "assets/sprites/current/1d467ce9355d8e42ac4d.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/saiga.dmi",
+    "sheet": "icons/roguetown/mob/monster/saiga.dmi",
+    "state": "saigaboy",
+    "initialState": "saigaboy",
+    "sha": "78b9ae6d4379914b8d16952fee936a77c407ec2c",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/game/saiga.dm#L145",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
       "Venison"
     ],
     "topicIds": [
@@ -63918,6 +66425,213 @@
   },
   {
     "names": [
+      "Saiga Buck"
+    ],
+    "topicIds": [
+      "current-3e4a3d5037b0b9"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga/saigabuck",
+    "path": "assets/sprites/current/e295eb31fb483347ec7e.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/saiga.dmi",
+    "sheet": "icons/roguetown/mob/monster/saiga.dmi",
+    "state": "buck",
+    "initialState": "buck",
+    "sha": "78b9ae6d4379914b8d16952fee936a77c407ec2c",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/game/saiga.dm#L109",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Saiga Buck (Tame)"
+    ],
+    "topicIds": [
+      "current-98b8f431d5f5ca"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga/saigabuck/tame",
+    "path": "assets/sprites/current/e295eb31fb483347ec7e.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/saiga.dmi",
+    "sheet": "icons/roguetown/mob/monster/saiga.dmi",
+    "state": "buck",
+    "initialState": "buck",
+    "sha": "78b9ae6d4379914b8d16952fee936a77c407ec2c",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/game/saiga.dm#L177",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Saiga Calf"
+    ],
+    "topicIds": [
+      "current-969431a821b785"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga/saigakid",
+    "path": "assets/sprites/current/dbfbcf2994e720520062.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/saiga.dmi",
+    "sheet": "icons/roguetown/mob/monster/saiga.dmi",
+    "state": "saigakid",
+    "initialState": "saigakid",
+    "sha": "78b9ae6d4379914b8d16952fee936a77c407ec2c",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/game/saiga.dm#L80",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Saiga Doe"
+    ],
+    "topicIds": [
+      "current-d28a81d0b3b370"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga",
+    "path": "assets/sprites/current/81e68c68a4b7d4e37c31.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/saiga.dmi",
+    "sheet": "icons/roguetown/mob/monster/saiga.dmi",
+    "state": "saiga",
+    "initialState": "saiga",
+    "sha": "78b9ae6d4379914b8d16952fee936a77c407ec2c",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/game/saiga.dm#L3",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Saiga Doe (Tame)"
+    ],
+    "topicIds": [
+      "current-9a287fb560bc8a"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga/tame",
+    "path": "assets/sprites/current/81e68c68a4b7d4e37c31.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/saiga.dmi",
+    "sheet": "icons/roguetown/mob/monster/saiga.dmi",
+    "state": "saiga",
+    "initialState": "saiga",
+    "sha": "78b9ae6d4379914b8d16952fee936a77c407ec2c",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/game/saiga.dm#L174",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Saiga Doe (Game)"
+    ],
+    "topicIds": [
+      "current-d6e53214cd642b"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/saiga/game",
+    "path": "assets/sprites/current/81e68c68a4b7d4e37c31.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/saiga.dmi",
+    "sheet": "icons/roguetown/mob/monster/saiga.dmi",
+    "state": "saiga",
+    "initialState": "saiga",
+    "sha": "78b9ae6d4379914b8d16952fee936a77c407ec2c",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/game/saiga_game.dm#L1",
+    "nativeSize": [
+      48,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Skallax Spider"
+    ],
+    "topicIds": [
+      "current-8621d3bb191c4b"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/spider/mutated",
+    "path": "assets/sprites/current/e77654d0c933bf290b59.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/spider.dmi",
+    "sheet": "icons/roguetown/mob/monster/spider.dmi",
+    "state": "skallax",
+    "initialState": "skallax",
+    "sha": "b07ed97fcd107fcad7dc25510e30495b1b8e5b18",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/honeyspider.dm#L59",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Troll"
+    ],
+    "topicIds": [
+      "current-b328e8e8b889d8"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/troll",
+    "path": "assets/sprites/current/4240b49670d5de8b052b.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/trolls/trolls.dmi",
+    "sheet": "icons/roguetown/mob/monster/trolls/trolls.dmi",
+    "state": "troll",
+    "initialState": "troll",
+    "sha": "498e3ff3021135953c1742ee6eabe78b5211b059",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/trolls/troll.dm#L1",
+    "nativeSize": [
+      64,
+      64
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Troll Skull-splitter"
+    ],
+    "topicIds": [
+      "current-ab8bdf7d825d13"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/troll/axe",
+    "path": "assets/sprites/current/214325224982e8891b27.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/trolls/troll_axe.dmi",
+    "sheet": "icons/roguetown/mob/monster/trolls/troll_axe.dmi",
+    "state": "troll",
+    "initialState": "troll",
+    "sha": "2302f0202310815c68f4647d1174b019ac47eeea",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/trolls/trollaxe.dm#L1",
+    "nativeSize": [
+      64,
+      64
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
       "Troll Head (Axe)"
     ],
     "topicIds": [
@@ -63932,6 +66646,75 @@
     "sha": "42ad43669a8bd41c0f86c182bb70037b41a689a8",
     "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
     "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/objects/items/rogueitems/natural/heads.dm#L75",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Truffle Pig"
+    ],
+    "topicIds": [
+      "current-ba351a88ef11d5"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/trufflepig",
+    "path": "assets/sprites/current/c521ef08b99c22c74a0f.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/Creechers/icons/piggie.dmi",
+    "sheet": "modular/Creechers/icons/piggie.dmi",
+    "state": "piggie_m",
+    "initialState": "piggie_m",
+    "sha": "d8ad6d65d89fe3351b474293307911103cd1158a",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/modular/Creechers/code/trufflepig.dm#L81",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Venard"
+    ],
+    "topicIds": [
+      "current-1b9818c6e6ecb5"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fox",
+    "path": "assets/sprites/current/a60c9ce23a266b3d1944.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/fox.dmi",
+    "sheet": "icons/roguetown/mob/monster/fox.dmi",
+    "state": "fox",
+    "initialState": "fox",
+    "sha": "134349993dcef67f9282b46da18e85131f5bcd27",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/fox.dm#L2",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Volf"
+    ],
+    "topicIds": [
+      "current-70924f2c1ff878"
+    ],
+    "type": "/mob/living/simple_animal/hostile/retaliate/rogue/wolf",
+    "path": "assets/sprites/current/85fe628c7e3582ff8407.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/mob/monster/vol.dmi",
+    "sheet": "icons/roguetown/mob/monster/vol.dmi",
+    "state": "vv",
+    "initialState": "vv",
+    "sha": "c9ee0b78ce88e9fe27ceeeab9cfb0a421ea54cdd",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/mob/living/simple_animal/rogue/creacher/volf.dm#L3",
     "nativeSize": [
       32,
       32
