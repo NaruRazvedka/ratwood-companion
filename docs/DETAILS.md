@@ -49,7 +49,12 @@ The public build excludes Pterra because its separate redistribution rights are 
 
 ## Checks and development
 
-With Node installed, run the public repository's checks from the project folder:
+With Node installed, first build the guide data once (`guide/data.js` is generated, not committed), then run the public repository's checks from the project folder:
+
+```sh
+node guide/tools/build-data.cjs --public
+```
+
 
 ```sh
 node --test tests/*.test.cjs guide/tests/public*.test.cjs guide/tests/recipe-revamp.test.cjs
@@ -58,6 +63,8 @@ node --test tests/*.test.cjs guide/tests/public*.test.cjs guide/tests/recipe-rev
 With Python installed, check current-content extraction using `python -m unittest discover -s guide/tests -p 'test_current_content.py'`. The personal working tree also has historical guide/importer tests that require retained private workbook exports and earlier source snapshots; these are separate from public CI.
 
 The workshop checks cover markup, gradients, Unicode, selection, undo, tab isolation, restart recovery, export/import, snapshots, storage failures and clipboard fallback. Controller tests use a simulated DOM; passing them does not verify an OS download dialog, real clipboard permission or live BYOND rendering.
+
+To regenerate the README images after a visible change, build the guide data, then run `node tools/readme-images.cjs` (needs Playwright's Chromium). It screenshots the local site, lays the shots out with the cards in `tools/readme-images/`, and rewrites `docs/readme/*.webp`.
 
 For a local browser preview, run `python -m http.server 8765 --bind 127.0.0.1`, then open `http://127.0.0.1:8765/`. Stop it with Ctrl+C afterward. A server is optional for ordinary offline use.
 

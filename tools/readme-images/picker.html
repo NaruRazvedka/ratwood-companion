@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Alegreya;src:url(../../guide/assets/fonts/alegreya-latin-500-normal.woff2)}
+@font-face{font-family:'Alegreya Sans';src:url(../../guide/assets/fonts/alegreya-sans-latin-400-normal.woff2)}
+@font-face{font-family:'Alegreya Sans';font-weight:700;src:url(../../guide/assets/fonts/alegreya-sans-latin-700-normal.woff2)}
+*{box-sizing:border-box}html,body{margin:0}
+html{background:#171216}body{width:1600px;background:radial-gradient(1200px 600px at 85% 0%,#3a2030 0%,transparent 60%),#171216;color:#eadfda;font-family:'Alegreya Sans',sans-serif;padding:56px 64px;position:relative}
+body::before{content:'';position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(90deg,#b98668,#e2b17c,#b98668)}
+.eyebrow{font:700 15px 'Alegreya Sans';letter-spacing:3px;color:#e2b17c;margin:0 0 10px}
+h1{font:500 54px/1.05 Alegreya;margin:0 0 14px;color:#f6e7dc}
+.lead{font-size:22px;line-height:1.45;color:#cdb8bd;margin:0 0 26px;max-width:520px}
+ul{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+li{font-size:20px;line-height:1.4;color:#e3d3d4;padding-left:30px;position:relative}
+li::before{content:'✦';position:absolute;left:0;top:0;color:#e2b17c}
+li b{color:#f6e7dc}
+.row{display:grid;grid-template-columns:480px 1fr;gap:52px;align-items:center}
+.row.flip{grid-template-columns:1fr 480px}.row.flip .text{order:2}
+.shot{border-radius:14px;overflow:hidden;box-shadow:0 0 0 1px #6d4c5a,0 30px 70px #000c}
+.shot img{display:block;width:100%}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:34px}
+.pair figure{margin:0}.pair figcaption{font:500 24px Alegreya;color:#f0dccd;margin:14px 2px 0}
+.center{text-align:center}.center .lead{margin-inline:auto;max-width:900px}
+</style></head><body><div class="row flip"><div class="text"><p class="eyebrow">PICK A COLOR</p><h1>Take colors straight from an image</h1><p class="lead">Open, paste or drop a portrait or reference, and pick the exact shade.</p>
+<ul><li><b>Magnifying loupe</b> that follows the pointer, pixel by pixel.</li><li><b>HEX, RGB and HSL</b> with copy buttons.</li><li><b>Palette</b> of the image's main colors.</li><li>Use any pick as the start color or gradient end.</li></ul></div><div class="shot"><img src="raw/raw-picker.png"></div></div></body></html>

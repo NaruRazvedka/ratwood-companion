@@ -1,0 +1,76 @@
+// SPDX-License-Identifier: AGPL-3.0-or-later
+const test=require('node:test'),assert=require('node:assert');
+const {apply}=require('../tools/creature-content.cjs');
+const rows=require('../sources/current-creatures.json');
+
+test('creature rows inherit parent stats and resolve named defines',()=>{
+  const wolf=rows.find(r=>r.type==='/mob/living/simple_animal/hostile/retaliate/rogue/wolf');
+  assert.strictEqual(wolf.maxHealth,120); // WOLF_HEALTH
+  const undead=rows.find(r=>r.type.endsWith('/wolf_undead'));
+  assert.strictEqual(undead.maxHealth,300); // WOLF_HEALTH_UNDEAD, set after a comment line
+  assert.deepStrictEqual(undead.faction,['zombie']);
+});
+
+test('creature stats reach the topic and drops add one entry per creature family',()=>{
+  const data={topics:[
+    {id:'c1',title:'horse',kind:'creature',related:[],sourceObjectType:'/a/horse'},
+    {id:'c2',title:'horse (male / black)',kind:'creature',related:[],sourceObjectType:'/a/horse/black'},
+    {id:'i1',title:'Hide',section:'items',sourceObjectType:'/obj/item/natural/hide'}]};
+  apply(data,[{type:'/a/horse',maxHealth:50,melee_damage_lower:2,melee_damage_upper:4,drops:{'/obj/item/natural/hide':2},source:'x.dm#L1'},
+    {type:'/a/horse/black',maxHealth:50,drops:{'/obj/item/natural/hide':2},source:'x.dm#L9'}]);
+  assert.deepStrictEqual(data.topics[0].facts.slice(0,2),[{label:'Health',value:'50'},{label:'Damage per hit',value:'2–4'}]);
+  assert.ok(data.topics[0].facts.some(f=>f.value==='Hide ×2'));
+  assert.deepStrictEqual(data.topics[2].acquisition,[{how:'Butchered from',title:'Horse',topicId:'c1'}]);
+});
+
+test('merchant packs add a sold-by note and a price list section; hidden packs stay out',()=>{
+  const trade=require('../tools/trade-content.cjs');
+  const data={topics:[{id:'i1',title:'Egg',section:'items',sourceObjectType:'/obj/egg'}]};
+  trade.apply(data,{packs:[{name:'Egg',seller:'Merchant',group:'Food',cost:20,contains:{'/obj/egg':4},hidden:false,source:'a.dm#L1'},
+    {name:'Secret',seller:'Merchant',group:'Food',cost:5,contains:{'/obj/egg':1},hidden:true,source:'a.dm#L9'}],stockpile:[]});
+  assert.deepStrictEqual(data.topics[0].acquisition,[{how:'Sold by the merchant',title:'Egg',topicId:trade.PRICES,note:'4 for about 20 mammons'}]);
+  const list=data.topics.find(t=>t.id===trade.PRICES);
+  assert.deepStrictEqual(list.sections[1].facts,[{label:'Egg',value:'20 mammons · Egg ×4'}]);
+});
+
+test('adult packs leave the main price list and do not tag ordinary items',()=>{
+  const trade=require('../tools/trade-content.cjs');
+  const data={topics:[{id:'b',title:'Butter',section:'items',sourceObjectType:'/obj/butter'}]};
+  trade.apply(data,{packs:[{name:'Lubricant (Natural)',seller:'Bathhouse',group:'',cost:5,contains:{'/obj/butter':1},hidden:false,source:'a.dm#L1'}],stockpile:[]});
+  assert.strictEqual(data.topics[0].acquisition,undefined);
+  assert.ok(!JSON.stringify(data.topics.find(t=>t.id===trade.PRICES)).includes('Lubricant'));
+  assert.ok(data.topics.some(t=>t.id===trade.ADULT_PRICES));
+});
+
+test('role gear lists fixed gear and names slots that depend on choices',()=>{
+  const {apply}=require('../tools/role-gear-content.cjs');
+  const data={topics:[{id:'r',kind:'role',sourceType:'/datum/advclass/x',related:[],sources:[]},{id:'w',title:'Bronze whip',section:'items',sourceObjectType:'/obj/whip'}]};
+  apply(data,{'/datum/advclass/x':{gear:{beltl:'/obj/whip'},pack:{'/obj/item/storage/belt/rogue/pouch/coins/rich':1},varies:['armor'],source:'a.dm#L1'}},[]);
+  assert.deepStrictEqual(data.topics[0].sections[0].facts,[{label:'Wears and carries',value:'Bronze whip'},{label:'In the bag',value:'Coin pouch (rich)'},{label:'Depends on your choices',value:'armor'}]);
+  assert.ok(data.topics[0].related.includes('w'));
+});
+
+test('recipe text lists needs, tools and numbered steps',()=>{
+  const core=require('../core.js');
+  const topic={title:'Bread',recipeRoutes:[{id:'r',name:'Bread',ingredients:[{name:'Dough',amount:1}],steps:['Bake the dough.'],requirements:['Oven']}]};
+  const text=core.recipeText(topic);
+  assert.match(text,/^Bread\n/);assert.match(text,/1\. Bake the dough\./);
+});
+
+test('places group areas by region and name outdoor warden areas once',()=>{
+  const {apply,ID}=require('../tools/areas-content.cjs');
+  const data={topics:[]};
+  apply(data,[{name:'tavern',file:'town/town.dm',effects:['town_area','tavern_area'],outdoors:false},{name:'The Vale',file:'woods.dm',effects:['warden_area'],outdoors:true}]);
+  const page=data.topics.find(t=>t.id===ID);
+  assert.deepStrictEqual(page.sections.map(s=>s.title),['Town','The Vale woods']);
+  assert.deepStrictEqual(page.sections[1].facts,[]);
+  assert.ok(page.sections[0].facts.some(f=>f.label.startsWith('Tavern fighters')&&f.value==='tavern'));
+});
+
+test('seeds add a grown-from note with the harvest range to their produce',()=>{
+  const nav=require('../tools/navigation-content.cjs');
+  const plant={id:'plant',facts:[{property:'produce_type',type:'/obj/cabbage'},{property:'produce_amount_min',value:'3'},{property:'produce_amount_max',value:'4'}]};
+  const data={topics:[{id:'s',title:'cabbage seeds',section:'items',sourceObjectType:'/obj/seeds/cabbage',itemProperties:{useCases:[plant]}},{id:'c',title:'Cabbage',section:'items',sourceObjectType:'/obj/cabbage'}]};
+  nav.apply(data);
+  assert.deepStrictEqual(data.topics[1].acquisition,[{how:'Grown from',title:'cabbage seeds',topicId:'s',note:'3–4 per harvest'}]);
+});

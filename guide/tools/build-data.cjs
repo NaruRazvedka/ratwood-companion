@@ -4,7 +4,8 @@ const path = require('node:path');
 const root = path.resolve(__dirname, '..');
 if(process.argv.includes('--public')){require('node:child_process').execFileSync(process.execPath,[path.join(__dirname,'build-public.cjs')],{stdio:'inherit'});process.exit(0);}
 const workbook = JSON.parse(fs.readFileSync(path.join(root, 'sources/workbook.json'), 'utf8'));
-const read = name => JSON.parse(fs.readFileSync(path.join(root, name), 'utf8'));
+// .gz sources are stored compressed to stay well under GitHub's file-size limits
+const read = name => JSON.parse((name.endsWith('.gz')?require('node:zlib').gunzipSync(fs.readFileSync(path.join(root, name))):fs.readFileSync(path.join(root, name))).toString('utf8'));
 const slug = text => text.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const meaningful = text => text && text.trim() && !/^[-–—]+$/.test(text.trim());
 const topics = [], coverage = [];
@@ -223,7 +224,7 @@ if(fs.existsSync(path.join(root,'sources/ratwood2-item-text.json'))){
 }
 const audited=require('./catalogue-audit.cjs').apply(finalTopics,coverage,sourceRecipeCoverage,organized.redirects,auditPlan);
 finalTopics=audited.topics;data.topics=finalTopics;data.categories=[...new Set(finalTopics.map(t=>t.category))];data.counts.topics=finalTopics.length;
-if(fs.existsSync(path.join(root,'sources/ratwood2-item-properties.json')))recipeAudit.applyProperties(finalTopics,read('sources/ratwood2-item-properties.json'));
+if(fs.existsSync(path.join(root,'sources/ratwood2-item-properties.json.gz')))recipeAudit.applyProperties(finalTopics,read('sources/ratwood2-item-properties.json.gz'));
 if(fs.existsSync(path.join(root,'sources/current-content.json')))require('./current-content.cjs').apply(data,read('sources/current-content.json'));
 if(fs.existsSync(path.join(root,'sources/cookbook-ledger.json')))require('./cookbook-content.cjs').apply(data,read('sources/cookbook-ledger.json'));
 const preparationAudit=recipeAudit.audit(finalTopics);

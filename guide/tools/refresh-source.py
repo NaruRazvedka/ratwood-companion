@@ -26,7 +26,7 @@ PATHS = ['code/__HELPERS/text.dm', 'code/__HELPERS/sanitize.dm', 'code/__DEFINES
          'code/modules/roguetown/roguecrafting', 'code/modules/mob/living/simple_animal/rogue',
          'code/modules/farming', 'code/game/objects/items/rogueitems/skillbooks.dm',
          'modular/Neu_Food/code', 'modular/code/game/objects/items/lewd', 'modular/code/modules/crafting/lewd',
-         'code/__DEFINES/lewd.dm', 'html/changelogs', 'LICENSE', 'README.md']
+         'code/__DEFINES/lewd.dm', 'code/modules/cargo/packsrogue', 'code/game/area', 'html/changelogs', 'LICENSE', 'README.md']
 
 
 def main():

@@ -1,3 +1,4 @@
+import gzip
 """Regressions for inherited timers, null overrides and brewing price semantics."""
 import json
 import runpy
@@ -36,7 +37,7 @@ class PropertiesTests(unittest.TestCase):
         self.assertIn('halve decay',parent['conditions'])
 
     def test_real_food_and_wine_values_have_distinct_meanings(self):
-        rows={row['type']:row for row in json.loads((ROOT/'sources/ratwood2-item-properties.json').read_text(encoding='utf-8'))}
+        rows={row['type']:row for row in json.loads(gzip.decompress((ROOT/'sources/ratwood2-item-properties.json.gz').read_bytes()))}
         wine=rows['/datum/brewing_recipe/jack_wine']['brewing']
         self.assertEqual(wine['recipeQuote'],50)
         self.assertEqual(wine['barrelValue'],65)
@@ -57,7 +58,7 @@ class PropertiesTests(unittest.TestCase):
         self.assertIn('recipe-derived',dough['value']['label'])
 
     def test_cheese_decay_is_aging_not_a_false_spoilage_deadline(self):
-        rows={row['type']:row for row in json.loads((ROOT/'sources/ratwood2-item-properties.json').read_text(encoding='utf-8'))}
+        rows={row['type']:row for row in json.loads(gzip.decompress((ROOT/'sources/ratwood2-item-properties.json.gz').read_bytes()))}
         for suffix in ['cheddar','cheddarwedge']:
             shelf=rows['/obj/item/reagent_containers/food/snacks/rogue/'+suffix]['shelfLife']
             self.assertEqual(shelf['seconds'],2700)

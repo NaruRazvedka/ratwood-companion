@@ -1,3 +1,4 @@
+import gzip
 import json
 import runpy
 import unittest
@@ -22,7 +23,7 @@ class ItemUsePropertiesTests(unittest.TestCase):
         self.assertEqual(USE['expand']('A',{'A':'B','B':'A'}),'A')
 
     def test_actual_weapon_intents_armor_and_projectile_are_separate(self):
-        rows={r['type']:r for r in json.loads((ROOT/'sources/ratwood2-item-properties.json').read_text(encoding='utf-8'))}
+        rows={r['type']:r for r in json.loads(gzip.decompress((ROOT/'sources/ratwood2-item-properties.json.gz').read_bytes()))}
         groups=lambda path:{g['id']:g for g in rows[path]['useCases']}
         facts=lambda g:{f['label']:f['value'] for f in g['facts']}
         sword=groups('/obj/item/rogueweapon/sword')
@@ -43,7 +44,7 @@ class ItemUsePropertiesTests(unittest.TestCase):
         self.assertEqual(facts(crossbow['linked-Loaded projectile'])['Penetration tier'],'3')
 
     def test_storage_grid_and_potions_keep_units_and_conditions(self):
-        rows={r['type']:r for r in json.loads((ROOT/'sources/ratwood2-item-properties.json').read_text(encoding='utf-8'))}
+        rows={r['type']:r for r in json.loads(gzip.decompress((ROOT/'sources/ratwood2-item-properties.json.gz').read_bytes()))}
         bag=next(g for g in rows['/obj/item/storage/backpack/rogue/backpack']['useCases'] if g['id']=='container')
         facts={f['label']:f['value'] for f in bag['facts']}
         self.assertEqual(facts['Storage grid rows'],'7');self.assertEqual(facts['Storage grid columns'],'5')
@@ -55,7 +56,7 @@ class ItemUsePropertiesTests(unittest.TestCase):
 
     def test_new_fields_keep_pinned_claim_level_sources(self):
         revision=json.loads((ROOT/'sources/ratwood-current/manifest.json').read_text())['revision']
-        rows=json.loads((ROOT/'sources/ratwood2-item-properties.json').read_text(encoding='utf-8'))
+        rows=json.loads(gzip.decompress((ROOT/'sources/ratwood2-item-properties.json.gz').read_bytes()))
         for row in rows:
             for group in row.get('useCases',[]):
                 for fact in group['facts']+sum([a['facts'] for a in group.get('attacks',[])],[]):

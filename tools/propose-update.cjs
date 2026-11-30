@@ -35,8 +35,17 @@ async function propose(){
   const upstreamPath='guide/sources/public-upstream-changes.json';
   const outside=fs.existsSync(upstreamPath)?JSON.parse(fs.readFileSync(upstreamPath,'utf8')).outsideSnapshot.length:0;
   const body=report(manifest)+'\nTopic changes: '+summary+'\n\nSee `guide/sources/public-change-report.json` for affected topic IDs and names.\n\nUpstream paths outside the supported snapshot: '+outside+'. Review `guide/sources/public-upstream-changes.json` before merging.\n',title='Review Ratwood update '+manifest.revision.slice(0,10);
+  // Failed checks still produce a pull request, marked so it is reviewed rather than merged blindly.
+  const failed=process.env.CHECKS_FAILED==='true';
+  const failedChecks=failed&&fs.existsSync('failed-checks.txt')?fs.readFileSync('failed-checks.txt','utf8').trim().split('\n').filter(Boolean):[];
+  const held=failed?['guide/data.js'].filter(f=>fs.existsSync(f)).flatMap(f=>{const d=require(require('node:path').resolve(f));return [d.handlerContentHeld&&'Hand-checked mechanics (handler-content.cjs) are held until reviewed against this revision.'].filter(Boolean);}):[];
+  const reviewTitle=failed?'Needs review: '+title:title;
+  const reviewBody=failed?`> **Needs review.** Checks failed after the refresh. This usually means hand-reviewed content cites source files that changed. Review those files, update the pinned revisions, and rerun the checks before merging.\n${held.map(h=>'> - '+h).join('\n')}\n\nFailed checks:\n${failedChecks.slice(0,40).map(c=>'- `'+c.replace(/`/g,"'")+'`').join('\n')||'- see the workflow log'}\n\n`+body:body;
   let pr;
-  try{pr=pending.length?await api('/pulls/'+pending[0].number,'PATCH',{title,body}):await api('/pulls','POST',{title,body,head:branch,base:'main'});}
+  try{
+    pr=pending.length?await api('/pulls/'+pending[0].number,'PATCH',{title:reviewTitle,body:reviewBody}):await api('/pulls','POST',{title:reviewTitle,body:reviewBody,head:branch,base:'main'});
+    if(failed)await api('/issues/'+pr.number+'/labels','POST',{labels:['needs-review']}).catch(error=>console.log('Could not label the pull request: '+error.message));
+  }
   catch(error){
     if(error.status!==403)throw error;
     const compare=`https://github.com/${repository}/compare/main...${branch}?expand=1`;

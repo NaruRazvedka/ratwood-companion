@@ -82,6 +82,16 @@
     const readable=value=>String(value).replace(/^\/datum\/skill\/[^/]+\//,'').replace(/SKILL_LEVEL_([A-Z_]+)/g,(_,v)=>v.toLowerCase().replaceAll('_',' '));
     return {...s,ingredients:r.groups.filter(g=>!g.tool).map(g=>g.label),tools:withoutRepeats([...new Set([r.station,...r.requirements,...r.groups.filter(g=>g.tool).map(g=>g.label),r.skill].filter(Boolean).map(readable))]),yield:r.outputLabel||(r.outputQuantity!=null?r.outputQuantity+' '+(r.outputType?.startsWith('/datum/reagent/')?'source reagent units':'item(s)'):s.yield),time:r.timeLabel||(r.secondsPerStep!=null?r.secondsPerStep+' seconds per added ingredient before skill modifiers; heating extra':r.seconds!=null?r.seconds+' seconds':s.time)};
   }
+  // Plain text a player can paste into game chat or notes.
+  function recipeText(topic,selected){
+    const r=selected||recipeRoutes(topic)[0];
+    if(!r)return topic.title;
+    const s=routeSummary(topic,r),lines=[topic.title];
+    if(s.ingredients.length)lines.push('Needs: '+s.ingredients.join(', '));
+    if(s.tools.length)lines.push('Tools: '+s.tools.join(', '));
+    (r.steps||[]).forEach((step,i)=>lines.push(`${i+1}. ${typeof step==='string'?step:step.text||''}`));
+    return lines.join('\n');
+  }
   function recipeProfile(topic){
     const methods=new Set(),skills=new Set(),methodSkills={};
     const methodNames={Bake:'Baking',Fry:'Frying',Cutting:'Cutting','Direct food preparation':'Direct preparation','Reviewed preparation':'Direct preparation'};
@@ -208,6 +218,6 @@
     for(const t of rows){const k=variantFamily(t.title);if(!k||counts.get(k)<3){out.push(t);continue;}if(!families.has(k)){const f={family:k,title:k,members:[]};families.set(k,f);out.push(f);}families.get(k).members.push(t);}
     return out;
   }
-  const api={variantFamily,groupVariants,normalize,escapeHTML,safeURL,indexTopics,search,suggestions,recipeRoutes,materialTotals,routeSummary,parseBookmarkBackup,readBookmarks,writeBookmarks,floatingController,preparationTree,liquidIcon,placeholderIcon,recipeProfile,recipeSummary,filterOptions,itemTags,inCategory,itemSummary};
+  const api={variantFamily,groupVariants,normalize,escapeHTML,safeURL,indexTopics,search,suggestions,recipeRoutes,materialTotals,routeSummary,parseBookmarkBackup,readBookmarks,writeBookmarks,floatingController,preparationTree,liquidIcon,placeholderIcon,recipeProfile,recipeSummary,filterOptions,itemTags,inCategory,itemSummary,recipeText};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.GuideCore=api;
 })(globalThis);

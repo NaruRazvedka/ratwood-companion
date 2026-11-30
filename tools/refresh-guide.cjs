@@ -19,6 +19,8 @@ async function main(){
   if(!/^[a-f0-9]{40}$/.test(revision||''))throw Error('Upstream returned an invalid commit.');
   const file=path.join(root,'guide/sources/ratwood-current/manifest.json');
   const previous=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):{};
+  // data.js is generated, not committed: build the current baseline first when it is missing
+  if(!fs.existsSync(path.join(root,'guide/data.js')))execFileSync(process.execPath,['guide/tools/build-data.cjs','--public'],{cwd:root,stdio:'inherit'});
   const baseline=require(path.join(root,'guide/data.js'));
   if(sameRevision(previous,baseline,revision)){console.log('Guide already pins '+revision+'. No source changes.');return;}
   const run=(program,args)=>execFileSync(program,args,{cwd:root,stdio:'inherit'});
@@ -36,6 +38,11 @@ async function main(){
   }
   run(process.env.PYTHON||'python',['guide/tools/import-current-content.py']);
   run(process.env.PYTHON||'python',['guide/tools/import-heartbeasts.py']);
+  run(process.env.PYTHON||'python',['guide/tools/import-creatures.py']);
+  run(process.env.PYTHON||'python',['guide/tools/import-trade.py']);
+  run(process.env.PYTHON||'python',['guide/tools/import-role-gear.py']);
+  run(process.env.PYTHON||'python',['guide/tools/import-changes.py']);
+  run(process.env.PYTHON||'python',['guide/tools/import-areas.py']);
   run(process.execPath,['guide/tools/build-data.cjs','--public']);
   if(process.env.GITHUB_ACTIONS==='true')console.log('Existing reviewed artwork is retained. Review changed DMI paths and licenses before importing new sprites.');
   else{

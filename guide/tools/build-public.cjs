@@ -5,7 +5,7 @@ function sanitize(data){
   const clone=structuredClone(data);
   clone.publicEdition=true;
   clone.topics=clone.topics.filter(t=>t.section!=='sources'&&t.kind!=='source');
-    const sourceFields=['id','title','kind','section','category','aliases','related','sources','status','sourceRevision','sourceType','sourceObjectType','sprite','spriteEvidence','itemInfo','itemProperties','preparationRoutes','sourceRecipeVariants','potRecipes','heatingRoutes','recipeRoutes','ingredients','availability','station','recipe','publicContent','traitClass','traitClasses','choiceType','relationships','stationTools','browseTags'];
+    const sourceFields=['id','title','kind','section','category','aliases','related','sources','status','sourceRevision','sourceType','sourceObjectType','sprite','spriteEvidence','itemInfo','itemProperties','preparationRoutes','sourceRecipeVariants','potRecipes','heatingRoutes','recipeRoutes','ingredients','availability','station','recipe','publicContent','traitClass','traitClasses','choiceType','relationships','stationTools','browseTags','acquisition'];
   clone.topics=clone.topics.map(t=>{
     const out=Object.fromEntries(sourceFields.filter(k=>t[k]!==undefined).map(k=>[k,t[k]]));
     if(out.category==='Armor')out.category='Clothing & armor';
@@ -61,7 +61,7 @@ function writeBundles(data){
 function main(){
   const seed=path.join(root,'sources/public-seed.json');
   const data=JSON.parse(fs.readFileSync(seed));
-  const load=name=>JSON.parse(fs.readFileSync(path.join(root,'sources',name)));
+  const load=name=>{const raw=fs.readFileSync(path.join(root,'sources',name));return JSON.parse(name.endsWith('.gz')?require('node:zlib').gunzipSync(raw):raw);};
   const fresh=path.join(root,'sources/ratwood-current/manifest.json');
   if(fs.existsSync(fresh)){
     const revision=JSON.parse(fs.readFileSync(fresh)).revision;
@@ -84,6 +84,16 @@ function main(){
   if(fs.existsSync(current))require('./current-content.cjs').apply(data,JSON.parse(fs.readFileSync(current)));
   const heartbeasts=path.join(root,'sources/current-heartbeasts.json');
   if(fs.existsSync(heartbeasts))require('./heartbeast-content.cjs').apply(data,JSON.parse(fs.readFileSync(heartbeasts)));
+  const creatures=path.join(root,'sources/current-creatures.json');
+  if(fs.existsSync(creatures))require('./creature-content.cjs').apply(data,JSON.parse(fs.readFileSync(creatures)));
+  const trade=path.join(root,'sources/current-trade.json');
+  if(fs.existsSync(trade))require('./trade-content.cjs').apply(data,JSON.parse(fs.readFileSync(trade)));
+  const gear=path.join(root,'sources/current-role-gear.json');
+  if(fs.existsSync(gear))require('./role-gear-content.cjs').apply(data,JSON.parse(fs.readFileSync(gear)),fs.existsSync(path.join(root,'sources/ratwood2-item-text.json'))?load('ratwood2-item-text.json'):[]);
+  const changes=path.join(root,'sources/current-changes.json');
+  if(fs.existsSync(changes))require('./changes-content.cjs').apply(data,JSON.parse(fs.readFileSync(changes)));
+  const areas=path.join(root,'sources/current-areas.json');
+  if(fs.existsSync(areas))require('./areas-content.cjs').apply(data,JSON.parse(fs.readFileSync(areas)));
   const cookbook=path.join(root,'sources/cookbook-ledger.json');
   if(fs.existsSync(cookbook))require('./cookbook-content.cjs').apply(data,JSON.parse(fs.readFileSync(cookbook)));
   const textPath=path.join(root,'sources/ratwood2-item-text.json');
@@ -91,11 +101,11 @@ function main(){
     const records=JSON.parse(fs.readFileSync(textPath)),types=new Map(records.map(r=>[r.type,r]));
     for(const t of data.topics){const record=types.get(t.sourceObjectType||t.sourceType);if(record)t.itemInfo=record;}
   }
-  const properties=path.join(root,'sources/ratwood2-item-properties.json');
-  if(fs.existsSync(properties))require('./recipe-audit.cjs').applyProperties(data.topics,JSON.parse(fs.readFileSync(properties)));
+  const properties=path.join(root,'sources/ratwood2-item-properties.json.gz');
+  if(fs.existsSync(properties))require('./recipe-audit.cjs').applyProperties(data.topics,load('ratwood2-item-properties.json.gz'));
   require('./handler-content.cjs').apply(data);
   require('./guides-content.cjs').apply(data);
-  require('./navigation-content.cjs').apply(data,fs.existsSync(textPath)?load('ratwood2-item-text.json'):[],fs.existsSync(properties)?load('ratwood2-item-properties.json'):[]);
+  require('./navigation-content.cjs').apply(data,fs.existsSync(textPath)?load('ratwood2-item-text.json'):[],fs.existsSync(properties)?load('ratwood2-item-properties.json.gz'):[]);
   const sprites=path.join(root,'sources/current-sprites.json');
   if(fs.existsSync(sprites)){
     const byType=new Map(JSON.parse(fs.readFileSync(sprites)).map(r=>[r.type,r]));
