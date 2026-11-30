@@ -19,6 +19,8 @@ async function main(){
   if(!/^[a-f0-9]{40}$/.test(revision||''))throw Error('Upstream returned an invalid commit.');
   const file=path.join(root,'guide/sources/ratwood-current/manifest.json');
   const previous=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):{};
+  // data.js is generated, not committed: build the current baseline first when it is missing
+  if(!fs.existsSync(path.join(root,'guide/data.js')))execFileSync(process.execPath,['guide/tools/build-data.cjs','--public'],{cwd:root,stdio:'inherit'});
   const baseline=require(path.join(root,'guide/data.js'));
   if(sameRevision(previous,baseline,revision)){console.log('Guide already pins '+revision+'. No source changes.');return;}
   const run=(program,args)=>execFileSync(program,args,{cwd:root,stdio:'inherit'});

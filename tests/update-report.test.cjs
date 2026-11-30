@@ -29,3 +29,14 @@ test('topic diff detects recipe changes and ignores citation-only revision chang
   const after=snapshot({topics:[{id:'a',title:'New wine',steps:['Distill'],sprite:'b.png'},{id:'b',title:'Potion'}]});
   const diff=compare(before,after);assert.equal(diff.changed.length,1);assert.equal(diff.renamed.length,1);assert.equal(diff.sprites.length,1);assert.equal(diff.added.length,1);
 });
+test('failed checks still open the update, titled and labelled for review, with the failing checks listed',async()=>{
+  const source=fs.readFileSync(require.resolve('../tools/propose-update.cjs'),'utf8'),requests=[];
+  const module={exports:{}};
+  const fakeFS={readFileSync(file){return file==='failed-checks.txt'?'not ok 24 - wheat acquisition\nFAIL: test_native':JSON.stringify({revision:'b'.repeat(40),changes:{added:[],changed:['cauldron.dm'],removed:[]}});},existsSync:file=>file==='failed-checks.txt',appendFileSync(){}};
+  const context={module,require:name=>name==='node:fs'?fakeFS:{execFileSync(_cmd,args){return args[0]==='status'?' M guide/sources/x.json':'';}},process:{env:{GITHUB_ACTIONS:'true',GITHUB_REPOSITORY:'Owner/guide',GH_TOKEN:'test-only',CHECKS_FAILED:'true'},exitCode:0},console:{log(){}}};
+  context.fetch=async(url,options={})=>{requests.push({url,method:options.method||'GET',body:options.body&&JSON.parse(options.body)});return {ok:true,status:200,json:async()=>url.includes('matching-refs')||url.includes('/pulls?')?[]:{number:7,html_url:'https://example.invalid/pull/7'}};};
+  vm.runInNewContext(source,context);await module.exports.propose();
+  const created=requests.find(r=>r.method==='POST'&&r.url.endsWith('/pulls'));
+  assert.match(created.body.title,/^Needs review: /);assert.match(created.body.body,/not ok 24 - wheat acquisition/);
+  assert.deepEqual(requests.find(r=>r.url.endsWith('/issues/7/labels')).body,{labels:['needs-review']});
+});

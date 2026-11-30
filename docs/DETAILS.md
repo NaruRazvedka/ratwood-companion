@@ -49,7 +49,12 @@ The public build excludes Pterra because its separate redistribution rights are 
 
 ## Checks and development
 
-With Node installed, run the public repository's checks from the project folder:
+With Node installed, first build the guide data once (`guide/data.js` is generated, not committed), then run the public repository's checks from the project folder:
+
+```sh
+node guide/tools/build-data.cjs --public
+```
+
 
 ```sh
 node --test tests/*.test.cjs guide/tests/public*.test.cjs guide/tests/recipe-revamp.test.cjs

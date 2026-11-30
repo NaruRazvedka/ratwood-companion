@@ -1,6 +1,7 @@
 """Import inherited item properties from pinned DM, without executing it."""
 import ast
 import hashlib
+import gzip
 import json
 import math
 import re
@@ -251,8 +252,9 @@ def main():
         row['sources'] += [f['source'] for group in row['useCases'] for f in group['facts'] if f.get('source')]
         row['sources']=list(dict.fromkeys(row['sources']))
         result.append(row)
-    out=ROOT/'sources/ratwood2-item-properties.json'
-    out.write_text(json.dumps(result,ensure_ascii=False,separators=(',',':'))+'\n',encoding='utf-8')
+    # Gzipped: the raw JSON is ~58 MB (mostly repeated source URLs) and would pass GitHub's file-size limits; mtime 0 keeps it reproducible.
+    out=ROOT/'sources/ratwood2-item-properties.json.gz'
+    out.write_bytes(gzip.compress((json.dumps(result,ensure_ascii=False,separators=(',',':'))+'\n').encode('utf-8'),9,mtime=0))
     evidence=[]
     for source,file in files.items():
         if 'ratwood-2-properties' in str(file):

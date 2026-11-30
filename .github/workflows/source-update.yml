@@ -24,8 +24,17 @@ jobs:
       - run: node tools/refresh-guide.cjs
         env:
           GH_TOKEN: ${{ github.token }}
-      - run: node --test tests/*.test.cjs guide/tests/*.test.cjs
-      - run: python -m unittest discover -s guide/tests -p 'test_current*.py'
+      # A failing check usually means hand-reviewed content is waiting for review against the new source.
+      # Record it and still open the update, marked for review, instead of failing quietly.
+      - run: |
+          set +e
+          node --test tests/*.test.cjs guide/tests/*.test.cjs > node-tests.log 2>&1; node_status=$?
+          python -m unittest discover -s guide/tests -p 'test_current*.py' > python-tests.log 2>&1; python_status=$?
+          { grep -E '^not ok' node-tests.log; grep -E '^(FAIL|ERROR):' python-tests.log; } > failed-checks.txt
+          tail -n 20 node-tests.log python-tests.log
+          if [ $node_status -ne 0 ] || [ $python_status -ne 0 ]; then echo "failed=true" >> "$GITHUB_OUTPUT"; fi
+        id: checks
       - run: node tools/propose-update.cjs
         env:
           GH_TOKEN: ${{ github.token }}
+          CHECKS_FAILED: ${{ steps.checks.outputs.failed }}

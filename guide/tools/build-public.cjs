@@ -61,7 +61,7 @@ function writeBundles(data){
 function main(){
   const seed=path.join(root,'sources/public-seed.json');
   const data=JSON.parse(fs.readFileSync(seed));
-  const load=name=>JSON.parse(fs.readFileSync(path.join(root,'sources',name)));
+  const load=name=>{const raw=fs.readFileSync(path.join(root,'sources',name));return JSON.parse(name.endsWith('.gz')?require('node:zlib').gunzipSync(raw):raw);};
   const fresh=path.join(root,'sources/ratwood-current/manifest.json');
   if(fs.existsSync(fresh)){
     const revision=JSON.parse(fs.readFileSync(fresh)).revision;
@@ -91,11 +91,11 @@ function main(){
     const records=JSON.parse(fs.readFileSync(textPath)),types=new Map(records.map(r=>[r.type,r]));
     for(const t of data.topics){const record=types.get(t.sourceObjectType||t.sourceType);if(record)t.itemInfo=record;}
   }
-  const properties=path.join(root,'sources/ratwood2-item-properties.json');
-  if(fs.existsSync(properties))require('./recipe-audit.cjs').applyProperties(data.topics,JSON.parse(fs.readFileSync(properties)));
+  const properties=path.join(root,'sources/ratwood2-item-properties.json.gz');
+  if(fs.existsSync(properties))require('./recipe-audit.cjs').applyProperties(data.topics,load('ratwood2-item-properties.json.gz'));
   require('./handler-content.cjs').apply(data);
   require('./guides-content.cjs').apply(data);
-  require('./navigation-content.cjs').apply(data,fs.existsSync(textPath)?load('ratwood2-item-text.json'):[],fs.existsSync(properties)?load('ratwood2-item-properties.json'):[]);
+  require('./navigation-content.cjs').apply(data,fs.existsSync(textPath)?load('ratwood2-item-text.json'):[],fs.existsSync(properties)?load('ratwood2-item-properties.json.gz'):[]);
   const sprites=path.join(root,'sources/current-sprites.json');
   if(fs.existsSync(sprites)){
     const byType=new Map(JSON.parse(fs.readFileSync(sprites)).map(r=>[r.type,r]));
