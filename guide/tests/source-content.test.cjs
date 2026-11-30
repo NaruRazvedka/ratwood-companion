@@ -49,3 +49,10 @@ test('role gear lists fixed gear and names slots that depend on choices',()=>{
   assert.deepStrictEqual(data.topics[0].sections[0].facts,[{label:'Wears and carries',value:'Bronze whip'},{label:'In the bag',value:'Coin pouch (rich)'},{label:'Depends on your choices',value:'armor'}]);
   assert.ok(data.topics[0].related.includes('w'));
 });
+
+test('recipe text lists needs, tools and numbered steps',()=>{
+  const core=require('../core.js');
+  const topic={title:'Bread',recipeRoutes:[{id:'r',name:'Bread',ingredients:[{name:'Dough',amount:1}],steps:['Bake the dough.'],requirements:['Oven']}]};
+  const text=core.recipeText(topic);
+  assert.match(text,/^Bread\n/);assert.match(text,/1\. Bake the dough\./);
+});
