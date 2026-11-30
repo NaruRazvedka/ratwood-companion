@@ -41,3 +41,11 @@ test('adult packs leave the main price list and do not tag ordinary items',()=>{
   assert.ok(!JSON.stringify(data.topics.find(t=>t.id===trade.PRICES)).includes('Lubricant'));
   assert.ok(data.topics.some(t=>t.id===trade.ADULT_PRICES));
 });
+
+test('role gear lists fixed gear and names slots that depend on choices',()=>{
+  const {apply}=require('../tools/role-gear-content.cjs');
+  const data={topics:[{id:'r',kind:'role',sourceType:'/datum/advclass/x',related:[],sources:[]},{id:'w',title:'Bronze whip',section:'items',sourceObjectType:'/obj/whip'}]};
+  apply(data,{'/datum/advclass/x':{gear:{beltl:'/obj/whip'},pack:{'/obj/item/storage/belt/rogue/pouch/coins/rich':1},varies:['armor'],source:'a.dm#L1'}},[]);
+  assert.deepStrictEqual(data.topics[0].sections[0].facts,[{label:'Wears and carries',value:'Bronze whip'},{label:'In the bag',value:'Coin pouch (rich)'},{label:'Depends on your choices',value:'armor'}]);
+  assert.ok(data.topics[0].related.includes('w'));
+});

@@ -40,6 +40,7 @@ async function main(){
   run(process.env.PYTHON||'python',['guide/tools/import-heartbeasts.py']);
   run(process.env.PYTHON||'python',['guide/tools/import-creatures.py']);
   run(process.env.PYTHON||'python',['guide/tools/import-trade.py']);
+  run(process.env.PYTHON||'python',['guide/tools/import-role-gear.py']);
   run(process.execPath,['guide/tools/build-data.cjs','--public']);
   if(process.env.GITHUB_ACTIONS==='true')console.log('Existing reviewed artwork is retained. Review changed DMI paths and licenses before importing new sprites.');
   else{

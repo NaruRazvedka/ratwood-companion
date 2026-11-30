@@ -88,6 +88,8 @@ function main(){
   if(fs.existsSync(creatures))require('./creature-content.cjs').apply(data,JSON.parse(fs.readFileSync(creatures)));
   const trade=path.join(root,'sources/current-trade.json');
   if(fs.existsSync(trade))require('./trade-content.cjs').apply(data,JSON.parse(fs.readFileSync(trade)));
+  const gear=path.join(root,'sources/current-role-gear.json');
+  if(fs.existsSync(gear))require('./role-gear-content.cjs').apply(data,JSON.parse(fs.readFileSync(gear)),fs.existsSync(path.join(root,'sources/ratwood2-item-text.json'))?load('ratwood2-item-text.json'):[]);
   const cookbook=path.join(root,'sources/cookbook-ledger.json');
   if(fs.existsSync(cookbook))require('./cookbook-content.cjs').apply(data,JSON.parse(fs.readFileSync(cookbook)));
   const textPath=path.join(root,'sources/ratwood2-item-text.json');
