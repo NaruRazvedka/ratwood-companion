@@ -66,3 +66,11 @@ test('places group areas by region and name outdoor warden areas once',()=>{
   assert.deepStrictEqual(page.sections[1].facts,[]);
   assert.ok(page.sections[0].facts.some(f=>f.label.startsWith('Tavern fighters')&&f.value==='tavern'));
 });
+
+test('seeds add a grown-from note with the harvest range to their produce',()=>{
+  const nav=require('../tools/navigation-content.cjs');
+  const plant={id:'plant',facts:[{property:'produce_type',type:'/obj/cabbage'},{property:'produce_amount_min',value:'3'},{property:'produce_amount_max',value:'4'}]};
+  const data={topics:[{id:'s',title:'cabbage seeds',section:'items',sourceObjectType:'/obj/seeds/cabbage',itemProperties:{useCases:[plant]}},{id:'c',title:'Cabbage',section:'items',sourceObjectType:'/obj/cabbage'}]};
+  nav.apply(data);
+  assert.deepStrictEqual(data.topics[1].acquisition,[{how:'Grown from',title:'cabbage seeds',topicId:'s',note:'3–4 per harvest'}]);
+});

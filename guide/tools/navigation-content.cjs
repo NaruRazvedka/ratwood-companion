@@ -26,6 +26,15 @@ function apply(data,records=[],properties=[]){
     })).values()];
   }
   const ids=new Set(data.topics.map(t=>t.id)),usedIn=new Map();
+  const byId=new Map(data.topics.map(t=>[t.id,t]));
+  for(const t of data.topics){
+    const facts=(t.itemProperties?.useCases||[]).find(g=>g.id==='plant')?.facts||[],value=key=>facts.find(f=>f.property===key)?.value;
+    const produce=facts.find(f=>f.property==='produce_type'),product=byId.get(produce?.topicId)||byType.get(produce?.type);
+    if(!product||product===t)continue;
+    const [min,max]=[value('produce_amount_min'),value('produce_amount_max')];
+    product.acquisition=product.acquisition||[];
+    if(!product.acquisition.some(a=>a.how==='Grown from'&&a.topicId===t.id))product.acquisition.push({how:'Grown from',title:t.title,topicId:t.id,...(min&&max?{note:min===max?`${min} per harvest`:`${min}–${max} per harvest`}:{})});
+  }
   for(const t of data.topics)for(const r of core.recipeRoutes(t))for(const group of r.groups)for(const input of group.options)if(input.id&&input.id!==t.id){
     if(!usedIn.has(input.id))usedIn.set(input.id,new Set());usedIn.get(input.id).add(t.id);
   }
