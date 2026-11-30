@@ -22,3 +22,22 @@ test('creature stats reach the topic and drops add one entry per creature family
   assert.ok(data.topics[0].facts.some(f=>f.value==='Hide ×2'));
   assert.deepStrictEqual(data.topics[2].acquisition,[{how:'Butchered from',title:'Horse',topicId:'c1'}]);
 });
+
+test('merchant packs add a sold-by note and a price list section; hidden packs stay out',()=>{
+  const trade=require('../tools/trade-content.cjs');
+  const data={topics:[{id:'i1',title:'Egg',section:'items',sourceObjectType:'/obj/egg'}]};
+  trade.apply(data,{packs:[{name:'Egg',seller:'Merchant',group:'Food',cost:20,contains:{'/obj/egg':4},hidden:false,source:'a.dm#L1'},
+    {name:'Secret',seller:'Merchant',group:'Food',cost:5,contains:{'/obj/egg':1},hidden:true,source:'a.dm#L9'}],stockpile:[]});
+  assert.deepStrictEqual(data.topics[0].acquisition,[{how:'Sold by the merchant',title:'Egg',topicId:trade.PRICES,note:'4 for about 20 mammons'}]);
+  const list=data.topics.find(t=>t.id===trade.PRICES);
+  assert.deepStrictEqual(list.sections[1].facts,[{label:'Egg',value:'20 mammons · Egg ×4'}]);
+});
+
+test('adult packs leave the main price list and do not tag ordinary items',()=>{
+  const trade=require('../tools/trade-content.cjs');
+  const data={topics:[{id:'b',title:'Butter',section:'items',sourceObjectType:'/obj/butter'}]};
+  trade.apply(data,{packs:[{name:'Lubricant (Natural)',seller:'Bathhouse',group:'',cost:5,contains:{'/obj/butter':1},hidden:false,source:'a.dm#L1'}],stockpile:[]});
+  assert.strictEqual(data.topics[0].acquisition,undefined);
+  assert.ok(!JSON.stringify(data.topics.find(t=>t.id===trade.PRICES)).includes('Lubricant'));
+  assert.ok(data.topics.some(t=>t.id===trade.ADULT_PRICES));
+});
