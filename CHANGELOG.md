@@ -1,5 +1,15 @@
 # Changes
 
+## 2026-11-30 · Creatures, where to get things, prices, places
+
+- Creature pages show health, damage per hit, stats, dodge chance, when they run away, how far they notice you and what butchering yields. 121 creatures now have their sprite.
+- Item pages have a "Where to get it" section: the creatures they are butchered from, the merchant, black market, bathhouse or bandit hideout packs that sell them, and whether the town stockpile takes them.
+- New Price list page with every public pack by seller and the stockpile reference prices. Adult bathhouse packs are on a separate list that stays hidden unless adult content is on.
+- Role pages list the fixed starting gear. Gear that depends on body type, faith or a menu choice is named as such instead of listed as guaranteed.
+- New Recent changes page from the game's own changelog (the last three months), and a Places page with the map's named areas by region and what happens when you enter some of them.
+- Every entry has Copy link and Report a mistake; recipes have Copy recipe; weapons and armor have Compare (up to three side by side). Guides link to a Ratwood wiki search for further reading.
+- Repository: `guide/data.js` is built in CI instead of committed, the item-properties source is gzipped (57.8 MB to 1.1 MB), and the daily source update opens a "Needs review" pull request when checks fail instead of failing silently. `node tools/readme-images.cjs` regenerates the README images.
+
 ## 2026-11-28 · Current game source, rewritten guides, smoother disclosures
 
 - Refreshed every entry to Ratwood 2.0 revision 7685503 (was 2d61e02 from 17 November): 39 entries added, 42 removed, 1563 changed.
