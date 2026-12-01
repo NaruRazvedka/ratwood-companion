@@ -161,8 +161,13 @@ const guides={
   'guide-sewing':{
     summary:'Needles, cloth and leather goods.',
     sections:[
-      {title:'Needle and cloth',text:'Sewing recipes need a needle. A needle also mends damaged clothing; higher Sewing or Tanning skill repairs more and fails less. Each garment entry lists its cloth, fiber and skill.',links:['Needle','Cloth','Thorn']},
-      {title:'Leather',text:'Cure hides on a drying rack first (see Crafting & materials). Leather recipes use Tanning and need a needle and a drying rack nearby.',links:['Drying Rack','Cured Leather']}
+      {title:'Needle and cloth',text:'Sewing recipes need a needle. A needle also mends damaged clothing and armour that can be sewn, using the higher of your Sewing or Skincrafting. Each garment entry lists its cloth, fiber and skill.',links:['Needle','Cloth','Thorn'],
+        facts:[
+          {label:'Repair per pass',value:'10 integrity, plus 10 per skill level. A pass takes 4 seconds, 1 second less per level.'},
+          {label:'Failing',value:'60% chance with no skill, falling to none at Journeyman. A failed pass still repairs half as much.'},
+          {label:'Field repairs',value:'Below Journeyman you cannot mend a field-repaired piece past 60%; take it to a skilled craftsman.'}],
+        links:['Needle']},
+      {title:'Leather',text:'Cure hides on a drying rack first (see Crafting & materials). Leather recipes use Skincrafting and need a needle and a drying rack nearby.',links:['Drying Rack','Cured Leather']}
     ],
     sources:['code/modules/roguetown/roguecrafting/leather','code/modules/roguetown/roguecrafting/sewing']
   },
