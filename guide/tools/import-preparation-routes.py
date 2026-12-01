@@ -154,6 +154,8 @@ def main():
         name=HELP['literal_text'](data.get('name','')) or type_path.rsplit('/',1)[-1].replace('_',' ')
         skill=data.get('skillcraft') or data.get('appro_skill')
         extra={'recipeName':name,'skill':label(skill) or skill,'difficulty':data.get('craftdiff') or data.get('skill_required')}
+        # hides_from_books keeps a recipe out of recipe books; the anvil or crafting menu still offers it
+        secret=['Recipe books do not list this one. It still shows in the menu once you have the right materials in place.'] if data.get('hides_from_books')=='TRUE' else []
         if family=='/datum/crafting_recipe':
             outputs=list_values(data.get('result'))
             inputs=list_values(data.get('reqs'))
@@ -165,7 +167,7 @@ def main():
             if outputs and inputs:
                 for output in outputs:
                     row['routeIds'].append(add('Crafting menu',definition,None,output['type'],inputs,requirements,
-                        ['Gather the listed materials and keep the listed tools within reach.',f'Open the crafting menu and select "{name}".','Meet the listed skill/trait requirements and complete the crafting action.'],tools=tools,quantity=output['amount'],knowledgeRequired=data.get('always_availible')!='TRUE',**extra))
+                        ['Gather the listed materials and keep the listed tools within reach.',f'Open the crafting menu and select "{name}".','Meet the listed skill/trait requirements and complete the crafting action.'],tools=tools,quantity=output['amount'],knowledgeRequired=data.get('always_availible')!='TRUE',gaps=secret,**extra))
         elif family=='/datum/anvil_recipe':
             output=data.get('created_item')
             bar=data.get('req_bar')
@@ -174,7 +176,7 @@ def main():
                 steps=[f'Heat {label(bar) or "the listed metal bar"} in a forge and transfer it to the anvil with tongs.',f'Select "{name}" and hammer the workpiece.']
                 for item in list_values(data.get('additional_items')):steps.append(f'When prompted, add {label(item["type"]) or "the next source-listed material (name unresolved)"}, then hammer again.')
                 steps.append('Finish the forging stages and quench the finished workpiece as prompted.')
-                row['routeIds'].append(add('Smithing',definition,None,output,inputs,['Forge','Anvil','Hammer','Tongs','Water for quenching'],steps,quantity=int(data.get('createditem_num','1')),alternateBlankType=data.get('req_blade'),**extra))
+                row['routeIds'].append(add('Smithing',definition,None,output,inputs,['Forge','Anvil','Hammer','Tongs','Water for quenching'],steps,gaps=secret,quantity=int(data.get('createditem_num','1')),alternateBlankType=data.get('req_blade'),**extra))
         elif family=='/datum/alch_grind_recipe':
             input_type=data.get('valid_input')
             if input_type and re.fullmatch(PATH,input_type):

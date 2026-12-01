@@ -57,10 +57,10 @@ class ActionSpellTests(unittest.TestCase):
         self.assertTrue(any(r.get('availability') == 'abstract' for r in ledger))
         for suffix in ('fixed', 'choice', 'variant', 'variant/inherited'):
             spell = topics[A + '/' + suffix]
-            self.assertIn({'label': 'Cast range', 'value': '7'}, spell['facts'])
-            self.assertIn('source-configured route', next(f['value'] for f in spell['facts'] if f['label'] == 'Availability evidence'))
+            self.assertIn({'label': 'Range', 'value': '7 tiles'}, spell['facts'])
+            self.assertEqual('A role or aspect gives this spell.', next(f['value'] for f in spell['facts'] if f['label'] == 'Availability'))
             self.assertEqual(spell['id'], IMPORT['uid'](A + '/' + suffix))
-        self.assertIn('declared-only', next(f['value'] for f in topics[A + '/unreachable']['facts'] if f['label'] == 'Availability evidence'))
+        self.assertIn('No role or aspect', next(f['value'] for f in topics[A + '/unreachable']['facts'] if f['label'] == 'Availability'))
         self.assertIn(IMPORT['uid']('/datum/magic_aspect/test'), topics['/datum/advclass/test']['related'])
 
     def test_conditional_setup_does_not_mix_allowed_lists_between_calls(self):
@@ -73,11 +73,11 @@ class ActionSpellTests(unittest.TestCase):
         topics, _ = extract({f: (base / f).read_text(encoding='utf-8-sig') for f in files})
         feather = topics[A + '/featherfall']
         facts = {f['label']: f['value'] for f in feather['facts']}
-        self.assertEqual(facts['Base charge time'], '1 seconds')
-        self.assertEqual(facts['Base cooldown'], '2 minutes')
-        self.assertEqual(facts['Base primary cost'], '20 (SPELLCOST_UTILITY_BUFF)')
-        self.assertEqual(facts['Primary resource'], 'SPELL_COST_STAMINA')
-        self.assertIn('SPELL_REQUIRES_HUMAN', facts['Casting requirement flags'])
+        self.assertEqual(facts['Charge time'], '1 second')
+        self.assertEqual(facts['Cooldown'], '2 minutes')
+        self.assertEqual(facts['Cost'], '20 stamina')
+        self.assertIn('humanoids only', facts['Restrictions'])
+        self.assertNotRegex(' '.join(facts.values()), r'[A-Z]{3,}_[A-Z_]+')
         self.assertIn('Lesser Augmentation', facts['Point-buy choice from aspect'])
         self.assertIn('adjacent', feather['summary'])
         self.assertTrue(any('/minor_aspects.dm#L' in s['url'] for s in feather['sources']))
@@ -91,17 +91,17 @@ class ActionSpellTests(unittest.TestCase):
         def topic(path, title, category, kind):
             return {'sourceType': path, 'title': title, 'category': category, 'kind': kind}
         MODULE['add_reviewed_mechanics'](topics, definitions, {reagent_file: reagent_text}, topic, IMPORT['uid'], 'https://source/')
-        self.assertIn('volume > 0.99', topics[0]['facts'][0]['value'])
-        self.assertIn('3×', topics[1]['facts'][0]['value'])
-        self.assertIn('TRAIT_INFINITE_STAMINA', topics[2]['facts'][0]['value'])
+        self.assertIn('at least 1 unit is left', topics[0]['facts'][0]['value'])
+        self.assertIn('three times faster', topics[1]['facts'][0]['value'])
+        self.assertIn('Infinite Stamina trait', topics[2]['facts'][0]['value'])
         self.assertIn('fatigue', topics[3]['facts'][0]['value'])
-        self.assertIn('harmful reagent', topics[4]['facts'][0]['value'])
+        self.assertIn('harmful substance', topics[4]['facts'][0]['value'])
         self.assertTrue(topics[4]['sources'][0]['url'].endswith('#L129'))
         residual = next(t for t in topics if t.get('id') == 'reference-residual-focus')
         self.assertIn('do not add', residual['facts'][0]['value'])
         portable = next(t for t in topics if t.get('id') == 'reference-portable-cauldron')
-        self.assertIn('Three ingredient slots', portable['facts'][1]['value'])
-        self.assertIn('not twenty seconds', portable['facts'][2]['value'])
+        self.assertIn('Three ingredients', portable['facts'][1]['value'])
+        self.assertIn('restarts the brew', portable['facts'][2]['value'])
 
 
 if __name__ == '__main__':

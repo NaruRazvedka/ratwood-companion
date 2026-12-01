@@ -246,11 +246,6 @@
      "author": "Randumb-Phantomb"
     },
     {
-     "kind": "Balance",
-     "text": "Gnoll chop swingdelay tweak: SWINGDELAY_CANCEL ---> SWINGDELAY_PENALTY",
-     "author": "SirSwagmeyer"
-    },
-    {
      "kind": "Added",
      "text": "Added a new hairstyle called Reckless Alt",
      "author": "Slav-ie"
@@ -472,16 +467,6 @@
     },
     {
      "kind": "Fixed",
-     "text": "TRAIT_PACIFISM now properly gates a few missing offensive/battle-contributing actions, mainly from grappling.",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Balance",
-     "text": "TRAIT_PACIFISM blocks Feint and Bait actions, but reduces Riposte CD by 50%.",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Fixed",
      "text": "Taunting now actually draws aggro from carbons - unless you're a pacifist.",
      "author": "SirSwagmeyer"
     },
@@ -539,11 +524,6 @@
      "kind": "Added",
      "text": "Adds the ability for mistwalkers to drain their blood with a spell.",
      "author": "vitoras228322-ai"
-    },
-    {
-     "kind": "Added",
-     "text": "Caughteries now store some fuel with them, meaning you can heat them up in hand. They need to be refiled if used however <!-- Both :cl:'s are required for the changelog to work! You can put your name to the right of the first :cl: if you want to overwrite your GitHub username as author ingame. --> <!-- You can use multiple of the same prefix (they're only used for the icon ingame) and delete the unneeded ones. Despite some of the tags, changelogs should generally represent how a player might be affected by the changes rather than a summary of the PR's contents. --> <!-- By contributing to this codebase, you confirm that any code and sprites you provide are legal to share and will be licensed under the terms specified in README.md — AGPLv3 for code and CC-BY-SA 3.0 for assets, unless otherwise stated. You acknowledge that the project maintainers are under no obligation to remove any materials that do not violate these licenses. -->",
-     "author": "wikimody"
     },
     {
      "kind": "Added",
@@ -939,11 +919,6 @@
      "kind": "Balance",
      "text": "gives nodachi as an option for (Retainer duelist, eastern warrior, hangyaku-kounen, disgraced knight, mistwalker.",
      "author": "MrShibaa"
-    },
-    {
-     "kind": "Added",
-     "text": "armor_class = ARMOR_CLASS_MEDIUM to /obj/item/clothing/under/roguetown/platelegs/graggar",
-     "author": "Ripperserk"
     },
     {
      "kind": "Fixed",
@@ -1499,11 +1474,6 @@
      "kind": "Fixed",
      "text": "LE pure unarmed no longer spawns with bracers they can't actually use.",
      "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "dwarven knowledge trait allows items to be fully repaired :cl:",
-     "author": "petwir1"
     }
    ]
   },
@@ -1936,11 +1906,6 @@
      "author": "petwir1"
     },
     {
-     "kind": "Fixed",
-     "text": "repair kits now work on both duster variants. :cl:",
-     "author": "petwir1"
-    },
-    {
      "kind": "Added",
      "text": "Pestrians now can create holy medicine with their orisons. Above novice make weaker version, masters and legends make the strong version. Being on weak intent makes holy water instead. Pestrian medicine heals at around half the power of red for weaker version, or full power of red for stronger. Non pestrians or dedicated surgeons will be in massive pain however if they are healed by it.",
      "author": "wikimody"
@@ -1974,11 +1939,6 @@
      "kind": "Changed",
      "text": "Refined the Weaver spider body's proportions, shading, markings, and torso transition.",
      "author": "Kaolin1234"
-    },
-    {
-     "kind": "Balance",
-     "text": "patched in a fix from AP that was missed in the original Combat 2.0 port: Plate Armor Piercing Protection: Heavy ---> Medium. Rejoice, crossbow users! You can kill again.",
-     "author": "SirSwagmeyer"
     },
     {
      "kind": "Fixed",
@@ -2944,11 +2904,6 @@
      "kind": "Added",
      "text": "Bandits are in fact HERESIATHS, they are no longer vulernable to bishop curses",
      "author": "wikimody"
-    },
-    {
-     "kind": "Fixed",
-     "text": "added recharge_time to fetch so it stops the CD from being inherit from somewhere else. <img width=\"251\" height=\"136\" alt=\"imagen\" src=\"https://github.com/user-attachments/assets/96ddc688-488d-45a0-901e-b3c5b0d3b62a\" /> balance: repel stamina cost from 7 to 20 fetch stamina cost from 5 to 20 fetch cd went from 3 to 15 after the fix.",
-     "author": "zBxnny"
     }
    ]
   },
@@ -3101,11 +3056,6 @@
      "author": "TheMysteriousDragon"
     },
     {
-     "kind": "Balance",
-     "text": "removed poor spell choices [eg; fetch. Why would a backliner artillery focused mage want to pull people into them?] as well as minor skill increases [polearms > jman | magic > expert | etc] as well as stat adjustments [+3 int | +3 wil | -1 str | +2 per | +2 spd] and increased to t3 arcyne [Why would a specialised graduate of a dedicated magic academy be shit at magick] and added +3 spellpoints.",
-     "author": "TheMysteriousDragon"
-    },
-    {
      "kind": "Changed",
      "text": "added \"Celestial Zauberer Staff\" a new custom item given on roundstart with class-specific flavour.",
      "author": "TheMysteriousDragon"
@@ -3229,11 +3179,6 @@
      "kind": "Quality of life",
      "text": "Sleeping on beds now takes 3 seconds less",
      "author": "john-pawson"
-    },
-    {
-     "kind": "Fixed",
-     "text": "TRAIT_MAGEARMOR will now properly regenerate.",
-     "author": "mushy"
     }
    ]
   },
@@ -3452,22 +3397,12 @@
     },
     {
      "kind": "Balance",
-     "text": "People with TRAIT_JOURNEYS_END are unable to have their blood drained by leeches.",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Balance",
      "text": "Mistwalker no longer has dodge expert.",
      "author": "MrShibaa"
     },
     {
      "kind": "Balance",
      "text": "Races and virtues with BREATHLESS are forbidden from Mistwalker.",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Balance",
-     "text": "Removed GRAB_IMMUNE from T3 (They already get high con and wil, so nothing burger at most.)",
      "author": "MrShibaa"
     },
     {
@@ -3651,16 +3586,6 @@
      "author": "Yuckuza"
     },
     {
-     "kind": "Quality of life",
-     "text": "Drow mercs now summon their drider via a snowflaked TRAIT_SPIDERBORN spell that works like saddleborn but exclusively for Driders. Driders do not suffer the same dangerous area penalties as regular mounts; they are underdark apex predators after all.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Changed the backend of drow merc pre_equip(), far less prone to deleting your items during loadout selection.",
-     "author": "Yuckuza"
-    },
-    {
      "kind": "Changed",
      "text": "Drow merc combat music swapped to \"Tsukasa Saitoh - Bloodborne (Original Soundtrack) - Darkbeast\". Old combat track selectable under the name \"Drow Classic\"",
      "author": "Yuckuza"
@@ -3758,11 +3683,6 @@
     {
      "kind": "Added",
      "text": "Added new recipes for various kazen weaponry and armor",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Removed",
-     "text": "Removed Hook sword and Naginata from being craftable without having the trait KAZENGUNITE_SMITH",
      "author": "MrShibaa"
     },
     {
@@ -4221,11 +4141,6 @@
      "author": "AlucardHellsingChapel"
     },
     {
-     "kind": "Quality of life",
-     "text": "Parry/Dodge now sets automatically, based on whether or not you have armor traits. <!-- Both :cl:'s are required for the changelog to work! You can put your name to the right of the first :cl: if you want to overwrite your GitHub username as author ingame. --> <!-- You can use multiple of the same prefix (they're only used for the icon ingame) and delete the unneeded ones. Despite some of the tags, changelogs should generally represent how a player might be affected by the changes rather than a summary of the PR's contents. --> <!-- By contributing to this codebase, you confirm that any code and sprites you provide are legal to share and will be licensed under the terms specified in README.md — AGPLv3 for code and CC-BY-SA 3.0 for assets, unless otherwise stated. You acknowledge that the project maintainers are under no obligation to remove any materials that do not violate these licenses. -->",
-     "author": "JustMeTheIInd"
-    },
-    {
      "kind": "Added",
      "text": "Feeling cute. Added some IC way to explain how to use the fulemnor chair, because I keep seeing new players get stumped without breaking OOC. Might delete later.",
      "author": "hugmeorelse"
@@ -4682,11 +4597,6 @@
     },
     {
      "kind": "Balance",
-     "text": "Made it so people with TRAIT_JOURNEYS_END no longer have a 3% chance to fall unconscious when they are drained. (They will still take constant oxy dmg at low blood and will go into crit if their blood gets too low.)",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Balance",
      "text": "readjusted the stats granted by Journey's End buffs to take into account them no longer being debuffed by blood loss",
      "author": "MrShibaa"
     },
@@ -4942,11 +4852,6 @@
     },
     {
      "kind": "Balance",
-     "text": "Watch Captain has had their int reduced from 2 -> 1 & their per from 3 -> 2, they have also been given the perfect_tracker and sleuth trait.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
      "text": "Warden Master has recieved perfect_Tracker and slueth trait.",
      "author": "UntoldTactics"
     },
@@ -5000,11 +4905,6 @@
   {
    "date": "2026-09-12",
    "changes": [
-    {
-     "kind": "Fixed",
-     "text": "TRAIT_WEAPONLESS no longer blocks the use of surgical tools. Disciple aboteers can now sign their arrival slips without needing someone else to cut them.",
-     "author": "Gug1234"
-    },
     {
      "kind": "Added",
      "text": "Two new traits, Journey End (gets stronger as they get closer to death aka fully blood depleted) and Blood Resistance (reduces rate of blood loss)",
@@ -5119,11 +5019,6 @@
      "kind": "Balance",
      "text": "Sojourner statweight changed from +1 to +7: 3 INT, 2 WIL, 1 SPD, 1 PER, -1 CON. (Same as Naledi Hiero -1 speed)",
      "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "TRAIT_IGNOREDAMAGESLOWDOWN lets you ignore the slowdown. from damage. specifically when you take damage",
-     "author": "zeroisthebiggay"
     },
     {
      "kind": "Added",
@@ -5291,23 +5186,8 @@
      "author": "Yuckuza"
     },
     {
-     "kind": "Added",
-     "text": "Disciples now get TRAIT_CICERONE and journeyman cooking, allowing them to pursue the time-honored tradition of monastic beer brewing. Additionally, alcoholic disciples get TRAIT_DRUNK_HEALING.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "added TRAIT_WEAPONLESS, a less strict version of TRAIT_CHUNKY_FINGERS which allows tool use but prevents the offensive or defensive use of rogueweapon/ class items. Additionally, var/is_tool has been added to the rogueweapon/ parent item.",
-     "author": "Yuckuza"
-    },
-    {
      "kind": "Removed",
      "text": "Removed katar and knuckleduster as distinct loadout options from disciple. Now part of the pugilist loadout.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Disciple skin armor changed to LEATHER_STUDDED. Layman's terms, it's not just a worse version of the virtue regenerating skin anymore.",
      "author": "Yuckuza"
     },
     {
@@ -5324,11 +5204,6 @@
      "kind": "Added",
      "text": "Ported the decorated axe, decorated silver khadga, and decorated silver mace. These 3 weapons of Naledi origin are functionally identical to their undecorated steel and silver counterparts, save for a higher sell price.",
      "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "more ears for revenants :cl: <!-- Both :cl:'s are required for the changelog to work! You can put your name to the right of the first :cl: if you want to overwrite your GitHub username as author ingame. --> <!-- You can use multiple of the same prefix (they're only used for the icon ingame) and delete the unneeded ones. Despite some of the tags, changelogs should generally represent how a player might be affected by the changes rather than a summary of the PR's contents. --> <!-- By contributing to this codebase, you confirm that any code and sprites you provide are legal to share and will be licensed under the terms specified in README.md — AGPLv3 for code and CC-BY-SA 3.0 for assets, unless otherwise stated. You acknowledge that the project maintainers are under no obligation to remove any materials that do not violate these licenses. -->",
-     "author": "envoyin"
     },
     {
      "kind": "Removed",
@@ -5418,11 +5293,6 @@
     {
      "kind": "Changed",
      "text": "added missing patron cross wrist on mob icons for the majority of patron amulets.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Changed",
-     "text": "added missing bevor down icon_state for the dreamwalker bevor",
      "author": "Yuckuza"
     },
     {
@@ -5599,11 +5469,6 @@
      "kind": "Balance",
      "text": "Fire Cascade and Firewalker can no longer be learned",
      "author": "CameronWoof"
-    },
-    {
-     "kind": "Fixed",
-     "text": "do_dodge should work on simplemobs too. :cl:",
-     "author": "Lezerchil"
     },
     {
      "kind": "Balance",

@@ -35,6 +35,15 @@ def scan():
                 match = re.match(r'^\toutfit\s*=\s*(/datum/outfit/[\w/]+)', line)
                 if match:
                     owners[block] = match.group(1)
+            elif block and kind == 'equip' and re.match(r'^\tif\s*\(\s*H\.age\s*==\s*AGE_(MIDDLEAGED|OLD)\s*\)', line):
+                # skill bonuses for older characters sit in their own one-level if block
+                age = 'middle' if 'MIDDLE' in line else 'old'
+                j = i + 1
+                while j < len(lines) and (lines[j].startswith('\t\t') or not lines[j].strip()):
+                    bonus = re.search(r'adjust_skillrank(_up_to)?\(\s*/datum/skill/\w+/(\w+)\s*,\s*(\w+)', lines[j])
+                    if bonus:
+                        outfits[block].setdefault('age', {}).setdefault(age, []).append({'skill': bonus.group(2), 'raiseTo' if bonus.group(1) else 'add': bonus.group(3)})
+                    j += 1
             elif block and kind == 'equip':
                 nested = re.match(r'^\t\t+(\w+)\s*=', line)
                 if nested and nested.group(1) in SLOTS | {'backpack_contents'}:
@@ -57,7 +66,7 @@ def scan():
 
 def resolve(outfits, path):
     """Parent pre_equip runs first through ..(), so walk from the root outfit down."""
-    gear, pack, varies, source = {}, {}, set(), None
+    gear, pack, varies, source, age = {}, {}, set(), None, {}
     parts = path.split('/')
     for i in range(4, len(parts) + 1):
         own = outfits.get('/'.join(parts[:i]))
@@ -66,16 +75,17 @@ def resolve(outfits, path):
             pack.update(own['pack'])
             varies |= own['varies']
             source = own['source']
-    return {k: v for k, v in gear.items() if k not in varies}, pack, sorted(varies), source
+            age.update(own.get('age', {}))
+    return {k: v for k, v in gear.items() if k not in varies}, pack, sorted(varies), source, age
 
 
 def main():
     outfits, owners = scan()
     rows = {}
     for role, outfit in owners.items():
-        gear, pack, varies, source = resolve(outfits, outfit)
-        if gear or pack:
-            rows[role] = {'outfit': outfit, 'gear': gear, 'pack': pack, 'varies': varies, 'source': source}
+        gear, pack, varies, source, age = resolve(outfits, outfit)
+        if gear or pack or age:
+            rows[role] = {'outfit': outfit, 'gear': gear, 'pack': pack, 'varies': varies, 'source': source, 'age': age}
     out = ROOT / 'sources' / 'current-role-gear.json'
     out.write_text(json.dumps(dict(sorted(rows.items())), ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     print(json.dumps({'roles': len(owners), 'withGear': len(rows)}))

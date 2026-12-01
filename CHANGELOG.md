@@ -1,9 +1,19 @@
 # Changes
 
+## 2026-12-01 · Plain wording across the guide
+
+- Spell pages no longer show game code. Costs read like "6 stamina", times are in seconds or minutes, range is in tiles, and casting rules are spelled out ("Shouted aloud", "Blocked by anti-magic; humanoids only"). Status effects show real durations and whether they stack.
+- Removed hundreds of stock filler lines such as "A role defined by Ratwood." and the repeated "pinned source / live-server not tested" notes.
+- Entries that shared a name are now told apart: the eight "High" effects become "High (moondust)", "High (ozium)" and so on; horse variants read "Horse (male, black, tame)".
+- Potion effects, the craftsmanship page and the alchemy cauldron page are rewritten in plain words. Liquids are given in ounces.
+- Code leftovers are gone from gear lists, butchering yields, item specifications and the price list. Recent changes skips developer-only lines.
+- Removed empty entries left over from the old community workbook, and four effects that are no longer in the game.
+- Workshop: the save status no longer repeats the header, the center and list buttons are easier to tell apart, and gradient presets have spoken color names for screen readers.
+
 ## 2026-11-30 · Creatures, where to get things, prices, places
 
 - Creature pages show health, damage per hit, stats, dodge chance, when they run away, how far they notice you and what butchering yields. 121 creatures now have their sprite.
-- Item pages have a "Where to get it" section: the creatures they are butchered from, the seeds they grow from (with the harvest range), the merchant, black market, bathhouse or bandit hideout packs that sell them, and whether the town stockpile takes them.
+- Item pages have a "Where to get it" section: where it grows or is mined (trees, bushes, rocks, ore veins), the creatures they are butchered from, the seeds they grow from (with the harvest range), the merchant, black market, bathhouse or bandit hideout packs that sell them, and whether the town stockpile takes them.
 - New Price list page with every public pack by seller and the stockpile reference prices. Adult bathhouse packs are on a separate list that stays hidden unless adult content is on.
 - Role pages list the fixed starting gear. Gear that depends on body type, faith or a menu choice is named as such instead of listed as guaranteed.
 - New Recent changes page from the game's own changelog (the last three months), and a Places page with the map's named areas by region and what happens when you enter some of them.

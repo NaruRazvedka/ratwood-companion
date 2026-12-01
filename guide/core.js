@@ -5,7 +5,8 @@
   const escapeHTML=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const safeURL=url=>{try{const u=new URL(url);return ['https:','http:'].includes(u.protocol)?u.href:'#';}catch{return '#';}};
   function recipeRoutes(topic) {
-    const groups=inputs=>(inputs||[]).map(g=>g.options?{...g,options:g.options.map(o=>({...o}))}:{label:[g.amount!=null?g.amount:'',g.unit||'',g.name||'Unresolved ingredient'].filter(v=>v!=='').join(' '),tool:Boolean(g.tool),options:[{...g}]});
+    const ounces=g=>/^(source )?reagent units?$/.test(g.unit||'')&&g.amount!=null?[+(g.amount/3).toFixed(1),'ounces']:[g.amount!=null?g.amount:'',g.unit||''];
+    const groups=inputs=>(inputs||[]).map(g=>g.options?{...g,options:g.options.map(o=>({...o}))}:{label:[...ounces(g),g.name||'Unresolved ingredient'].filter(v=>v!=='').join(' '),tool:Boolean(g.tool),options:[{...g}]});
     const legacy=groups(topic.ingredients);
     let routes=(topic.recipeRoutes||[]).map(r=>({...r,groups:groups(r.ingredients||r.groups||legacy)}));
     {
@@ -17,6 +18,11 @@
     if(!routes.length&&(topic.recipe||legacy.length||topic.steps?.length))routes=[{name:'Preparation',groups:legacy,steps:topic.steps||[],requirements:topic.requirements||[],station:topic.station}];
     const seen=new Set();
     const normalized=routes.filter(r=>{const key=JSON.stringify([r.groups,r.steps,r.outputQuantity,r.coProducts,r.tools,r.requirements]);if(seen.has(key))return false;seen.add(key);return true;}).map((r,i)=>({...r,id:String(r.id||'route-'+i),name:r.name||r.method||'Preparation '+(i+1),groups:r.groups||legacy,steps:r.steps||[],requirements:r.requirements||[],gaps:r.gaps||[]}));
+    // melting down finished gear is a last resort: list ore, alloys and real recipes first (ids are already fixed, so saved choices still match)
+    const recycled=r=>r.method==='Stone furnace'&&r.groups.some(g=>g.options.some(o=>o.type&&!/^\/obj\/item\/rogueore\//.test(o.type)));
+    // the build ranks routes (raw inputs, recipes, taking apart); without a rank, melting down gear still goes last
+    const rank=r=>r.rank??(recycled(r)?2:1);
+    normalized.sort((a,b)=>rank(a)-rank(b));
     const names=new Map();for(const r of normalized)names.set(r.name,(names.get(r.name)||0)+1);
     return normalized.map(r=>names.get(r.name)>1?{...r,name:r.name+' · '+r.groups.filter(g=>!g.tool).slice(0,2).map(g=>g.label).join(' + ')}:r);
   }

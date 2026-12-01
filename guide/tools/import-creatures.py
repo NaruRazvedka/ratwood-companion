@@ -15,7 +15,7 @@ NUMBERS = {'maxHealth', 'melee_damage_lower', 'melee_damage_upper', 'move_to_del
            'STASTR', 'STACON', 'STASPD', 'STAPER', 'STAEND', 'defprob', 'retreat_health', 'armor_penetration', 'obj_damage'}
 STRINGS = {'name', 'desc'}
 LISTS = {'faction'}
-DROPS = {'butcher_results'}
+DROPS = {'butcher_results': 'drops', 'perfect_butcher_results': 'perfectDrops', 'botched_butcher_results': 'botchedDrops'}
 
 
 def defines():
@@ -89,7 +89,7 @@ def parse():
                 while body.count('(') > body.count(')') and extra < len(lines):
                     body += lines[extra].split('//')[0]
                     extra += 1
-                own[current]['drops'] = {kind: int(count) for kind, count in re.findall(r'(/obj/[\w/]+)\s*=\s*(\d+)', body)}
+                own[current][DROPS[key]] = {kind: int(count) for kind, count in re.findall(r'(/obj/[\w/]+)\s*=\s*(\d+)', body)}
             elif key in LISTS:
                 items = re.fullmatch(r'list\((.*)\)', text)
                 if items:

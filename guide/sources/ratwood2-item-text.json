@@ -42083,6 +42083,19 @@
     "descriptionDynamic": false
   },
   {
+    "type": "/obj/item/zadpack",
+    "name": "pack of trained zads",
+    "aliases": [],
+    "description": {
+      "text": "A small crate of zads, well-trained and well-fed, ready for the cote. Strike it on a zadcote to restock the reserve.",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/modules/cargo/packsrogue/merchant/zadpack.dm#L60"
+    },
+    "descriptionKind": "Description",
+    "mechanics": [],
+    "contextualMechanics": true,
+    "descriptionDynamic": false
+  },
+  {
     "type": "/obj/item/clothing",
     "name": "clothing",
     "aliases": [],

@@ -13,6 +13,8 @@ KINDS = {'rscadd': 'Added', 'rscdel': 'Removed', 'bugfix': 'Fixed', 'balance': '
          'code_imp': 'Code', 'refactor': 'Code', 'config': 'Code', 'admin': 'Admin', 'server': 'Server', 'map': 'Map',
          'imageadd': 'Art', 'imagedel': 'Art', 'soundadd': 'Sound', 'sounddel': 'Sound', 'spellcheck': 'Text fix', 'expansion': 'Added'}
 SKIP = {'Code', 'Admin', 'Server'}  # not something a player notices
+# Lines written for developers (code names, markup, file paths) tell a player nothing.
+CODE = re.compile(r'<[a-z/]|\b[a-z]+_[a-z_]+\b|:cl:|\b[A-Z]{2,}_[A-Z0-9_]+\b|/obj/|/datum/|\w+_\w+ *=|-{2,}>|\[eg')
 # Adult changes are left off this page; the adult toggle does not cover text inside a page.
 ADULT = re.compile(r'lactat|impregn|lewd|\bsex|breast|nude|nudity|chastity|genital|arous|\berp\b|penis|vagina|dildo|orgasm|horny|testic|pintle|pervers|nsfw|\bcum|fertil|kink|erotic|\bbreed|womb|semen|milk(?:ing)? (?:yourself|players)|oviposit|fabled lover|rough lover|succubus|nymphoman|cumdrunk|nude sleeper', re.I)
 
@@ -22,7 +24,7 @@ def entries(author, changes):
         for kind, text in (change.items() if isinstance(change, dict) else []):
             label = KINDS.get(kind, 'Changed')
             text = ' '.join(str(text).split())
-            if label not in SKIP and text and not ADULT.search(text):
+            if label not in SKIP and text and not ADULT.search(text) and not CODE.search(text):
                 yield {'kind': label, 'text': text, 'author': author}
 
 

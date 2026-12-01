@@ -16959,7 +16959,7 @@
    "seller": "Merchant",
    "cost": 12,
    "contains": {
-    "/obj/item/reagent_containers/glass/bottle/": 5
+    "/obj/item/reagent_containers/glass/bottle": 5
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/merchant/tools.dm#L211"

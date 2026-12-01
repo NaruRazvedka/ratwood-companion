@@ -25,6 +25,24 @@ function apply(data,records=[],properties=[]){
       return [tool.type||tool.id,{...tool,id:target?.id||tool.id,name:target?.title||tool.name,consumed:false}];
     })).values()];
   }
+  // rank each item's routes: 0 = from raw materials (ore, logs, plants, hides, carcasses), 1 = ordinary recipes,
+  // 2 = melting down gear in a furnace, or taking apart something made from this item (a rope belt back into rope)
+  {
+    const byIdRank=new Map(data.topics.map(t=>[t.id,t]));
+    const inputIds=r=>(r.ingredients||[]).map(i=>i.id).filter(Boolean);
+    const madeFrom=new Map();
+    const routesOf=t=>[...(t.preparationRoutes||[]),...(t.recipeRoutes||[])];
+    for(const t of data.topics)for(const r of routesOf(t))for(const id of inputIds(r)){if(!madeFrom.has(id))madeFrom.set(id,new Set());madeFrom.get(id).add(t.id);}
+    for(const t of data.topics)for(const r of routesOf(t)){
+      const ins=inputIds(r);
+      const types=(r.ingredients||[]).map(i=>i.type||byIdRank.get(i.id)?.sourceObjectType||'');
+      const crafted=new Set((r.ingredients||[]).filter(i=>routesOf(byIdRank.get(i.id)||{}).length).map(i=>i.type||byIdRank.get(i.id)?.sourceObjectType));
+      // ore is always raw; natural and grown things only when nothing makes them (a bowstave is grown but crafted)
+      const raw=type=>/^\/obj\/item\/rogueore\//.test(type)||(/^\/obj\/item\/(natural|grown)\//.test(type)&&!crafted.has(type));
+      if(ins.some(id=>madeFrom.get(t.id)?.has(id))||(r.method==='Stone furnace'&&!types.every(raw)))r.rank=2;
+      else r.rank=types.length&&types.every(type=>raw(type)||/carcass|corpse/.test(type))?0:1;
+    }
+  }
   const ids=new Set(data.topics.map(t=>t.id)),usedIn=new Map();
   const byId=new Map(data.topics.map(t=>[t.id,t]));
   for(const t of data.topics){

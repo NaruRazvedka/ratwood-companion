@@ -61,7 +61,7 @@
       saved.nsfw_ooc ??= '';
       saved.activeTab = active;
       localStorage.setItem(storageKey, JSON.stringify(saved));
-      $('save-status').textContent = 'All drafts saved on this browser';
+      $('save-status').textContent = 'All drafts saved';
     } catch {
       storageAvailable = false;
       $('save-status').textContent = 'Autosave unavailable. Copy drafts before closing.';
@@ -286,11 +286,19 @@
   const presets = [['E0B87C', 'F8DFC0'], ['8A3B4F', 'E8A0A8'], ['6F4A8E', 'E3C9F0'], ['F57A7A', 'AC0F69'], ['BF4AAB', 'F1E7DE'],
     ['BF1717', 'E0B87C'], ['E6F0F7', '7FA6C9'], ['B8C98A', '4A6B35'], ['F8E3A0', 'B8862E'], ['2B1340', 'A721BF']];
   let myGradients = stored(gradientKey).filter(g => Array.isArray(g) && g.every(c => /^[0-9A-F]{6}$/.test(c))).slice(0, 20);
+  // A rough spoken name for a hex color, so screen readers can tell gradient presets apart.
+  function colorName(hex) {
+    const [r, g, b] = [0, 2, 4].map(i => parseInt(hex.slice(i, i + 2), 16) / 255), max = Math.max(r, g, b), min = Math.min(r, g, b), l = (max + min) / 2, d = max - min;
+    if (d < 0.08) return l > 0.85 ? 'white' : l < 0.15 ? 'black' : 'gray';
+    const h = (max === r ? ((g - b) / d + 6) % 6 : max === g ? (b - r) / d + 2 : (r - g) / d + 4) * 60;
+    const hue = ['red', 'orange', 'yellow', 'green', 'green', 'teal', 'teal', 'blue', 'blue', 'purple', 'pink', 'rose', 'red'][Math.floor(h / 30)];
+    return (l > 0.78 ? 'pale ' : l < 0.25 ? 'dark ' : '') + hue;
+  }
   function renderGradients() {
     const swatch = ([a, b], own) => {
       const el = document.createElement('button');
       el.className = 'gradient-preset'; el.style.background = `linear-gradient(to right,#${a},#${b})`;
-      el.title = `#${a} → #${b}` + (own ? ' · right-click to delete' : ''); el.setAttribute('aria-label', 'Use gradient ' + el.title);
+      el.title = `#${a} → #${b}` + (own ? ' · right-click to delete' : ''); el.setAttribute('aria-label', `Use gradient from ${colorName(a)} to ${colorName(b)} (#${a} to #${b})` + (own ? ', right-click to delete' : ''));
       el.addEventListener('click', () => { setColor(a, 'start'); setColor(b, 'end'); });
       if (own) el.addEventListener('contextmenu', event => { event.preventDefault(); myGradients = myGradients.filter(g => g.join() !== [a, b].join()); keep(gradientKey, myGradients); renderGradients(); });
       return el;

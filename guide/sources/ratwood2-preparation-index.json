@@ -1056,6 +1056,106 @@
     "file": "sources/ratwood-current/code/datums/status_effects/status_effect.dm"
   },
   {
+    "path": "code/game/area/actualcoast.dm",
+    "file": "sources/ratwood-current/code/game/area/actualcoast.dm"
+  },
+  {
+    "path": "code/game/area/areas/ruins/tomb.dm",
+    "file": "sources/ratwood-current/code/game/area/areas/ruins/tomb.dm"
+  },
+  {
+    "path": "code/game/area/areas.dm",
+    "file": "sources/ratwood-current/code/game/area/areas.dm"
+  },
+  {
+    "path": "code/game/area/basingrove.dm",
+    "file": "sources/ratwood-current/code/game/area/basingrove.dm"
+  },
+  {
+    "path": "code/game/area/bogrockhill.dm",
+    "file": "sources/ratwood-current/code/game/area/bogrockhill.dm"
+  },
+  {
+    "path": "code/game/area/byos.dm",
+    "file": "sources/ratwood-current/code/game/area/byos.dm"
+  },
+  {
+    "path": "code/game/area/generic_caves.dm",
+    "file": "sources/ratwood-current/code/game/area/generic_caves.dm"
+  },
+  {
+    "path": "code/game/area/hotsprings.dm",
+    "file": "sources/ratwood-current/code/game/area/hotsprings.dm"
+  },
+  {
+    "path": "code/game/area/miscareas.dm",
+    "file": "sources/ratwood-current/code/game/area/miscareas.dm"
+  },
+  {
+    "path": "code/game/area/mountdecap.dm",
+    "file": "sources/ratwood-current/code/game/area/mountdecap.dm"
+  },
+  {
+    "path": "code/game/area/northcoast.dm",
+    "file": "sources/ratwood-current/code/game/area/northcoast.dm"
+  },
+  {
+    "path": "code/game/area/random_dungeons/dungeons.dm",
+    "file": "sources/ratwood-current/code/game/area/random_dungeons/dungeons.dm"
+  },
+  {
+    "path": "code/game/area/random_dungeons/fishman_dungeon.dm",
+    "file": "sources/ratwood-current/code/game/area/random_dungeons/fishman_dungeon.dm"
+  },
+  {
+    "path": "code/game/area/random_dungeons/gethsmane.dm",
+    "file": "sources/ratwood-current/code/game/area/random_dungeons/gethsmane.dm"
+  },
+  {
+    "path": "code/game/area/random_dungeons/his_vault.dm",
+    "file": "sources/ratwood-current/code/game/area/random_dungeons/his_vault.dm"
+  },
+  {
+    "path": "code/game/area/random_dungeons/wretch_areas.dm",
+    "file": "sources/ratwood-current/code/game/area/random_dungeons/wretch_areas.dm"
+  },
+  {
+    "path": "code/game/area/roguetownareas.dm",
+    "file": "sources/ratwood-current/code/game/area/roguetownareas.dm"
+  },
+  {
+    "path": "code/game/area/terrorbog.dm",
+    "file": "sources/ratwood-current/code/game/area/terrorbog.dm"
+  },
+  {
+    "path": "code/game/area/town/town.dm",
+    "file": "sources/ratwood-current/code/game/area/town/town.dm"
+  },
+  {
+    "path": "code/game/area/town/undertown.dm",
+    "file": "sources/ratwood-current/code/game/area/town/undertown.dm"
+  },
+  {
+    "path": "code/game/area/undercoast.dm",
+    "file": "sources/ratwood-current/code/game/area/undercoast.dm"
+  },
+  {
+    "path": "code/game/area/underdark.dm",
+    "file": "sources/ratwood-current/code/game/area/underdark.dm"
+  },
+  {
+    "path": "code/game/area/undergrove.dm",
+    "file": "sources/ratwood-current/code/game/area/undergrove.dm"
+  },
+  {
+    "path": "code/game/area/woods.dm",
+    "file": "sources/ratwood-current/code/game/area/woods.dm"
+  },
+  {
+    "path": "code/game/area/woodsrockhill.dm",
+    "file": "sources/ratwood-current/code/game/area/woodsrockhill.dm"
+  },
+  {
     "path": "code/game/objects/buckling.dm",
     "file": "sources/ratwood-current/code/game/objects/buckling.dm"
   },
@@ -2394,6 +2494,266 @@
   {
     "path": "code/modules/cargo/exports.dm",
     "file": "sources/ratwood-current/code/modules/cargo/exports.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/_pack.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/_pack.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/_rogue.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/_rogue.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bandit/Clothing.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bandit/Clothing.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bandit/Medicaments.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bandit/Medicaments.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bandit/Supplies.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bandit/Supplies.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bandit/classes/Brigand.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bandit/classes/Brigand.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bandit/classes/Iconoclast.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bandit/classes/Iconoclast.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bandit/classes/Knave.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bandit/classes/Knave.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bandit/classes/Knight.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bandit/classes/Knight.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bandit/classes/Mage.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bandit/classes/Mage.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bandit/classes/Pioneer.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bandit/classes/Pioneer.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bandit/classes/Sellsword.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bandit/classes/Sellsword.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bathmatron/bath_clothes.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bathmatron/bath_clothes.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bathmatron/bath_perfume.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bathmatron/bath_perfume.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bathmatron/bath_toys.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bathmatron/bath_toys.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/bathmatron/drugs.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/bathmatron/drugs.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/blackmarket/blackmarket_arms.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/blackmarket/blackmarket_arms.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/blackmarket/blackmarket_diplomacy.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/blackmarket/blackmarket_diplomacy.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/blackmarket/blackmarket_drugs.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/blackmarket/blackmarket_drugs.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/blackmarket/blackmarket_exotics.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/blackmarket/blackmarket_exotics.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/blackmarket/blackmarket_potions.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/blackmarket/blackmarket_potions.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/blackmarket/blackmarket_tools.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/blackmarket/blackmarket_tools.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/adventure_supplies.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/adventure_supplies.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/alcohols.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/alcohols.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/apparel.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/apparel.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_bronze.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/armor/merch_armor_bronze.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_exotic.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/armor/merch_armor_exotic.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/food.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/food.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdark.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/foreign/cultural_underdark.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_vakra.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/foreign/cultural_vakra.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/games.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/games.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/instruments.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/instruments.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/livestock.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/livestock.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/luxury.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/luxury.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/magic.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/magic.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/medicine.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/medicine.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/merchant_gems.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/merchant_gems.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/merchant_potions.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/merchant_potions.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/rawmat.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/rawmat.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/seeds.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/seeds.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/substances.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/substances.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/tools.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/tools.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/wardrobe.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/wardrobe.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_bronze.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_bronze.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_foreign.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_foreign.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_melee_iron.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_melee_iron.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_melee_steel.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_melee_steel.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_ranged.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_ranged.dm"
+  },
+  {
+    "path": "code/modules/cargo/packsrogue/merchant/zadpack.dm",
+    "file": "sources/ratwood-current/code/modules/cargo/packsrogue/merchant/zadpack.dm"
   },
   {
     "path": "code/modules/clothing/adjustable_component.dm",
@@ -6416,6 +6776,14 @@
     "file": "sources/ratwood-current/code/modules/spells/spell_types/wrestling/stunner.dm"
   },
   {
+    "path": "code/modules/surgery/_surgery.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/_surgery.dm"
+  },
+  {
+    "path": "code/modules/surgery/_surgery_step.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/_surgery_step.dm"
+  },
+  {
     "path": "code/modules/surgery/bodyparts/_bodyparts.dm",
     "file": "sources/ratwood-current/code/modules/surgery/bodyparts/_bodyparts.dm"
   },
@@ -6564,24 +6932,84 @@
     "file": "sources/ratwood-current/code/modules/surgery/revive_chair.dm"
   },
   {
+    "path": "code/modules/surgery/surgeries/amputation.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries/amputation.dm"
+  },
+  {
+    "path": "code/modules/surgery/surgeries/bloodletting.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries/bloodletting.dm"
+  },
+  {
+    "path": "code/modules/surgery/surgeries/construct/construct_steps.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries/construct/construct_steps.dm"
+  },
+  {
+    "path": "code/modules/surgery/surgeries/dislocation.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries/dislocation.dm"
+  },
+  {
+    "path": "code/modules/surgery/surgeries/external_organs.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries/external_organs.dm"
+  },
+  {
     "path": "code/modules/surgery/surgeries/fracture.dm",
     "file": "sources/ratwood-current/code/modules/surgery/surgeries/fracture.dm"
+  },
+  {
+    "path": "code/modules/surgery/surgeries/frostbite.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries/frostbite.dm"
   },
   {
     "path": "code/modules/surgery/surgeries/healing.dm",
     "file": "sources/ratwood-current/code/modules/surgery/surgeries/healing.dm"
   },
   {
+    "path": "code/modules/surgery/surgeries/limb_replacement.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries/limb_replacement.dm"
+  },
+  {
+    "path": "code/modules/surgery/surgeries/mouth_to_mouth.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries/mouth_to_mouth.dm"
+  },
+  {
+    "path": "code/modules/surgery/surgeries/organ_manipulation.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries/organ_manipulation.dm"
+  },
+  {
     "path": "code/modules/surgery/surgeries/organic_steps.dm",
     "file": "sources/ratwood-current/code/modules/surgery/surgeries/organic_steps.dm"
+  },
+  {
+    "path": "code/modules/surgery/surgeries/plastic_surgery.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries/plastic_surgery.dm"
+  },
+  {
+    "path": "code/modules/surgery/surgeries/prosthetic_replacement.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries/prosthetic_replacement.dm"
+  },
+  {
+    "path": "code/modules/surgery/surgeries/remove_embedded_object.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries/remove_embedded_object.dm"
+  },
+  {
+    "path": "code/modules/surgery/surgeries_hearth/cure_black_rot.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries_hearth/cure_black_rot.dm"
   },
   {
     "path": "code/modules/surgery/surgeries_hearth/cure_rot.dm",
     "file": "sources/ratwood-current/code/modules/surgery/surgeries_hearth/cure_rot.dm"
   },
   {
+    "path": "code/modules/surgery/surgeries_hearth/extract_lux.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries_hearth/extract_lux.dm"
+  },
+  {
     "path": "code/modules/surgery/surgeries_hearth/revival.dm",
     "file": "sources/ratwood-current/code/modules/surgery/surgeries_hearth/revival.dm"
+  },
+  {
+    "path": "code/modules/surgery/surgeries_hearth/revival_big_fat_tick.dm",
+    "file": "sources/ratwood-current/code/modules/surgery/surgeries_hearth/revival_big_fat_tick.dm"
   },
   {
     "path": "code/modules/surgery/surgery_tools_rogue.dm",

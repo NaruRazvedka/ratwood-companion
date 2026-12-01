@@ -4,7 +4,7 @@ const root=path.resolve(__dirname,'..');
 function sanitize(data){
   const clone=structuredClone(data);
   clone.publicEdition=true;
-  clone.topics=clone.topics.filter(t=>t.section!=='sources'&&t.kind!=='source');
+  clone.topics=clone.topics.filter(t=>t.section!=='sources'&&t.kind!=='source'&&t.status!=='historical'); // removed from the game; the guide covers the current version only
     const sourceFields=['id','title','kind','section','category','aliases','related','sources','status','sourceRevision','sourceType','sourceObjectType','sprite','spriteEvidence','itemInfo','itemProperties','preparationRoutes','sourceRecipeVariants','potRecipes','heatingRoutes','recipeRoutes','ingredients','availability','station','recipe','publicContent','traitClass','traitClasses','choiceType','relationships','stationTools','browseTags','acquisition'];
   clone.topics=clone.topics.map(t=>{
     const out=Object.fromEntries(sourceFields.filter(k=>t[k]!==undefined).map(k=>[k,t[k]]));
@@ -86,6 +86,9 @@ function main(){
   if(fs.existsSync(heartbeasts))require('./heartbeast-content.cjs').apply(data,JSON.parse(fs.readFileSync(heartbeasts)));
   const creatures=path.join(root,'sources/current-creatures.json');
   if(fs.existsSync(creatures))require('./creature-content.cjs').apply(data,JSON.parse(fs.readFileSync(creatures)));
+  // surgery creates the surgical tool items, so it runs before the steps that link items
+  const surgery=path.join(root,'sources/current-surgery.json');
+  if(fs.existsSync(surgery))require('./surgery-content.cjs').apply(data,JSON.parse(fs.readFileSync(surgery)));
   const trade=path.join(root,'sources/current-trade.json');
   if(fs.existsSync(trade))require('./trade-content.cjs').apply(data,JSON.parse(fs.readFileSync(trade)));
   const gear=path.join(root,'sources/current-role-gear.json');
@@ -94,6 +97,12 @@ function main(){
   if(fs.existsSync(changes))require('./changes-content.cjs').apply(data,JSON.parse(fs.readFileSync(changes)));
   const areas=path.join(root,'sources/current-areas.json');
   if(fs.existsSync(areas))require('./areas-content.cjs').apply(data,JSON.parse(fs.readFileSync(areas)));
+  const loot=path.join(root,'sources/current-loot.json');
+  if(fs.existsSync(loot))require('./loot-content.cjs').apply(data,JSON.parse(fs.readFileSync(loot)));
+  const worn=path.join(root,'sources/current-worn-effects.json');
+  if(fs.existsSync(worn))require('./worn-content.cjs').apply(data,JSON.parse(fs.readFileSync(worn)));
+  const natural=path.join(root,'sources/current-natural.json');
+  if(fs.existsSync(natural))require('./natural-content.cjs').apply(data,JSON.parse(fs.readFileSync(natural)));
   const cookbook=path.join(root,'sources/cookbook-ledger.json');
   if(fs.existsSync(cookbook))require('./cookbook-content.cjs').apply(data,JSON.parse(fs.readFileSync(cookbook)));
   const textPath=path.join(root,'sources/ratwood2-item-text.json');
@@ -104,6 +113,7 @@ function main(){
   const properties=path.join(root,'sources/ratwood2-item-properties.json.gz');
   if(fs.existsSync(properties))require('./recipe-audit.cjs').applyProperties(data.topics,load('ratwood2-item-properties.json.gz'));
   require('./handler-content.cjs').apply(data);
+  require('./engineering-content.cjs').apply(data);
   require('./guides-content.cjs').apply(data);
   require('./navigation-content.cjs').apply(data,fs.existsSync(textPath)?load('ratwood2-item-text.json'):[],fs.existsSync(properties)?load('ratwood2-item-properties.json.gz'):[]);
   const sprites=path.join(root,'sources/current-sprites.json');
@@ -111,6 +121,9 @@ function main(){
     const byType=new Map(JSON.parse(fs.readFileSync(sprites)).map(r=>[r.type,r]));
     for(const t of data.topics){const sprite=byType.get(t.sourceObjectType||t.sourceType);if(sprite){t.sprite=sprite.path;t.spriteEvidence={source:sprite.source,sheet:sprite.sheet,state:sprite.state,note:sprite.note,definition:sprite.definition,revision:sprite.revision,sha:sprite.sha};}}
   }
+  // each guide card shows the sprite of the first item its sections link to
+  const byTitle=new Map(data.topics.filter(t=>t.sprite&&t.section==='items').map(t=>[t.title.toLowerCase(),t]));
+  for(const g of data.topics)if(g.section==='guides'&&!g.sprite){const hit=(g.sections||[]).flatMap(s=>s.links||[]).map(n=>byTitle.get(String(n).toLowerCase())).find(Boolean);if(hit)g.sprite=hit.sprite;}
   require('./reference-migrations.cjs').apply(data);
   const nativePath=path.join(root,'sources/current-native-mechanics.json');
   if(fs.existsSync(nativePath)){

@@ -28,7 +28,7 @@ test('merchant packs add a sold-by note and a price list section; hidden packs s
   const data={topics:[{id:'i1',title:'Egg',section:'items',sourceObjectType:'/obj/egg'}]};
   trade.apply(data,{packs:[{name:'Egg',seller:'Merchant',group:'Food',cost:20,contains:{'/obj/egg':4},hidden:false,source:'a.dm#L1'},
     {name:'Secret',seller:'Merchant',group:'Food',cost:5,contains:{'/obj/egg':1},hidden:true,source:'a.dm#L9'}],stockpile:[]});
-  assert.deepStrictEqual(data.topics[0].acquisition,[{how:'Sold by the merchant',title:'Egg',topicId:trade.PRICES,note:'4 for about 20 mammons'}]);
+  assert.deepStrictEqual(data.topics[0].acquisition,[{how:'Sold by',title:'The merchant',topicId:trade.PRICES,note:'4 for about 20 mammons'}]);
   const list=data.topics.find(t=>t.id===trade.PRICES);
   assert.deepStrictEqual(list.sections[1].facts,[{label:'Egg',value:'20 mammons · Egg ×4'}]);
 });
@@ -73,4 +73,40 @@ test('seeds add a grown-from note with the harvest range to their produce',()=>{
   const data={topics:[{id:'s',title:'cabbage seeds',section:'items',sourceObjectType:'/obj/seeds/cabbage',itemProperties:{useCases:[plant]}},{id:'c',title:'Cabbage',section:'items',sourceObjectType:'/obj/cabbage'}]};
   nav.apply(data);
   assert.deepStrictEqual(data.topics[1].acquisition,[{how:'Grown from',title:'cabbage seeds',topicId:'s',note:'3–4 per harvest'}]);
+});
+
+test('surgeries list each step with its tools, skill and time, and replace the old workbook pages',()=>{
+  const {apply}=require('../tools/surgery-content.cjs');
+  const data={topics:[{id:'old',title:'Rib fracture repair',category:'Surgery',status:'community',section:'reference'}]};
+  apply(data,{surgeries:[{type:'/datum/surgery/fix_bone',name:'Bone fixing',desc:'',steps:['/datum/surgery_step/set_bone'],locations:['r arm'],source:'a.dm#L1'}],
+    steps:{'/datum/surgery_step/set_bone':{name:'Set bones',time:64,implements:{TOOL_BONESETTER:80,TOOL_HAND:40,TOOL_WIRECUTTER:60},acceptHand:true,skillMin:'Journeyman',skillMedian:'Expert',source:'a.dm#L9'}},
+    tools:{TOOL_BONESETTER:['/obj/item/rogueweapon/surgery/bonesetter']}});
+  const page=data.topics.find(t=>t.id==='surgery-fix-bone');
+  assert.deepStrictEqual(page.sections[0].facts,[{label:'Tools (base success chance)',value:'Bone Forceps 80% · Bare hand 40%'},{label:'Time',value:'6.4 seconds'},{label:'Medicine needed',value:'Journeyman to try; the chances above assume Expert'}]);
+  assert.deepStrictEqual(page.sections[0].links,['Bone Forceps']);
+  assert.ok(page.facts.some(f=>f.value==='right arm'));
+  assert.ok(!data.topics.some(t=>t.id==='old'));assert.strictEqual(data.redirects.old,'surgery-fix-bone');
+});
+
+test('loot spawners add one "Random loot" note per kind of place',()=>{
+  const {apply}=require('../tools/loot-content.cjs');
+  const data={topics:[{id:'i',title:'Bomb',section:'items',sourceObjectType:'/obj/item/bomb'}]};
+  apply(data,{spawners:{'/obj/effect/spawner/lootdrop/a':{source:'x/dungeon_chest.dm#L1'},'/obj/effect/spawner/lootdrop/b':{source:'x/dungeon_chest.dm#L9'}},items:{'/obj/item/bomb':['/obj/effect/spawner/lootdrop/a','/obj/effect/spawner/lootdrop/b']}});
+  assert.deepStrictEqual(data.topics[0].acquisition,[{how:'Random loot',title:'Dungeon chests'}]);
+});
+
+test('worn effects list stats and link the traits an item gives',()=>{
+  const {apply}=require('../tools/worn-content.cjs');
+  const data={topics:[{id:'t',title:'Strength Unbound',sourceType:'TRAIT_STRENGTH_UNCAPPED'},{id:'r',title:'Ring of Courage',section:'items',sourceObjectType:'/obj/item/clothing/ring/statrontz',related:[],sources:[]}]};
+  apply(data,{'/obj/item/clothing/ring/statrontz':{stats:{Strength:1},traits:['TRAIT_STRENGTH_UNCAPPED','TRAIT_UNKNOWN'],source:'a.dm#L1'}});
+  const s=data.topics[1].sections[0];
+  assert.deepStrictEqual(s.facts,[{label:'Stats',value:'Strength +1'}]);assert.deepStrictEqual(s.links,['Strength Unbound']);
+  assert.ok(data.topics[1].related.includes('t'));
+});
+
+test('natural sources come first in Where to get it',()=>{
+  const {apply}=require('../tools/natural-content.cjs');
+  const data={topics:[{id:'l',title:'Log',section:'items',sourceObjectType:'/obj/item/grown/log/tree',acquisition:[{how:'Sold by',title:'Bandit hideout'}]}]};
+  apply(data,{'/obj/item/grown/log/tree':[{from:'pine tree',how:'Gathered from'}]});
+  assert.deepStrictEqual(data.topics[0].acquisition[0],{how:'Gathered from',title:'Pine tree'});
 });

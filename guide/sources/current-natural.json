@@ -1,0 +1,518 @@
+{
+ "/obj/item/grown/log/tree": [
+  {
+   "from": "ancient log",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L470"
+  },
+  {
+   "from": "burnt tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L241"
+  },
+  {
+   "from": "canker stool",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1207"
+  },
+  {
+   "from": "jungle tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1387"
+  },
+  {
+   "from": "old tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L132"
+  },
+  {
+   "from": "palm tree",
+   "how": "Gathered from",
+   "source": "modular_deserttown/desertstuff.dm#L884"
+  },
+  {
+   "from": "pine tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1327"
+  },
+  {
+   "from": "sacred tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L148"
+  },
+  {
+   "from": "screaming tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L284"
+  },
+  {
+   "from": "tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/newtreealt.dm#L1"
+  }
+ ],
+ "/obj/item/grown/log/tree/small": [
+  {
+   "from": "great bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L741"
+  },
+  {
+   "from": "jungle bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1421"
+  },
+  {
+   "from": "marrow-cap",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1194"
+  },
+  {
+   "from": "mushroom",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L783"
+  },
+  {
+   "from": "tree stump",
+   "how": "Gathered from",
+   "source": "modular_deserttown/desertstuff.dm#L898"
+  },
+  {
+   "from": "treelet",
+   "how": "Gathered from",
+   "source": "modular_deserttown/desertstuff.dm#L871"
+  },
+  {
+   "from": "underdark mushroom",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1272"
+  }
+ ],
+ "/obj/item/grown/log/tree/stick": [
+  {
+   "from": "ancient log",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L470"
+  },
+  {
+   "from": "branch",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/newtreealt.dm#L216"
+  },
+  {
+   "from": "burnt pine tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1345"
+  },
+  {
+   "from": "burnt tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L241"
+  },
+  {
+   "from": "bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L777"
+  },
+  {
+   "from": "great bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L741"
+  },
+  {
+   "from": "jungle bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1421"
+  },
+  {
+   "from": "jungle tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1387"
+  },
+  {
+   "from": "old tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L132"
+  },
+  {
+   "from": "palm tree",
+   "how": "Gathered from",
+   "source": "modular_deserttown/desertstuff.dm#L884"
+  },
+  {
+   "from": "pine stump",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L272"
+  },
+  {
+   "from": "pine tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1327"
+  },
+  {
+   "from": "sacred tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L148"
+  },
+  {
+   "from": "saigahorn",
+   "how": "Gathered from",
+   "source": "modular_deserttown/desertstuff.dm#L861"
+  },
+  {
+   "from": "sanctified tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/sanctified_tree.dm#L76"
+  },
+  {
+   "from": "sanctified wise tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/sanctified_tree.dm#L351"
+  },
+  {
+   "from": "screaming tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L284"
+  },
+  {
+   "from": "thorn bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L905"
+  },
+  {
+   "from": "tree stump",
+   "how": "Gathered from",
+   "source": "modular_deserttown/desertstuff.dm#L898"
+  },
+  {
+   "from": "treelet",
+   "how": "Gathered from",
+   "source": "modular_deserttown/desertstuff.dm#L871"
+  },
+  {
+   "from": "westleach bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L724"
+  }
+ ],
+ "/obj/item/magic/elemental/mote": [
+  {
+   "from": "elementalmote vein",
+   "how": "Mined from",
+   "source": "modular_deserttown/desertwalls.dm#L149"
+  }
+ ],
+ "/obj/item/natural/fibers": [
+  {
+   "from": "artemisia",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L175"
+  },
+  {
+   "from": "atropa",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L97"
+  },
+  {
+   "from": "baker's root",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L194"
+  },
+  {
+   "from": "benedictus",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L163"
+  },
+  {
+   "from": "bunch of swampweed",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1040"
+  },
+  {
+   "from": "bunch of wild pumpkins",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1091"
+  },
+  {
+   "from": "bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L777"
+  },
+  {
+   "from": "calendula",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L133"
+  },
+  {
+   "from": "desert grass",
+   "how": "Gathered from",
+   "source": "modular_deserttown/desertstuff.dm#L1005"
+  },
+  {
+   "from": "euphrasia",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L121"
+  },
+  {
+   "from": "grass",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L546"
+  },
+  {
+   "from": "great bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L741"
+  },
+  {
+   "from": "herbbush",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L1"
+  },
+  {
+   "from": "hypericum",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L157"
+  },
+  {
+   "from": "jungle bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1421"
+  },
+  {
+   "from": "jungle grass",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1451"
+  },
+  {
+   "from": "juvenile maneater",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/maneater.dm#L191"
+  },
+  {
+   "from": "manabloom",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L187"
+  },
+  {
+   "from": "marrow-cap",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1194"
+  },
+  {
+   "from": "matricaria",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L103"
+  },
+  {
+   "from": "mentha",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L139"
+  },
+  {
+   "from": "odd group of flowers",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L987"
+  },
+  {
+   "from": "paris",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L127"
+  },
+  {
+   "from": "random herb",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1417"
+  },
+  {
+   "from": "reed bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L534"
+  },
+  {
+   "from": "reeds",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L552"
+  },
+  {
+   "from": "rosa",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L181"
+  },
+  {
+   "from": "saigahorn",
+   "how": "Gathered from",
+   "source": "modular_deserttown/desertstuff.dm#L861"
+  },
+  {
+   "from": "salvia",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L151"
+  },
+  {
+   "from": "symphitum",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L109"
+  },
+  {
+   "from": "taraxacum",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L115"
+  },
+  {
+   "from": "treelet",
+   "how": "Gathered from",
+   "source": "modular_deserttown/desertstuff.dm#L871"
+  },
+  {
+   "from": "urtica",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L145"
+  },
+  {
+   "from": "valeriana",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L169"
+  },
+  {
+   "from": "westleach bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L724"
+  }
+ ],
+ "/obj/item/natural/stone": [
+  {
+   "from": "any rock wall",
+   "how": "Mined from",
+   "source": "code/game/turfs/closed/minerals.dm#L162"
+  },
+  {
+   "from": "rock",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L879"
+  },
+  {
+   "from": "sandrock",
+   "how": "Gathered from",
+   "source": "modular_deserttown/desertstuff.dm#L846"
+  }
+ ],
+ "/obj/item/natural/thorn": [
+  {
+   "from": "bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L777"
+  },
+  {
+   "from": "great bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L741"
+  },
+  {
+   "from": "jungle bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1401"
+  },
+  {
+   "from": "saigahorn",
+   "how": "Gathered from",
+   "source": "modular_deserttown/desertstuff.dm#L861"
+  },
+  {
+   "from": "thorn bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L905"
+  },
+  {
+   "from": "westleach bush",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L724"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/rogue/meat_rotten": [
+  {
+   "from": "corpse fungus",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1233"
+  }
+ ],
+ "/obj/item/reagent_containers/powder/salt": [
+  {
+   "from": "salt vein",
+   "how": "Mined from",
+   "source": "modular_deserttown/desertwalls.dm#L114"
+  }
+ ],
+ "/obj/item/roguegem/random": [
+  {
+   "from": "gem vein",
+   "how": "Mined from",
+   "source": "modular_deserttown/desertwalls.dm#L163"
+  }
+ ],
+ "/obj/item/rogueore/cinnabar": [
+  {
+   "from": "cinnabar vein",
+   "how": "Mined from",
+   "source": "modular_deserttown/desertwalls.dm#L156"
+  }
+ ],
+ "/obj/item/rogueore/coal": [
+  {
+   "from": "coal vein",
+   "how": "Mined from",
+   "source": "modular_deserttown/desertwalls.dm#L142"
+  }
+ ],
+ "/obj/item/rogueore/coal/charcoal": [
+  {
+   "from": "burnt pine tree",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1345"
+  },
+  {
+   "from": "pine stump",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L272"
+  }
+ ],
+ "/obj/item/rogueore/copper": [
+  {
+   "from": "copper vein",
+   "how": "Mined from",
+   "source": "modular_deserttown/desertwalls.dm#L128"
+  }
+ ],
+ "/obj/item/rogueore/gold": [
+  {
+   "from": "gold vein",
+   "how": "Mined from",
+   "source": "modular_deserttown/desertwalls.dm#L100"
+  }
+ ],
+ "/obj/item/rogueore/iron": [
+  {
+   "from": "iron vein",
+   "how": "Mined from",
+   "source": "modular_deserttown/desertwalls.dm#L121"
+  },
+  {
+   "from": "metallic mushroom",
+   "how": "Gathered from",
+   "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1282"
+  }
+ ],
+ "/obj/item/rogueore/silver": [
+  {
+   "from": "silver vein",
+   "how": "Mined from",
+   "source": "modular_deserttown/desertwalls.dm#L107"
+  }
+ ],
+ "/obj/item/rogueore/tin": [
+  {
+   "from": "tin vein",
+   "how": "Mined from",
+   "source": "modular_deserttown/desertwalls.dm#L135"
+  }
+ ]
+}
