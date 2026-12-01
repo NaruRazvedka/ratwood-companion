@@ -94,3 +94,12 @@ test('loot spawners add one "Random loot" note per kind of place',()=>{
   apply(data,{spawners:{'/obj/effect/spawner/lootdrop/a':{source:'x/dungeon_chest.dm#L1'},'/obj/effect/spawner/lootdrop/b':{source:'x/dungeon_chest.dm#L9'}},items:{'/obj/item/bomb':['/obj/effect/spawner/lootdrop/a','/obj/effect/spawner/lootdrop/b']}});
   assert.deepStrictEqual(data.topics[0].acquisition,[{how:'Random loot',title:'Dungeon chests'}]);
 });
+
+test('worn effects list stats and link the traits an item gives',()=>{
+  const {apply}=require('../tools/worn-content.cjs');
+  const data={topics:[{id:'t',title:'Strength Unbound',sourceType:'TRAIT_STRENGTH_UNCAPPED'},{id:'r',title:'Ring of Courage',section:'items',sourceObjectType:'/obj/item/clothing/ring/statrontz',related:[],sources:[]}]};
+  apply(data,{'/obj/item/clothing/ring/statrontz':{stats:{Strength:1},traits:['TRAIT_STRENGTH_UNCAPPED','TRAIT_UNKNOWN'],source:'a.dm#L1'}});
+  const s=data.topics[1].sections[0];
+  assert.deepStrictEqual(s.facts,[{label:'Stats',value:'Strength +1'}]);assert.deepStrictEqual(s.links,['Strength Unbound']);
+  assert.ok(data.topics[1].related.includes('t'));
+});

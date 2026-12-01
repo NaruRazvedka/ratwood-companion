@@ -149,6 +149,8 @@
   }
   // guides name the stations, tools and ingredients they use; titles resolve to entries at render time
   const byTitle=new Map(topics.map(t=>[t.title.toLowerCase(),t.id]));
+  // renamed entries keep their old name as an alias, so links written with it still resolve
+  for(const t of topics)for(const a of t.aliases||[])if(!byTitle.has(String(a).toLowerCase()))byTitle.set(String(a).toLowerCase(),t.id);
   const guideLinks=names=>{const ids=(names||[]).map(n=>byTitle.get(n.toLowerCase())).filter(Boolean);return ids.length?`<div class="chips guide-links">${ids.map(id=>chipHTML(byId.get(id))).join('')}</div>`:'';};
   function sectionsHTML(sections){return (sections||[]).map(s=>s.collapsed?`<details class="guide-section reference-notes"><summary>${esc(s.title)} (${(s.facts||[]).length})</summary>${factsHTML(s.facts)}</details>`:`<section class="guide-section"><h2>${esc(s.title)}</h2>${s.text&&s.steps?.length?'':s.text?`<p>${esc(s.text)}</p>`:''}${(s.paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${writtenSteps(s.steps)}${s.text&&s.steps?.length?`<p>${esc(s.text)}</p>`:''}${factsHTML(s.facts)}${guideLinks(s.links)}</section>`).join('');}
   function articleHTML(t,compact){
@@ -160,10 +162,10 @@
     const item=t.section==='items';
     return `<article class="entry ${compact&&item?'floating-recipe':''}" id="guide-content" tabindex="-1"><div class="entry-path"><button data-back>← Back to results</button><span>${esc(t.category)}</span>${t.status==='historical'?'<span class="historical-label">Historical</span>':''}</div><div class="entry-title">${item||t.kind==='creature'&&t.sprite?`<button class="inspect-sprite" data-inspect-sprite="${esc(t.id)}" aria-label="Enlarge ${esc(t.title)} image">${image(t)}</button>`:''}<h1>${esc(t.title)}</h1><button class="bookmark" data-bookmark="${esc(t.id)}" aria-label="${bookmarks.has(t.id)?'Remove bookmark':'Bookmark topic'}" aria-pressed="${bookmarks.has(t.id)}">${bookmarks.has(t.id)?'★':'☆'}</button></div>${t.summary&&!(t.section==='items'&&t.itemInfo?.description?.text)?`<p class="entry-summary">${esc(t.summary)}</p>`:''}
     ${t.availability?`<aside class="availability-note"><strong>${esc(t.availability.label)}</strong><p>${esc(t.availability.reason)}</p></aside>`:''}
-    ${t.recipeAudit&&t.recipeAudit.state!=='source-procedure'?`<p class="preparation-gap">${esc(t.recipeAudit.note)}</p>`:''}
-    ${item?itemLeadHTML(t)+acquisitionHTML(t)+recipePanelHTML(t)+sectionsHTML(t.sections?.filter(s=>s.title==='Use'))+equipmentHTML(t.stationTools)+specificationsHTML(t)+itemInfoHTML(t):specificationsHTML(t)+writtenSteps(t.steps)}
+    ${t.recipeAudit&&t.recipeAudit.state!=='source-procedure'&&!(t.acquisition?.length&&/^No recipe/.test(t.recipeAudit.note))?`<p class="preparation-gap">${esc(t.recipeAudit.note)}</p>`:''}
+    ${item?itemLeadHTML(t)+sectionsHTML(t.sections?.filter(s=>s.title==='While worn'))+acquisitionHTML(t)+recipePanelHTML(t)+sectionsHTML(t.sections?.filter(s=>s.title==='Use'))+equipmentHTML(t.stationTools)+specificationsHTML(t)+itemInfoHTML(t):specificationsHTML(t)+writtenSteps(t.steps)}
     ${item&&propertiesHTML(t)?`<details class="reference-notes"><summary>Storage, quality & value</summary>${propertiesHTML(t)}</details>`:''}
-    ${sectionsHTML(item?t.sections?.filter(s=>s.title!=='Use'):t.sections)}
+    ${sectionsHTML(item?t.sections?.filter(s=>s.title!=='Use'&&s.title!=='While worn'):t.sections)}
     ${reference.length?`<details class="reference-notes" ${t.section==='reference'&&t.kind!=='spell'?'open':''}><summary>${t.section==='reference'?'Reference':'Details'}</summary>${referenceHTML(reference,titled)}</details>`:''}
     ${t.pitfalls?.length?`<details class="reference-notes"><summary>Important notes</summary><ul>${t.pitfalls.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></details>`:''}
     ${(t.gaps||[]).length?`<details class="reference-notes"><summary>What is still uncertain</summary>${t.gaps.map(g=>`<p>${esc(g)}</p>`).join('')}</details>`:''}

@@ -99,6 +99,8 @@ function main(){
   if(fs.existsSync(areas))require('./areas-content.cjs').apply(data,JSON.parse(fs.readFileSync(areas)));
   const loot=path.join(root,'sources/current-loot.json');
   if(fs.existsSync(loot))require('./loot-content.cjs').apply(data,JSON.parse(fs.readFileSync(loot)));
+  const worn=path.join(root,'sources/current-worn-effects.json');
+  if(fs.existsSync(worn))require('./worn-content.cjs').apply(data,JSON.parse(fs.readFileSync(worn)));
   const cookbook=path.join(root,'sources/cookbook-ledger.json');
   if(fs.existsSync(cookbook))require('./cookbook-content.cjs').apply(data,JSON.parse(fs.readFileSync(cookbook)));
   const textPath=path.join(root,'sources/ratwood2-item-text.json');

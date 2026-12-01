@@ -45,6 +45,7 @@ async function main(){
   run(process.env.PYTHON||'python',['guide/tools/import-areas.py']);
   run(process.env.PYTHON||'python',['guide/tools/import-surgery.py']);
   run(process.env.PYTHON||'python',['guide/tools/import-loot.py']);
+  run(process.env.PYTHON||'python',['guide/tools/import-worn-effects.py']);
   run(process.execPath,['guide/tools/build-data.cjs','--public']);
   if(process.env.GITHUB_ACTIONS==='true')console.log('Existing reviewed artwork is retained. Review changed DMI paths and licenses before importing new sprites.');
   else{

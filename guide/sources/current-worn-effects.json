@@ -1,0 +1,263 @@
+{
+ "/obj/item/clothing/head/inqarticles/blackbag": {
+  "stats": {},
+  "traits": [
+   "TRAIT_BAGGED"
+  ],
+  "source": "code/game/objects/items/rogueitems/inquisitionrelics.dm#L1174"
+ },
+ "/obj/item/clothing/head/roguetown/headband/bloodied": {
+  "stats": {},
+  "traits": [
+   "TRAIT_SILVER_BLESSED",
+   "TRAIT_ZOMBIE_IMMUNE"
+  ],
+  "source": "code/modules/clothing/rogueclothes/headwear/hats.dm#L265"
+ },
+ "/obj/item/clothing/head/roguetown/helmet/heavy/graggar": {
+  "stats": {},
+  "traits": [
+   "TRAIT_BITERHELM"
+  ],
+  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1348"
+ },
+ "/obj/item/clothing/head/roguetown/helmet/heavy/jar": {
+  "stats": {},
+  "traits": [
+   "TRAIT_THROWINGARM"
+  ],
+  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1570"
+ },
+ "/obj/item/clothing/head/roguetown/helmet/heavy/mimic": {
+  "stats": {
+   "Fortune": 5,
+   "Constitution": -5
+  },
+  "traits": [],
+  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1536"
+ },
+ "/obj/item/clothing/head/roguetown/helmet/heavy/pestran": {
+  "stats": {},
+  "traits": [
+   "TRAIT_NOSTINK"
+  ],
+  "source": "modular_azurepeak/code/modules/clothing/rogueclothes/hats.dm#L47"
+ },
+ "/obj/item/clothing/head/roguetown/helmet/heavy/volfplate/berserker": {
+  "stats": {},
+  "traits": [
+   "TRAIT_BITERHELM"
+  ],
+  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1086"
+ },
+ "/obj/item/clothing/mask/rogue/facemask/prisoner": {
+  "stats": {},
+  "traits": [
+   "TRAIT_PACIFISM",
+   "TRAIT_SPELLCOCKBLOCK"
+  ],
+  "source": "code/modules/clothing/rogueclothes/mask.dm#L479"
+ },
+ "/obj/item/clothing/mask/rogue/facemask/steel/confessor/lensed": {
+  "stats": {},
+  "traits": [
+   "TRAIT_NOCSHADES"
+  ],
+  "source": "code/modules/clothing/rogueclothes/mask.dm#L281"
+ },
+ "/obj/item/clothing/mask/rogue/lordmask/naledi": {
+  "stats": {},
+  "traits": [
+   "TRAIT_SANDSTORM_GOGGLES"
+  ],
+  "source": "code/modules/clothing/rogueclothes/mask.dm#L676"
+ },
+ "/obj/item/clothing/mask/rogue/physician": {
+  "stats": {},
+  "traits": [
+   "TRAIT_NOSTINK"
+  ],
+  "source": "code/modules/clothing/rogueclothes/mask.dm#L604"
+ },
+ "/obj/item/clothing/mask/rogue/spectacles/goggles": {
+  "stats": {},
+  "traits": [
+   "TRAIT_SANDSTORM_GOGGLES"
+  ],
+  "source": "code/modules/clothing/rogueclothes/mask.dm#L166"
+ },
+ "/obj/item/clothing/mask/rogue/spectacles/golden": {
+  "stats": {},
+  "traits": [
+   "TRAIT_ENGINEERING_GOGGLES",
+   "TRAIT_SANDSTORM_GOGGLES"
+  ],
+  "source": "code/modules/clothing/rogueclothes/mask.dm#L116"
+ },
+ "/obj/item/clothing/mask/rogue/spectacles/inq": {
+  "stats": {},
+  "traits": [
+   "TRAIT_NOCSHADES"
+  ],
+  "source": "code/modules/clothing/rogueclothes/mask.dm#L67"
+ },
+ "/obj/item/clothing/neck/roguetown/collar/prisoner": {
+  "stats": {},
+  "traits": [
+   "TRAIT_PACIFISM",
+   "TRAIT_SPELLCOCKBLOCK"
+  ],
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L1126"
+ },
+ "/obj/item/clothing/neck/roguetown/dragon_scale": {
+  "stats": {
+   "Fortune": 2
+  },
+  "traits": [
+   "TRAIT_DARKVISION",
+   "TRAIT_HARDDISMEMBER",
+   "TRAIT_IGNOREDAMAGESLOWDOWN",
+   "TRAIT_PSYCHOSIS"
+  ],
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L1194"
+ },
+ "/obj/item/clothing/neck/roguetown/luckcharm": {
+  "stats": {
+   "Fortune": 1
+  },
+  "traits": [],
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L976"
+ },
+ "/obj/item/clothing/neck/roguetown/psicross/malum/secret": {
+  "stats": {
+   "Intelligence": 3,
+   "Fortune": 3,
+   "Strength": -3
+  },
+  "traits": [
+   "TRAIT_FORGEBLESSED",
+   "TRAIT_SMITHING_EXPERT"
+  ],
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L1016"
+ },
+ "/obj/item/clothing/neck/roguetown/psicross/silver": {
+  "stats": {},
+  "traits": [
+   "TRAIT_WORN_SILVER_PSICROSS"
+  ],
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L716"
+ },
+ "/obj/item/clothing/neck/roguetown/psicross/weeping": {
+  "stats": {
+   "Strength": 3,
+   "Constitution": -3,
+   "Willpower": 3
+  },
+  "traits": [
+   "TRAIT_DNR",
+   "TRAIT_NOCSHADES",
+   "TRAIT_PSYCHOSIS",
+   "TRAIT_STRENGTH_UNCAPPED",
+   "TRAIT_STRONGKICK"
+  ],
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L1058"
+ },
+ "/obj/item/clothing/ring/dragon_ring": {
+  "stats": {
+   "Strength": 2,
+   "Constitution": 2,
+   "Willpower": 2
+  },
+  "traits": [],
+  "source": "code/modules/clothing/rogueclothes/rings.dm#L566"
+ },
+ "/obj/item/clothing/ring/statamythortz": {
+  "stats": {
+   "Intelligence": 1,
+   "Perception": 1
+  },
+  "traits": [],
+  "source": "code/modules/clothing/rogueclothes/rings.dm#L462"
+ },
+ "/obj/item/clothing/ring/statdorpel": {
+  "stats": {
+   "Speed": 1,
+   "Fortune": 1,
+   "Intelligence": 1,
+   "Perception": 1,
+   "Constitution": 1,
+   "Willpower": 1,
+   "Strength": 1
+  },
+  "traits": [
+   "TRAIT_INFINITE_STAMINA",
+   "TRAIT_STRENGTH_UNCAPPED"
+  ],
+  "source": "code/modules/clothing/rogueclothes/rings.dm#L522"
+ },
+ "/obj/item/clothing/ring/statgemerald": {
+  "stats": {
+   "Speed": 1,
+   "Fortune": 1
+  },
+  "traits": [],
+  "source": "code/modules/clothing/rogueclothes/rings.dm#L406"
+ },
+ "/obj/item/clothing/ring/statonyx": {
+  "stats": {
+   "Constitution": 1,
+   "Willpower": 1
+  },
+  "traits": [],
+  "source": "code/modules/clothing/rogueclothes/rings.dm#L434"
+ },
+ "/obj/item/clothing/ring/statrontz": {
+  "stats": {
+   "Strength": 1
+  },
+  "traits": [
+   "TRAIT_STRENGTH_UNCAPPED"
+  ],
+  "source": "code/modules/clothing/rogueclothes/rings.dm#L490"
+ },
+ "/obj/item/clothing/suit/roguetown/armor/manual": {
+  "stats": {},
+  "traits": [
+   "TRAIT_MONK_ROBE"
+  ],
+  "source": "code/modules/clothing/rogueclothes/armor/manual.dm#L41"
+ },
+ "/obj/item/clothing/suit/roguetown/armor/plate/full/bronze": {
+  "stats": {
+   "Constitution": 1,
+   "Speed": -1
+  },
+  "traits": [],
+  "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L747"
+ },
+ "/obj/item/clothing/suit/roguetown/shirt/robe/monk/holy": {
+  "stats": {},
+  "traits": [
+   "TRAIT_MONK_ROBE"
+  ],
+  "source": "code/modules/clothing/rogueclothes/robes.dm#L103"
+ },
+ "/obj/item/clothing/suit/roguetown/shirt/robe/priest": {
+  "stats": {},
+  "traits": [
+   "TRAIT_MONK_ROBE"
+  ],
+  "source": "code/modules/clothing/rogueclothes/robes.dm#L61"
+ },
+ "/obj/item/rogueweapon/spear/keep_standard": {
+  "stats": {
+   "Fortune": 3,
+   "Perception": 2
+  },
+  "traits": [
+   "TRAIT_HARDDISMEMBER",
+   "TRAIT_IGNOREDAMAGESLOWDOWN"
+  ],
+  "source": "code/game/objects/items/rogueweapons/melee/special.dm#L863"
+ }
+}
