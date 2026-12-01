@@ -179,6 +179,7 @@ const guides={
         {label:'Parrying a chop',value:'Chop attacks do extra damage to the weapon or shield you parry with.'},
         {label:'Bracers and knuckles',value:'Let you parry unarmed; they take the damage instead.'},
         {label:'Old characters',value:'Get +20 parry chance, unless they have the Mage Armor trait; mages get their own age bonuses instead.'},
+        {label:'Parry chance',value:'Your skill with the weapon gives 20% per level and the weapon’s Parry defense 10% per point, using your better hand. Each level of the attacker’s weapon skill takes 20% away. It stays between 5% and 90%, or at most 75% in armour you are not trained for (which also costs more stamina). Lying down cuts it by about a third.'},
         {label:'Dodge chance',value:'Each point of your Speed adds 10% (15% with Dodge Expert); each point of the attacker’s Speed takes 10% away, and so does each level of their skill with the weapon. Your own skill with that weapon type adds 10% per level. Lying down cuts it to a quarter. It usually stays between 5% and 90%.'}]},
       {title:'Armour',text:'Armour ratings are tiers, not percentages. The One armor channel tool shows what a single hit does.',facts:[
         {label:'Blunt and fire',value:'Absorbed by armour; the armour takes the damage.'},
