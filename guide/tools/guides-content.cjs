@@ -107,7 +107,10 @@ const guides={
       {title:'Butchery',steps:[
         'Hold a short, sharp tool such as a knife.',
         'Middle-click the dead animal.',
-        'It takes 3 seconds untrained and is instant with any Butchering skill; a carcass on a meathook gives the most efficient result.'],
+        'Each part is cut in turn: 3 seconds per cut with no skill, half a second less per Butchering level, down to half a second at Master. On a meathook each cut is a quarter faster.'],
+        facts:[
+          {label:'Botched cuts',value:'Only below Journeyman: 70% chance with no skill, 50% at Novice, 30% at Apprentice. A botch gives a smaller amount or nothing.'},
+          {label:'Perfect cuts',value:'10% at Journeyman, 50% at Expert, every cut at Master. Each creature page lists its normal, perfect and botched yields.'}],
         links:['Knife','Hunting Knife','Meathook','Sinew']},
       {title:'Hides',text:'Load an uncured hide on a drying rack and scrape it with a blade to cure it. Tanning skill makes it faster and can give more leather.',links:['Drying Rack','Cured Leather']}
     ],

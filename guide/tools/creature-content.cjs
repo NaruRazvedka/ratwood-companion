@@ -3,6 +3,8 @@
 const {revision}=require('./handler-content.cjs');
 const {shortName}=require('./readability.cjs');
 const base=`https://github.com/Rotwood-Vale/Ratwood-2.0/blob/${revision}/`;
+// read from simple_animal/proc/butcher
+const BUTCHERY='Each part is cut separately. Below Journeyman Butchering a cut can botch: 70% with no skill, 50% at Novice, 30% at Apprentice. A cut gives the perfect amount 10% of the time at Journeyman, half the time at Expert and always at Master. A cut takes 3 seconds with no skill and half a second less per level; a meat hook makes it a quarter faster.';
 const link=source=>{const [file,line]=source.split('#L');return `${base}${file}#L${line}`;};
 
 function facts(row,itemTitle){
@@ -14,8 +16,10 @@ function facts(row,itemTitle){
   if(row.defprob)add('Chance to dodge or parry',`${row.defprob}%`);
   if(row.retreat_health)add('Runs away at',`${Math.round(row.retreat_health*100)}% health`);
   if(row.aggro_vision_range)add('Notices you from',`${row.aggro_vision_range} tiles`);
-  const drops=Object.entries(row.drops||{}).map(([type,count])=>`${shortName(itemTitle(type)||type.split('/').pop().replace(/_/g,' '))} ×${count}`);
-  if(drops.length)add('Butchering yields',drops.join(', '));
+  const list=drops=>Object.entries(drops||{}).map(([type,count])=>`${shortName(itemTitle(type)||type.split('/').pop().replace(/_/g,' '))} ×${count}`).join(', ');
+  add('Butchering yields',list(row.drops));
+  add('Perfect butchering',list(row.perfectDrops));
+  add('Botched butchering',list(row.botchedDrops));
   return out;
 }
 
@@ -28,6 +32,10 @@ function apply(data,rows){
     const row=byType.get(t.sourceObjectType);
     if(!row)continue;
     t.facts=facts(row,itemTitle);
+    // the drops again as linked chips with their sprites
+    const drops=[...new Set(Object.keys(row.drops||{}).map(type=>items.get(type)?.title).filter(Boolean))];
+    t.sections=(t.sections||[]).filter(s=>s.title!=='Butchering');
+    if(drops.length)t.sections.push({title:'Butchering',text:BUTCHERY,links:drops});
     t.summary=row.desc||''; // the seed's placeholder summary says details are unconfirmed, which no longer holds
     t.sources=[{title:'Ratwood 2.0 source',url:link(row.source)}];
     t.status='source';t.sourceRevision=revision;t.publicContent=true;

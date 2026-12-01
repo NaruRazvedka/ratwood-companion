@@ -131,6 +131,9 @@
   "aggro_vision_range": 9,
   "name": "rous",
   "desc": "This is a big rat with beady red eyes, drawn to decay and filth.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/rat": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/rat": 1,
    "/obj/item/natural/hide": 1,
@@ -138,6 +141,16 @@
    "/obj/item/alch/sinew": 1,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/head/rous": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/rat": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bone": 2,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/fur/rat": 1,
    "/obj/item/natural/head/rous": 1
   },
   "melee_damage_lower": 17,
@@ -160,6 +173,9 @@
   "aggro_vision_range": 9,
   "name": "fretensis",
   "desc": "This is a big rat with beady red eyes, drawn to decay and filth.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/rat": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/rat": 1,
    "/obj/item/natural/hide": 1,
@@ -167,6 +183,16 @@
    "/obj/item/alch/sinew": 1,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/head/rous": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/rat": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bone": 2,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/fur/rat": 1,
    "/obj/item/natural/head/rous": 1
   },
   "melee_damage_lower": 17,
@@ -189,6 +215,13 @@
   "aggro_vision_range": 9,
   "name": "bramblesnout",
   "desc": "The ever terrifying bramblesnout. Not just large, but its many tusks hook into flesh to create grievous wounds. Being charged is a surefire way to perish. It is a hulking mass of muscle, yet still nimble. Oft hunted in pairs, with at least one hunter getting their stomach gouged...",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/hide": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
@@ -199,6 +232,18 @@
    "/obj/item/alch/viscera": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
    "/obj/item/natural/hide": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 5,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 3,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
+   "/obj/item/natural/hide": 3,
+   "/obj/item/natural/head/boar": 1
   },
   "melee_damage_lower": 30,
   "melee_damage_upper": 40,
@@ -218,11 +263,25 @@
   "vision_range": 5,
   "aggro_vision_range": 18,
   "name": "cow",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
    "/obj/item/natural/hide": 1,
    "/obj/item/natural/bundle/bone/full": 1,
    "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 6,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
   },
@@ -244,10 +303,20 @@
   "aggro_vision_range": 18,
   "name": "camel",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
    "/obj/item/natural/hide": 3
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 3,
+   "/obj/item/natural/fur": 2
   },
   "melee_damage_lower": 10,
   "melee_damage_upper": 25,
@@ -267,10 +336,20 @@
   "aggro_vision_range": 18,
   "name": "camel",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
    "/obj/item/natural/hide": 3
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 3,
+   "/obj/item/natural/fur": 2
   },
   "melee_damage_lower": 10,
   "melee_damage_upper": 25,
@@ -297,8 +376,15 @@
   "STASTR": 6,
   "STASPD": 12,
   "defprob": 30,
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat": 2,
+   "/obj/item/natural/fur/bobcat": 1
   },
   "type": "/mob/living/simple_animal/hostile/retaliate/rogue/cat",
   "source": "code/modules/mob/living/simple_animal/rogue/creacher/cat.dm#L1"
@@ -313,10 +399,22 @@
   "aggro_vision_range": 18,
   "name": "chicken",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/poultry": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/fat": 1,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/poultry": 1,
    "/obj/item/natural/feather": 1,
+   "/obj/item/natural/bone": 2,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/poultry": 2,
+   "/obj/item/natural/feather": 2,
    "/obj/item/natural/bone": 2,
    "/obj/item/alch/sinew": 1,
    "/obj/item/alch/bone": 1,
@@ -340,11 +438,25 @@
   "aggro_vision_range": 18,
   "name": "cow",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
    "/obj/item/natural/hide": 1,
    "/obj/item/natural/bundle/bone/full": 1,
    "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 6,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
   },
@@ -366,11 +478,25 @@
   "aggro_vision_range": 18,
   "name": "calf",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
    "/obj/item/natural/hide": 1,
    "/obj/item/natural/bundle/bone/full": 1,
    "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 6,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
   },
@@ -392,11 +518,25 @@
   "aggro_vision_range": 18,
   "name": "calf",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
    "/obj/item/natural/hide": 1,
    "/obj/item/natural/bundle/bone/full": 1,
    "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 6,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
   },
@@ -418,6 +558,12 @@
   "vision_range": 6,
   "aggro_vision_range": 8,
   "name": "direbear",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/bear": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/fur/direbear": 1,
+   "/obj/item/natural/bone": 3
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/bear": 2,
    "/obj/item/reagent_containers/food/snacks/fat": 1,
@@ -427,6 +573,17 @@
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2,
    "/obj/item/natural/bone": 4
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/bear": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 3,
+   "/obj/item/natural/fur/direbear": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/natural/head/direbear": 1
   },
   "melee_damage_lower": 50,
   "melee_damage_upper": 60,
@@ -446,9 +603,20 @@
   "vision_range": 7,
   "aggro_vision_range": 9,
   "name": "dragon",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 4
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
    "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 4,
+   "/obj/item/natural/head/dragon": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 7,
+   "/obj/item/natural/hide": 7,
    "/obj/item/natural/bundle/bone/full": 4,
    "/obj/item/natural/head/dragon": 1
   },
@@ -471,9 +639,20 @@
   "vision_range": 7,
   "aggro_vision_range": 9,
   "name": "dragon broodmother",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 4
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
    "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 4,
+   "/obj/item/natural/head/dragon/broodmother": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 7,
+   "/obj/item/natural/hide": 7,
    "/obj/item/natural/bundle/bone/full": 4,
    "/obj/item/natural/head/dragon/broodmother": 1
   },
@@ -838,6 +1017,11 @@
   "aggro_vision_range": 9,
   "name": "venard",
   "desc": "A majestic beast of Dendor's realm, hopping through the local fauna.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/bone": 3
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/natural/hide": 1,
@@ -846,6 +1030,16 @@
    "/obj/item/alch/viscera": 1,
    "/obj/item/natural/fur/fox": 1,
    "/obj/item/natural/bone": 4
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/fur/fox": 2,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/natural/head/fox": 1
   },
   "melee_damage_lower": 10,
   "melee_damage_upper": 20,
@@ -868,6 +1062,11 @@
   "aggro_vision_range": 9,
   "name": "lesser vernard",
   "desc": "A smaller, runtier variant of the sneaky vernards that skulk the woods nearby. Rarely seen around these parts, and doesn't look nearly as dangerous as its larger counterparts. This one has a peculiar intelligence in its yellow eyes...",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/bone": 3
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/natural/hide": 1,
@@ -876,6 +1075,16 @@
    "/obj/item/alch/viscera": 1,
    "/obj/item/natural/fur/fox": 1,
    "/obj/item/natural/bone": 4
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/fur/fox": 2,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/natural/head/fox": 1
   },
   "melee_damage_lower": 8,
   "melee_damage_upper": 12,
@@ -897,6 +1106,12 @@
   "aggro_vision_range": 18,
   "name": "goat",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/alch/sinew": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
@@ -906,6 +1121,17 @@
    "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/fur/goat": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/natural/head/goat": 1
   },
   "melee_damage_lower": 10,
   "melee_damage_upper": 25,
@@ -925,6 +1151,12 @@
   "aggro_vision_range": 18,
   "name": "goatlet",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/alch/sinew": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
@@ -934,6 +1166,17 @@
    "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/fur/goat": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/natural/head/goat": 1
   },
   "melee_damage_lower": 1,
   "melee_damage_upper": 6,
@@ -954,6 +1197,12 @@
   "aggro_vision_range": 18,
   "name": "goatlet",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/alch/sinew": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
@@ -963,6 +1212,17 @@
    "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/fur/goat": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/natural/head/goat": 1
   },
   "melee_damage_lower": 1,
   "melee_damage_upper": 6,
@@ -982,6 +1242,12 @@
   "aggro_vision_range": 18,
   "name": "goat",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/alch/sinew": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
@@ -991,6 +1257,17 @@
    "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/fur/goat": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/natural/head/goat": 1
   },
   "melee_damage_lower": 10,
   "melee_damage_upper": 25,
@@ -1009,6 +1286,12 @@
   "vision_range": 5,
   "aggro_vision_range": 18,
   "name": "goat",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/alch/sinew": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
@@ -1018,6 +1301,17 @@
    "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/fur/goat": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/natural/head/goat": 1
   },
   "melee_damage_lower": 25,
   "melee_damage_upper": 50,
@@ -1036,6 +1330,12 @@
   "vision_range": 5,
   "aggro_vision_range": 18,
   "name": "goat",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/alch/sinew": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
@@ -1045,6 +1345,17 @@
    "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/fur/goat": 1,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/natural/head/goat": 1
   },
   "melee_damage_lower": 25,
   "melee_damage_upper": 50,
@@ -1114,8 +1425,18 @@
   "aggro_vision_range": 9,
   "name": "headless",
   "desc": "A horrible beast of gluttony. Its body is built like a barrel with a maw that opens only to darkness.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/reagent_containers/food/snacks/fat": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
    "/obj/item/alch/sinew": 2,
    "/obj/item/alch/bone": 1
@@ -1556,11 +1877,21 @@
   "aggro_vision_range": 9,
   "name": "lamia",
   "desc": "This slithering monstrosity has a human torso, a large snake tail, and four bladed arms.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
    "/obj/item/reagent_containers/food/snacks/fat": 1,
    "/obj/item/alch/sinew": 2,
    "/obj/item/alch/bone": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/natural/hide": 1
   },
   "melee_damage_lower": 35,
   "melee_damage_upper": 50,
@@ -1628,9 +1959,20 @@
   "STACON": 19,
   "STASTR": 16,
   "STASPD": 5,
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bundle/bone/full": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/natural/hide": 4,
    "/obj/item/natural/bundle/bone/full": 2,
    "/obj/item/natural/head/minotaur": 1
   },
@@ -1654,9 +1996,20 @@
   "STACON": 19,
   "STASTR": 16,
   "STASPD": 5,
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bundle/bone/full": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/natural/hide": 4,
    "/obj/item/natural/bundle/bone/full": 2,
    "/obj/item/natural/head/minotaur": 1
   },
@@ -1680,9 +2033,20 @@
   "STACON": 19,
   "STASTR": 16,
   "STASPD": 5,
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bundle/bone/full": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/natural/hide": 4,
    "/obj/item/natural/bundle/bone/full": 2,
    "/obj/item/natural/head/minotaur": 1
   },
@@ -1706,9 +2070,20 @@
   "STACON": 19,
   "STASTR": 16,
   "STASPD": 5,
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bundle/bone/full": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/natural/hide": 4,
    "/obj/item/natural/bundle/bone/full": 2,
    "/obj/item/natural/head/minotaur": 1
   },
@@ -1732,9 +2107,20 @@
   "STACON": 19,
   "STASTR": 16,
   "STASPD": 5,
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bundle/bone/full": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/natural/hide": 4,
    "/obj/item/natural/bundle/bone/full": 2,
    "/obj/item/natural/head/minotaur": 1
   },
@@ -1758,9 +2144,20 @@
   "STACON": 19,
   "STASTR": 16,
   "STASPD": 5,
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bundle/bone/full": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/natural/hide": 4,
    "/obj/item/natural/bundle/bone/full": 2,
    "/obj/item/natural/head/minotaur": 1
   },
@@ -1784,9 +2181,20 @@
   "STACON": 19,
   "STASTR": 16,
   "STASPD": 5,
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bundle/bone/full": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/natural/hide": 4,
    "/obj/item/natural/bundle/bone/full": 2,
    "/obj/item/natural/head/minotaur": 1
   },
@@ -1811,9 +2219,20 @@
   "STACON": 19,
   "STASTR": 16,
   "STASPD": 5,
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/bundle/bone/full": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 2,
+   "/obj/item/natural/head/minotaur": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 4,
+   "/obj/item/natural/hide": 4,
    "/obj/item/natural/bundle/bone/full": 2,
    "/obj/item/natural/head/minotaur": 1
   },
@@ -1835,10 +2254,20 @@
   "vision_range": 10,
   "aggro_vision_range": 9,
   "name": "mire crawler",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 1,
    "/obj/item/natural/hide": 1,
    "/obj/item/natural/silk": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/head/mirespider": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/silk": 2,
    "/obj/item/alch/viscera": 1,
    "/obj/item/natural/head/mirespider": 1
   },
@@ -1862,10 +2291,20 @@
   "vision_range": 10,
   "aggro_vision_range": 9,
   "name": "mire crawler",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 1,
    "/obj/item/natural/hide": 1,
    "/obj/item/natural/silk": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/head/mirespider": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 1,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/silk": 2,
    "/obj/item/alch/viscera": 1,
    "/obj/item/natural/head/mirespider": 1
   },
@@ -1888,10 +2327,24 @@
   "vision_range": 7,
   "aggro_vision_range": 9,
   "name": "mole",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 3,
    "/obj/item/natural/hide": 2,
    "/obj/item/natural/fur": 1,
+   "/obj/item/natural/bone": 3,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/head/mole": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 5,
+   "/obj/item/natural/hide": 3,
+   "/obj/item/natural/fur": 2,
    "/obj/item/natural/bone": 3,
    "/obj/item/alch/sinew": 3,
    "/obj/item/alch/bone": 1,
@@ -1921,6 +2374,10 @@
    "/obj/item/reagent_containers/food/snacks/rogue/meat/crab": 3,
    "/obj/item/alch/viscera": 2
   },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/crab": 5,
+   "/obj/item/alch/viscera": 2
+  },
   "melee_damage_lower": 35,
   "melee_damage_upper": 50,
   "defprob": 40,
@@ -1938,8 +2395,16 @@
   "aggro_vision_range": 18,
   "name": "mudcrab",
   "desc": "A mudcrab.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/crab": 1,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/crab": 2,
+   "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/crab": 3,
    "/obj/item/alch/viscera": 2
   },
   "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mudcrab",
@@ -1955,11 +2420,21 @@
   "aggro_vision_range": 18,
   "name": "cabbit",
   "desc": "A cabbit, a particular favorite of local fauna; both as a pet and as a tasty meal.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/rabbit": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/rabbit": 3,
    "/obj/item/alch/sinew": 1,
    "/obj/item/alch/bone": 1,
    "/obj/item/natural/fur/rabbit": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/rabbit": 4,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/natural/fur/rabbit": 1,
+   "/obj/item/natural/rabbitsfoot": 1
   },
   "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mudcrab/cabbit",
   "source": "code/modules/mob/living/simple_animal/rogue/creacher/cabbit.dm#L1"
@@ -1974,11 +2449,21 @@
   "aggro_vision_range": 18,
   "name": "lesser cabbit",
   "desc": "Seeing one of these quick beasts is said to bring Xylix's fortune, along with their feet. It looks weak and innocent, and incredibly adorable.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/rabbit": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/rabbit": 3,
    "/obj/item/alch/sinew": 1,
    "/obj/item/alch/bone": 1,
    "/obj/item/natural/fur/rabbit": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/rabbit": 4,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/natural/fur/rabbit": 1,
+   "/obj/item/natural/rabbitsfoot": 1
   },
   "defprob": 90,
   "STASPD": 20,
@@ -1999,8 +2484,16 @@
   "aggro_vision_range": 18,
   "name": "frog",
   "desc": "Slimy creature of the bogs.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/crab": 1,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/crab": 2,
+   "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/crab": 3,
    "/obj/item/alch/viscera": 2
   },
   "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mudcrab/frog",
@@ -2016,7 +2509,9 @@
   "aggro_vision_range": 9,
   "name": "ooze",
   "desc": "A strange, amorphous animated blob of ooze.",
+  "botchedDrops": {},
   "drops": {},
+  "perfectDrops": {},
   "melee_damage_lower": 19,
   "melee_damage_upper": 29,
   "STACON": 13,
@@ -2429,6 +2924,11 @@
   "aggro_vision_range": 18,
   "name": "saiga doe",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 1,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/sinew": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 2,
@@ -2439,6 +2939,18 @@
    "/obj/item/alch/sinew": 3,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime": 3,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 3,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/natural/head/saiga": 1
   },
   "melee_damage_lower": 10,
   "melee_damage_upper": 25,
@@ -2458,6 +2970,11 @@
   "aggro_vision_range": 18,
   "name": "saiga doe",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 1,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/sinew": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 1,
@@ -2465,6 +2982,18 @@
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime": 0,
    "/obj/item/reagent_containers/food/snacks/fat": 1,
    "/obj/item/natural/hide": 2,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 1,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 1,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime": 1,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
    "/obj/item/natural/bundle/bone/full": 1,
    "/obj/item/alch/sinew": 3,
    "/obj/item/alch/bone": 1,
@@ -2488,9 +3017,26 @@
   "aggro_vision_range": 18,
   "name": "saiga",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 1,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/sinew": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
    "/obj/item/natural/bone": 3
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime": 3,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 3,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/natural/head/saiga": 1
   },
   "melee_damage_lower": 1,
   "melee_damage_upper": 6,
@@ -2510,6 +3056,11 @@
   "aggro_vision_range": 18,
   "name": "saiga buck",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 1,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/sinew": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 2,
@@ -2520,6 +3071,18 @@
    "/obj/item/alch/sinew": 3,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime": 3,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 3,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/natural/head/saiga": 1
   },
   "melee_damage_lower": 60,
   "melee_damage_upper": 90,
@@ -2540,6 +3103,11 @@
   "aggro_vision_range": 18,
   "name": "saiga buck",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 1,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/sinew": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 2,
@@ -2550,6 +3118,18 @@
    "/obj/item/alch/sinew": 3,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime": 3,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 3,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/natural/head/saiga": 1
   },
   "melee_damage_lower": 60,
   "melee_damage_upper": 90,
@@ -2570,9 +3150,26 @@
   "aggro_vision_range": 18,
   "name": "saiga calf",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 1,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/sinew": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
    "/obj/item/natural/bone": 3
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime": 3,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 3,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/natural/head/saiga": 1
   },
   "melee_damage_lower": 1,
   "melee_damage_upper": 6,
@@ -2593,6 +3190,11 @@
   "aggro_vision_range": 18,
   "name": "saiga doe",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 1,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/sinew": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 2,
@@ -2603,6 +3205,18 @@
    "/obj/item/alch/sinew": 3,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime": 3,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs": 3,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2,
+   "/obj/item/natural/head/saiga": 1
   },
   "melee_damage_lower": 10,
   "melee_damage_upper": 25,
@@ -2622,9 +3236,25 @@
   "aggro_vision_range": 18,
   "name": "deadite saiga",
   "desc": "A deadite saiga, its eyes glow with an eerie light.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_z": 1,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/sinew": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_z": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_z": 1,
+   "/obj/item/natural/bone": 6,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 2,
+   "/obj/item/alch/viscera": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_z": 1,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_z": 1,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins_z": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime_z": 1,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
    "/obj/item/natural/bone": 6,
    "/obj/item/alch/sinew": 1,
    "/obj/item/alch/bone": 2,
@@ -2715,6 +3345,9 @@
   "vision_range": 5,
   "aggro_vision_range": 9,
   "name": "beespider",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
    "/obj/item/natural/silk": 2,
@@ -2740,6 +3373,9 @@
   "vision_range": 5,
   "aggro_vision_range": 9,
   "name": "skallax spider",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/natural/hide": 1
@@ -2763,6 +3399,9 @@
   "vision_range": 5,
   "aggro_vision_range": 9,
   "name": "rockspider",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 1,
    "/obj/item/natural/silk": 2,
@@ -2790,6 +3429,12 @@
   "aggro_vision_range": 18,
   "name": "swine sow",
   "desc": "A domesticated hog, won't be finding you any truffles.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
@@ -2797,6 +3442,16 @@
    "/obj/item/reagent_containers/food/snacks/fat": 2,
    "/obj/item/natural/bundle/bone/full": 1,
    "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 6,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 4,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
   },
@@ -2818,6 +3473,12 @@
   "aggro_vision_range": 18,
   "name": "swine hog",
   "desc": "A domesticated hog, won't be finding you any truffles. This one can even be saddled.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
@@ -2825,6 +3486,16 @@
    "/obj/item/reagent_containers/food/snacks/fat": 2,
    "/obj/item/natural/bundle/bone/full": 1,
    "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 6,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 4,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
   },
@@ -2846,6 +3517,12 @@
   "aggro_vision_range": 18,
   "name": "piglet",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
@@ -2853,6 +3530,16 @@
    "/obj/item/reagent_containers/food/snacks/fat": 2,
    "/obj/item/natural/bundle/bone/full": 1,
    "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 6,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 4,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
   },
@@ -2874,6 +3561,12 @@
   "aggro_vision_range": 18,
   "name": "swine hog",
   "desc": "A domesticated hog, won't be finding you any truffles. This one can even be saddled.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
@@ -2881,6 +3574,16 @@
    "/obj/item/reagent_containers/food/snacks/fat": 2,
    "/obj/item/natural/bundle/bone/full": 1,
    "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 6,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 4,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
   },
@@ -2902,6 +3605,12 @@
   "aggro_vision_range": 18,
   "name": "piglet",
   "desc": "",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/natural/bone": 4,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
@@ -2909,6 +3618,16 @@
    "/obj/item/reagent_containers/food/snacks/fat": 2,
    "/obj/item/natural/bundle/bone/full": 1,
    "/obj/item/alch/sinew": 3,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 6,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
+   "/obj/item/reagent_containers/food/snacks/fat": 4,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 4,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 2
   },
@@ -2936,6 +3655,15 @@
    "/obj/item/natural/hide": 3,
    "/obj/item/natural/bundle/bone/full": 1,
    "/obj/item/alch/sinew": 5,
+   "/obj/item/alch/horn": 2,
+   "/obj/item/alch/viscera": 3,
+   "/obj/item/natural/head/troll": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/troll": 5,
+   "/obj/item/natural/hide": 5,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 7,
    "/obj/item/alch/horn": 2,
    "/obj/item/alch/viscera": 3,
    "/obj/item/natural/head/troll": 1
@@ -2969,6 +3697,15 @@
    "/obj/item/alch/viscera": 3,
    "/obj/item/natural/head/troll": 1
   },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/troll": 5,
+   "/obj/item/natural/hide": 5,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 7,
+   "/obj/item/alch/horn": 2,
+   "/obj/item/alch/viscera": 3,
+   "/obj/item/natural/head/troll/axe": 1
+  },
   "melee_damage_lower": 55,
   "melee_damage_upper": 70,
   "STACON": 16,
@@ -2994,6 +3731,15 @@
    "/obj/item/natural/hide": 3,
    "/obj/item/natural/bundle/bone/full": 1,
    "/obj/item/alch/sinew": 5,
+   "/obj/item/alch/horn": 2,
+   "/obj/item/alch/viscera": 3,
+   "/obj/item/natural/head/troll": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/troll": 5,
+   "/obj/item/natural/hide": 5,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 7,
    "/obj/item/alch/horn": 2,
    "/obj/item/alch/viscera": 3,
    "/obj/item/natural/head/troll": 1
@@ -3027,6 +3773,15 @@
    "/obj/item/alch/viscera": 3,
    "/obj/item/natural/head/troll": 1
   },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/troll": 5,
+   "/obj/item/natural/hide": 5,
+   "/obj/item/natural/bundle/bone/full": 1,
+   "/obj/item/alch/sinew": 7,
+   "/obj/item/alch/horn": 2,
+   "/obj/item/alch/viscera": 3,
+   "/obj/item/natural/head/troll": 1
+  },
   "melee_damage_lower": 40,
   "melee_damage_upper": 60,
   "STACON": 16,
@@ -3047,11 +3802,23 @@
   "aggro_vision_range": 18,
   "name": "truffle pig",
   "desc": "A hairy pig, bred for finding truffles in the bog.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 1,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
+   "/obj/item/reagent_containers/food/snacks/fat": 1,
+   "/obj/item/natural/hide": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 2,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
    "/obj/item/natural/hide": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 2
   },
   "melee_damage_lower": 8,
   "melee_damage_upper": 14,
@@ -3071,11 +3838,34 @@
   "aggro_vision_range": 18,
   "name": "White Stag",
   "desc": "A creature of legend, now slain.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_w": 6,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_w": 3,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins_w": 1,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime_w": 1,
+   "/obj/item/reagent_containers/food/snacks/fat": 2,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/bundle/bone/full": 4,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_w": 10,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_w": 5,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins_w": 3,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime_w": 3,
+   "/obj/item/reagent_containers/food/snacks/fat": 6,
+   "/obj/item/natural/hide": 10,
+   "/obj/item/natural/bundle/bone/full": 10,
+   "/obj/item/alch/sinew": 5,
+   "/obj/item/alch/viscera": 3,
+   "/obj/item/natural/head/white_stag": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_w": 8,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_w": 8,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins_w": 5,
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime_w": 5,
    "/obj/item/reagent_containers/food/snacks/fat": 6,
    "/obj/item/natural/hide": 10,
    "/obj/item/natural/bundle/bone/full": 10,
@@ -3097,6 +3887,12 @@
   "aggro_vision_range": 9,
   "name": "volf",
   "desc": "A snarling beast of mangy fur and yellowed teeth. Volves are known to attack hapless travelers in the deep forests when prey is scarce.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/wolf": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/natural/bone": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/wolf": 2,
    "/obj/item/natural/hide": 2,
@@ -3105,6 +3901,16 @@
    "/obj/item/alch/viscera": 1,
    "/obj/item/natural/fur/wolf": 1,
    "/obj/item/natural/bone": 3,
+   "/obj/item/natural/head/volf": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/wolf": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/fur/wolf": 2,
+   "/obj/item/natural/bone": 4,
    "/obj/item/natural/head/volf": 1
   },
   "melee_damage_lower": 19,
@@ -3128,10 +3934,23 @@
   "aggro_vision_range": 9,
   "name": "bauson",
   "desc": "A hostile little thing, it can put some volfs to shame with it's aggression.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/bone": 2,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/natural/hide": 1,
    "/obj/item/alch/sinew": 1,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/bone": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/alch/sinew": 2,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 1,
    "/obj/item/natural/bone": 2
@@ -3157,6 +3976,11 @@
   "aggro_vision_range": 9,
   "name": "lynx",
   "desc": "An adorable albeit hated creacher of the vale's northern coast, hunting livestock and vulnerable people alike..",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/bone": 2,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/natural/hide": 1,
@@ -3164,6 +3988,15 @@
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 1,
    "/obj/item/natural/bone": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/bone": 2,
+   "/obj/item/natural/fur/bobcat": 1
   },
   "melee_damage_lower": 15,
   "melee_damage_upper": 25,
@@ -3186,6 +4019,11 @@
   "aggro_vision_range": 9,
   "name": "rakun",
   "desc": "An adorable albeit dangerous creacher, known to steal food from bins or eat small game.",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 1,
+   "/obj/item/natural/bone": 2,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
    "/obj/item/natural/hide": 1,
@@ -3193,6 +4031,15 @@
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 1,
    "/obj/item/natural/bone": 2
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/bone": 2,
+   "/obj/item/natural/fur/raccoon": 1
   },
   "melee_damage_lower": 10,
   "melee_damage_upper": 15,
@@ -3215,6 +4062,12 @@
   "aggro_vision_range": 9,
   "name": "lesser volf",
   "desc": "A smaller, runtier variant of the classic volf that hounds the woods nearby. Rarely seen around these parts, and doesn't look nearly as dangerous as its larger counterparts. This one has a peculiar intelligence in its yellow eyes...",
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/wolf": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/natural/bone": 2
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/wolf": 2,
    "/obj/item/natural/hide": 2,
@@ -3223,6 +4076,16 @@
    "/obj/item/alch/viscera": 1,
    "/obj/item/natural/fur/wolf": 1,
    "/obj/item/natural/bone": 3,
+   "/obj/item/natural/head/volf": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/wolf": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/fur/wolf": 2,
+   "/obj/item/natural/bone": 4,
    "/obj/item/natural/head/volf": 1
   },
   "melee_damage_lower": 9,
@@ -3245,12 +4108,25 @@
   "aggro_vision_range": 9,
   "name": "deadite volf",
   "desc": "A volf that was claimed for undeath, defiantly snarling with a hunger for fresh meat.",
+  "botchedDrops": {
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/alch/sinew": 1,
+   "/obj/item/natural/bone": 2
+  },
   "drops": {
    "/obj/item/natural/hide": 1,
    "/obj/item/alch/sinew": 1,
    "/obj/item/alch/bone": 1,
    "/obj/item/alch/viscera": 1,
    "/obj/item/natural/bone": 3
+  },
+  "perfectDrops": {
+   "/obj/item/natural/hide": 1,
+   "/obj/item/alch/sinew": 2,
+   "/obj/item/alch/bone": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/natural/fur/wolf": 1,
+   "/obj/item/natural/bone": 4
   },
   "melee_damage_lower": 24,
   "melee_damage_upper": 34,
@@ -3441,10 +4317,23 @@
    "zombie",
    "spiders"
   ],
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/silk": 1,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 4,
    "/obj/item/natural/hide": 3,
    "/obj/item/natural/silk": 3,
+   "/obj/item/alch/viscera": 4,
+   "/obj/item/natural/head/mirelurker": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 4,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/silk": 5,
    "/obj/item/alch/viscera": 4,
    "/obj/item/natural/head/mirelurker": 1
   },
@@ -3464,10 +4353,23 @@
    "mad",
    "zombie"
   ],
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/silk": 1,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 4,
    "/obj/item/natural/hide": 3,
    "/obj/item/natural/silk": 3,
+   "/obj/item/alch/viscera": 4,
+   "/obj/item/natural/head/mirelurker": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 4,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/silk": 5,
    "/obj/item/alch/viscera": 4,
    "/obj/item/natural/head/mirelurker": 1
   },
@@ -3487,11 +4389,27 @@
    "zombie",
    "spiders"
   ],
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 2,
+   "/obj/item/natural/hide": 2,
+   "/obj/item/natural/silk": 1,
+   "/obj/item/reagent_containers/powder/ozium": 1,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 4,
    "/obj/item/natural/hide": 3,
    "/obj/item/natural/silk": 3,
    "/obj/item/reagent_containers/powder/ozium": 2,
+   "/obj/item/reagent_containers/food/snacks/rogue/honey/spider": 1,
+   "/obj/item/alch/viscera": 4
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 4,
+   "/obj/item/natural/hide": 4,
+   "/obj/item/natural/silk": 5,
+   "/obj/item/reagent_containers/powder/ozium": 2,
+   "/obj/item/reagent_containers/powder/herozium": 1,
    "/obj/item/reagent_containers/food/snacks/rogue/honey/spider": 1,
    "/obj/item/alch/viscera": 4
   },
@@ -3511,12 +4429,25 @@
    "zombie",
    "spiders"
   ],
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 1,
+   "/obj/item/natural/silk": 1,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 2,
    "/obj/item/natural/hide": 1,
    "/obj/item/natural/silk": 1,
    "/obj/item/alch/viscera": 1,
    "/obj/item/reagent_containers/spidervenom_inert": 1,
+   "/obj/item/natural/head/mirespider_paralytic": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/silk": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/reagent_containers/spidervenom_inert": 2,
    "/obj/item/natural/head/mirespider_paralytic": 1
   },
   "maxHealth": 140,
@@ -3535,12 +4466,25 @@
    "mad",
    "zombie"
   ],
+  "botchedDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 1,
+   "/obj/item/natural/silk": 1,
+   "/obj/item/alch/viscera": 1
+  },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 2,
    "/obj/item/natural/hide": 1,
    "/obj/item/natural/silk": 1,
    "/obj/item/alch/viscera": 1,
    "/obj/item/reagent_containers/spidervenom_inert": 1,
+   "/obj/item/natural/head/mirespider_paralytic": 1
+  },
+  "perfectDrops": {
+   "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 2,
+   "/obj/item/natural/hide": 1,
+   "/obj/item/natural/silk": 1,
+   "/obj/item/alch/viscera": 1,
+   "/obj/item/reagent_containers/spidervenom_inert": 2,
    "/obj/item/natural/head/mirespider_paralytic": 1
   },
   "maxHealth": 140,
