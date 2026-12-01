@@ -13,12 +13,12 @@ const rank=key=>['Merchant','Black market','Bathhouse','Bandit hideout'].findInd
 function apply(data,trade){
   const items=new Map();
   for(const t of data.topics)if(t.section==='items'&&t.sourceObjectType&&!items.has(t.sourceObjectType))items.set(t.sourceObjectType,t);
-  const note=(t,entry)=>{t.acquisition=t.acquisition||[];if(!t.acquisition.some(a=>a.how===entry.how&&a.title===entry.title))t.acquisition.push(entry);};
+  const note=(t,entry)=>{t.acquisition=t.acquisition||[];if(!t.acquisition.some(a=>a.how===entry.how&&a.title===entry.title))t.acquisition.push(entry);}; // first pack per seller wins
   const sections=new Map(),adult=[];
   for(const p of trade.packs){
     if(p.hidden)continue;
     const isAdult=adultPack(p,items);
-    const names=Object.entries(p.contains).map(([type,count])=>{const t=items.get(type);if(t&&(!isAdult||lewd(t)))note(t,{how:`Sold by ${p.seller.toLowerCase()==='merchant'?'the merchant':p.seller}`,title:p.name,topicId:PRICES,note:`${count} for about ${p.cost} mammons`});const n=shortName(t?.title||type.split('/').pop().replace(/_/g,' '))||type;return n[0].toUpperCase()+n.slice(1)+(count>1?` ×${count}`:'');});
+    const names=Object.entries(p.contains).map(([type,count])=>{const t=items.get(type);if(t&&(!isAdult||lewd(t)))note(t,{how:'Sold by',title:p.seller==='Merchant'?'The merchant':p.seller,topicId:PRICES,note:`${count} for about ${p.cost} mammons`+(shortName(p.name).toLowerCase()===shortName(t.title).toLowerCase()?'':` (${p.name})`)});const n=shortName(t?.title||type.split('/').pop().replace(/_/g,' '))||type;return n[0].toUpperCase()+n.slice(1)+(count>1?` ×${count}`:'');});
     if(isAdult){adult.push({label:p.name,value:`${p.cost} mammons · ${names.join(', ')}`});continue;}
     const key=p.seller+(p.group?' · '+p.group:'');
     if(!sections.has(key))sections.set(key,[]);

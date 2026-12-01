@@ -28,7 +28,7 @@ test('merchant packs add a sold-by note and a price list section; hidden packs s
   const data={topics:[{id:'i1',title:'Egg',section:'items',sourceObjectType:'/obj/egg'}]};
   trade.apply(data,{packs:[{name:'Egg',seller:'Merchant',group:'Food',cost:20,contains:{'/obj/egg':4},hidden:false,source:'a.dm#L1'},
     {name:'Secret',seller:'Merchant',group:'Food',cost:5,contains:{'/obj/egg':1},hidden:true,source:'a.dm#L9'}],stockpile:[]});
-  assert.deepStrictEqual(data.topics[0].acquisition,[{how:'Sold by the merchant',title:'Egg',topicId:trade.PRICES,note:'4 for about 20 mammons'}]);
+  assert.deepStrictEqual(data.topics[0].acquisition,[{how:'Sold by',title:'The merchant',topicId:trade.PRICES,note:'4 for about 20 mammons'}]);
   const list=data.topics.find(t=>t.id===trade.PRICES);
   assert.deepStrictEqual(list.sections[1].facts,[{label:'Egg',value:'20 mammons · Egg ×4'}]);
 });
