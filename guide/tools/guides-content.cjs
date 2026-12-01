@@ -67,7 +67,12 @@ const guides={
         'The pot turns them into a brew over about a minute. Dried rosa petals make tea and coffee beans make coffee.'],
         links:['Pot','Hearth']},
       {title:'Frying and baking',text:'Place a frying pan on a hearth and left-click it with an ingredient while the hearth is lit. Meat, cackleberries and sliced vegetables fry well; other recipes need an oven. Take food off when it is done: left on the pan, it burns away. You can also roast raw meat over a fire by clicking the fire while holding a knife, dagger or stake in your off hand; it is quicker but fails more often.',links:['Frypan','Oven','Hearth']},
-      {title:'Keeping food',text:'Most food rots if left out. A closed chest, a platter or ration wrapping paper keeps it from rotting; use a wrapped package in hand to open it. Cheese wheels age into a better cheese if left alone.',links:['Platter','Ration Wrapping Paper']},
+      {title:'Keeping food',text:'Most food rots if left out. Ration wrapping paper also protects it; use a wrapped package in hand to open it. Cheese wheels age into a better cheese if left alone.',
+        facts:[
+          {label:'Does not rot',value:'Inside a chest, on a platter, on a cooling table, in a vendor or in a cooling backpack.'},
+          {label:'Rots at half speed',value:'On an ordinary table.'},
+          {label:'Rots fastest',value:'Anywhere else, such as the floor or your hands.'}],
+        links:['Platter','Cooling Table','Ration Wrapping Paper']},
       {title:'Serving',text:'Rare dishes and costly recipes give larger mood and health bonuses. Everyone has a favourite and a hated meal and drink. Nobles prefer plated meals eaten with a fork or spoon and dislike plain, cheap food.',links:['Platter']}
     ],
     sources:['modular/Neu_Food/code/cookware/pot.dm','modular/Neu_Food/code/cookware/pan.dm','modular/Neu_Food/code/cookware/platter.dm','modular/Neu_Food/code/NeuFood.dm','modular/Neu_Food/code/cookware/ration.dm']
@@ -81,7 +86,7 @@ const guides={
         'Left-click it with an empty hand, outside combat mode, to start brewing.',
         'When it is done, bottle it with a bottle kit, or middle-click to tap it and pour with the Fill intent.'],
         text:'Right-clicking a keg with a chosen but unstarted drink empties it (5 seconds).',links:['Fermentation Keg','Bottle Kit']},
-      {title:'Distilling',text:'A copper distiller works like a keg but needs heat. Fuel it with logs or coal: a log burns 4 minutes, coal 6 minutes and hotter. Each drink entry lists its ingredients, time, heat and yield.',links:['Copper Distiller','Coal']},
+      {title:'Distilling',text:'A copper distiller works like a keg but needs heat. Fuel it with logs or coal: a log burns 4 minutes, coal 6 minutes and hotter. Each piece of fuel adds heat on top of what is there, up to a limit, and the heat slowly falls once the fuel burns out. The brew only moves forward while the heat is above what the drink needs. Each drink entry lists its ingredients, time, heat and yield.',links:['Copper Distiller','Coal']},
       {title:'Aging and price',text:'Some wines improve if they rest in the finished keg before bottling or serving; the drink entry gives the times. An untapped keg is worth the recipe price plus the keg; tapping or opening drops the price to zero.'}
     ],
     sources:['code/modules/farming/fermentation_keg.dm','code/modules/farming/bottle_kit.dm','code/modules/roguetown/roguecrafting/engineering.dm','code/datums/brewing_recipes']
