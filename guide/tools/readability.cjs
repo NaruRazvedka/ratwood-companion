@@ -250,7 +250,10 @@ function dropEmpty(data){
   const named=new Set();for(const t of data.topics)for(const s of t.sections||[])for(const l of s.links||[])named.add(String(l).toLowerCase()); // guides link by name
   for(const t of data.topics)if(named.has(t.title.toLowerCase()))linked.add(t.id);
   // only the old community-workbook rows; empty game definitions still mark that the game has them
-  data.topics=data.topics.filter(t=>t.status!=='community'||has(t)||linked.has(t.id));
+  for(const row of [...(data.cookbookCoverage||[]),...(data.currentCoverage||[])])if(row.topicId)linked.add(row.topicId); // imported records keep their page
+  // also name-only stubs from the workbook import: no game type behind them and nothing pointing at them
+  const stub=t=>t.status==='community'||(t.section==='items'&&!t.sourceObjectType&&!t.sourceType);
+  data.topics=data.topics.filter(t=>!stub(t)||has(t)||linked.has(t.id));
   const ids=new Set(data.topics.map(t=>t.id));for(const t of data.topics)t.related=(t.related||[]).filter(id=>ids.has(id));
 }
 module.exports={apply,text,titleCase,shortName};

@@ -2961,13 +2961,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-dirt-clod",
-    "title": "Dirt Clod",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-coal",
     "title": "Coal",
     "type": "/obj/item/rogueore/coal",
@@ -3003,24 +2996,10 @@
     "mechanics": 0
   },
   {
-    "id": "item-saphirra",
-    "title": "Saphirra",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-blortz",
     "title": "Blortz",
     "type": "/obj/item/roguegem/blue",
     "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-diamonds",
-    "title": "Diamonds",
-    "type": null,
-    "status": "unmatched",
     "mechanics": 0
   },
   {
@@ -3035,13 +3014,6 @@
     "title": "Wheat Grain",
     "type": "/obj/item/reagent_containers/food/snacks/grown/wheat",
     "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-westleach",
-    "title": "Westleach",
-    "type": null,
-    "status": "unmatched",
     "mechanics": 0
   },
   {
@@ -3066,13 +3038,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-stampoison",
-    "title": "Stampoison",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-swampweed",
     "title": "Swampweed",
     "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/swampweed",
@@ -3080,31 +3045,10 @@
     "mechanics": 0
   },
   {
-    "id": "item-westleech",
-    "title": "Westleech",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-berry-poison",
     "title": "Poison (Berry)",
     "type": "/datum/reagent/berrypoison",
     "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-a-devotee",
-    "title": "A Devotee",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
-    "id": "item-herb-seed",
-    "title": "Herb Seed",
-    "type": null,
-    "status": "unmatched",
     "mechanics": 0
   },
   {
@@ -3119,34 +3063,6 @@
     "title": "Zig",
     "type": "/obj/item/clothing/mask/cigarette/rollie/nicotine",
     "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-alchemical-bottle",
-    "title": "Alchemical Bottle",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
-    "id": "item-fyritius",
-    "title": "Fyritius",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
-    "id": "item-spider-venom",
-    "title": "Spider Venom",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
-    "id": "item-auril",
-    "title": "Auril",
-    "type": null,
-    "status": "unmatched",
     "mechanics": 0
   },
   {
@@ -3178,20 +3094,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-wheat",
-    "title": "Wheat",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
-    "id": "item-oat",
-    "title": "Oat",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-rice",
     "title": "Rice",
     "type": "/obj/item/reagent_containers/food/snacks/grown/rice",
@@ -3217,13 +3119,6 @@
     "title": "Oven",
     "type": "/obj/machinery/light/rogue/oven",
     "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-tea-leaf",
-    "title": "Tea Leaf",
-    "type": null,
-    "status": "unmatched",
     "mechanics": 0
   },
   {
@@ -3255,13 +3150,6 @@
     "mechanics": 1
   },
   {
-    "id": "item-spoon",
-    "title": "Spoon",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-frypan",
     "title": "Frypan",
     "type": "/obj/item/cooking/pan",
@@ -3283,13 +3171,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-whole-fish",
-    "title": "Whole Fish",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-meat",
     "title": "Meat",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/meat",
@@ -3302,13 +3183,6 @@
     "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/wolf",
     "status": "description",
     "mechanics": 8
-  },
-  {
-    "id": "item-raw-pigflesh",
-    "title": "Raw Pigflesh",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
   },
   {
     "id": "item-cabbage",
@@ -3353,13 +3227,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-non-crab-shellfish",
-    "title": "Non Crab Shellfish",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-crab",
     "title": "Crab",
     "type": "/obj/item/reagent_containers/food/snacks/fish/crab",
@@ -3388,31 +3255,10 @@
     "mechanics": 0
   },
   {
-    "id": "item-astrata-cross",
-    "title": "Astrata Cross",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
-    "id": "item-cross",
-    "title": "Cross",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-poison-jacksberry",
     "title": "Poison Jacksberry",
     "type": "/obj/item/reagent_containers/food/snacks/grown/berries/rogue/poison",
     "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-truffle",
-    "title": "Truffle",
-    "type": null,
-    "status": "unmatched",
     "mechanics": 0
   },
   {
@@ -3479,13 +3325,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-ambrosia-slice",
-    "title": "Ambrosia Slice",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-bucket",
     "title": "Bucket",
     "type": "/obj/item/reagent_containers/glass/bucket",
@@ -3542,13 +3381,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-bread-slice",
-    "title": "Bread Slice",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-salumoi-slice",
     "title": "Salumoi Slice",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/salami/slice",
@@ -3591,13 +3423,6 @@
     "mechanics": 8
   },
   {
-    "id": "item-roasted-carrot",
-    "title": "Roasted Carrot",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-roast-pork",
     "title": "Roast Pork",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty/roast",
@@ -3626,25 +3451,11 @@
     "mechanics": 6
   },
   {
-    "id": "item-roast-carrot",
-    "title": "Roast Carrot",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-fried-potato",
     "title": "Fried Potato",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/preserved/potato_fried",
     "status": "description",
     "mechanics": 6
-  },
-  {
-    "id": "item-bird-roast",
-    "title": "Bird Roast",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
   },
   {
     "id": "item-cooked-salmon",
@@ -3752,13 +3563,6 @@
     "mechanics": 6
   },
   {
-    "id": "item-roknut",
-    "title": "Roknut",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-fried-volf",
     "title": "Fried Volf",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/wolf/fried",
@@ -3801,13 +3605,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-grain",
-    "title": "Grain",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-minced-cabbit",
     "title": "Minced Cabbit",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince/rabbit",
@@ -3820,41 +3617,6 @@
     "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince/poultry",
     "status": "description",
     "mechanics": 6
-  },
-  {
-    "id": "item-barrel",
-    "title": "Barrel",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
-    "id": "item-good-jacksberries",
-    "title": "Good Jacksberries",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
-    "id": "item-oat-grains",
-    "title": "Oat Grains",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
-    "id": "item-sliced",
-    "title": "Sliced",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
-    "id": "item-distillery",
-    "title": "Distillery",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
   },
   {
     "id": "item-apple-cider",
@@ -3885,13 +3647,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-plum-wine",
-    "title": "Plum Wine",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-rice-wine",
     "title": "Rice Wine",
     "type": "/datum/reagent/consumable/ethanol/ricewine",
@@ -3903,13 +3658,6 @@
     "title": "Silk",
     "type": "/obj/item/natural/silk",
     "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-leather",
-    "title": "Leather",
-    "type": null,
-    "status": "unmatched",
     "mechanics": 0
   },
   {
@@ -3927,45 +3675,10 @@
     "mechanics": 0
   },
   {
-    "id": "item-dobo-robe",
-    "title": "Dobo Robe",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
     "id": "item-fur",
     "title": "Fur",
     "type": "/obj/item/natural/fur",
     "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-carapace",
-    "title": "Carapace",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
-    "id": "item-ancient-alloy-bar",
-    "title": "Ancient Alloy Bar",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
-    "id": "item-blacksteel-bars",
-    "title": "Blacksteel Bars",
-    "type": null,
-    "status": "unmatched",
-    "mechanics": 0
-  },
-  {
-    "id": "item-steel",
-    "title": "Steel",
-    "type": null,
-    "status": "unmatched",
     "mechanics": 0
   },
   {
@@ -3994,13 +3707,6 @@
     "title": "Bone",
     "type": "/obj/item/natural/bone",
     "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-leather-padded-hood",
-    "title": "Leather Padded Hood",
-    "type": null,
-    "status": "unmatched",
     "mechanics": 0
   },
   {
@@ -17830,35 +17536,35 @@
   },
   {
     "id": "prep-8abc04f0789d",
-    "title": "Cogwheel Item",
+    "title": "Cogwheel",
     "type": "/obj/item/rotation_contraption/cog",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-70f232e93e69",
-    "title": "Gearbox Item",
+    "title": "Gearbox",
     "type": "/obj/item/rotation_contraption/horizontal",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-b9a4eabd1f60",
-    "title": "Large Cogwheel Item",
+    "title": "Large Cogwheel",
     "type": "/obj/item/rotation_contraption/large_cog",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-2b8d13aec63b",
-    "title": "Cart Rail Item",
+    "title": "Cart Rail",
     "type": "/obj/item/rotation_contraption/minecart_rail",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-9741ade703b9",
-    "title": "Cart Rail Brake Item",
+    "title": "Cart Rail Brake",
     "type": "/obj/item/rotation_contraption/minecart_rail/railbreak",
     "status": "empty",
     "mechanics": 0
@@ -17872,14 +17578,14 @@
   },
   {
     "id": "prep-2fc050a79bf3",
-    "title": "Vertical Gearbox Item",
+    "title": "Vertical Gearbox",
     "type": "/obj/item/rotation_contraption/vertical",
     "status": "empty",
     "mechanics": 0
   },
   {
     "id": "prep-f6b514a54888",
-    "title": "Waterwheel Item",
+    "title": "Waterwheel",
     "type": "/obj/item/rotation_contraption/waterwheel",
     "status": "empty",
     "mechanics": 0

@@ -106,6 +106,7 @@ function main(){
   const properties=path.join(root,'sources/ratwood2-item-properties.json.gz');
   if(fs.existsSync(properties))require('./recipe-audit.cjs').applyProperties(data.topics,load('ratwood2-item-properties.json.gz'));
   require('./handler-content.cjs').apply(data);
+  require('./engineering-content.cjs').apply(data);
   require('./guides-content.cjs').apply(data);
   require('./navigation-content.cjs').apply(data,fs.existsSync(textPath)?load('ratwood2-item-text.json'):[],fs.existsSync(properties)?load('ratwood2-item-properties.json.gz'):[]);
   const sprites=path.join(root,'sources/current-sprites.json');

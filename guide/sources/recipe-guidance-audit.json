@@ -3386,14 +3386,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "item-dirt-clod",
-      "title": "Dirt Clod",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-coal",
       "title": "Coal",
       "type": "/obj/item/rogueore/coal",
@@ -3434,28 +3426,12 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "item-saphirra",
-      "title": "Saphirra",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-blortz",
       "title": "Blortz",
       "type": "/obj/item/roguegem/blue",
       "state": "source-procedure",
       "procedures": 3,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "item-diamonds",
-      "title": "Diamonds",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-fibers",
@@ -3472,14 +3448,6 @@
       "state": "source-procedure",
       "procedures": 3,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "item-westleach",
-      "title": "Westleach",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-jacksberries",
@@ -3506,14 +3474,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "item-stampoison",
-      "title": "Stampoison",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-swampweed",
       "title": "Swampweed",
       "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/swampweed",
@@ -3522,36 +3482,12 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "item-westleech",
-      "title": "Westleech",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-berry-poison",
       "title": "Poison (Berry)",
       "type": "/datum/reagent/berrypoison",
       "state": "source-procedure",
       "procedures": 4,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "item-a-devotee",
-      "title": "A Devotee",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-herb-seed",
-      "title": "Herb Seed",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-fat",
@@ -3568,38 +3504,6 @@
       "state": "source-procedure",
       "procedures": 4,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "item-alchemical-bottle",
-      "title": "Alchemical Bottle",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-fyritius",
-      "title": "Fyritius",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-spider-venom",
-      "title": "Spider Venom",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-auril",
-      "title": "Auril",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-lux",
@@ -3634,22 +3538,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "item-wheat",
-      "title": "Wheat",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-oat",
-      "title": "Oat",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-rice",
       "title": "Rice",
       "type": "/obj/item/reagent_containers/food/snacks/grown/rice",
@@ -3680,14 +3568,6 @@
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "item-tea-leaf",
-      "title": "Tea Leaf",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-drying-rack",
@@ -3722,14 +3602,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "item-spoon",
-      "title": "Spoon",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-frypan",
       "title": "Frypan",
       "type": "/obj/item/cooking/pan",
@@ -3754,14 +3626,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "item-whole-fish",
-      "title": "Whole Fish",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-meat",
       "title": "Meat",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat",
@@ -3776,14 +3640,6 @@
       "state": "source-procedure",
       "procedures": 6,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "item-raw-pigflesh",
-      "title": "Raw Pigflesh",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-cabbage",
@@ -3834,14 +3690,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-non-crab-shellfish",
-      "title": "Non Crab Shellfish",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-crab",
       "title": "Crab",
       "type": "/obj/item/reagent_containers/food/snacks/fish/crab",
@@ -3874,33 +3722,9 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "item-astrata-cross",
-      "title": "Astrata Cross",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-cross",
-      "title": "Cross",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-poison-jacksberry",
       "title": "Poison Jacksberry",
       "type": "/obj/item/reagent_containers/food/snacks/grown/berries/rogue/poison",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-truffle",
-      "title": "Truffle",
-      "type": null,
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
@@ -3978,14 +3802,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-ambrosia-slice",
-      "title": "Ambrosia Slice",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-bucket",
       "title": "Bucket",
       "type": "/obj/item/reagent_containers/glass/bucket",
@@ -4050,14 +3866,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-bread-slice",
-      "title": "Bread Slice",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-salumoi-slice",
       "title": "Salumoi Slice",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/salami/slice",
@@ -4106,14 +3914,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "item-roasted-carrot",
-      "title": "Roasted Carrot",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-roast-pork",
       "title": "Roast Pork",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty/roast",
@@ -4146,28 +3946,12 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "item-roast-carrot",
-      "title": "Roast Carrot",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-fried-potato",
       "title": "Fried Potato",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/preserved/potato_fried",
       "state": "source-procedure",
       "procedures": 2,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "item-bird-roast",
-      "title": "Bird Roast",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-cooked-salmon",
@@ -4290,14 +4074,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "item-roknut",
-      "title": "Roknut",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-fried-volf",
       "title": "Fried Volf",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/wolf/fried",
@@ -4346,14 +4122,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "item-grain",
-      "title": "Grain",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-minced-cabbit",
       "title": "Minced Cabbit",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince/rabbit",
@@ -4368,46 +4136,6 @@
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "item-barrel",
-      "title": "Barrel",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-good-jacksberries",
-      "title": "Good Jacksberries",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-oat-grains",
-      "title": "Oat Grains",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-sliced",
-      "title": "Sliced",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-distillery",
-      "title": "Distillery",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-apple-cider",
@@ -4442,14 +4170,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-plum-wine",
-      "title": "Plum Wine",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-rice-wine",
       "title": "Rice Wine",
       "type": "/datum/reagent/consumable/ethanol/ricewine",
@@ -4464,14 +4184,6 @@
       "state": "source-procedure",
       "procedures": 21,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "item-leather",
-      "title": "Leather",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-steel-bar",
@@ -4490,52 +4202,12 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "item-dobo-robe",
-      "title": "Dobo Robe",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-fur",
       "title": "Fur",
       "type": "/obj/item/natural/fur",
       "state": "source-procedure",
       "procedures": 7,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "item-carapace",
-      "title": "Carapace",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-ancient-alloy-bar",
-      "title": "Ancient Alloy Bar",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-blacksteel-bars",
-      "title": "Blacksteel Bars",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-steel",
-      "title": "Steel",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-hide",
@@ -4568,14 +4240,6 @@
       "state": "source-procedure",
       "procedures": 71,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "item-leather-padded-hood",
-      "title": "Leather Padded Hood",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "prep-butter-slice",
@@ -20379,7 +20043,7 @@
     },
     {
       "id": "prep-8abc04f0789d",
-      "title": "Cogwheel Item",
+      "title": "Cogwheel",
       "type": "/obj/item/rotation_contraption/cog",
       "state": "source-procedure",
       "procedures": 1,
@@ -20387,7 +20051,7 @@
     },
     {
       "id": "prep-70f232e93e69",
-      "title": "Gearbox Item",
+      "title": "Gearbox",
       "type": "/obj/item/rotation_contraption/horizontal",
       "state": "source-procedure",
       "procedures": 1,
@@ -20395,7 +20059,7 @@
     },
     {
       "id": "prep-b9a4eabd1f60",
-      "title": "Large Cogwheel Item",
+      "title": "Large Cogwheel",
       "type": "/obj/item/rotation_contraption/large_cog",
       "state": "source-procedure",
       "procedures": 1,
@@ -20403,7 +20067,7 @@
     },
     {
       "id": "prep-2b8d13aec63b",
-      "title": "Cart Rail Item",
+      "title": "Cart Rail",
       "type": "/obj/item/rotation_contraption/minecart_rail",
       "state": "source-procedure",
       "procedures": 1,
@@ -20411,7 +20075,7 @@
     },
     {
       "id": "prep-9741ade703b9",
-      "title": "Cart Rail Brake Item",
+      "title": "Cart Rail Brake",
       "type": "/obj/item/rotation_contraption/minecart_rail/railbreak",
       "state": "source-procedure",
       "procedures": 1,
@@ -20427,7 +20091,7 @@
     },
     {
       "id": "prep-2fc050a79bf3",
-      "title": "Vertical Gearbox Item",
+      "title": "Vertical Gearbox",
       "type": "/obj/item/rotation_contraption/vertical",
       "state": "source-procedure",
       "procedures": 1,
@@ -20435,7 +20099,7 @@
     },
     {
       "id": "prep-f6b514a54888",
-      "title": "Waterwheel Item",
+      "title": "Waterwheel",
       "type": "/obj/item/rotation_contraption/waterwheel",
       "state": "source-procedure",
       "procedures": 1,
