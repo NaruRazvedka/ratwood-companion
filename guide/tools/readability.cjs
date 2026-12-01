@@ -118,7 +118,7 @@ const suffix=(title,level)=>title.replace(/\s*\(([^()]*\/[^()]*)\)/,(_,inner)=>{
   return words.length?' ('+words.join(' ')+')':'';
 });
 // The spreadsheet calls baked bookbread "pear-stuffed butterdough (BookBread)"; the game calls it pear bookbread.
-const tidy=title=>macros(title).replace(/^(\w+)-stuffed butterdough\s*(\(Poisoned\))?\s*\(BookBread\)$/i,'$1 bookbread $2').replace(/_/g,' ').replace(/\s*\(\s*/g,' (').replace(/\s*\)/g,')').trim();
+const tidy=title=>macros(title).replace(/\s*\(Secret!\)/i,'').replace(/^(\w+)-stuffed butterdough\s*(\(Poisoned\))?\s*\(BookBread\)$/i,'$1 bookbread $2').replace(/_/g,' ').replace(/\s*\(\s*/g,' (').replace(/\s*\)/g,')').trim();
 function names(items){
   const canonical=require('./catalogue.cjs').canonical;
   // Try the short name, then the full path, then the original title (already unique) for anything that clashes.
