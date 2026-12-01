@@ -141,6 +141,25 @@ function names(items){
   const taken=new Set(items.map(t=>canonical(name(t))));
   const echo=t=>{const n=name(t),m=n.match(/^(.+) \((.+)\)$/);return m&&canonical(m[1])===canonical(m[2])&&!taken.has(canonical(m[1]))?m[1]:n;};
   for(const t of items){const n=echo(t);if(n!==t.title){t.aliases=[...new Set([...(t.aliases||[]),t.title])];t.title=n;}}
+  // a bare "Item" says nothing; "Booth02" is a numbered variant
+  for(const t of items){
+    let next=t.title;
+    if(/^item$/i.test(next)&&t.sourceObjectType)next=titleCase(t.sourceObjectType.split('/').pop().replace(/_/g,' '));
+    next=next.replace(/([A-Za-z])0(\d)$/,'$1 $2');
+    if(next!==t.title&&!items.some(o=>o!==t&&canonical(o.title)===canonical(next))){t.aliases=[...new Set([...(t.aliases||[]),t.title])];t.title=next;}
+  }
+  // "Bottle (Rogue Water)" -> "Bottle (Water)", "Scarf (Scarf)" -> "Scarf": drop code words and words the name already has, if it stays unique
+  const used=new Map();for(const t of items){const k=canonical(t.title);used.set(k,(used.get(k)||0)+1);}
+  const CODE=new Set(['rogue','roguetown','consumable','base','variant','basic','item','obj']);
+  for(const t of items){
+    const m=t.title.match(/^(.*?) \((.*)\)$/);if(!m)continue;
+    const base=new Set(m[1].toLowerCase().split(/[^a-z0-9']+/));
+    const kept=m[2].split(' ').filter(w=>!CODE.has(w.toLowerCase())&&!base.has(w.toLowerCase()));
+    const next=kept.length?`${m[1]} (${kept.join(' ')})`:m[1];
+    if(next===t.title||used.has(canonical(next)))continue;
+    used.set(canonical(next),1);used.set(canonical(t.title),(used.get(canonical(t.title))||1)-1);
+    t.aliases=[...new Set([...(t.aliases||[]),t.title])];t.title=next;
+  }
 }
 
 function mergeStubs(data){
