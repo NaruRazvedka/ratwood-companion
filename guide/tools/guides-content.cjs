@@ -100,7 +100,7 @@ const guides={
     sections:[
       {title:'Grinding',text:'Put an ingredient in an alchemical mortar and left-click it with a pestle to grind it for alchemy; middle-click to juice or grind it into the mortar instead. Right-click takes the item back out. Each ingredient entry shows what it grinds into.',links:['Alchemical Mortar','Pestle']},
       {title:'Brewing a potion',steps:[
-        'Light a cauldron and fill it with at least 90 units of water.',
+        'Light a cauldron and fill it with at least 30 ounces of water (a folding cauldron needs 20).',
         'Add up to four different alchemical ingredients. Duplicates are refused.',
         'Each ingredient adds points to its scents: strong 3, medium 2, weak 1. The potion with the most points wins if it reaches 5.',
         'The last person to add an ingredient needs the recipe\'s Alchemy skill. Otherwise the batch is lost and the water turns to yuck.'],
