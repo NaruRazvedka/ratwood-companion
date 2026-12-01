@@ -65,7 +65,7 @@
   function specificationsHTML(t){
     if(t.section!=='items'&&t.kind!=='spell')return '';
     const groups=t.itemProperties?.useCases||[];
-    if(!groups.length&&t.kind==='spell')return `<section class="item-specifications"><h2>Casting at a glance</h2>${factsHTML((t.facts||[]).filter(f=>['Primary resource','Base primary cost','Base secondary cost','Base charge time','Base cooldown','Cast range'].includes(f.label)).slice(0,6))}</section>`;
+    if(!groups.length&&t.kind==='spell')return `<section class="item-specifications"><h2>Casting at a glance</h2>${factsHTML((t.facts||[]).filter(f=>['Cost','Charge time','Cooldown','Range','How it is cast','Stamina cost'].includes(f.label)).slice(0,6))}</section>`;
     if(!groups.length)return ['Weapons','Clothing & armor','Tools & stations'].includes(t.category)?'<p class="preparation-gap">Use-specific statistics have not been matched to this exact item definition.</p>':'';
     const overview=core.itemSummary(t),primary=overview.primary;
     const facts=rows=>rows.length?`<dl class="compact-facts">${rows.map(f=>`<div><dt>${esc(f.label)}</dt><dd>${f.topicId?link(f.topicId,f.value):esc(f.value)}</dd></div>`).join('')}</dl>`:'';
@@ -121,7 +121,7 @@
   const comparable=t=>t.section==='items'&&['weapon','armor'].includes(core.itemSummary(t).primary)&&(t.itemProperties?.useCases||[]).length;
   function actionsHTML(t,compact){
     const report=`https://github.com/NaruRazvedka/ratwood-companion/issues/new?title=${encodeURIComponent('Mistake in '+t.title)}&body=${encodeURIComponent(`Entry: ${t.title} (${t.id})\n\nWhat is wrong:\n\nWhat the game does instead (a source link helps):\n`)}`;
-    return `<div class="entry-actions">${!compact?`<button class="float-article" data-float="${esc(t.id)}">↗ Float this entry</button>`:''}<button data-copy-link="${esc(t.id)}">Copy link</button>${core.recipeRoutes(t).length?`<button data-copy-recipe="${esc(t.id)}">Copy recipe</button>`:''}${comparable(t)?`<button data-compare="${esc(t.id)}" aria-pressed="${compared.includes(t.id)}">${compared.includes(t.id)?'Comparing':'Compare'}</button>`:''}<a class="report-link" href="${esc(report)}" target="_blank" rel="noopener noreferrer">Report a mistake ↗</a></div>`;
+    return `<div class="entry-actions">${!compact?`<button class="float-article" data-float="${esc(t.id)}">↗ Float this entry</button>`:''}<button data-copy-link="${esc(t.id)}">Copy link</button>${t.section==='items'&&core.recipeRoutes(t).length?`<button data-copy-recipe="${esc(t.id)}">Copy recipe</button>`:''}${comparable(t)?`<button data-compare="${esc(t.id)}" aria-pressed="${compared.includes(t.id)}">${compared.includes(t.id)?'Comparing':'Compare'}</button>`:''}<a class="report-link" href="${esc(report)}" target="_blank" rel="noopener noreferrer">Report a mistake ↗</a></div>`;
   }
   function compareHTML(){
     const topics=compared.map(id=>byId.get(id)).filter(Boolean),rows=topics.map(t=>core.itemSummary(t).facts);

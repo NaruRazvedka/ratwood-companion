@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 // Fixed starting gear on role pages, from current-role-gear.json.
 const {revision}=require('./handler-content.cjs');
+const {shortName}=require('./readability.cjs');
 const base=`https://github.com/Rotwood-Vale/Ratwood-2.0/blob/${revision}/`;
 const SLOT_NAMES={head:'head',mask:'mask',neck:'neck',cloak:'cloak',armor:'armor',shirt:'shirt',pants:'trousers',belt:'belt',beltl:'belt',beltr:'belt',shoes:'shoes',gloves:'gloves',wrists:'wrists',backl:'back',backr:'back',ring:'ring',id:'ring or badge',l_hand:'hands',r_hand:'hands',mouth:'mouth',backpack_contents:'bag contents'};
 
@@ -13,7 +14,7 @@ function apply(data,rows,texts=[]){
     const plain=named.get(type);
     // runtime-filled containers share a generic name ("bottle"), so the type tells which one it is
     const text=items.get(type)?.title||(type.includes('/pouch/coins/')?`coin pouch (${tail})`:plain&&!plain.toLowerCase().includes(tail.toLowerCase())&&/^(bottle|keyring|pouch|sack|crate)$/i.test(plain)?`${plain} (${tail})`:plain)||tail;
-    return text?text[0].toUpperCase()+text.slice(1):type;
+    return text?shortName(text[0].toUpperCase()+text.slice(1)):type;
   };
   for(const t of data.topics){
     const row=t.kind==='role'&&rows[t.sourceType];

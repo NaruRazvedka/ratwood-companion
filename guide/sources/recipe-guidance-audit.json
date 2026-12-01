@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-28",
+  "reviewed": "2026-11-30",
   "items": [
     {
       "id": "sheet-3-r2",
@@ -458,14 +458,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-4-r18",
-      "title": "Death Poison",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-4-r19",
       "title": "Poison (Doom)",
       "type": "/datum/reagent/strongpoison",
@@ -522,14 +514,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-5-r2",
-      "title": "Alchemy Table",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-5-r3",
       "title": "Alchemy Cauldron",
       "type": "/obj/machinery/light/rogue/cauldron",
@@ -554,140 +538,12 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "sheet-5-r6",
-      "title": "Glass Bottles",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r7",
-      "title": "Alchemy Bottles (Vials)",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r8",
-      "title": "Stone to Coal",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r9",
-      "title": "Coal to Iron",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r10",
-      "title": "Iron to Gold",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r11",
-      "title": "Gold to Toper",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r12",
-      "title": "Toper to Gemerald",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r13",
-      "title": "Gemerald to Saphirra",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r14",
-      "title": "Saphirra to Blortz",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r15",
-      "title": "Blortz to Diamond",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-5-r16",
       "title": "Riddle of Steel",
       "type": "/obj/item/riddleofsteel",
       "state": "source-procedure",
       "procedures": 2,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-5-r17",
-      "title": "Fibers to Grain",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r18",
-      "title": "Grain to Westleach",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r19",
-      "title": "Westleach to Swampleaf",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r20",
-      "title": "Berry to Apple",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r21",
-      "title": "Distill Water",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r22",
-      "title": "Water to Wine",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-5-r23",
@@ -706,44 +562,12 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-5-r25",
-      "title": "Ozium (X3)",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-5-r26",
       "title": "Moondust",
       "type": "/obj/item/reagent_containers/powder/moondust",
       "state": "source-procedure",
       "procedures": 2,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-5-r27",
-      "title": "Moondust (X3)",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r28",
-      "title": "QuickSilver",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r29",
-      "title": "Sui Dust (Transit Dust)",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-5-r30",
@@ -760,38 +584,6 @@
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-5-r32",
-      "title": "Rot Cure Potion",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r33",
-      "title": "Paralytic Venom",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r34",
-      "title": "Revival Potion A",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-5-r35",
-      "title": "Revival Potion B",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-5-r36",
@@ -2610,14 +2402,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "sheet-9-r3",
-      "title": "Cut-Throat Pants",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r4",
       "title": "Work Trousers",
       "type": "/obj/item/clothing/under/roguetown/trou",
@@ -2632,14 +2416,6 @@
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-9-r6",
-      "title": "Grenzelhoft Paumpers",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-9-r7",
@@ -2698,14 +2474,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-9-r14",
-      "title": "Steel Mail Skirt",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r15",
       "title": "Heart Protector",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/half/copper",
@@ -2730,14 +2498,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-9-r18",
-      "title": "Grenzelhoft Hip Shirt",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r19",
       "title": "Arming Jacket",
       "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/lord",
@@ -2754,14 +2514,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-9-r21",
-      "title": "Worn Dobo Robe",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r22",
       "title": "Padded Gambeson",
       "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy",
@@ -2770,28 +2522,12 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-9-r23",
-      "title": "Hierophant's Kandeys",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r24",
       "title": "Fencing Gambeson",
       "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/otavan",
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-9-r25",
-      "title": "Pointex's Qaba",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-9-r26",
@@ -2816,54 +2552,6 @@
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-9-r29",
-      "title": "Decorated Dobo Robe",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-9-r30",
-      "title": "Pontifex Kaftan",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-9-r31",
-      "title": "Leather Corselet",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-9-r32",
-      "title": "Hide Corselet",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-9-r33",
-      "title": "Studded Leather Corselet",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-9-r34",
-      "title": "Chainmail Corselet",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-9-r35",
@@ -2922,14 +2610,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-9-r42",
-      "title": "Megamarch Scale Coat",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r43",
       "title": "Silk Coat",
       "type": "/obj/item/clothing/suit/roguetown/armor/silkcoat",
@@ -2960,14 +2640,6 @@
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-9-r47",
-      "title": "Brayette",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-9-r48",
@@ -3002,22 +2674,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-9-r52",
-      "title": "Carapace Chausses",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-9-r53",
-      "title": "Carapace Skirt",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r54",
       "title": "Brigantine Chausses",
       "type": "/obj/item/clothing/under/roguetown/splintlegs",
@@ -3042,36 +2698,12 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-9-r57",
-      "title": "(Iron) Kilt",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r58",
       "title": "(Steel) Hauberk",
       "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk",
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-9-r59",
-      "title": "Decrepit Chainmail",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-9-r60",
-      "title": "Carapace Armor",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-9-r61",
@@ -3088,14 +2720,6 @@
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-9-r63",
-      "title": "Carapace Cuirass",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-9-r64",
@@ -3162,14 +2786,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-9-r72",
-      "title": "Half-plate Corselet",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r73",
       "title": "Blacksteel Cuirass",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/blacksteel_half_plate",
@@ -3218,14 +2834,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-9-r79",
-      "title": "Ancient Ceremonial Plate",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r80",
       "title": "Coat of Plates",
       "type": "/obj/item/clothing/suit/roguetown/armor/brigandine/coatplates",
@@ -3258,28 +2866,12 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-9-r84",
-      "title": "Carapace Bracers",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r85",
       "title": "Bracers",
       "type": "/obj/item/clothing/wrists/roguetown/bracers/leather",
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-9-r86",
-      "title": "Hardened Bracers",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-9-r87",
@@ -3362,22 +2954,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "sheet-9-r97",
-      "title": "Psydonian Leather Gloves",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "sheet-9-r98",
-      "title": "Carapace Gauntlets",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r99",
       "title": "Heavy Leather Gloves",
       "type": "/obj/item/clothing/gloves/roguetown/angle",
@@ -3395,7 +2971,7 @@
     },
     {
       "id": "sheet-9-r101",
-      "title": "Decrepit  Chain Gauntlets",
+      "title": "Decrepit Chain Gauntlets",
       "type": "/obj/item/clothing/gloves/roguetown/chain/ancient/decrepit",
       "state": "source-procedure",
       "procedures": 1,
@@ -3442,14 +3018,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-9-r107",
-      "title": "Carapace Cap",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r108",
       "title": "Winged Cap",
       "type": "/obj/item/clothing/head/roguetown/helmet/winged",
@@ -3488,14 +3056,6 @@
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-9-r113",
-      "title": "Carapace Helmet",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-9-r114",
@@ -3552,14 +3112,6 @@
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-9-r121",
-      "title": "Savoyard",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-9-r122",
@@ -3634,28 +3186,12 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-9-r131",
-      "title": "Houndskull Bascinet",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r133",
       "title": "Pigface Bascinet",
       "type": "/obj/item/clothing/head/roguetown/helmet/bascinet/pigface",
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-9-r134",
-      "title": "Klappenlonger",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-9-r135",
@@ -3704,14 +3240,6 @@
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-9-r141",
-      "title": "Steel Full Chain Coif",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-9-r142",
@@ -3770,28 +3298,12 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-9-r149",
-      "title": "Steel Chain Mantle",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r150",
       "title": "Bevor",
       "type": "/obj/item/clothing/neck/roguetown/bevor",
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-9-r151",
-      "title": "Holy Blacksteel Boots",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "sheet-9-r152",
@@ -3818,28 +3330,12 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "sheet-9-r155",
-      "title": "Carapace Boots",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "sheet-9-r156",
       "title": "Plated Boots",
       "type": "/obj/item/clothing/shoes/roguetown/boots/armor",
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
-    },
-    {
-      "id": "sheet-9-r157",
-      "title": "Light Plated Boots",
-      "type": null,
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-water",

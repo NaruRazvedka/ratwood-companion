@@ -61,7 +61,7 @@ def main():
             merged.update(own.get('/'.join(parts[:i]), (None, None, {}))[2])
         cost = creatures.number(merged['cost'], define)
         contains = {}
-        for kind in re.findall(r'(/obj/[\w/]+)', merged['contains']):
+        for kind in [k.rstrip('/') for k in re.findall(r'(/obj/[\w/]+)', merged['contains'])]:
             contains[kind] = contains.get(kind, 0) + 1
         for kind, count in re.findall(r'(/obj/[\w/]+)\s*=\s*(\d+)', merged['contains']):
             contains[kind] = int(count)

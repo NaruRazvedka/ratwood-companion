@@ -14,6 +14,52 @@ HELP = runpy.run_path(str(ROOT / 'tools/import-preparation-routes.py'))
 ACTION_HELP = runpy.run_path(str(ROOT / 'tools/action-spells.py'))
 
 
+STAT_NAMES = {'STR': 'Strength', 'PER': 'Perception', 'INT': 'Intelligence', 'CON': 'Constitution', 'WIL': 'Willpower', 'SPD': 'Speed', 'LUC': 'Fortune', 'END': 'Endurance'}
+
+
+def duration_text(value):
+    """'15 MINUTES' -> '15 minutes'; bare numbers are tenths of a second; -1 never runs out."""
+    value = value.split('//')[0].strip()
+    if value == '-1':
+        return 'Until removed'
+    timed = re.fullmatch(r'\(?\s*(\d+(?:\.\d+)?)\s*(SECONDS|MINUTES|HOURS)\s*\)?', value)
+    if timed:
+        n = float(timed[1]); unit = timed[2].lower()
+        return f"{n:g} {unit[:-1] if n == 1 else unit}"
+    if re.fullmatch(r'\d+(?:\.\d+)?', value):
+        n = float(value) / 10
+        return f"{n:g} second{'s' if n != 1 else ''}"
+    return None
+
+
+def legacy_spell_facts(row, constants={}):
+    """Older proc_holder spells store times in tenths of a second and drains as stamina."""
+    def number(key):
+        value = (row.get(key) or '').split('//')[0].strip()
+        value = constants.get(value, value).split('//')[0].strip()
+        timed = re.fullmatch(r'(\d+(?:\.\d+)?)\s*(SECONDS|MINUTES)', value)
+        if timed:
+            return float(timed[1]) * (60 if timed[2] == 'MINUTES' else 1), True
+        return (float(value), False) if re.fullmatch(r'\d+(?:\.\d+)?', value) else (None, False)
+    facts = []
+    for key, label in [('recharge_time', 'Cooldown'), ('chargetime', 'Charge time')]:
+        value, seconds = number(key)
+        if value:
+            value = value if seconds else value / 10
+            facts.append({'label': label, 'value': f"{value:g} second{'s' if value != 1 else ''}"})
+    for key, label in [('releasedrain', 'Stamina cost'), ('chargedrain', 'Stamina while charging')]:
+        value, _ = number(key)
+        if value:
+            facts.append({'label': label, 'value': f"{value:g}"})
+    value, _ = number('range')
+    if value:
+        facts.append({'label': 'Range', 'value': f"{value:g} tile{'s' if value != 1 else ''}"})
+    school = (row.get('school') or '').strip().strip('"')
+    if school and school != 'null':
+        facts.append({'label': 'School', 'value': school.capitalize()})
+    return facts
+
+
 def plain(value):
     if not value:
         return ''
@@ -73,6 +119,7 @@ def main():
             else:
                 definitions[path] = row
     resolved = HELP['resolve_all'](definitions)
+    constants = dict(re.findall(r'^#define\s+(\w+)\s+([^\n]+)', '\n'.join(texts.values()), re.M))
     names = {path: plain(row.get('name') or row.get('title')) for path, row in resolved.items()}
     old = json.loads((ROOT / 'sources/ratwood2-item-text.json').read_text()) if (ROOT / 'sources/ratwood2-item-text.json').exists() else []
     for row in old:
@@ -109,29 +156,28 @@ def main():
             t['title'] = title + (' (role)' if path.startswith('/datum/job/') else ' (specialty)')
             for subclass in HELP['list_values'](row.get('job_subclasses')):
                 t['related'].append(uid(subclass['type']))
-        t['summary'] = plain(row.get('desc')) or plain(row.get('tutorial')) or ('A ' + kind + ' defined by Ratwood.')
+        t['summary'] = plain(row.get('desc')) or plain(row.get('tutorial')) or ''
         if kind == 'trait':
             t['traitClass'] = 'Special trait'
             greeting = plain(row.get('greet_text'))
             if greeting:
                 t['facts'].append({'label': 'In-game notice', 'value': greeting})
-            t['facts'].append({'label': 'Acquisition', 'value': 'Special-trait system; availability depends on the character and server rules. This is not a selectable-role guarantee.'})
-        for field, name in [('recharge_time', 'Cooldown'), ('chargetime', 'Charge time'), ('releasedrain', 'Release drain'), ('chargedrain', 'Charge drain'), ('range', 'Range'), ('school', 'School')]:
-            value = row.get(field)
-            if kind == 'spell' and value and value != 'null':
-                value=re.sub(r'\b(SECONDS|MINUTES|HOURS)\b',lambda m:m[1].lower(),value)
-                t['facts'].append({'label': name, 'value': value})
+            t['facts'].append({'label': 'How you get it', 'value': 'A special trait the game can give a character when they join. You cannot pick it yourself.'})
+        if kind == 'spell':
+            for fact in legacy_spell_facts(row, constants):
+                t['facts'].append(fact)
         if kind == 'role':
             for field in ['subclass_skills', 'skills']:
                 for skill in HELP['list_values'](row.get(field)):
                     t['facts'].append({'label': label(skill['type']), 'value': str(skill['amount']).replace('SKILL_LEVEL_', '').replace('_', ' ').title()})
                     t['related'].append(uid(skill['type']))
             if row.get('subclass_stats'):
-                t['facts'].append({'label': 'Starting stat modifiers', 'value': row['subclass_stats'].replace('list(', '').rstrip(')').replace('STATKEY_', '').replace(' = ', ' ')})
+                stats = [f"{STAT_NAMES.get(k, k.title())} {'+' if int(v) >= 0 else ''}{int(v)}" for k, v in re.findall(r'STATKEY_(\w+)\s*=\s*(-?\d+)', row['subclass_stats'])]
+                if stats:
+                    t['facts'].append({'label': 'Starting stat modifiers', 'value': ', '.join(stats)})
         if kind == 'skill':
             if row.get('max_untraited_level'):
                 t['facts'].append({'label': 'Ordinary training limit', 'value': row['max_untraited_level'].replace('SKILL_LEVEL_', '').title()})
-        t['gaps'].append('Conditional effects and character-specific restrictions are described in the linked source; live-server deployment has not been checked.')
         topics.append(t)
         ledger.append({'type': path, 'topicId': t['id'], 'state': 'mapped', 'family': kind})
 
@@ -165,7 +211,7 @@ def main():
             t['facts'].append({'label':'Skill adjustment','value':label(skill)+' '+('+' if int(amount)>=0 else '')+amount+' ranks, up to '+level_names.get(int(cap),cap)})
             t['related'].append(uid(skill))
         for stat,amount in re.findall(r'STATKEY_(\w+)\s*=\s*(-?\d+)',row.get('added_stats','')):
-            t['facts'].append({'label':'Stat adjustment','value':stat+' '+('+' if int(amount)>=0 else '')+amount})
+            t['facts'].append({'label':'Stat adjustment','value':STAT_NAMES.get(stat,stat.title())+' '+('+' if int(amount)>=0 else '')+amount})
         for field,title_label in [('incompatible_virtues','Incompatible virtue'),('incompatible_quirks','Incompatible quirk'),('incompatible_vices','Incompatible vice')]:
             for entry in HELP['list_values'](row.get(field)):
                 t['facts'].append({'label':title_label,'value':label(entry['type'])});t['related'].append(uid(entry['type']))
@@ -186,13 +232,12 @@ def main():
         if alert in definitions:t['sources']+=source(alert)
         duration=row.get('duration')
         if duration and duration!='null':
-            shown=re.sub(r'\b(SECONDS|MINUTES|HOURS)\b',lambda m:m[1].lower(),duration)
-            if re.fullmatch(r'\d+(?:\.\d+)?',shown):shown=str(float(shown)/10)+' seconds'
-            elif shown=='-1':shown='No automatic expiry in the listed duration'
-            t['facts'].append({'label':'Listed duration','value':shown})
+            shown=duration_text(constants.get(duration.strip(),duration))
+            if shown:t['facts'].append({'label':'Duration','value':shown})
         for stat,amount in re.findall(r'STATKEY_(\w+)\s*=\s*(-?\d+)',row.get('effectedstats','')):
-            t['facts'].append({'label':'Stat adjustment','value':stat+' '+('+' if int(amount)>=0 else '')+amount})
-        if row.get('status_type'):t['facts'].append({'label':'Repeated application','value':row['status_type'].replace('STATUS_EFFECT_','').replace('_',' ').lower()})
+            t['facts'].append({'label':'Stat adjustment','value':STAT_NAMES.get(stat,stat.title())+' '+('+' if int(amount)>=0 else '')+amount})
+        repeat={'STATUS_EFFECT_MULTIPLE':'Stacks: each new one is separate','STATUS_EFFECT_UNIQUE':'Does not stack: a new one is ignored while you have it','STATUS_EFFECT_REPLACE':'Does not stack: a new one replaces the old','STATUS_EFFECT_REFRESH':'Does not stack: a new one restarts the timer'}.get((row.get('status_type') or '').strip())
+        if repeat:t['facts'].append({'label':'If applied again','value':repeat})
         t['gaps']=['The applying ability or item can change duration and removal conditions. An effect-granted trait is not necessarily temporary.']
         topics.append(t);ledger.append({'type':path,'family':'status-effect','state':'mapped','topicId':t['id']})
 

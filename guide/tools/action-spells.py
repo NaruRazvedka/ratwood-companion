@@ -33,11 +33,61 @@ def enrich(topics, ledger, definitions, resolved, texts, topic, uid, plain, sour
     by_path = {t.get('sourceType'): t for t in topics}
     constants = dict(re.findall(r'^#define\s+(\w+)\s+([^/\n]+)', '\n'.join(texts.values()), re.M))
 
+    def resolve(value, depth=0):
+        """A define's number, as text with its unit; None when it is not a plain number or time."""
+        text = str(value).split('//')[0].strip()
+        if depth < 5 and text in constants:
+            return resolve(constants[text].split('//')[0], depth + 1)
+        text = re.sub(r'\b[A-Z][A-Z0-9_]+\b', lambda m: resolve(m[0], depth + 1) or m[0] if m[0] not in ('SECONDS', 'MINUTES', 'HOURS') else m[0], text) if depth < 5 else text
+        unit = re.fullmatch(r'\(?\s*([\d.\s*+/()-]+?)\s*\)?\s*(SECONDS|MINUTES|HOURS)?', text)
+        if not unit or not re.search(r'\d', unit[1]):
+            return None
+        try:
+            number = eval(unit[1], {'__builtins__': {}})  # only digits and arithmetic reach here
+        except (SyntaxError, ZeroDivisionError, TypeError):
+            return None
+        seconds = {'SECONDS': 1, 'MINUTES': 60, 'HOURS': 3600}.get(unit[2])
+        if not seconds:
+            return f"{number:g}"
+        total = number * seconds
+        if total >= 60 and total % 60 == 0:
+            return f"{total / 60:g} minute{'s' if total != 60 else ''}"
+        return f"{total:g} second{'s' if total != 1 else ''}"
+
     def shown(value):
-        value = str(value)
-        if value in constants and re.fullmatch(r'\d+(?:\.\d+)?', constants[value].strip()):
-            return constants[value].strip() + ' (' + value + ')'
-        return re.sub(r'\b(SECONDS|MINUTES|HOURS)\b', lambda m: m[1].lower(), value)
+        return resolve(value) or re.sub(r'\b(SECONDS|MINUTES|HOURS)\b', lambda m: m[1].lower(), str(value))
+
+    RESOURCES = {'0': None, '1': 'stamina', '2': 'energy', '3': 'devotion', '4': 'blood', '5': 'vitae'}
+    INVOKE = {'"none"': 'Silently', '"shout"': 'Shouted aloud', '"whisper"': 'Whispered', '"emote"': 'With a gesture'}
+    RULES = {'SPELL_REQUIRES_WIZARD_GARB': 'needs wizard clothes', 'SPELL_REQUIRES_HUMAN': 'humanoids only', 'SPELL_REQUIRES_NO_ANTIMAGIC': 'blocked by anti-magic',
+             'SPELL_REQUIRES_MIND': 'needs a player mind', 'SPELL_REQUIRES_NO_MOVE': 'stand still while casting', 'SPELL_REQUIRES_SAME_Z': 'target must be on the same level',
+             'SPELL_CASTABLE_WHILE_MOUNTED': 'works while mounted', 'SPELL_REQUIRES_CMODE': 'needs combat mode', 'SPELL_REQUIRES_TARGET_CMODE': 'target must be in combat mode',
+             'SPELL_CASTABLE_WITHOUT_INVOCATION': 'works even if you cannot speak', 'SPELL_CASTABLE_WHILE_PHASED': 'works while phased'}
+
+    def cost(row, kind):
+        amount = row.get(kind + '_resource_cost')
+        raw = str(row.get(kind + '_resource_type') or '').strip()
+        resource = RESOURCES.get(resolve(raw) or '') or {'SPELL_COST_STAMINA': 'stamina', 'SPELL_COST_ENERGY': 'energy', 'SPELL_COST_DEVOTION': 'devotion'}.get(raw)
+        number = resolve(amount) if amount not in (None, 'null') else None
+        return f"{number} {resource}" if resource and number and number != '0' else None
+
+    def plain_facts(t, row):
+        costs = [c for c in (cost(row, 'primary'), cost(row, 'secondary')) if c]
+        fact(t, 'Cost', ' + '.join(costs) if costs else 'Free')
+        for field, label in [('charge_time', 'Charge time'), ('cooldown_time', 'Cooldown'), ('hold_drain', 'Drain while held')]:
+            if row.get(field) not in (None, 'null', '0'):
+                fact(t, label, shown(row[field]))
+        if row.get('cast_range') not in (None, 'null'):
+            tiles = resolve(row['cast_range'])
+            fact(t, 'Range', f"{tiles} tile{'s' if tiles != '1' else ''}" if tiles else shown(row['cast_range']))
+        if row.get('point_cost') not in (None, 'null', '0'):
+            fact(t, 'Learning points', shown(row['point_cost']))
+        how = INVOKE.get(constants.get(str(row.get('invocation_type')), '').strip() or str(row.get('invocation_type')))
+        if how:
+            fact(t, 'How it is cast', how)
+        rules = [RULES[f] for f in re.findall(r'SPELL_\w+', row.get('spell_requirements') or '') if f in RULES]
+        if rules:
+            fact(t, 'Restrictions', '; '.join(rules).capitalize())
 
     def fact(t, label, value):
         t['facts'].append({'label': label, 'value': str(value)})
@@ -56,15 +106,10 @@ def enrich(topics, ledger, definitions, resolved, texts, topic, uid, plain, sour
             ledger.append({'type': path, 'family': 'spell', 'state': 'excluded', 'reason': 'Abstract definition or no own literal display name.', 'availability': 'abstract' if own.get('abstract_type') == path else 'unnamed'})
             continue
         t = topic(path, title, 'Spells & abilities', 'spell')
-        t['summary'] = plain(row.get('desc')) or 'A named action-family ability in the pinned source.'
-        for field, label in [('primary_resource_type', 'Primary resource'), ('primary_resource_cost', 'Base primary cost'), ('secondary_resource_type', 'Secondary resource'), ('secondary_resource_cost', 'Base secondary cost'), ('charge_time', 'Base charge time'), ('cooldown_time', 'Base cooldown'), ('cast_range', 'Cast range'), ('point_cost', 'Learning point cost'), ('invocation_type', 'Invocation'), ('hold_drain', 'Charged hold drain'), ('spell_requirements', 'Casting requirement flags')]:
-            if row.get(field) not in (None, 'null'):
-                fact(t, label, shown(row[field]))
-        if row.get('spell_requirements'):
-            t['requirements'].append('Source casting checks: ' + row['spell_requirements'])
+        t['summary'] = plain(row.get('desc')) or ''
+        plain_facts(t, row)
         if row.get('required_items') not in (None, 'null', 'list()'):
             t['requirements'].append('Required worn items: ' + row['required_items'])
-        fact(t, 'Timing and costs', 'Listed values are base source fields. Character scaling, interruption, target validation and state can change the cast; cast range is not an area-of-effect radius.')
         if row.get('click_to_activate') == 'TRUE':
             t['steps'] = ['Select the spell action.']
             if row.get('charge_required') == 'TRUE':
@@ -80,7 +125,7 @@ def enrich(topics, ledger, definitions, resolved, texts, topic, uid, plain, sour
             t['sources'].extend(source(ACTION))
         if path == ACTION + '/featherfall':
             t['steps'].append('The cast applies the Featherfall status to living creatures within range 1 of the caster, including the caster.')
-        t['gaps'] = ['Pinned source definition; casting interactions and live-server availability have not been tested.']
+        t['gaps'] = []
         topics.append(t); by_path[path] = t
         ledger.append({'type': path, 'family': 'spell', 'state': 'mapped', 'topicId': t['id']})
 
@@ -162,8 +207,14 @@ def enrich(topics, ledger, definitions, resolved, texts, topic, uid, plain, sour
             continue
         path = t['sourceType']
         reachable = any(p in reachable_aspects or p.startswith(('/datum/advclass/', '/datum/job/')) for p in grants.get(path, []))
+        # the ledger keeps the short evidence label; the page gets a plain sentence
         availability = 'source-configured route' if reachable else 'aspect-listed; role route unconfirmed' if grants.get(path) else 'declared-only in this index'
-        fact(t, 'Availability evidence', availability + '. This is static source evidence, not proof of a selectable or live-server spell.')
+        if reachable:
+            fact(t, 'Availability', 'A role or aspect gives this spell.')
+        elif grants.get(path):
+            fact(t, 'Availability', 'Listed in a magic aspect; no role was found that grants that aspect.')
+        else:
+            fact(t, 'Availability', 'No role or aspect in the game gives this spell; it may be admin-only or unused.')
         for entry in ledger:
             if entry.get('type') == path:
                 entry['availability'] = availability
@@ -174,14 +225,14 @@ def enrich(topics, ledger, definitions, resolved, texts, topic, uid, plain, sour
 def add_reviewed_mechanics(topics, definitions, texts, topic, uid, url):
     reagent_file = 'code/modules/roguetown/roguecrafting/alchemy/reagents.dm'
     effects = {
-        'healthpot': (17, 'Each on_mob_life call: restore up to 15 blood, capped at normal; heal_wounds(3) if wounds exist. With volume > 0.99: brute/burn/clone −1.75×REM, oxygen −1.25, brain −5×REM and eyes −1×REM. Does not call toxin healing. At volume >= 60 the handler removes 2 units of ordinary health potion.'),
-        'stronghealth': (42, 'Each on_mob_life call: restore up to 20 blood, capped at normal; heal_wounds(6) if wounded. With volume > 0.99: brute/burn/clone −7×REM, oxygen −5, brain −5×REM and eyes −2.5×REM. Metabolism is 3× ordinary health potion. At volume >= 60 it removes ordinary health potion, as written in source.'),
-        'manapot': (72, 'Each on_mob_life call adds 30 energy unless the recipient has TRAIT_INFINITE_STAMINA. This restores energy, rather than reducing fatigue.'),
-        'strongmana': (85, 'Each on_mob_life call adds 120 energy unless the recipient has TRAIT_INFINITE_STAMINA. Metabolism is 3× ordinary mana potion.'),
-        'stampot': (101, 'With volume > 0.99 each on_mob_life call uses stamina_add(-20), reducing fatigue. This is distinct from energy restoration.'),
-        'strongstam': (113, 'With volume > 0.99 each on_mob_life call uses stamina_add(-50), reducing fatigue. It has the same listed metabolism as ordinary stamina potion.'),
-        'antidote': (134, 'With volume > 0.99 each on_mob_life call heals 4 toxin damage. Separately, each harmful reagent is removed by 1 source unit per call. Metabolism: 0.1× REAGENTS_METABOLISM.'),
-        'strong_antidote': (155, 'With volume > 0.99 each on_mob_life call heals 12 toxin damage. Separately, the handler requests removal of 3 source units for each harmful reagent (passes the reagent datum). Metabolism: 0.1× REAGENTS_METABOLISM.'),
+        'healthpot': (17, 'Each tick it restores up to 15 blood (never above normal) and heals some wounds. While at least 1 unit is left, it also heals bruises, burns and cell damage (1.75 each), suffocation (1.25), brain damage (5) and eye damage (1). It does not heal poison. With 60 units or more in you, it burns off 2 extra units each tick.'),
+        'stronghealth': (42, 'Each tick it restores up to 20 blood (never above normal) and heals wounds faster than the plain potion. While at least 1 unit is left, it also heals bruises, burns and cell damage (7 each), suffocation (5), brain damage (5) and eye damage (2.5). It wears off three times faster than the plain potion. With 60 units or more in you, it also clears out any plain health potion.'),
+        'manapot': (72, 'Each tick it restores 30 energy (the blue bar), except for characters with the Infinite Stamina trait. It does not lower fatigue.'),
+        'strongmana': (85, 'Each tick it restores 120 energy (the blue bar), except for characters with the Infinite Stamina trait. It wears off three times faster than the plain potion.'),
+        'stampot': (101, 'Each tick it lowers fatigue (the green bar) by 20. It does not restore energy.'),
+        'strongstam': (113, 'Each tick it lowers fatigue (the green bar) by 50. It wears off as fast as the plain potion.'),
+        'antidote': (134, 'Each tick it heals 4 poison damage and removes 1 unit of every harmful substance in you. It wears off slowly, at a tenth of the normal rate.'),
+        'strong_antidote': (155, 'Each tick it heals 12 poison damage and removes 3 units of every harmful substance in you. It wears off slowly, at a tenth of the normal rate.'),
     }
     for t in topics:
         path = t.get('sourceObjectType', '')
@@ -192,20 +243,20 @@ def add_reviewed_mechanics(topics, definitions, texts, topic, uid, url):
         reagent_text = texts.get(reagent_file, '')
         if handler in reagent_text:
             line = reagent_text[:reagent_text.index(handler)].count('\n') + 1
-        t['facts'].append({'label': 'Treatment per metabolism call', 'value': effect})
-        t['sources'].append({'title': 'Potion on_mob_life handler', 'url': url + reagent_file + '#L' + str(line)})
-        t['gaps'].append('Source handler values, not guaranteed recovery per swallowed unit or per second. Wound distribution, body state, metabolism scheduling and caps affect results; no safe dose is inferred from overdose_threshold.')
+        t['facts'].append({'label': 'Effect while in you', 'value': effect})
+        t['sources'].append({'title': 'Potion effect code', 'url': url + reagent_file + '#L' + str(line)})
+        t['gaps'].append('Amounts are per tick while the potion digests. How much you recover in total depends on how much you drank and on your body.')
 
     mechanics = [
         ('reference-residual-focus', 'Spell implements and Residual Focus', '/datum/status_effect/buff/residual_focus', 'Holding an implement during an action-family cast can recover energy over 20 seconds.', [
-            ('Refund pool', 'The casting handler sums actual stamina and energy spent; devotion and blood are excluded. The held implement with the highest implement_refund wins; two implements do not add together.'),
-            ('Recovery', 'The pool is spent gradually through energy_add over 20 seconds. Further casts add to the pool and refresh duration. This does not lower the initial cost or immediately refund stamina.'),
-            ('Limits', 'Energy caps and actual status scheduling affect received energy; the source pool is not a guarantee of an exact recovered total in play.')], [('code/modules/spells/spell_cooldown.dm',1548), ('code/datums/status_effects/rogue/residual_focus.dm',1), ('code/game/objects/items/spell_implements/_spell_implement.dm',1)]),
+            ('Refund pool', 'The stamina and energy you actually spent on the cast go into a pool; devotion and blood do not count. Only your best held implement counts; two implements do not add together.'),
+            ('Recovery', 'The pool comes back to you as energy over 20 seconds. Casting again adds to the pool and restarts the timer. It does not lower the cost up front or give stamina back at once.'),
+            ('Limits', 'You cannot go above your maximum energy, so some of the pool can be lost.')], [('code/modules/spells/spell_cooldown.dm',1548), ('code/datums/status_effects/rogue/residual_focus.dm',1), ('code/game/objects/items/spell_implements/_spell_implement.dm',1)]),
         ('reference-portable-cauldron', 'Normal and portable alchemy cauldrons', '/obj/machinery/light/rogue/cauldron', 'A folding cauldron has different capacity and water requirements.', [
-            ('Normal cauldron', 'Four distinct ingredient slots; at least 90 source units (30 ounces) of water.'),
-            ('Folding cauldron', 'Three ingredient slots; at least 60 source units (20 ounces) of water. A four-ingredient normal-cauldron combination does not fit.'),
-            ('Processing', 'While lit, supplied with ingredients and enough water, the counter increments on process calls; resolution occurs on a later call. Twenty increments are not twenty seconds. Inserting an ingredient resets progress and records the last contributor, whose skill is checked.'),
-            ('Yield', 'Recipes specify a fixed output batch. Adding extra water does not scale that yield.')], [('code/modules/roguetown/roguecrafting/alchemy/cauldron.dm',56), ('code/modules/roguetown/roguecrafting/alchemy/cauldron.dm',135), ('code/modules/roguetown/roguecrafting/alchemy/cauldron.dm',194)]),
+            ('Normal cauldron', 'Four different ingredients; needs at least 30 ounces of water.'),
+            ('Folding cauldron', 'Three ingredients; needs at least 20 ounces of water. Four-ingredient recipes do not fit.'),
+            ('Processing', 'Keep it lit with the ingredients and enough water in it, and it brews over time. Adding another ingredient restarts the brew, and the skill of whoever added the last ingredient is the one checked.'),
+            ('Yield', 'Each recipe makes a fixed amount. Extra water does not make more.')], [('code/modules/roguetown/roguecrafting/alchemy/cauldron.dm',56), ('code/modules/roguetown/roguecrafting/alchemy/cauldron.dm',135), ('code/modules/roguetown/roguecrafting/alchemy/cauldron.dm',194)]),
     ]
     for identifier, title, path, summary, facts, sources in mechanics:
         if path not in definitions:
@@ -215,7 +266,7 @@ def add_reviewed_mechanics(topics, definitions, texts, topic, uid, url):
         # A mechanic explanation is distinct from the item/effect used as its evidence.
         t.pop('sourceType',None)
         t['facts'] = [{'label': label, 'value': value} for label, value in facts]
-        t['sources'] = [{'title': 'Pinned mechanic source', 'url': url + file + '#L' + str(line)} for file, line in sources]
-        t['gaps'] = ['Pinned source inspection; native runtime and live-server interactions have not been verified.']
+        t['sources'] = [{'title': 'Game source', 'url': url + file + '#L' + str(line)} for file, line in sources]
+        t['gaps'] = []
         t['related'] = [uid(path)] if 'residual' in identifier else []
         topics.append(t)

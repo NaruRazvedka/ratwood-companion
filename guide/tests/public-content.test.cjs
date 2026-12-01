@@ -70,7 +70,7 @@ test('character choices, role grants and effects have separate source-backed cla
   assert.ok(household.traitClasses.includes('Role granted'));assert.equal(household.category,'Role traits');
   assert.ok(servant.related.includes(household.id));assert.ok(household.related.includes(servant.id));
   const drunk=find('/datum/status_effect/buff/drunk');assert.equal(drunk.title,'Drunk');assert.equal(drunk.kind,'effect');
-  assert.ok(drunk.facts.some(f=>f.label==='Listed duration'&&f.value==='5 minutes'));
+  assert.ok(drunk.facts.some(f=>f.label==='Duration'&&f.value==='5 minutes'));
   assert.ok(data.topics.some(t=>t.traitClasses?.includes('Effect granted')));
   assert.ok(!data.topics.some(t=>t.traitClass==='Temporary trait'));
 });

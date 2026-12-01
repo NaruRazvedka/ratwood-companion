@@ -12,6 +12,10 @@ const DROP=new Set([
   'The applying ability or item can change duration and removal conditions. An effect-granted trait is not necessarily temporary.',
   'Exact granting and removal conditions depend on the role or effect that supplies this trait.',
   'The initial rotprocess is null or false. This does not prevent burning or other damage.',
+  // stock summaries the importers fall back to when the game gives no description
+  'A named action-family ability in the pinned source.','A spell defined by Ratwood.','A role defined by Ratwood.','A trait defined by Ratwood.',
+  'A skill defined by Ratwood.','A named status shown by the game.','Choose me!','Preparation and item information.','A named vice / flaw in character setup.',
+  'An arcyne discipline.','An aspect with these spell choices.','An aspect with the following source-defined spell selections.',
 ]);
 
 // Robotic sentences, rewritten in plain words.
@@ -34,6 +38,9 @@ const REWRITE=new Map([
   ['Force is the starting melee damage value, not guaranteed health damage. Attack mode, grip, stats, skill, quality, armor and item condition affect the result. A zero wielded override does not mean the weapon deals zero damage.','Damage is the base value before skill, stats, quality and armor.'],
   ['Base fare before serving. A platter raises food one rank, up to Lavish; favorites and hated foods have separate effects.','Serving it on a platter raises it one rank, up to Lavish.'],
   ['A complete source-backed procedure is not yet attached.','No recipe is listed for this item yet.'],
+  ['Acquisition is not yet confirmed for this exact source type.','The guide does not know where to get this yet.'],
+  ['This required equipment is source-identified; its acquisition remains unconfirmed.','The guide does not know where to get this yet.'],
+  ['Answer as the beast’s designated listener; other speakers are ignored by this task handler.','Answer as the beast’s chosen listener; it ignores anyone else.'],
   ['No fixed base value; recipe-derived appraisal may apply','No fixed price'],
   ['The audited poison-berry branch creates ordinary berry handpie dough, not the separately defined poisonous subtype. This recipe does not establish a poisonous result.','Poison berries here make ordinary berry handpie dough, not the poisoned version.'],
   ['The parent berry branch consumes poison berries and returns before the poison-specific branch. This route does not establish the separately defined poisonous loaf.','The poison berries are used up, but you get the ordinary loaf, not the poisoned one.'],
@@ -43,10 +50,10 @@ const REWRITE=new Map([
 ]);
 
 // Gaps, source notes and facts with these phrases are verification notes for maintainers.
-const MAINTAINER=/deployment (has not been checked|is unverified)|static source evidence|^Unresolved coverage/i;
+const MAINTAINER=/deployment|live[- ]server|static source evidence|^Unresolved coverage|pinned (source|repository|revision|scoring)|not been (tested|checked|verified)|^Source handler values/i;
 
 // Spec rows hidden from players; and labels reworded.
-const HIDE_PROPERTY=new Set(['smelt_bar_num','integrity_failure','implement_refund','plant_def_type','seed_identity']);
+const HIDE_PROPERTY=new Set(['mag_type','smelt_bar_num','integrity_failure','implement_refund','plant_def_type','seed_identity']);
 const HIDE_LABEL=new Set(['Availability evidence']);
 const KEEP_NO=new Set(['can_parry','antimagic_allowed']); // "No" is useful information for these
 const LABEL=new Map([
@@ -61,6 +68,11 @@ const macros=s=>s.replace(/\\(improper|proper|the|a|an) ?/gi,'');
 function text(s){
   s=macros(s);
   if(REWRITE.has(s))return REWRITE.get(s);
+  // the game counts liquids in units, 3 to an ounce; players think in ounces
+  s=s.replace(/(\d+(?:\.\d+)?) ounces \(\d+ source units\)/g,'$1 ounces').replace(/(\d+) source units of (\w+)/g,(_,n,what)=>`${+(n/3).toFixed(1)} ounces of ${what}`).replace(/\bsource units?\b/g,m=>m.endsWith('s')?'units':'unit');
+  s=s.replace(/^(\d+) internal reagent units \(3 units per ounce\)$/,'$1 units (3 units make an ounce)').replace(/ +, +/g,', ').replace(/(\S) {2,}/g,'$1 ');
+  // a lone code identifier ("improvised_hemostat") reads as words
+  if(/^[a-z]+(?:_[a-z]+)+$/.test(s))s=s.replace(/_/g,' ');
   return s.replace(/; wait for the preparation action to finish\./,'.').replace(/^The workbook specifies an empty pot on a hearth: add /,'Put an empty pot on a hearth and add ').replace(/^"([^"]*)"$/,'$1');
 }
 const keep=s=>!DROP.has(s)&&!MAINTAINER.test(s)&&!/^This assembly produces .*\.$/.test(s);
@@ -170,6 +182,75 @@ function apply(data){
   }
   mergeStubs(data);
   for(const section of ['items','reference'])names(data.topics.filter(t=>t.section===section));
+  creatureNames(data.topics.filter(t=>t.category==='Creatures'));
+  distinct(data.topics.filter(t=>t.section==='reference'));
+  codePaths(data);
+  dropEmpty(data);
+  for(const t of data.topics)if(t.acquisition?.length&&t.gaps)t.gaps=t.gaps.filter(g=>g!=='No recipe is listed for this item yet.'); // "Where to get it" already answers
   return data;
 }
-module.exports={apply,text,titleCase};
+// Same-named reference entries ("High" for each drug) get a short tag so search results can be told apart.
+const KIND={'Spells & abilities':'spell','Status effects':'effect','Traits':'trait','Character creation':'setup','Role traits':'role trait','Effect traits':'effect trait','Skills':'skill','Roles':'role','Creatures':'creature'};
+function distinct(topics){
+  const groups=new Map();for(const t of topics){const k=t.title.toLowerCase();if(!groups.has(k))groups.set(k,[]);groups.get(k).push(t);}
+  for(const list of groups.values()){
+    if(list.length<2)continue;
+    const kinds=new Set(list.map(t=>t.category));
+    for(const t of list){
+      const tail=(t.sourceType||t.sourceObjectType||'').split('/').pop().replace(/_/g,' ');
+      const sameKind=list.filter(o=>o.category===t.category).length>1;
+      const tag=[kinds.size>1?KIND[t.category]||t.category.toLowerCase():'',sameKind&&tail&&!t.title.toLowerCase().includes(tail.toLowerCase())?tail:''].filter(Boolean).join(', ');
+      if(tag)retitle(t,tag);
+    }
+    // still alike (two systems with the same name): use the first part of the code path where they differ
+    const path=t=>(t.sourceType||t.sourceObjectType||'').split('/');
+    const tags=list.filter(t=>list.some(o=>o!==t&&o.title===t.title)).map(t=>{
+      const mine=path(t),other=path(list.find(o=>o!==t&&o.title===t.title));
+      const at=[...mine].reverse().findIndex((seg,i)=>seg!==[...other].reverse()[i]);
+      return [t,at>=0?mine[mine.length-1-at].replace(/_/g,' '):''];
+    });
+    for(const [t,tag] of tags)if(tag&&!t.title.toLowerCase().includes(tag.toLowerCase()))retitle(t,tag);
+  }
+}
+// "Hunter (specialty)" + "spear" -> "Hunter (specialty, spear)"
+function retitle(t,tag){
+  t.aliases=[...new Set([...(t.aliases||[]),t.title])];
+  t.title=t.title.endsWith(')')?t.title.slice(0,-1)+', '+tag+')':`${t.title} (${tag})`;
+}
+// Creature variants are named from their code path: "horse/male/black/tame" -> "Horse (male, black, tame)".
+function creatureNames(topics){
+  for(const t of topics){
+    if(!t.title.includes('(')||!t.sourceObjectType)continue;
+    const base=t.title.split(' (')[0],segs=t.sourceObjectType.split('/'),at=segs.map(x=>x.toLowerCase()).lastIndexOf(base.toLowerCase().split(' ')[0]);
+    if(at<0)continue;
+    const tail=segs.slice(at+1).map(x=>x.replace(/_/g,' '));
+    t.title=tail.length?`${base} (${tail.join(', ')})`:base;
+  }
+}
+// Names captured before renaming keep code-style variants: "Surgeon's bag (surgery_bag / full)" -> "Surgeon's bag (full)".
+const shortName=n=>n.replace(/\s*\(([^()]*)\/([^()]*)\)/,(_,a,b)=>' ('+b.trim().replace(/_/g,' ')+')');
+// "/obj/item/clothing/neck/roguetown/psicross/naledi" inside text becomes the item's name.
+function codePaths(data){
+  const byType=new Map(data.topics.filter(t=>t.sourceObjectType).map(t=>[t.sourceObjectType,t.title]));
+  const name=type=>byType.get(type)||type.split('/').pop().replace(/_/g,' ');
+  const fix=v=>v.replace(/^Variable or unresolved: list \((.*)\)$/,'$1').replace(/\/(?:obj|datum|mob)\/[\w/]+/g,name);
+  // only text a reader sees; type fields stay code paths because recipes and links use them
+  const TEXT=new Set(['value','text','summary','note']),LISTS=new Set(['steps','gaps','requirements','paragraphs']);
+  const walk=o=>{if(Array.isArray(o))return o.forEach(walk);if(!o||typeof o!=='object')return;for(const [k,v] of Object.entries(o)){if(typeof v==='string'&&TEXT.has(k))o[k]=fix(v);else if(Array.isArray(v)&&LISTS.has(k))o[k]=v.map(x=>typeof x==='string'?fix(x):(walk(x),x));else if(typeof v==='object')walk(v);}};
+  for(const t of data.topics)walk(t);
+}
+// Workbook leftovers with nothing to show that no recipe, guide or connection points to.
+function dropEmpty(data){
+  const has=t=>t.summary||t.facts?.length||t.sections?.length||t.steps?.length||t.itemProperties?.useCases?.length||t.recipeRoutes?.length||t.preparationRoutes?.length||t.sourceRecipeVariants?.length||t.potRecipes?.length||t.heatingRoutes?.length||t.itemInfo?.description||t.acquisition?.length;
+  const linked=new Set();
+  for(const t of data.topics){
+    for(const g of Object.values(t.relationships||{}))for(const id of g)linked.add(id);
+    JSON.stringify([t.recipeRoutes,t.preparationRoutes,t.ingredients,t.stationTools]).replace(/"id":"([^"]+)"/g,(_,id)=>linked.add(id));
+  }
+  const named=new Set();for(const t of data.topics)for(const s of t.sections||[])for(const l of s.links||[])named.add(String(l).toLowerCase()); // guides link by name
+  for(const t of data.topics)if(named.has(t.title.toLowerCase()))linked.add(t.id);
+  // only the old community-workbook rows; empty game definitions still mark that the game has them
+  data.topics=data.topics.filter(t=>t.status!=='community'||has(t)||linked.has(t.id));
+  const ids=new Set(data.topics.map(t=>t.id));for(const t of data.topics)t.related=(t.related||[]).filter(id=>ids.has(id));
+}
+module.exports={apply,text,titleCase,shortName};

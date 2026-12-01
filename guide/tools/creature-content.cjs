@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 // Creature stats from current-creatures.json, plus "Butchered from" acquisition notes on the items they drop.
 const {revision}=require('./handler-content.cjs');
+const {shortName}=require('./readability.cjs');
 const base=`https://github.com/Rotwood-Vale/Ratwood-2.0/blob/${revision}/`;
 const link=source=>{const [file,line]=source.split('#L');return `${base}${file}#L${line}`;};
 
@@ -13,7 +14,7 @@ function facts(row,itemTitle){
   if(row.defprob)add('Chance to dodge or parry',`${row.defprob}%`);
   if(row.retreat_health)add('Runs away at',`${Math.round(row.retreat_health*100)}% health`);
   if(row.aggro_vision_range)add('Notices you from',`${row.aggro_vision_range} tiles`);
-  const drops=Object.entries(row.drops||{}).map(([type,count])=>`${itemTitle(type)||type.split('/').pop().replace(/_/g,' ')} ×${count}`);
+  const drops=Object.entries(row.drops||{}).map(([type,count])=>`${shortName(itemTitle(type)||type.split('/').pop().replace(/_/g,' '))} ×${count}`);
   if(drops.length)add('Butchering yields',drops.join(', '));
   return out;
 }
