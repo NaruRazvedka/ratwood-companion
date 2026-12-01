@@ -112,9 +112,17 @@ const guides={
           {label:'Botched cuts',value:'Only below Journeyman: 70% chance with no skill, 50% at Novice, 30% at Apprentice. A botch gives a smaller amount or nothing.'},
           {label:'Perfect cuts',value:'10% at Journeyman, 50% at Expert, every cut at Master. Each creature page lists its normal, perfect and botched yields.'}],
         links:['Knife','Hunting Knife','Meathook','Sinew']},
-      {title:'Hides',text:'Load an uncured hide on a drying rack and scrape it with a blade to cure it. Tanning skill makes it faster and can give more leather.',links:['Drying Rack','Cured Leather']}
+      {title:'Hides',steps:[
+        'Anchor a drying rack with a wooden stake.',
+        'Put an uncured hide on it.',
+        'Scrape it with a knife, sword or axe on the cut intent.'],
+        facts:[
+          {label:'Time',value:'12 seconds with no Skincrafting, 1.5 seconds less per level.'},
+          {label:'Leather per hide',value:'A random 1 up to your Skincrafting level plus one, at most 6.'},
+          {label:'Essence of Wilderness',value:'Each piece has a small chance to come with one: 1% at Novice, rising to 6% at Expert and 10% at Legendary, plus luck.'}],
+        links:['Drying Rack','Stake','Cured Leather','Essence of Wilderness']}
     ],
-    sources:['code/_onclick/hud/screen_objects.dm','code/modules/mob/living/simple_animal/simple_animal.dm','code/modules/roguetown/roguecrafting']
+    sources:['code/_onclick/hud/screen_objects.dm','code/modules/mob/living/simple_animal/simple_animal.dm','code/modules/roguetown/roguecrafting','code/modules/roguetown/roguejobs/tailor/tanning.dm']
   },
   'guide-smithing':{
     summary:'Ore, furnaces, the forge and the anvil.',
