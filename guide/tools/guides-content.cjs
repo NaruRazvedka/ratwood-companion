@@ -215,7 +215,12 @@ const guides={
         'Use a stick of chalk in hand and pick a tier 1 or 2 rune.',
         'Drawing takes about 10 seconds, 0.5 seconds less per Arcane level.',
         'The array tells you which components are missing when you use it.'],
-        text:'Arrays include knowledge, empowerment, imbuement, walls, teleport and summoning.',links:['Stick of Chalk','Ritual Chalk']},
+        text:'Arrays include knowledge, empowerment, imbuement, walls, teleport and summoning.',
+        facts:[
+          {label:'Chalk',value:'A stick has 8 uses. Press cinnabar into it to refill it to 8.'},
+          {label:'Tier 4 runes',value:'Need an arcyne silver dagger: press cinnabar into a silver dagger (6 seconds, half a second less per Arcane level). The first use cuts your palm; use it again to pick and carve the rune.'},
+          {label:'Who can draw',value:'Only arcyne characters can draw or carve runes.'}],
+        links:['Stick of Chalk','Ritual Chalk','Cinnabar','Silver Dagger']},
       {title:'Devotion',text:'Use Check Devotion to see your devotion and Give Prayer to build it. Miracles spend it.',links:['Psycross']},
       {title:'Orison',text:'The praying hand has four actions. Fill makes blessed water. Touch strengthens your next spoken phrase or flickers lights. Use gives an adjacent living target five minutes of light, more on each repeat; middle-click the hand to remove your own. Shove heals a living target while you stay still and next to them, spending devotion.',links:['Blessed Water']}
     ],
