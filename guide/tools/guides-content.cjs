@@ -30,7 +30,8 @@ const guides={
         'Vomitorium: put in mammons to buy materials from the stockpile. It does not buy goods.',
         'Navigator: drop goods on the tiles around it. Trading balloons arrive on a timer, lift them away and leave mammons after tax.',
         'Shops and vendors: pay by striking them with coins; change comes back. Owners unlock them with their key to restock.',
-        'Contract ledger: sign, abandon and turn in contracts. Heads from contract targets carry no extra bounty.']}
+        'Contract ledger: sign, abandon and turn in contracts. Heads from contract targets carry no extra bounty.'],
+        text:'The Price list has every pack the merchant and other machines sell, with prices.',links:['Price list']}
     ],
     sources:['interface/interface.dm','code/_onclick/hud/screen_objects.dm','code/game/turfs/open/water.dm','code/game/objects/items/rogueitems/coins.dm','code/modules/roguetown/roguemachine/merchant/navigator.dm']
   },
