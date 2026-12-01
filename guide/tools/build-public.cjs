@@ -114,6 +114,9 @@ function main(){
     const byType=new Map(JSON.parse(fs.readFileSync(sprites)).map(r=>[r.type,r]));
     for(const t of data.topics){const sprite=byType.get(t.sourceObjectType||t.sourceType);if(sprite){t.sprite=sprite.path;t.spriteEvidence={source:sprite.source,sheet:sprite.sheet,state:sprite.state,note:sprite.note,definition:sprite.definition,revision:sprite.revision,sha:sprite.sha};}}
   }
+  // each guide card shows the sprite of the first item its sections link to
+  const byTitle=new Map(data.topics.filter(t=>t.sprite&&t.section==='items').map(t=>[t.title.toLowerCase(),t]));
+  for(const g of data.topics)if(g.section==='guides'&&!g.sprite){const hit=(g.sections||[]).flatMap(s=>s.links||[]).map(n=>byTitle.get(String(n).toLowerCase())).find(Boolean);if(hit)g.sprite=hit.sprite;}
   require('./reference-migrations.cjs').apply(data);
   const nativePath=path.join(root,'sources/current-native-mechanics.json');
   if(fs.existsSync(nativePath)){

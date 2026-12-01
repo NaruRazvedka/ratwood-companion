@@ -188,7 +188,7 @@
     // inside a family the shared name is the heading, so each tile shows only what differs
     const variantLabel=t=>(t.title.match(/\(([^()]+)\)$/)||t.title.match(/ with (.+)$/))?.[1]||t.title;
     function familyHTML(f){const poison=f.members.filter(t=>/poison/i.test(t.title)).length;return `<button class="item-tile family-tile" data-family="${esc(f.family)}" aria-label="${esc(f.title)}, ${f.members.length} kinds">${image(f.members[0])}<span>${esc(f.title)}</span><small class="family-count">${f.members.length} kinds${poison?' · '+poison+' poisoned':''}</small></button>`;}
-    function listHTML(rows,section){return section==='items'?`<div class="item-menu">${rows.map(t=>t.members?familyHTML(t):tileHTML(t,state.family&&!state.query?variantLabel(t):'')).join('')}</div>`:`<div class="guide-menu">${rows.map(t=>`<a href="${route(t.id)}" data-topic="${esc(t.id)}"><span><strong>${esc(t.title)}</strong>${t.summary?`<small>${esc(t.summary)}</small>`:''}</span><span aria-hidden="true">↗</span></a>`).join('')}</div>`;}
+    function listHTML(rows,section){return section==='items'?`<div class="item-menu">${rows.map(t=>t.members?familyHTML(t):tileHTML(t,state.family&&!state.query?variantLabel(t):'')).join('')}</div>`:`<div class="guide-menu">${rows.map(t=>`<a href="${route(t.id)}" data-topic="${esc(t.id)}">${t.section==='guides'&&t.sprite?image(t):''}<span><strong>${esc(t.title)}</strong>${t.summary?`<small>${esc(t.summary)}</small>`:''}</span><span aria-hidden="true">↗</span></a>`).join('')}</div>`;}
     const doors=[
       ['Cook a meal','Dishes, soups and stews','Bread','items','Dishes','guide-cooking'],
       ['Brew & alchemy','Drinks, potions, reagents','Elixir of Health','items','Potions','guide-alchemy'],
