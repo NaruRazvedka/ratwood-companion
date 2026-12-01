@@ -123,8 +123,14 @@ const guides={
       {title:'Smelting',steps:[
         'Put ore or metal items into a lit furnace. Right-click to insert something as material rather than fuel, such as coal for steel.',
         'Take the finished bar out with tongs.',
-        'In a great furnace, three iron and one coal make four steel bars.'],
-        text:'Smelting skill sets the bar\'s quality; alloy quality comes from its inputs.',links:['Stone Furnace','Great Furnace','Tongs','Coal','Iron Bar','Steel Bar']},
+        'For an alloy, fill a great furnace with exactly the four items below and nothing else.'],
+        text:'Smelting skill sets the bar\'s quality; an alloy takes the average quality of what went in. Ore and bars count the same, by what they smelt into.',
+        facts:[
+          {label:'Steel',value:'3 iron + 1 coal or charcoal → 4 steel bars'},
+          {label:'Bronze',value:'3 copper + 1 tin → 4 bronze bars'},
+          {label:'Gilbranze',value:'3 glimmering slag + 1 gold → 4 gilbranze ingots'},
+          {label:'Blacksteel',value:'3 steel + 1 silver → 2 blacksteel bars'}],
+        links:['Stone Furnace','Great Furnace','Tongs','Coal','Iron Bar','Steel Bar','Bronze Bar','Gilbranze Ingot','Blacksteel Bar']},
       {title:'Forging',steps:[
         'Heat the bar in a lit forge while holding it in tongs. A stone forge keeps it hot for 20 seconds.',
         'Place the hot bar on an anvil, choose a recipe and hammer it.',
