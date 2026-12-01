@@ -74,3 +74,16 @@ test('seeds add a grown-from note with the harvest range to their produce',()=>{
   nav.apply(data);
   assert.deepStrictEqual(data.topics[1].acquisition,[{how:'Grown from',title:'cabbage seeds',topicId:'s',note:'3–4 per harvest'}]);
 });
+
+test('surgeries list each step with its tools, skill and time, and replace the old workbook pages',()=>{
+  const {apply}=require('../tools/surgery-content.cjs');
+  const data={topics:[{id:'old',title:'Rib fracture repair',category:'Surgery',status:'community',section:'reference'}]};
+  apply(data,{surgeries:[{type:'/datum/surgery/fix_bone',name:'Bone fixing',desc:'',steps:['/datum/surgery_step/set_bone'],locations:['r arm'],source:'a.dm#L1'}],
+    steps:{'/datum/surgery_step/set_bone':{name:'Set bones',time:64,implements:{TOOL_BONESETTER:80,TOOL_HAND:40,TOOL_WIRECUTTER:60},acceptHand:true,skillMin:'Journeyman',skillMedian:'Expert',source:'a.dm#L9'}},
+    tools:{TOOL_BONESETTER:['/obj/item/rogueweapon/surgery/bonesetter']}});
+  const page=data.topics.find(t=>t.id==='surgery-fix-bone');
+  assert.deepStrictEqual(page.sections[0].facts,[{label:'Tools (base success chance)',value:'Bone Forceps 80% · Bare hand 40%'},{label:'Time',value:'6.4 seconds'},{label:'Medicine needed',value:'Journeyman to try; the chances above assume Expert'}]);
+  assert.deepStrictEqual(page.sections[0].links,['Bone Forceps']);
+  assert.ok(page.facts.some(f=>f.value==='right arm'));
+  assert.ok(!data.topics.some(t=>t.id==='old'));assert.strictEqual(data.redirects.old,'surgery-fix-bone');
+});

@@ -21826,6 +21826,48 @@
     "mechanics": 6
   },
   {
+    "id": "item-surgery-scalpel",
+    "title": "Scalpel",
+    "type": "/obj/item/rogueweapon/surgery/scalpel",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-surgery-saw",
+    "title": "Surgical Saw",
+    "type": "/obj/item/rogueweapon/surgery/saw",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-surgery-hemostat",
+    "title": "Forceps",
+    "type": "/obj/item/rogueweapon/surgery/hemostat",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-surgery-retractor",
+    "title": "Speculum",
+    "type": "/obj/item/rogueweapon/surgery/retractor",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-surgery-bonesetter",
+    "title": "Bone Forceps",
+    "type": "/obj/item/rogueweapon/surgery/bonesetter",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-surgery-cautery",
+    "title": "Cautery Iron",
+    "type": "/obj/item/rogueweapon/surgery/cautery",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-32e0d3889b9a62",
     "title": "Wooden Club (Base Variant)",
     "type": "/obj/item/rogueweapon/mace/woodclub",

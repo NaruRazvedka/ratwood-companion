@@ -94,6 +94,8 @@ function main(){
   if(fs.existsSync(changes))require('./changes-content.cjs').apply(data,JSON.parse(fs.readFileSync(changes)));
   const areas=path.join(root,'sources/current-areas.json');
   if(fs.existsSync(areas))require('./areas-content.cjs').apply(data,JSON.parse(fs.readFileSync(areas)));
+  const surgery=path.join(root,'sources/current-surgery.json');
+  if(fs.existsSync(surgery))require('./surgery-content.cjs').apply(data,JSON.parse(fs.readFileSync(surgery)));
   const cookbook=path.join(root,'sources/cookbook-ledger.json');
   if(fs.existsSync(cookbook))require('./cookbook-content.cjs').apply(data,JSON.parse(fs.readFileSync(cookbook)));
   const textPath=path.join(root,'sources/ratwood2-item-text.json');

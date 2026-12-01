@@ -165,12 +165,16 @@ const guides={
         'Target the exact body part and use the Weak intent.',
         'Follow the operation\'s steps with the tool each one asks for.',
         'Remove your tools and close the incision when you finish.'],
-        text:'Each operation has its own entry under Reference → Surgery with its tools and steps.',links:['Tending damage','Rib fracture repair','Attach Limb','Bloodletting','Lux Revival']},
+        text:'Each operation has its own entry under Reference → Surgery with its tools and steps.',links:['Repair body','Bone fixing','Bone relocation','Removal of embedded objects','Force toxins out','Amputation','Prosthetic replacement','Infuse Lux']},
+      {title:'Your chance of success',text:'Each step multiplies three things: the tool’s own chance, where the patient lies, and your Medicine skill.',facts:[
+        {label:'Tool',value:'Each operation lists a chance for every tool that works. The proper tool is best; improvised ones work less often.'},
+        {label:'Where the patient lies',value:'Bed ×1 · table ×0.8 · floor ×0.7 · standing ×0.6.'},
+        {label:'Medicine skill',value:'Below a step’s minimum you cannot try it. At the step’s listed level the chance is unchanged; each level above adds half again, each level below takes away a fifth.'}]},
       {title:'Skill gates',facts:[
         {label:'Tending wounds',value:'Apprentice Medicine. Clothing over the site reduces healing.'},
         {label:'Setting bones',value:'Journeyman Medicine. Bone forceps work best; bare hands work worse. The patient then needs rest.'},
         {label:'Lux revival',value:'Expert Medicine, a dead patient with a heart and a body that can still be revived. Cure rot first. Revival does not heal the wounds.'}]},
-      {title:'Poison and blood',text:'Ordinary healing potions and water do not treat toxin damage. Blessed water restores blood and treats toxin, oxygen, brain and clone damage, but not cuts, bruises or burns, and it harms the undead.',links:['Blessed Water','Dealing with toxin damage','Leech']}
+      {title:'Poison and blood',text:'Ordinary healing potions and water do not treat toxin damage. Blessed water restores blood and treats toxin, oxygen, brain and clone damage, but not cuts, bruises or burns, and it harms the undead.',links:['Blessed Water','Force toxins out','Leech']}
     ],
     sources:['code/modules/surgery/surgeries','code/modules/roguetown/roguejobs/fisher/leeches.dm','code/modules/reagents']
   },

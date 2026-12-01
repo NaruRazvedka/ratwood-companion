@@ -1,0 +1,1164 @@
+{
+ "surgeries": [
+  {
+   "type": "/datum/surgery/amputation",
+   "name": "Amputation",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/retract",
+    "/datum/surgery_step/saw",
+    "/datum/surgery_step/amputate"
+   ],
+   "locations": [
+    "head",
+    "r arm",
+    "l arm",
+    "r leg",
+    "l leg"
+   ],
+   "source": "code/modules/surgery/surgeries/amputation.dm#L1"
+  },
+  {
+   "type": "/datum/surgery/augmentation",
+   "name": "Augmentation",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/retract",
+    "/datum/surgery_step/saw",
+    "/datum/surgery_step/replace_limb"
+   ],
+   "locations": [],
+   "source": "code/modules/surgery/surgeries/limb_replacement.dm#L1"
+  },
+  {
+   "type": "/datum/surgery/cure_black_rot",
+   "name": "Black Rot Extirpation",
+   "desc": "A specialized and extremely dangerous surgery to excise the Black Rot and remove the source of the corruption.",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/retract",
+    "/datum/surgery_step/extract_black_rose_residue",
+    "/datum/surgery_step/cauterize"
+   ],
+   "locations": [
+    "chest"
+   ],
+   "source": "code/modules/surgery/surgeries_hearth/cure_black_rot.dm#L1"
+  },
+  {
+   "type": "/datum/surgery/fix_bone",
+   "name": "Bone fixing",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/retract",
+    "/datum/surgery_step/set_bone",
+    "/datum/surgery_step/cauterize"
+   ],
+   "locations": [
+    "skull",
+    "head",
+    "chest",
+    "groin",
+    "r arm",
+    "r hand",
+    "l arm",
+    "l hand",
+    "r leg",
+    "r foot",
+    "l leg",
+    "l foot"
+   ],
+   "source": "code/modules/surgery/surgeries/fracture.dm#L1"
+  },
+  {
+   "type": "/datum/surgery/relocate_bone",
+   "name": "Bone relocation",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/retract",
+    "/datum/surgery_step/relocate_bone",
+    "/datum/surgery_step/cauterize"
+   ],
+   "locations": [
+    "skull",
+    "head",
+    "chest",
+    "groin",
+    "r arm",
+    "r hand",
+    "l arm",
+    "l hand",
+    "r leg",
+    "r foot",
+    "l leg",
+    "l foot"
+   ],
+   "source": "code/modules/surgery/surgeries/dislocation.dm#L1"
+  },
+  {
+   "type": "/datum/surgery/cure_rot",
+   "name": "Burn rot",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/burn_rot",
+    "/datum/surgery_step/cauterize"
+   ],
+   "locations": [
+    "chest"
+   ],
+   "source": "code/modules/surgery/surgeries_hearth/cure_rot.dm#L2"
+  },
+  {
+   "type": "/datum/surgery/extract_lux",
+   "name": "Extract Lux",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/retract",
+    "/datum/surgery_step/saw",
+    "/datum/surgery_step/extract_lux",
+    "/datum/surgery_step/cauterize"
+   ],
+   "locations": [
+    "chest"
+   ],
+   "source": "code/modules/surgery/surgeries_hearth/extract_lux.dm#L1"
+  },
+  {
+   "type": "/datum/surgery/bloodletting",
+   "name": "Force toxins out",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/cutvein",
+    "/datum/surgery_step/bloodlet"
+   ],
+   "locations": [
+    "r arm",
+    "l arm",
+    "r leg",
+    "l leg"
+   ],
+   "source": "code/modules/surgery/surgeries/bloodletting.dm#L1"
+  },
+  {
+   "type": "/datum/surgery/debride_frostbite",
+   "name": "Frostbite debridement",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/retract",
+    "/datum/surgery_step/debride_frostbite",
+    "/datum/surgery_step/cauterize"
+   ],
+   "locations": [
+    "head",
+    "chest",
+    "r arm",
+    "l arm",
+    "r leg",
+    "l leg",
+    "r hand",
+    "l hand",
+    "r foot",
+    "l foot"
+   ],
+   "source": "code/modules/surgery/surgeries/frostbite.dm#L1"
+  },
+  {
+   "type": "/datum/surgery/rogue_revival_with_a_big_fat_tick",
+   "name": "Infuse Leechtick",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/retract",
+    "/datum/surgery_step/saw",
+    "/datum/surgery_step/infuse_tick",
+    "/datum/surgery_step/cauterize"
+   ],
+   "locations": [
+    "chest"
+   ],
+   "source": "code/modules/surgery/surgeries_hearth/revival_big_fat_tick.dm#L1"
+  },
+  {
+   "type": "/datum/surgery/rogue_revival",
+   "name": "Infuse Lux",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/retract",
+    "/datum/surgery_step/saw",
+    "/datum/surgery_step/infuse_lux",
+    "/datum/surgery_step/cauterize"
+   ],
+   "locations": [
+    "chest"
+   ],
+   "source": "code/modules/surgery/surgeries_hearth/revival.dm#L1"
+  },
+  {
+   "type": "/datum/surgery/organ_manipulation",
+   "name": "Organ manipulation",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/retract",
+    "/datum/surgery_step/saw",
+    "/datum/surgery_step/manipulate_organs",
+    "/datum/surgery_step/cauterize"
+   ],
+   "locations": [
+    "skull",
+    "chest"
+   ],
+   "source": "code/modules/surgery/surgeries/organ_manipulation.dm#L4"
+  },
+  {
+   "type": "/datum/surgery/organ_manipulation/soft",
+   "name": "Organ manipulation",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/retract",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/manipulate_organs",
+    "/datum/surgery_step/cauterize"
+   ],
+   "locations": [
+    "r eye",
+    "l eye",
+    "mouth",
+    "stomach",
+    "groin",
+    "l arm",
+    "r arm"
+   ],
+   "source": "code/modules/surgery/surgeries/organ_manipulation.dm#L17"
+  },
+  {
+   "type": "/datum/surgery/plastic_surgery",
+   "name": "Plastic surgery",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/retract",
+    "/datum/surgery_step/reshape_face",
+    "/datum/surgery_step/cauterize"
+   ],
+   "locations": [
+    "head"
+   ],
+   "source": "code/modules/surgery/surgeries/plastic_surgery.dm#L1"
+  },
+  {
+   "type": "/datum/surgery/prosthetic_removal",
+   "name": "Prosthetic removal",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/remove_prosthetic"
+   ],
+   "locations": [
+    "r arm",
+    "l arm",
+    "r leg",
+    "l leg"
+   ],
+   "source": "code/modules/surgery/surgeries/prosthetic_replacement.dm#L127"
+  },
+  {
+   "type": "/datum/surgery/prosthetic_replacement",
+   "name": "Prosthetic replacement",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/add_prosthetic"
+   ],
+   "locations": [
+    "r arm",
+    "l arm",
+    "l leg",
+    "r leg",
+    "head"
+   ],
+   "source": "code/modules/surgery/surgeries/prosthetic_replacement.dm#L1"
+  },
+  {
+   "type": "/datum/surgery/embedded_removal",
+   "name": "Removal of embedded objects",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/remove_object"
+   ],
+   "locations": [],
+   "source": "code/modules/surgery/surgeries/remove_embedded_object.dm#L1"
+  },
+  {
+   "type": "/datum/surgery/healing",
+   "name": "Repair body",
+   "desc": "",
+   "steps": [
+    "/datum/surgery_step/incise",
+    "/datum/surgery_step/clamp",
+    "/datum/surgery_step/retract",
+    "/datum/surgery_step/heal",
+    "/datum/surgery_step/cauterize"
+   ],
+   "locations": [
+    "chest"
+   ],
+   "source": "code/modules/surgery/surgeries/healing.dm#L1"
+  }
+ ],
+ "steps": {
+  "/datum/surgery_step": {
+   "name": "Surgery step",
+   "time": 10.0,
+   "implements": {},
+   "acceptHand": false,
+   "skillMin": "Novice",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/_surgery_step.dm#L1"
+  },
+  "/datum/surgery_step/amputate": {
+   "name": "Amputate",
+   "time": 64.0,
+   "implements": {
+    "TOOL_SCALPEL": 80,
+    "TOOL_SAW": 60,
+    "TOOL_IMPROVISED_SAW": 50,
+    "TOOL_SHARP": 40
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/amputation.dm#L19"
+  },
+  "/datum/surgery_step/cutvein": {
+   "name": "Cut vein",
+   "time": 50.0,
+   "implements": {
+    "TOOL_SCALPEL": 75,
+    "TOOL_SHARP": 30
+   },
+   "acceptHand": false,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/bloodletting.dm#L18"
+  },
+  "/datum/surgery_step/bloodlet": {
+   "name": "Force out bad blood",
+   "time": 64.0,
+   "implements": {
+    "TOOL_HAND": 80
+   },
+   "acceptHand": true,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/bloodletting.dm#L53"
+  },
+  "/datum/surgery_step/incise/construct": {
+   "name": "Uncover",
+   "time": 16.0,
+   "implements": {
+    "TOOL_SCALPEL": 80,
+    "TOOL_SHARP": 60
+   },
+   "acceptHand": false,
+   "skillMin": "Novice",
+   "skillMedian": "Apprentice",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L4"
+  },
+  "/datum/surgery_step/clamp/construct": {
+   "name": "Secure cogs",
+   "time": 24.0,
+   "implements": {
+    "TOOL_HEMOSTAT": 75,
+    "TOOL_WIRECUTTER": 60,
+    "TOOL_IMPROVISED_HEMOSTAT": 38
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L25"
+  },
+  "/datum/surgery_step/retract/construct": {
+   "name": "Open inner-hatch",
+   "time": 24.0,
+   "implements": {
+    "TOOL_RETRACTOR": 75,
+    "TOOL_SCREWDRIVER": 50,
+    "TOOL_WIRECUTTER": 35,
+    "TOOL_IMPROVISED_RETRACTOR": 38
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L47"
+  },
+  "/datum/surgery_step/saw/construct": {
+   "name": "Saw support structure",
+   "time": 50.0,
+   "implements": {
+    "TOOL_SAW": 80,
+    "TOOL_SHOVEL": 50,
+    "TOOL_SHARP": 25
+   },
+   "acceptHand": false,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L62"
+  },
+  "/datum/surgery_step/drill/construct": {
+   "name": "Drill inner-structure",
+   "time": 30.0,
+   "implements": {
+    "TOOL_DRILL": 80,
+    "TOOL_SCREWDRIVER": 25
+   },
+   "acceptHand": false,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L95"
+  },
+  "/datum/surgery_step/extract_lux/construct": {
+   "name": "Extract Lux",
+   "time": 80.0,
+   "implements": {
+    "TOOL_SCALPEL": 80,
+    "TOOL_IMPROVISED_SCALPEL": 45,
+    "TOOL_SHARP": 30
+   },
+   "acceptHand": false,
+   "skillMin": "Expert",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L114"
+  },
+  "/datum/surgery_step/reshape_face/construct": {
+   "name": "Reshape face",
+   "time": 64.0,
+   "implements": {
+    "TOOL_SCALPEL": 70,
+    "TOOL_IMPROVISED_SCALPEL": 50,
+    "TOOL_WIRECUTTER": 50,
+    "TOOL_SHARP": 35
+   },
+   "acceptHand": false,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L137"
+  },
+  "/datum/surgery_step/set_bone/construct": {
+   "name": "Set bones",
+   "time": 64.0,
+   "implements": {
+    "TOOL_BONESETTER": 80,
+    "TOOL_HAND": 40
+   },
+   "acceptHand": true,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L143"
+  },
+  "/datum/surgery_step/manipulate_organs/construct": {
+   "name": "Manipulate internal components",
+   "time": 64.0,
+   "implements": {
+    "/obj/item/organ": 80,
+    "/obj/item/reagent_containers/food/snacks/organ": 0
+   },
+   "acceptHand": true,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L149"
+  },
+  "/datum/surgery_step/make_organs/construct": {
+   "name": "Mold auxiliary components",
+   "time": 64.0,
+   "implements": {
+    "TOOL_HEMOSTAT": 80,
+    "TOOL_CROWBAR": 65,
+    "TOOL_IMPROVISED_HEMOSTAT": 40
+   },
+   "acceptHand": true,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L156"
+  },
+  "/datum/surgery_step/amputate/construct": {
+   "name": "Amputate",
+   "time": 64.0,
+   "implements": {
+    "TOOL_SCALPEL": 80,
+    "TOOL_SAW": 60,
+    "TOOL_IMPROVISED_SAW": 50,
+    "TOOL_SHARP": 40
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L162"
+  },
+  "/datum/surgery_step/relocate_bone/construct": {
+   "name": "Resecure internal support structure",
+   "time": 64.0,
+   "implements": {
+    "TOOL_BONESETTER": 90,
+    "TOOL_HAND": 50
+   },
+   "acceptHand": true,
+   "skillMin": "Apprentice",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": true,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L167"
+  },
+  "/datum/surgery_step/remove_external_organs/construct": {
+   "name": "Sever external organs",
+   "time": 50.0,
+   "implements": {
+    "TOOL_SCALPEL": 80,
+    "TOOL_SAW": 60,
+    "TOOL_IMPROVISED_SAW": 50,
+    "TOOL_SHARP": 40
+   },
+   "acceptHand": false,
+   "skillMin": "Novice",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L173"
+  },
+  "/datum/surgery_step/add_prosthetic/construct": {
+   "name": "Implant limb",
+   "time": 30.0,
+   "implements": {
+    "/obj/item/bodypart": 80
+   },
+   "acceptHand": false,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L178"
+  },
+  "/datum/surgery_step/remove_prosthetic/construct": {
+   "name": "Remove prosthetic",
+   "time": 100.0,
+   "implements": {
+    "TOOL_SAW": 90
+   },
+   "acceptHand": false,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L183"
+  },
+  "/datum/surgery_step/infuse_lux/construct": {
+   "name": "Infuse Lux",
+   "time": 100.0,
+   "implements": {
+    "/obj/item/reagent_containers/lux": 80
+   },
+   "acceptHand": false,
+   "skillMin": "Expert",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/construct/construct_steps.dm#L188"
+  },
+  "/datum/surgery_step/relocate_bone": {
+   "name": "Relocate bones",
+   "time": 64.0,
+   "implements": {
+    "TOOL_BONESETTER": 90,
+    "TOOL_HAND": 50
+   },
+   "acceptHand": true,
+   "skillMin": "Apprentice",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": true,
+   "source": "code/modules/surgery/surgeries/dislocation.dm#L26"
+  },
+  "/datum/surgery_step/remove_external_organs": {
+   "name": "Sever external organs",
+   "time": 50.0,
+   "implements": {
+    "TOOL_SCALPEL": 80,
+    "TOOL_SAW": 60,
+    "TOOL_IMPROVISED_SAW": 50,
+    "TOOL_SHARP": 40
+   },
+   "acceptHand": false,
+   "skillMin": "Novice",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/external_organs.dm#L1"
+  },
+  "/datum/surgery_step/set_bone": {
+   "name": "Set bones",
+   "time": 64.0,
+   "implements": {
+    "TOOL_BONESETTER": 80,
+    "TOOL_HAND": 40
+   },
+   "acceptHand": true,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/fracture.dm#L26"
+  },
+  "/datum/surgery_step/debride_frostbite": {
+   "name": "Debride frostbitten tissue",
+   "time": 80.0,
+   "implements": {
+    "TOOL_SCALPEL": 80,
+    "TOOL_IMPROVISED_SCALPEL": 70,
+    "TOOL_SHARP": 60
+   },
+   "acceptHand": false,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/frostbite.dm#L26"
+  },
+  "/datum/surgery_step/heal": {
+   "name": "Repair body",
+   "time": 40.0,
+   "implements": {
+    "TOOL_SUTURE": 80,
+    "TOOL_HEMOSTAT": 60,
+    "TOOL_IMPROVISED_HEMOSTAT": 50,
+    "TOOL_SCREWDRIVER": 50
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Apprentice",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/healing.dm#L12"
+  },
+  "/datum/surgery_step/heal/brute/basic": {
+   "name": "Tend bruises",
+   "time": 40.0,
+   "implements": {
+    "TOOL_SUTURE": 80,
+    "TOOL_HEMOSTAT": 60,
+    "TOOL_IMPROVISED_HEMOSTAT": 50,
+    "TOOL_SCREWDRIVER": 50
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Apprentice",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/healing.dm#L113"
+  },
+  "/datum/surgery_step/heal/brute/upgraded": {
+   "name": "Tend bruises (Adv.)",
+   "time": 40.0,
+   "implements": {
+    "TOOL_SUTURE": 80,
+    "TOOL_HEMOSTAT": 60,
+    "TOOL_IMPROVISED_HEMOSTAT": 50,
+    "TOOL_SCREWDRIVER": 50
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Apprentice",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/healing.dm#L120"
+  },
+  "/datum/surgery_step/heal/brute/upgraded/femto": {
+   "name": "Tend bruises (Exp.)",
+   "time": 40.0,
+   "implements": {
+    "TOOL_SUTURE": 80,
+    "TOOL_HEMOSTAT": 60,
+    "TOOL_IMPROVISED_HEMOSTAT": 50,
+    "TOOL_SCREWDRIVER": 50
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Apprentice",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/healing.dm#L127"
+  },
+  "/datum/surgery_step/heal/burn/basic": {
+   "name": "Tend burns",
+   "time": 40.0,
+   "implements": {
+    "TOOL_SUTURE": 80,
+    "TOOL_HEMOSTAT": 60,
+    "TOOL_IMPROVISED_HEMOSTAT": 50,
+    "TOOL_SCREWDRIVER": 50
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Apprentice",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/healing.dm#L135"
+  },
+  "/datum/surgery_step/heal/burn/upgraded": {
+   "name": "Tend burns (Adv.)",
+   "time": 40.0,
+   "implements": {
+    "TOOL_SUTURE": 80,
+    "TOOL_HEMOSTAT": 60,
+    "TOOL_IMPROVISED_HEMOSTAT": 50,
+    "TOOL_SCREWDRIVER": 50
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Apprentice",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/healing.dm#L142"
+  },
+  "/datum/surgery_step/heal/burn/upgraded/femto": {
+   "name": "Tend burns (Exp.)",
+   "time": 40.0,
+   "implements": {
+    "TOOL_SUTURE": 80,
+    "TOOL_HEMOSTAT": 60,
+    "TOOL_IMPROVISED_HEMOSTAT": 50,
+    "TOOL_SCREWDRIVER": 50
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Apprentice",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/healing.dm#L149"
+  },
+  "/datum/surgery_step/heal/combo": {
+   "name": "Tend damage",
+   "time": 40.0,
+   "implements": {
+    "TOOL_SUTURE": 80,
+    "TOOL_HEMOSTAT": 60,
+    "TOOL_IMPROVISED_HEMOSTAT": 50,
+    "TOOL_SCREWDRIVER": 50
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Apprentice",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/healing.dm#L157"
+  },
+  "/datum/surgery_step/heal/combo/upgraded": {
+   "name": "Tend damage (Adv.)",
+   "time": 40.0,
+   "implements": {
+    "TOOL_SUTURE": 80,
+    "TOOL_HEMOSTAT": 60,
+    "TOOL_IMPROVISED_HEMOSTAT": 50,
+    "TOOL_SCREWDRIVER": 50
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Apprentice",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/healing.dm#L165"
+  },
+  "/datum/surgery_step/heal/combo/upgraded/femto": {
+   "name": "Tend damage (Exp.)",
+   "time": 40.0,
+   "implements": {
+    "TOOL_SUTURE": 80,
+    "TOOL_HEMOSTAT": 60,
+    "TOOL_IMPROVISED_HEMOSTAT": 50,
+    "TOOL_SCREWDRIVER": 50
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Apprentice",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/healing.dm#L173"
+  },
+  "/datum/surgery_step/replace_limb": {
+   "name": "Replace limb",
+   "time": 32.0,
+   "implements": {
+    "/obj/item/bodypart": 80
+   },
+   "acceptHand": false,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/limb_replacement.dm#L12"
+  },
+  "/datum/surgery_step/mouth_to_mouth": {
+   "name": "Mouth to Mouth",
+   "time": 30.0,
+   "implements": {},
+   "acceptHand": true,
+   "skillMin": "None",
+   "skillMedian": "Apprentice",
+   "lyingRequired": true,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/mouth_to_mouth.dm#L5"
+  },
+  "/datum/surgery_step/manipulate_organs": {
+   "name": "Manipulate organs",
+   "time": 64.0,
+   "implements": {
+    "/obj/item/organ": 80,
+    "/obj/item/reagent_containers/food/snacks/organ": 0
+   },
+   "acceptHand": true,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/organ_manipulation.dm#L36"
+  },
+  "/datum/surgery_step/make_organs": {
+   "name": "Mold organs",
+   "time": 64.0,
+   "implements": {
+    "TOOL_HEMOSTAT": 80,
+    "TOOL_CROWBAR": 65,
+    "TOOL_IMPROVISED_HEMOSTAT": 40
+   },
+   "acceptHand": true,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/organ_manipulation.dm#L150"
+  },
+  "/datum/surgery_step/incise": {
+   "name": "Incise",
+   "time": 16.0,
+   "implements": {
+    "TOOL_SCALPEL": 80,
+    "TOOL_SHARP": 60
+   },
+   "acceptHand": false,
+   "skillMin": "Novice",
+   "skillMedian": "Apprentice",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/organic_steps.dm#L4"
+  },
+  "/datum/surgery_step/clamp": {
+   "name": "Clamp bleeders",
+   "time": 24.0,
+   "implements": {
+    "TOOL_HEMOSTAT": 75,
+    "TOOL_WIRECUTTER": 60,
+    "TOOL_IMPROVISED_HEMOSTAT": 38
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/organic_steps.dm#L34"
+  },
+  "/datum/surgery_step/retract": {
+   "name": "Retract incision",
+   "time": 24.0,
+   "implements": {
+    "TOOL_RETRACTOR": 75,
+    "TOOL_SCREWDRIVER": 50,
+    "TOOL_WIRECUTTER": 35,
+    "TOOL_IMPROVISED_RETRACTOR": 38
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/organic_steps.dm#L62"
+  },
+  "/datum/surgery_step/cauterize": {
+   "name": "Cauterize wounds",
+   "time": 24.0,
+   "implements": {
+    "TOOL_CAUTERY": 100,
+    "TOOL_WELDER": 70,
+    "TOOL_HOT": 35
+   },
+   "acceptHand": false,
+   "skillMin": "Novice",
+   "skillMedian": "Apprentice",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/organic_steps.dm#L91"
+  },
+  "/datum/surgery_step/saw": {
+   "name": "Saw bone",
+   "time": 50.0,
+   "implements": {
+    "TOOL_SAW": 80,
+    "TOOL_SHOVEL": 50,
+    "TOOL_SHARP": 25
+   },
+   "acceptHand": false,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/organic_steps.dm#L156"
+  },
+  "/datum/surgery_step/drill": {
+   "name": "Drill bone",
+   "time": 30.0,
+   "implements": {
+    "TOOL_DRILL": 80,
+    "TOOL_SCREWDRIVER": 25
+   },
+   "acceptHand": false,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/organic_steps.dm#L215"
+  },
+  "/datum/surgery_step/reshape_face": {
+   "name": "Reshape face",
+   "time": 64.0,
+   "implements": {
+    "TOOL_SCALPEL": 70,
+    "TOOL_IMPROVISED_SCALPEL": 50,
+    "TOOL_WIRECUTTER": 50,
+    "TOOL_SHARP": 35
+   },
+   "acceptHand": false,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/plastic_surgery.dm#L13"
+  },
+  "/datum/surgery_step/add_taur": {
+   "name": "Implant taur",
+   "time": 30.0,
+   "implements": {
+    "/obj/item/bodypart/taur": 80
+   },
+   "acceptHand": false,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/prosthetic_replacement.dm#L18"
+  },
+  "/datum/surgery_step/add_prosthetic": {
+   "name": "Implant limb",
+   "time": 30.0,
+   "implements": {
+    "/obj/item/bodypart": 80
+   },
+   "acceptHand": false,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/prosthetic_replacement.dm#L65"
+  },
+  "/datum/surgery_step/remove_prosthetic": {
+   "name": "Remove prosthetic",
+   "time": 100.0,
+   "implements": {
+    "TOOL_SAW": 90
+   },
+   "acceptHand": false,
+   "skillMin": "Journeyman",
+   "skillMedian": "Expert",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/prosthetic_replacement.dm#L142"
+  },
+  "/datum/surgery_step/remove_object": {
+   "name": "Remove embedded objects",
+   "time": 32.0,
+   "implements": {
+    "TOOL_HEMOSTAT": 80,
+    "TOOL_IMPROVISED_HEMOSTAT": 65,
+    "TOOL_HAND": 50
+   },
+   "acceptHand": true,
+   "skillMin": "Novice",
+   "skillMedian": "Novice",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries/remove_embedded_object.dm#L9"
+  },
+  "/datum/surgery_step/extract_black_rose_residue": {
+   "name": "Excise black rot",
+   "time": 120.0,
+   "implements": {
+    "TOOL_SCALPEL": 85
+   },
+   "acceptHand": false,
+   "skillMin": "Expert",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries_hearth/cure_black_rot.dm#L14"
+  },
+  "/datum/surgery_step/burn_rot": {
+   "name": "burn rot",
+   "time": 80.0,
+   "implements": {
+    "TOOL_CAUTERY": 85,
+    "/obj/item/clothing/neck/roguetown/psicross": 85,
+    "TOOL_WELDER": 70,
+    "TOOL_HOT": 35
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries_hearth/cure_rot.dm#L11"
+  },
+  "/datum/surgery_step/extract_lux": {
+   "name": "Extract Lux",
+   "time": 80.0,
+   "implements": {
+    "TOOL_SCALPEL": 80,
+    "TOOL_IMPROVISED_SCALPEL": 45,
+    "TOOL_SHARP": 30
+   },
+   "acceptHand": false,
+   "skillMin": "Expert",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries_hearth/extract_lux.dm#L13"
+  },
+  "/datum/surgery_step/infuse_lux": {
+   "name": "Infuse Lux",
+   "time": 100.0,
+   "implements": {
+    "/obj/item/reagent_containers/lux": 80
+   },
+   "acceptHand": false,
+   "skillMin": "Expert",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries_hearth/revival.dm#L13"
+  },
+  "/datum/surgery_step/infuse_tick": {
+   "name": "Infuse Leechtick",
+   "time": 100.0,
+   "implements": {
+    "/obj/item/leechtick_bloated": 80
+   },
+   "acceptHand": false,
+   "skillMin": "Apprentice",
+   "skillMedian": "Journeyman",
+   "lyingRequired": false,
+   "ignoreClothes": false,
+   "source": "code/modules/surgery/surgeries_hearth/revival_big_fat_tick.dm#L13"
+  }
+ },
+ "tools": {
+  "TOOL_IMPROVISED_RETRACTOR": [
+   "/obj/item/grown/log/tree/stake",
+   "/obj/item/rogueweapon/surgery/retractor/improv"
+  ],
+  "TOOL_SUTURE": [
+   "/obj/item/needle"
+  ],
+  "TOOL_MULTITOOL": [
+   "/obj/item/contraption/linker"
+  ],
+  "TOOL_SAW": [
+   "/obj/item/rogueweapon/handsaw",
+   "/obj/item/rogueweapon/surgery/saw",
+   "/obj/item/rogueweapon/surgery/saw/improv"
+  ],
+  "TOOL_IMPROVISED_HEMOSTAT": [
+   "/obj/item/rogueweapon/tongs",
+   "/obj/item/rogueweapon/surgery/hemostat/improv"
+  ],
+  "TOOL_SHOVEL": [
+   "/obj/item/rogueweapon/shovel"
+  ],
+  "TOOL_SCALPEL": [
+   "/obj/item/rogueweapon/surgery/scalpel"
+  ],
+  "TOOL_HEMOSTAT": [
+   "/obj/item/rogueweapon/surgery/hemostat"
+  ],
+  "TOOL_RETRACTOR": [
+   "/obj/item/rogueweapon/surgery/retractor"
+  ],
+  "TOOL_BONESETTER": [
+   "/obj/item/rogueweapon/surgery/bonesetter"
+  ],
+  "TOOL_IMPROVISED_SCALPEL": [
+   "/obj/item/rogueweapon/surgery/scalpel/improv"
+  ],
+  "TOOL_CAUTERY": [
+   "/obj/item/rogueweapon/surgery/cautery"
+  ]
+ }
+}

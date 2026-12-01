@@ -1,10 +1,10 @@
 {
   "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
-  "items": 3225,
-  "typedCandidates": 3010,
-  "matched": 2985,
-  "newlyMatched": 121,
-  "downloadedSheets": 37,
+  "items": 3168,
+  "typedCandidates": 3016,
+  "matched": 2991,
+  "newlyMatched": 6,
+  "downloadedSheets": 0,
   "downloadErrors": [],
   "gaps": [
     {
@@ -83,11 +83,6 @@
       "reason": "No exact object definition in the current snapshot."
     },
     {
-      "id": "sheet-4-r18",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
       "id": "sheet-4-r19",
       "type": "/datum/reagent/strongpoison",
       "reason": "No exact object definition in the current snapshot."
@@ -123,11 +118,6 @@
       "reason": "No exact object definition in the current snapshot."
     },
     {
-      "id": "sheet-5-r2",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
       "id": "sheet-5-r3",
       "type": null,
       "reason": "No exact object definition in the current snapshot."
@@ -138,127 +128,7 @@
       "reason": "No exact object definition in the current snapshot."
     },
     {
-      "id": "sheet-5-r6",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r7",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r8",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r9",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r10",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r11",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r12",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r13",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r14",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r15",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r17",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r18",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r19",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r20",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r21",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r22",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r25",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r27",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r28",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r29",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
       "id": "sheet-5-r30",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r32",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r33",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r34",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-5-r35",
       "type": null,
       "reason": "No exact object definition in the current snapshot."
     },
@@ -538,197 +408,12 @@
       "reason": "No exact object definition in the current snapshot."
     },
     {
-      "id": "sheet-9-r3",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r6",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r14",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r18",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r21",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r23",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r25",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r29",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r30",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r31",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r32",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r33",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r34",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r42",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r47",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r52",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r53",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r57",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r59",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r60",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r63",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r72",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r79",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r84",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r86",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r97",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r98",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
       "id": "sheet-9-r100",
       "type": null,
       "reason": "No exact object definition in the current snapshot."
     },
     {
       "id": "sheet-9-r105",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r107",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r113",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r121",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r131",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r134",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r141",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r149",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r151",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r155",
-      "type": null,
-      "reason": "No exact object definition in the current snapshot."
-    },
-    {
-      "id": "sheet-9-r157",
       "type": null,
       "reason": "No exact object definition in the current snapshot."
     },

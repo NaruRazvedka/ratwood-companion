@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
   "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
-  "reviewed": "2026-11-30",
+  "reviewed": "2026-12-01",
   "files": [
     {
       "path": "LICENSE",
@@ -6796,6 +6796,14 @@
       "sha256": "b8165075d1417add8d32b8862703cdd6755593b6ad3ac30ca43434b128f2691e"
     },
     {
+      "path": "code/modules/surgery/_surgery.dm",
+      "sha256": "84fc45c33cf07aad4e6dd6761256c0b546cb85954b9d11c634333ef496bbb053"
+    },
+    {
+      "path": "code/modules/surgery/_surgery_step.dm",
+      "sha256": "ab6a51ee28ab5b824a1ea8138655ca5f113f3ea5e0d1af9fb5bb1b53e3157174"
+    },
+    {
       "path": "code/modules/surgery/bodyparts/_bodyparts.dm",
       "sha256": "dbf48d5ee4609bfb38b8e99e852a76ed95371691c9779334c2efb7856aa050a0"
     },
@@ -6944,24 +6952,84 @@
       "sha256": "e551b61a8afe600dc9d8c03091ba2a3d5374474a4497b60b6e284498e02ad7ad"
     },
     {
+      "path": "code/modules/surgery/surgeries/amputation.dm",
+      "sha256": "49abdad5502af4c5e25151a99c564a0c1cf94ef26fbbb46eab5c8521a23f3802"
+    },
+    {
+      "path": "code/modules/surgery/surgeries/bloodletting.dm",
+      "sha256": "f17dc151bfe51deb6b8d5b77051301b1b7c45430ce7c2b5a4e8819da0d5de87d"
+    },
+    {
+      "path": "code/modules/surgery/surgeries/construct/construct_steps.dm",
+      "sha256": "02d71484e373146a522ffff4187d848f9788e660027978c706e5ecf7c1011e7e"
+    },
+    {
+      "path": "code/modules/surgery/surgeries/dislocation.dm",
+      "sha256": "5c177797bf7943ade98dd32bdd22f9c43a82f4a782f3058fa752e259d05ab5e8"
+    },
+    {
+      "path": "code/modules/surgery/surgeries/external_organs.dm",
+      "sha256": "fd570ccee7895a2282e0068857799c66892e7a94d63df25607752c05d5177d2c"
+    },
+    {
       "path": "code/modules/surgery/surgeries/fracture.dm",
       "sha256": "76afb1de2227ce9ee3746a92f33cd40023505400a49435db0e80d609563c4c52"
+    },
+    {
+      "path": "code/modules/surgery/surgeries/frostbite.dm",
+      "sha256": "b00ac97ce744ef4d49e7bf3049e04f0a0d5afce320cb662192c2cc7d8cc0086c"
     },
     {
       "path": "code/modules/surgery/surgeries/healing.dm",
       "sha256": "582a5698e2e273f0d354e5f32473214653517db057be3dc25649e3786792c526"
     },
     {
+      "path": "code/modules/surgery/surgeries/limb_replacement.dm",
+      "sha256": "648efcd91171ce70867e5e34e7c39e7872563a04c9eded19fb70117c15952a40"
+    },
+    {
+      "path": "code/modules/surgery/surgeries/mouth_to_mouth.dm",
+      "sha256": "c6e57ddcf83f06aae60036f4c7e1a7e53dc3439a5272dc7dbdb4be315785b5a1"
+    },
+    {
+      "path": "code/modules/surgery/surgeries/organ_manipulation.dm",
+      "sha256": "5b2250725cee217f260dfcb5f530d8b46b968a84a7b0696ede4919dd70fde70a"
+    },
+    {
       "path": "code/modules/surgery/surgeries/organic_steps.dm",
       "sha256": "578b031b7cf95c7580d791f77431ae9f75adddcaa76132a50046f8b8bb77f788"
+    },
+    {
+      "path": "code/modules/surgery/surgeries/plastic_surgery.dm",
+      "sha256": "f9e60d6aebe361656ac4416df4fec5dc667e6c5117738bc4dc7445e2a2e7943e"
+    },
+    {
+      "path": "code/modules/surgery/surgeries/prosthetic_replacement.dm",
+      "sha256": "28629ef11acca2cfeb7cf0ddc013819135ad912954541d5fda567c653dcbb1fd"
+    },
+    {
+      "path": "code/modules/surgery/surgeries/remove_embedded_object.dm",
+      "sha256": "fff1fe89fe942dab0d2676e459e9348967ac8d500435fb3911acf8b715d6e625"
+    },
+    {
+      "path": "code/modules/surgery/surgeries_hearth/cure_black_rot.dm",
+      "sha256": "4ba9927d8411a2e8a1ef5e523d023012d5d3dc6f32eb05fc3c71e99644ee439f"
     },
     {
       "path": "code/modules/surgery/surgeries_hearth/cure_rot.dm",
       "sha256": "5f20746094002d20a70e1e51855b402a31b6f2a3031d10ad83891ca1879e6671"
     },
     {
+      "path": "code/modules/surgery/surgeries_hearth/extract_lux.dm",
+      "sha256": "42f32ae15db8b2a23de3e8b0b204e683229ed0a2a061acaca8084e2ac62565b7"
+    },
+    {
       "path": "code/modules/surgery/surgeries_hearth/revival.dm",
       "sha256": "13189ff9d921cd9616a34171ae26f2ff8fbb8c4fbadafaf5e3f5e92a33f7a8cf"
+    },
+    {
+      "path": "code/modules/surgery/surgeries_hearth/revival_big_fat_tick.dm",
+      "sha256": "2b80b3f9e52347453f6f5332c9987c954df698407514b681bf6e1723a457e494"
     },
     {
       "path": "code/modules/surgery/surgery_tools_rogue.dm",
@@ -8777,96 +8845,23 @@
   "changes": {
     "previousRevision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
     "added": [
-      "code/game/area/actualcoast.dm",
-      "code/game/area/areas.dm",
-      "code/game/area/areas/ruins/tomb.dm",
-      "code/game/area/basingrove.dm",
-      "code/game/area/bogrockhill.dm",
-      "code/game/area/byos.dm",
-      "code/game/area/generic_caves.dm",
-      "code/game/area/hotsprings.dm",
-      "code/game/area/miscareas.dm",
-      "code/game/area/mountdecap.dm",
-      "code/game/area/northcoast.dm",
-      "code/game/area/random_dungeons/dungeons.dm",
-      "code/game/area/random_dungeons/fishman_dungeon.dm",
-      "code/game/area/random_dungeons/gethsmane.dm",
-      "code/game/area/random_dungeons/his_vault.dm",
-      "code/game/area/random_dungeons/wretch_areas.dm",
-      "code/game/area/roguetownareas.dm",
-      "code/game/area/terrorbog.dm",
-      "code/game/area/town/town.dm",
-      "code/game/area/town/undertown.dm",
-      "code/game/area/undercoast.dm",
-      "code/game/area/underdark.dm",
-      "code/game/area/undergrove.dm",
-      "code/game/area/woods.dm",
-      "code/game/area/woodsrockhill.dm",
-      "code/modules/cargo/packsrogue/_pack.dm",
-      "code/modules/cargo/packsrogue/_rogue.dm",
-      "code/modules/cargo/packsrogue/bandit/Clothing.dm",
-      "code/modules/cargo/packsrogue/bandit/Medicaments.dm",
-      "code/modules/cargo/packsrogue/bandit/Supplies.dm",
-      "code/modules/cargo/packsrogue/bandit/classes/Brigand.dm",
-      "code/modules/cargo/packsrogue/bandit/classes/Iconoclast.dm",
-      "code/modules/cargo/packsrogue/bandit/classes/Knave.dm",
-      "code/modules/cargo/packsrogue/bandit/classes/Knight.dm",
-      "code/modules/cargo/packsrogue/bandit/classes/Mage.dm",
-      "code/modules/cargo/packsrogue/bandit/classes/Pioneer.dm",
-      "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm",
-      "code/modules/cargo/packsrogue/bandit/classes/Sellsword.dm",
-      "code/modules/cargo/packsrogue/bathmatron/bath_clothes.dm",
-      "code/modules/cargo/packsrogue/bathmatron/bath_perfume.dm",
-      "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm",
-      "code/modules/cargo/packsrogue/bathmatron/bath_toys.dm",
-      "code/modules/cargo/packsrogue/bathmatron/drugs.dm",
-      "code/modules/cargo/packsrogue/blackmarket/blackmarket_arms.dm",
-      "code/modules/cargo/packsrogue/blackmarket/blackmarket_diplomacy.dm",
-      "code/modules/cargo/packsrogue/blackmarket/blackmarket_drugs.dm",
-      "code/modules/cargo/packsrogue/blackmarket/blackmarket_exotics.dm",
-      "code/modules/cargo/packsrogue/blackmarket/blackmarket_potions.dm",
-      "code/modules/cargo/packsrogue/blackmarket/blackmarket_tools.dm",
-      "code/modules/cargo/packsrogue/merchant/adventure_supplies.dm",
-      "code/modules/cargo/packsrogue/merchant/alcohols.dm",
-      "code/modules/cargo/packsrogue/merchant/apparel.dm",
-      "code/modules/cargo/packsrogue/merchant/armor/merch_armor_bronze.dm",
-      "code/modules/cargo/packsrogue/merchant/armor/merch_armor_exotic.dm",
-      "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm",
-      "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm",
-      "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm",
-      "code/modules/cargo/packsrogue/merchant/food.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdark.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_vakra.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm",
-      "code/modules/cargo/packsrogue/merchant/games.dm",
-      "code/modules/cargo/packsrogue/merchant/instruments.dm",
-      "code/modules/cargo/packsrogue/merchant/livestock.dm",
-      "code/modules/cargo/packsrogue/merchant/luxury.dm",
-      "code/modules/cargo/packsrogue/merchant/magic.dm",
-      "code/modules/cargo/packsrogue/merchant/medicine.dm",
-      "code/modules/cargo/packsrogue/merchant/merchant_gems.dm",
-      "code/modules/cargo/packsrogue/merchant/merchant_potions.dm",
-      "code/modules/cargo/packsrogue/merchant/rawmat.dm",
-      "code/modules/cargo/packsrogue/merchant/seeds.dm",
-      "code/modules/cargo/packsrogue/merchant/substances.dm",
-      "code/modules/cargo/packsrogue/merchant/tools.dm",
-      "code/modules/cargo/packsrogue/merchant/wardrobe.dm",
-      "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_bronze.dm",
-      "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_foreign.dm",
-      "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_melee_iron.dm",
-      "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_melee_steel.dm",
-      "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_ranged.dm",
-      "code/modules/cargo/packsrogue/merchant/zadpack.dm"
+      "code/modules/surgery/_surgery.dm",
+      "code/modules/surgery/_surgery_step.dm",
+      "code/modules/surgery/surgeries/amputation.dm",
+      "code/modules/surgery/surgeries/bloodletting.dm",
+      "code/modules/surgery/surgeries/construct/construct_steps.dm",
+      "code/modules/surgery/surgeries/dislocation.dm",
+      "code/modules/surgery/surgeries/external_organs.dm",
+      "code/modules/surgery/surgeries/frostbite.dm",
+      "code/modules/surgery/surgeries/limb_replacement.dm",
+      "code/modules/surgery/surgeries/mouth_to_mouth.dm",
+      "code/modules/surgery/surgeries/organ_manipulation.dm",
+      "code/modules/surgery/surgeries/plastic_surgery.dm",
+      "code/modules/surgery/surgeries/prosthetic_replacement.dm",
+      "code/modules/surgery/surgeries/remove_embedded_object.dm",
+      "code/modules/surgery/surgeries_hearth/cure_black_rot.dm",
+      "code/modules/surgery/surgeries_hearth/extract_lux.dm",
+      "code/modules/surgery/surgeries_hearth/revival_big_fat_tick.dm"
     ],
     "removed": [],
     "changed": []
