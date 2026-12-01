@@ -63,7 +63,7 @@ def definitions(index_path=None, source_root=ASSETS, root_type='/obj'):
                 if current:
                     types.setdefault(current, {'type': current, 'source': source['path'], 'line': number})
             elif current:
-                match = re.match(r'^(?:\t| {4})(name|desc|description|bottle_name|bottle_desc|icon|icon_state|parent_type|color|smeltresult|cooked_type|fried_type|slice_path)\s*=\s*(.*)$', line)
+                match = re.match(r'^(?:\t| {4})(name|desc|description|bottle_name|bottle_desc|icon|icon_state|item_icon|item_icon_state|placed_type|parent_type|color|smeltresult|cooked_type|fried_type|slice_path)\s*=\s*(.*)$', line)
                 if match:
                     key, value = match.groups()
                     quoted = re.fullmatch(r'("(?:\\.|[^"\\])*"|\x27[^\x27]*\x27)\s*(?://.*)?',value)
@@ -72,7 +72,7 @@ def definitions(index_path=None, source_root=ASSETS, root_type='/obj'):
                         types[current][key] = '' if value.strip()=='null' else literal_text(value)
                         types[current][key+'Source'] = source['path']
                         types[current][key+'Line'] = number
-                    elif key in {'parent_type', 'smeltresult', 'cooked_type', 'fried_type', 'slice_path'} and value.startswith('/'):
+                    elif key in {'parent_type', 'placed_type', 'smeltresult', 'cooked_type', 'fried_type', 'slice_path'} and value.startswith('/'):
                         types[current][key] = value.strip()
                     elif value.strip() == 'null':
                         types[current][key] = None

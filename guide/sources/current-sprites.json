@@ -52418,6 +52418,190 @@
   },
   {
     "names": [
+      "Cogwheel"
+    ],
+    "topicIds": [
+      "prep-8abc04f0789d"
+    ],
+    "type": "/obj/item/rotation_contraption/cog",
+    "path": "assets/sprites/current/bdfb345aba4010e28ac6.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/misc/shafts_cogs.dmi",
+    "sheet": "icons/roguetown/misc/shafts_cogs.dmi",
+    "state": "1",
+    "initialState": "1",
+    "sha": "19503a674de20309fa91c78c25b76c810b1d2338",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/rotational_objects/rotation_shaft.dm#L13",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Gearbox"
+    ],
+    "topicIds": [
+      "prep-70f232e93e69"
+    ],
+    "type": "/obj/item/rotation_contraption/horizontal",
+    "path": "assets/sprites/current/a83d2a6db73d41badc23.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/obj/rotation_machines.dmi",
+    "sheet": "icons/obj/rotation_machines.dmi",
+    "state": "gearbox-horizontal",
+    "initialState": "gearbox-horizontal",
+    "sha": "214c06357914dc331971128b0948f3365e7770d8",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/rotational_objects/horizontal_gearbox.dm#L1",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Large Cogwheel"
+    ],
+    "topicIds": [
+      "prep-b9a4eabd1f60"
+    ],
+    "type": "/obj/item/rotation_contraption/large_cog",
+    "path": "assets/sprites/current/be2586c971f704185ffc.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/misc/shafts_cogs.dmi",
+    "sheet": "icons/roguetown/misc/shafts_cogs.dmi",
+    "state": "l1",
+    "initialState": "l1",
+    "sha": "19503a674de20309fa91c78c25b76c810b1d2338",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/rotational_objects/rotation_shaft.dm#L19",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Cart Rail"
+    ],
+    "topicIds": [
+      "prep-2b8d13aec63b"
+    ],
+    "type": "/obj/item/rotation_contraption/minecart_rail",
+    "path": "assets/sprites/current/de504fa5e8b1c92545b2.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/obj/track.dmi",
+    "sheet": "icons/obj/track.dmi",
+    "state": "track",
+    "initialState": "track",
+    "sha": "6539caf59abfdd5eebef308eebc145d3e7bf196b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/objects/minecart_system/minecart_rail.dm#L1",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Cart Rail Brake"
+    ],
+    "topicIds": [
+      "prep-9741ade703b9"
+    ],
+    "type": "/obj/item/rotation_contraption/minecart_rail/railbreak",
+    "path": "assets/sprites/current/9859df4f963a970c024e.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/obj/track.dmi",
+    "sheet": "icons/obj/track.dmi",
+    "state": "track_break",
+    "initialState": "track_break",
+    "sha": "6539caf59abfdd5eebef308eebc145d3e7bf196b",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/objects/minecart_system/minecart_rail.dm#L204",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Engineering Shaft"
+    ],
+    "topicIds": [
+      "prep-e1976e9553ee"
+    ],
+    "type": "/obj/item/rotation_contraption/shaft",
+    "path": "assets/sprites/current/51c3015cdc856170e652.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/misc/shafts.dmi",
+    "sheet": "icons/roguetown/misc/shafts.dmi",
+    "state": "woodshaft",
+    "initialState": "woodshaft",
+    "sha": "3245016547231294a2367214f9369808eaa44983",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/rotational_objects/item_rotation_contraption.dm#L139",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Vertical Gearbox"
+    ],
+    "topicIds": [
+      "prep-2fc050a79bf3"
+    ],
+    "type": "/obj/item/rotation_contraption/vertical",
+    "path": "assets/sprites/current/463da73655dd7c76e8e4.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/obj/rotation_machines.dmi",
+    "sheet": "icons/obj/rotation_machines.dmi",
+    "state": "gearbox",
+    "initialState": "gearbox",
+    "sha": "214c06357914dc331971128b0948f3365e7770d8",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/rotational_objects/vertical_gearbox.dm#L1",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
+      "Waterwheel"
+    ],
+    "topicIds": [
+      "prep-f6b514a54888"
+    ],
+    "type": "/obj/item/rotation_contraption/waterwheel",
+    "path": "assets/sprites/current/ce7b30849007e5a48b89.png",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/icons/roguetown/misc/waterwheel.dmi",
+    "sheet": "icons/roguetown/misc/waterwheel.dmi",
+    "state": "1",
+    "initialState": "1",
+    "sha": "361e08a22448fbb6deeaa273a41a60b4038175bc",
+    "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
+    "definition": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/7685503bd357b95bd5c50379fb5edfd7f1cbf047/code/game/rotational_objects/waterwheel.dm#L1",
+    "nativeSize": [
+      32,
+      32
+    ],
+    "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+    "note": "Exact object type and inherited static icon/state. Pinned sheet checksum verified; first frame/direction, without runtime tint or overlays."
+  },
+  {
+    "names": [
       "Blastpowder Satchel"
     ],
     "topicIds": [

@@ -27,6 +27,11 @@ def typed_candidates(topics, definitions):
             continue
         path = topic.get('sourceObjectType') or topic.get('sourceType')
         item = by_type.get(path)
+        # engineering parts look like the structure they place, unless they name their own item sprite
+        if item and item.get('item_icon') and item.get('item_icon_state'):
+            item = {**item, 'icon': item['item_icon'], 'icon_state': item['item_icon_state']}
+        elif item and item.get('placed_type') in by_type:
+            item = {**by_type[item['placed_type']], 'type': item['type']}
         if not item:
             missing.append({'id': topic['id'], 'type': path, 'reason': 'No exact object definition in the current snapshot.'})
         elif not item.get('icon') or item.get('icon_state') is None:
