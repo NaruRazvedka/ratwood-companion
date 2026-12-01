@@ -87,3 +87,10 @@ test('surgeries list each step with its tools, skill and time, and replace the o
   assert.ok(page.facts.some(f=>f.value==='right arm'));
   assert.ok(!data.topics.some(t=>t.id==='old'));assert.strictEqual(data.redirects.old,'surgery-fix-bone');
 });
+
+test('loot spawners add one "Random loot" note per kind of place',()=>{
+  const {apply}=require('../tools/loot-content.cjs');
+  const data={topics:[{id:'i',title:'Bomb',section:'items',sourceObjectType:'/obj/item/bomb'}]};
+  apply(data,{spawners:{'/obj/effect/spawner/lootdrop/a':{source:'x/dungeon_chest.dm#L1'},'/obj/effect/spawner/lootdrop/b':{source:'x/dungeon_chest.dm#L9'}},items:{'/obj/item/bomb':['/obj/effect/spawner/lootdrop/a','/obj/effect/spawner/lootdrop/b']}});
+  assert.deepStrictEqual(data.topics[0].acquisition,[{how:'Random loot',title:'Dungeon chests'}]);
+});

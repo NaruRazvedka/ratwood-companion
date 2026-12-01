@@ -86,6 +86,9 @@ function main(){
   if(fs.existsSync(heartbeasts))require('./heartbeast-content.cjs').apply(data,JSON.parse(fs.readFileSync(heartbeasts)));
   const creatures=path.join(root,'sources/current-creatures.json');
   if(fs.existsSync(creatures))require('./creature-content.cjs').apply(data,JSON.parse(fs.readFileSync(creatures)));
+  // surgery creates the surgical tool items, so it runs before the steps that link items
+  const surgery=path.join(root,'sources/current-surgery.json');
+  if(fs.existsSync(surgery))require('./surgery-content.cjs').apply(data,JSON.parse(fs.readFileSync(surgery)));
   const trade=path.join(root,'sources/current-trade.json');
   if(fs.existsSync(trade))require('./trade-content.cjs').apply(data,JSON.parse(fs.readFileSync(trade)));
   const gear=path.join(root,'sources/current-role-gear.json');
@@ -94,8 +97,8 @@ function main(){
   if(fs.existsSync(changes))require('./changes-content.cjs').apply(data,JSON.parse(fs.readFileSync(changes)));
   const areas=path.join(root,'sources/current-areas.json');
   if(fs.existsSync(areas))require('./areas-content.cjs').apply(data,JSON.parse(fs.readFileSync(areas)));
-  const surgery=path.join(root,'sources/current-surgery.json');
-  if(fs.existsSync(surgery))require('./surgery-content.cjs').apply(data,JSON.parse(fs.readFileSync(surgery)));
+  const loot=path.join(root,'sources/current-loot.json');
+  if(fs.existsSync(loot))require('./loot-content.cjs').apply(data,JSON.parse(fs.readFileSync(loot)));
   const cookbook=path.join(root,'sources/cookbook-ledger.json');
   if(fs.existsSync(cookbook))require('./cookbook-content.cjs').apply(data,JSON.parse(fs.readFileSync(cookbook)));
   const textPath=path.join(root,'sources/ratwood2-item-text.json');

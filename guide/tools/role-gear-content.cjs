@@ -26,7 +26,12 @@ function apply(data,rows,texts=[]){
     if(row.varies.length)facts.push({label:'Depends on your choices',value:[...new Set(row.varies.map(s=>SLOT_NAMES[s]||s))].join(', ')});
     t.sections=(t.sections||[]).filter(s=>s.title!=='Starting gear');
     t.sections.push({title:'Starting gear',facts});
-    for(const type of [...worn,...pack.map(([type])=>type)]){const item=items.get(type);if(item&&!t.related.includes(item.id))t.related.push(item.id);}
+    for(const type of [...worn,...pack.map(([type])=>type)]){
+      const item=items.get(type);if(!item)continue;
+      if(!t.related.includes(item.id))t.related.push(item.id);
+      item.acquisition=item.acquisition||[];
+      if(!item.acquisition.some(a=>a.how==='Starting gear for'&&a.topicId===t.id))item.acquisition.push({how:'Starting gear for',title:t.title,topicId:t.id});
+    }
     const [file,line]=row.source.split('#L');
     if(!t.sources.some(s=>s.url.includes(file)))t.sources.push({title:'Starting outfit',url:`${base}${file}#L${line}`});
   }
