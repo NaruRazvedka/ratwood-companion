@@ -26,7 +26,7 @@ function apply(data,trade){
   }
   for(const s of trade.stockpile){
     const t=items.get(s.item);
-    if(t)note(t,{how:'Town stockpile',title:'Deposit for coin or withdraw for a fee',topicId:PRICES});
+    if(t)note(t,{how:'Town stockpile',title:'Buy it there, or sell yours for coin',topicId:PRICES});
   }
   const stockFacts=trade.stockpile.filter(s=>s.basePrice!=null).map(s=>({label:s.name,value:`${s.basePrice} mammons reference price`}));
   data.topics=data.topics.filter(t=>t.id!==PRICES&&t.id!==ADULT_PRICES);

@@ -103,3 +103,10 @@ test('worn effects list stats and link the traits an item gives',()=>{
   assert.deepStrictEqual(s.facts,[{label:'Stats',value:'Strength +1'}]);assert.deepStrictEqual(s.links,['Strength Unbound']);
   assert.ok(data.topics[1].related.includes('t'));
 });
+
+test('natural sources come first in Where to get it',()=>{
+  const {apply}=require('../tools/natural-content.cjs');
+  const data={topics:[{id:'l',title:'Log',section:'items',sourceObjectType:'/obj/item/grown/log/tree',acquisition:[{how:'Sold by',title:'Bandit hideout'}]}]};
+  apply(data,{'/obj/item/grown/log/tree':[{from:'pine tree',how:'Gathered from'}]});
+  assert.deepStrictEqual(data.topics[0].acquisition[0],{how:'Gathered from',title:'Pine tree'});
+});

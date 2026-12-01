@@ -23030,7 +23030,7 @@
       "title": "Blacksteel Bar",
       "type": "/obj/item/ingot/blacksteel",
       "state": "source-procedure",
-      "procedures": 50,
+      "procedures": 51,
       "note": "Recipe from the game source."
     },
     {
@@ -23053,9 +23053,9 @@
       "id": "prep-77a91459066e",
       "title": "Gilbranze Ingot",
       "type": "/obj/item/ingot/gilbranze",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-4356fd1d2030",
@@ -23429,9 +23429,9 @@
       "id": "prep-a13b6ca3d28c",
       "title": "Tin Bar",
       "type": "/obj/item/ingot/tin",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-aa919514ec9f",
@@ -24971,7 +24971,7 @@
     },
     {
       "id": "handler-f6e56883e7f484",
-      "title": "Tin",
+      "title": "Raw Tin",
       "type": "/obj/item/rogueore/tin",
       "state": "acquisition-gap",
       "procedures": 0,
