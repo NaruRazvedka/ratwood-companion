@@ -145,7 +145,8 @@ const guides={
       {title:'Intents',text:'Each weapon offers several intents: cut, stab, blunt and so on. Shift-right-click an intent to read what it does. Your target doll picks the body part. Each weapon entry lists its attacks, reach and costs.'},
       {title:'Defence',text:'Turn on combat mode (C) to parry or dodge. You can only parry or dodge attackers you can see in front of you. Running hurts your parry, and being pulled, or pulling someone, blocks both. Dodging needs free space to move into and enough stamina.',facts:[
         {label:'Parrying a chop',value:'Chop attacks do extra damage to the weapon or shield you parry with.'},
-        {label:'Bracers and knuckles',value:'Let you parry unarmed; they take the damage instead.'}]},
+        {label:'Bracers and knuckles',value:'Let you parry unarmed; they take the damage instead.'},
+        {label:'Old characters',value:'Get +20 parry chance, unless they have the Mage Armor trait; mages get their own age bonuses instead.'}]},
       {title:'Armour',text:'Armour ratings are tiers, not percentages. The One armor channel tool shows what a single hit does.',facts:[
         {label:'Blunt and fire',value:'Absorbed by armour; the armour takes the damage.'},
         {label:'Acid and bullets',value:'Reduced by armour, but the rest still hurts you.'},
