@@ -89,7 +89,7 @@ function clean(o){
   }
   if(o&&typeof o==='object'){
     for(const [k,v] of Object.entries(o)){
-      if(k==='url'||k==='id'||k==='type')continue;
+      if(k==='url'||k==='id'||k==='type'||k==='property'||k==='code')continue; // keys the app matches on, not words a player reads
       if(typeof v==='string'){const s=text(v);if(keep(s))o[k]=s;else delete o[k];}
       else o[k]=clean(v);
     }
