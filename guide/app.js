@@ -71,7 +71,11 @@
     const facts=rows=>rows.length?`<dl class="compact-facts">${rows.map(f=>`<div><dt>${esc(f.label)}</dt><dd>${f.topicId?link(f.topicId,f.value):esc(f.value)}</dd></div>`).join('')}</dl>`:'';
     const lead=t.itemInfo?.description?.text;
     const glance=facts(overview.facts.filter(f=>f.value!==lead))+coverageHTML(t,groups)+storageGridHTML(groups);
-    return `<section class="item-specifications">${glance?'<h2>At a glance</h2>'+glance:''}<details class="all-specifications"><summary>All specifications</summary>${groups.map(g=>`<details class="specification-group" ><summary>${esc(g.title)}</summary>${g.note?`<p class="specification-note">${esc(g.note)}</p>`:''}${g.topicId?`<p>${link(g.topicId,'Open '+g.title)}</p>`:''}${facts(g.facts||[])}${(g.attacks||[]).map(a=>`<details class="attack-specification"><summary>${esc(a.name)}${a.facts?.length?` <span>${esc(a.facts.filter(f=>['Armor damage channel','Damage multiplier','Penetration tier'].includes(f.label)).map(f=>(f.label==='Damage multiplier'?'×':f.label==='Penetration tier'?'Penetration ':'')+f.value).join(' · '))}</span>`:''}</summary>${a.description?`<p>${esc(a.description)}</p>`:''}${facts(a.facts||[])}${a.gap?'<p>Details for this source attack are not resolved.</p>':''}</details>`).join('')}</details>`).join('')}</details></section>`;
+    return `<section class="item-specifications">${glance?'<h2>At a glance</h2>'+glance:''}${allSpecificationsHTML(groups)}</section>`;
+  }
+  function allSpecificationsHTML(groups){
+    const facts=rows=>rows.length?`<dl class="compact-facts">${rows.map(f=>`<div><dt>${esc(f.label)}</dt><dd>${f.topicId?link(f.topicId,f.value):esc(f.value)}</dd></div>`).join('')}</dl>`:'';
+    return `<details class="all-specifications"><summary>All specifications</summary>${groups.map(g=>`<details class="specification-group" ><summary>${esc(g.title)}</summary>${g.note?`<p class="specification-note">${esc(g.note)}</p>`:''}${g.topicId?`<p>${link(g.topicId,'Open '+g.title)}</p>`:''}${facts(g.facts||[])}${(g.attacks||[]).map(a=>`<details class="attack-specification"><summary>${esc(a.name)}${a.facts?.length?` <span>${esc(a.facts.filter(f=>['Armor damage channel','Damage multiplier','Penetration tier'].includes(f.label)).map(f=>(f.label==='Damage multiplier'?'×':f.label==='Penetration tier'?'Penetration ':'')+f.value).join(' · '))}</span>`:''}</summary>${a.description?`<p>${esc(a.description)}</p>`:''}${facts(a.facts||[])}${a.gap?'<p>Details for this source attack are not resolved.</p>':''}</details>`).join('')}</details>`).join('')}</details>`;
   }
   function propertiesHTML(t){
     if(t.section!=='items')return '';
@@ -88,6 +92,26 @@
     const b=p?.brewing,brewing=b?`<details><summary>Brewing yield, timing & aging</summary>${factsHTML([{label:'Batch yield',value:b.bottles+' bottles; '+b.batchVolume+' source reagent units'},{label:'Brewing time',value:b.brewSeconds==null?'Not traced.':b.brewSeconds+' seconds before aging'}])}${(b.ageTimes||[]).map(a=>`<p>${esc(a.name||a.type)}: ${esc(a.seconds)} seconds after brewing.</p>`).join('')}</details>`:'';
     if(!facts.length&&!brewing&&!conditions.length)return '';
     return `<section class="item-properties"><h2>${food?'Shelf life, quality & value':'Value'}</h2>${factsHTML(facts)}${brewing}${conditions.length?`<details><summary>Storage, serving & pricing conditions</summary>${[...new Set(conditions)].map(c=>`<p>${esc(c)}</p>`).join('')}</details>`:''}</section>`;
+  }
+  // The side panel: everything a player checks at a glance, gathered from the sections that used to sit in the page.
+  function infoboxHTML(t){
+    if(t.section!=='items')return '';
+    const groups=t.itemProperties?.useCases||[],all=groups.flatMap(g=>g.facts||[]),lead=t.itemInfo?.description?.text;
+    const rows=[],add=f=>{if(f&&f.value!==lead&&!rows.some(r=>r.label===f.label))rows.push(f);};
+    core.itemSummary(t).facts.filter(f=>f.property!=='body_parts_covered').forEach(add);
+    const armor=all.find(f=>f.property==='armor');
+    if(armor)add({label:'Protection',value:String(armor.value).split(';').map(x=>x.trim()).filter(x=>x&&!/:\s*0$/.test(x)).map(x=>x.replace(/^(\w)(\w*): /,(_,a,b)=>a.toUpperCase()+b+' ')).join(' · ')});
+    add(all.find(f=>f.property==='slot_flags'));
+    const p=t.itemProperties,known=v=>v&&!unknownValue.test(v);
+    if(known(p?.value?.label))add({label:'Base value',value:p.value.label.replace(/ base value$/,'')});
+    if(known(p?.shelfLife?.label)&&!rows.some(r=>r.value===p.shelfLife.label))add({label:'Shelf life',value:p.shelfLife.label});
+    if(known(p?.quality?.label)&&!rows.some(r=>r.value===p.quality.label))add({label:p?.brewing?'Drink quality':'Quality',value:p.quality.label});
+    const worn=t.sections?.find(s=>s.title==='While worn'),does=t.sections?.find(s=>s.title==='What it does');
+    const coverage=coverageHTML(t,groups),storage=storageGridHTML(groups);
+    if(!rows.length&&!worn&&!does&&!coverage&&!storage)return '';
+    const list=facts=>facts?.length?`<dl class="infobox-facts">${facts.map(f=>`<div><dt>${esc(f.label)}</dt><dd>${f.topicId?link(f.topicId,f.value):esc(f.value)}</dd></div>`).join('')}</dl>`:'';
+    const block=(title,s)=>s?`<h3>${title}</h3>${list(s.facts)}${guideLinks(s.links)}`:'';
+    return `<aside class="item-infobox" aria-label="${esc(t.title)} at a glance">${list(rows)}${block('While worn',worn)}${block('What it does',does)}${coverage}${storage}${groups.length?allSpecificationsHTML(groups):''}${propertiesHTML(t)?`<details class="all-specifications"><summary>Storage, quality & value</summary>${propertiesHTML(t)}</details>`:''}</aside>`;
   }
   function sourceHTML(t){return `<details class="source-details"><summary>Sources, original text & version notes</summary><p>${esc(statusNames[t.status]||t.status)} · Reviewed ${esc(data.updated)}</p>${(t.gaps||[]).map(g=>`<p class="source-gap">${esc(g)}</p>`).join('')}<ul>${(t.sources||[]).map(s=>`<li><a href="${esc(core.safeURL(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.title)} ↗</a><small>${esc(s.note||'')}</small></li>`).join('')}</ul>${(t.sourceRows||[]).map(r=>`<details><summary>${esc(r.sheet)} · row ${r.row}</summary>${factsHTML(r.cells.map(c=>({label:c.cell,value:c.text})))}</details>`).join('')}${t.rows?`<details><summary>Original rows (${t.rows.length})</summary>${t.rows.map(r=>`<details><summary>Row ${r.row} · ${esc(r.cells[0]?.text.slice(0,60))}</summary>${factsHTML(r.cells.map(c=>({label:c.cell,value:c.text})))}</details>`).join('')}</details>`:''}</details>`;}
   const selectedRoutes=new Map(),selectedChoices=new Map(),selectedCoverage=new Map(),detailLoads=new Map();
@@ -159,12 +183,12 @@
     const related=(t.related||[]).filter(id=>visible(byId.get(id))&&byId.get(id).section!=='sources'&&!named.has(byId.get(id).title.toLowerCase()));
     const specLabels=new Set((t.itemProperties?.useCases||[]).flatMap(g=>(g.facts||[]).map(f=>f.label.toLowerCase())));
     const reference=(t.facts||[]).filter(f=>!/^Process$|^Ingredient(?: \d+)?$/.test(f.label)&&!specLabels.has(f.label.toLowerCase()));
-    const item=t.section==='items';
-    return `<article class="entry ${compact&&item?'floating-recipe':''}" id="guide-content" tabindex="-1"><div class="entry-path"><button data-back>← Back to results</button><span>${esc(t.category)}</span>${t.status==='historical'?'<span class="historical-label">Historical</span>':''}</div><div class="entry-title">${item||t.kind==='creature'&&t.sprite?`<button class="inspect-sprite" data-inspect-sprite="${esc(t.id)}" aria-label="Enlarge ${esc(t.title)} image">${image(t)}</button>`:''}<h1>${esc(t.title)}</h1><button class="bookmark" data-bookmark="${esc(t.id)}" aria-label="${bookmarks.has(t.id)?'Remove bookmark':'Bookmark topic'}" aria-pressed="${bookmarks.has(t.id)}">${bookmarks.has(t.id)?'★':'☆'}</button></div>${t.summary&&!(t.section==='items'&&t.itemInfo?.description?.text)?`<p class="entry-summary">${esc(t.summary)}</p>`:''}
+    const item=t.section==='items',box=item?infoboxHTML(t):'';
+    return `<article class="entry ${compact&&item?'floating-recipe':''} ${box?'with-infobox':''}" id="guide-content" tabindex="-1"><div class="entry-path"><button data-back>← Back to results</button><span>${esc(t.category)}</span>${t.status==='historical'?'<span class="historical-label">Historical</span>':''}</div><div class="entry-title">${item||t.kind==='creature'&&t.sprite?`<button class="inspect-sprite" data-inspect-sprite="${esc(t.id)}" aria-label="Enlarge ${esc(t.title)} image">${image(t)}</button>`:''}<h1>${esc(t.title)}</h1><button class="bookmark" data-bookmark="${esc(t.id)}" aria-label="${bookmarks.has(t.id)?'Remove bookmark':'Bookmark topic'}" aria-pressed="${bookmarks.has(t.id)}">${bookmarks.has(t.id)?'★':'☆'}</button></div>${t.summary&&!(t.section==='items'&&t.itemInfo?.description?.text)?`<p class="entry-summary">${esc(t.summary)}</p>`:''}
     ${t.availability?`<aside class="availability-note"><strong>${esc(t.availability.label)}</strong><p>${esc(t.availability.reason)}</p></aside>`:''}
     ${t.recipeAudit&&t.recipeAudit.state!=='source-procedure'&&!(t.acquisition?.length&&/^No recipe/.test(t.recipeAudit.note))?`<p class="preparation-gap">${esc(t.recipeAudit.note)}</p>`:''}
-    ${item?itemLeadHTML(t)+sectionsHTML(t.sections?.filter(s=>s.title==='While worn'||s.title==='What it does'))+acquisitionHTML(t)+recipePanelHTML(t)+sectionsHTML(t.sections?.filter(s=>s.title==='Use'))+equipmentHTML(t.stationTools)+specificationsHTML(t)+itemInfoHTML(t):specificationsHTML(t)+writtenSteps(t.steps)}
-    ${item&&propertiesHTML(t)?`<details class="reference-notes"><summary>Storage, quality & value</summary>${propertiesHTML(t)}</details>`:''}
+    ${item?itemLeadHTML(t)+(box?`<div class="infobox-rail">${box}</div>`:'')+(box?'':sectionsHTML(t.sections?.filter(s=>s.title==='While worn'||s.title==='What it does')))+acquisitionHTML(t)+recipePanelHTML(t)+sectionsHTML(t.sections?.filter(s=>s.title==='Use'))+equipmentHTML(t.stationTools)+(box?'':specificationsHTML(t))+itemInfoHTML(t):specificationsHTML(t)+writtenSteps(t.steps)}
+    ${item&&!box&&propertiesHTML(t)?`<details class="reference-notes"><summary>Storage, quality & value</summary>${propertiesHTML(t)}</details>`:''}
     ${sectionsHTML(item?t.sections?.filter(s=>s.title!=='Use'&&s.title!=='While worn'&&s.title!=='What it does'):t.sections)}
     ${reference.length?`<details class="reference-notes" ${t.section==='reference'&&t.kind!=='spell'?'open':''}><summary>${t.section==='reference'?'Reference':'Details'}</summary>${referenceHTML(reference,titled)}</details>`:''}
     ${t.pitfalls?.length?`<details class="reference-notes"><summary>Important notes</summary><ul>${t.pitfalls.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></details>`:''}
