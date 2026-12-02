@@ -15,6 +15,7 @@ function apply(data,records=[],properties=[]){
     const tools=[...(r.tools||[]),...(r.toolTypes||[])];
     r.tools=[...new Map(tools.filter(x=>x.type||x.id).map(tool=>{
       let target=byType.get(tool.type),record=textByType.get(tool.type);
+      if(target)require('./missing-items-content.cjs').adopt(data,target,'equipment-'+createHash('sha256').update(tool.type).digest('hex').slice(0,14)); // keep the id this page had before missing-items-content
       if(!target&&record?.name){
         target={id:'equipment-'+createHash('sha256').update(tool.type).digest('hex').slice(0,14),title:record.name,kind:'item',section:'items',category:'Tools & stations',sourceObjectType:tool.type,itemInfo:record,itemProperties:propertyByType.get(tool.type),status:'unverified',aliases:[],sources:[],related:[],steps:[],requirements:[],facts:[],gaps:['This required equipment is source-identified; its acquisition remains unconfirmed.']};
         if(/template|^Container$/i.test(record.name))Object.assign(target,{section:'reference',category:'Equipment requirements',publicContent:true,summary:'A tool-family requirement: use a compatible subtype. Source presence does not establish an obtainable item.',facts:[{label:'Requirement',value:'Compatible '+record.name.replace(/template /i,'')}]});
