@@ -235,6 +235,7 @@ function distinct(topics){
 function retitle(t,tag){
   t.aliases=[...new Set([...(t.aliases||[]),t.title])];
   t.title=t.title.endsWith(')')?t.title.slice(0,-1)+', '+tag+')':`${t.title} (${tag})`;
+  t.tagged=true; // the app shows the bracketed tags under the name
 }
 // Creature variants are named from their code path: "horse/male/black/tame" -> "Horse (male, black, tame)".
 function creatureNames(topics){
@@ -244,6 +245,7 @@ function creatureNames(topics){
     if(at<0)continue;
     const tail=segs.slice(at+1).map(x=>x.replace(/_/g,' '));
     t.title=tail.length?`${base} (${tail.join(', ')})`:base;
+    if(tail.length)t.tagged=true;
   }
 }
 // Names captured before renaming keep code-style variants: "Surgeon's bag (surgery_bag / full)" -> "Surgeon's bag (full)".
