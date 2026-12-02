@@ -324,3 +324,29 @@ button.item-tile{width:100%;font:inherit;color:#ead9d3;cursor:pointer}
 .compact .entry.with-infobox,.compact-inline .entry.with-infobox{padding-right:0}
 .compact .infobox-rail,.compact-inline .infobox-rail{position:static;width:auto;margin:0 0 14px}
 .compact .item-infobox,.compact-inline .item-infobox{position:static;max-height:none}
+/* every entry: name with its tags, side panel, one "More about this" block */
+.entry-name{min-width:0}.entry-name h1{margin:0}
+.entry .entry-tags{margin:4px 0 0;font-size:14px;line-height:1.4;color:var(--muted);letter-spacing:.02em}
+.entry.with-infobox .entry-summary{max-width:68ch}
+.jump-list{list-style:none;margin:0;padding:0}.jump-list li{border-bottom:1px solid #3a2a33}
+.jump-list button{display:block;width:100%;text-align:left;border:0;background:transparent;color:#e5b68c;font-size:14px;line-height:1.4;padding:8px 0}
+.jump-list button:hover{color:#ffe1c2;background:transparent}
+.item-infobox h3:first-child{margin-top:10px}
+.item-infobox>dl+dl{margin-top:0}
+.acquisition-facts>div{display:block}.acquisition-facts dd{text-align:left;margin-top:2px}.acquisition-facts small{color:var(--muted);font-size:12px}
+.entry-more{border-top:1px solid var(--line);padding-top:16px}
+.more-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.more-block{border:1px solid var(--line);border-radius:5px;background:#221820;padding:10px 14px;min-width:0}
+.more-block h3{font:16px var(--display);color:#e9c5ac;margin:2px 0 8px}
+.more-block p,.more-block li{font-size:14px!important;line-height:1.6!important;margin:4px 0}
+.more-block ul{margin:0;padding-left:18px}
+.more-block .chips{display:flex;flex-wrap:wrap;gap:6px}
+.more-block .compact-facts{margin:0}.more-block .compact-facts>div{grid-template-columns:1fr}
+.more-block details summary{font-size:13px}
+/* compact steps: the diagram carries most of it, so the list reads as a quick checklist */
+.recipe-instructions h3{margin:14px 0 4px}
+.recipe-instructions .written-steps{margin:4px 0;padding-left:22px}
+.recipe-instructions .written-steps li{padding:1px 0 1px 4px;line-height:1.5}
+.compact .item-infobox .coverage-figure,.compact-inline .item-infobox .coverage-figure,.compact .item-infobox .storage-figure{flex-direction:row;text-align:left;justify-content:flex-start}
+.compact .item-infobox .coverage-figure svg,.compact-inline .item-infobox .coverage-figure svg{width:56px}
+@media(max-width:1180px){.item-infobox .coverage-figure,.item-infobox .storage-figure{flex-direction:row;text-align:left;justify-content:flex-start}.item-infobox .coverage-figure svg{width:60px}}
