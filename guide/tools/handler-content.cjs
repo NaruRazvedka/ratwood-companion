@@ -9,7 +9,12 @@ function apply(data){
   if(data.currentSource?.revision&&data.currentSource.revision!==revision){data.handlerContentHeld={revision,reason:'Handler content requires a review against the new source revision.'};return data;}
   const byType=new Map(data.topics.filter(t=>t.sourceObjectType||t.sourceType).map(t=>[t.sourceObjectType||t.sourceType,t]));
   function ensure(type,name){
-    if(byType.has(type))return byType.get(type);
+    if(byType.has(type)){
+      const t=byType.get(type);
+      // a page made by missing-items-content keeps the id and name these handler pages had before it existed
+      if(require('./missing-items-content.cjs').adopt(data,t,uid(type))){if(!t.aliases.includes(t.title))t.aliases.push(t.title);t.title=name;}
+      return t;
+    }
     const t={id:uid(type),title:name,kind:'item',section:'items',category:'Materials',sourceObjectType:type,aliases:[],related:[],sources:[],requirements:[],steps:[],facts:[],gaps:['Acquisition is not yet confirmed for this exact source type.'],status:'unverified'};
     data.topics.push(t);byType.set(type,t);return t;
   }

@@ -16,6 +16,7 @@ const TOOLS={'/obj/item/rogueweapon/surgery/scalpel':'Scalpel','/obj/item/roguew
 function apply(data,src){
   const items=new Map();
   for(const t of data.topics)if(t.section==='items'&&t.sourceObjectType&&!items.has(t.sourceObjectType))items.set(t.sourceObjectType,t);
+  for(const [type,title] of Object.entries(TOOLS))if(items.get(type)?.gapPage){const t=items.get(type);require('./missing-items-content.cjs').adopt(data,t,'item-surgery-'+type.split('/').pop());if(t.title!==title){t.aliases.push(t.title);t.title=title;}}
   for(const [type,title] of Object.entries(TOOLS))if(!items.has(type)){
     const t={id:'item-surgery-'+type.split('/').pop(),title,kind:'item',section:'items',category:'Tools & stations',status:'source',sourceRevision:revision,sourceObjectType:type,
       publicContent:true,summary:'',aliases:[],related:['guide-medicine'],requirements:[],steps:[],facts:[],gaps:[],sources:[link('Ratwood 2.0 source','code/modules/surgery/surgery_tools_rogue.dm#L1')]};

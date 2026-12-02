@@ -1,10 +1,10 @@
 {
   "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
-  "items": 3126,
-  "typedCandidates": 3024,
-  "matched": 2999,
-  "newlyMatched": 8,
-  "downloadedSheets": 4,
+  "items": 4639,
+  "typedCandidates": 4458,
+  "matched": 4374,
+  "newlyMatched": 0,
+  "downloadedSheets": 0,
   "downloadErrors": [],
   "gaps": [
     {
@@ -1143,6 +1143,401 @@
       "reason": "No exact object definition in the current snapshot."
     },
     {
+      "id": "item-44d9ec9da44740",
+      "type": "/obj/item/magic",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-d5a264e268b7dc",
+      "type": "/obj/item/ammo_box",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-6848a613f1d117",
+      "type": "/obj/item/natural/head",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-43b84ac0ec7445",
+      "type": "/obj/item/key/displaycase",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-ff592d7b774f02",
+      "type": "/obj/item/paper/transcript",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "equipment-376d2a1a20f8c7",
+      "type": "/obj/item/reagent_containers",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-eeba1832c508ad",
+      "type": "/obj/item/clothing/cloak/templar",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-118df49fb1ad09",
+      "type": "/obj/item/clothing/barding/drider",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-c7814a6dd5b6ba",
+      "type": "/obj/item/clothing/cloak/catcloak",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-aff6b4e0ccc0e8",
+      "type": "/obj/item/clothing/neck/roguetown",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-9d5cfcdf86cdd9",
+      "type": "/obj/item/clothing/cloak/citywatch",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-3fea3e53014391",
+      "type": "/obj/item/rogueweapon/stag_antlers",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-1c320f96cdc59a",
+      "type": "/obj/item/clothing/cloak/dunestalker",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-d137806e861e59",
+      "type": "/obj/item/ammo_casing/timesoldier_fire",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-f113ef05f8fb2c",
+      "type": "/obj/item/clothing/cloak/raincloak/amir",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-79596fa60bb874",
+      "type": "/obj/item/clothing/head/roguetown/jafar",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-e1e15ef4a6e25a",
+      "type": "/obj/item/clothing/wrists/roguetown/gem",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-d9977275749ead",
+      "type": "/obj/item/clothing/cloak/catcloak/jancap",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-455187fe1da36f",
+      "type": "/obj/item/clothing/head/roguetown/sultan",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "handler-4aef8c92d8bca2",
+      "type": "/obj/item/reagent_containers/food/snacks",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-8025c961c4ac65",
+      "type": "/obj/item/clothing/head/roguetown/sultana",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-b4930aeed21761",
+      "type": "/obj/item/paper/inquisition_poultice_info",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-94a9bdccd18e13",
+      "type": "/obj/item/storage/belt/rogue/leather/jafar",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-3ce4f2e5b96293",
+      "type": "/obj/item/clothing/head/roguetown/tagelmust",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-239c6c4ca4450d",
+      "type": "/obj/item/ammo_box/magazine/internal/firearm",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-2e0874a0a3f230",
+      "type": "/obj/item/clothing/cloak/citywatch/janissary",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-d955fd1247b8ba",
+      "type": "/obj/item/clothing/head/roguetown/sultan/amir",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-8adb6534f7dcdf",
+      "type": "/obj/item/clothing/suit/roguetown/shirt/jafar",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-656b696722c801",
+      "type": "/obj/item/storage/belt/rogue/leather/sultbelt",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-b6b11d5c5feba7",
+      "type": "/obj/item/clothing/head/roguetown/duchess_hood",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-902745d7097c44",
+      "type": "/obj/item/clothing/suit/roguetown/shirt/sultan",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-887408be1423fe",
+      "type": "/obj/item/clothing/suit/roguetown/shirt/sultana",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-7fc281a919d96e",
+      "type": "/obj/item/clothing/under/roguetown/sirwal/fancy",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-af89737d2ff788",
+      "type": "/obj/item/ammo_box/magazine/internal/heavysniper",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-47d5bf7fbdefbf",
+      "type": "/obj/item/clothing/head/hooded/rainhood/amirhood",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-b53a381a777113",
+      "type": "/obj/item/clothing/head/roguetown/sultan/merchant",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "handler-088ed6051dd084",
+      "type": "/obj/item/reagent_containers/food/snacks/clothing",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-f028717bff8e3c",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/emote",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-a644c0549d3dc3",
+      "type": "/obj/item/clothing/suit/roguetown/armor/regenerating",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "handler-9bd149f2608459",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/fruit",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "handler-a6022071ad02cc",
+      "type": "/obj/item/clothing/head/roguetown/helmet/janissaryhelm",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-fb88084453cb5d",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/pushups",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-d9b403fb3d6a22",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/resting",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-18faea247bc55f",
+      "type": "/obj/item/ammo_box/magazine/internal/firearm/blunderbuss",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "handler-a32b69debf2e42",
+      "type": "/obj/item/clothing/suit/roguetown/armor/plate/cataphract",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-e9e8ba59259e79",
+      "type": "/obj/item/clothing/suit/roguetown/shirt/dress/amiradress",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-92182eb2a47b2c",
+      "type": "/obj/item/clothing/suit/roguetown/shirt/dress/thawb/gold",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "handler-6e306a1791c09c",
+      "type": "/obj/item/clothing/head/roguetown/helmet/heavy/cataphract",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-d5382b2f998073",
+      "type": "/obj/item/clothing/suit/roguetown/armor/leather/vest/open",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-27e58ab48662fe",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/meditation",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-f2946ee689368d",
+      "type": "/obj/item/clothing/suit/roguetown/armor/regenerating/skin",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-9f4a297b68cd53",
+      "type": "/obj/item/clothing/suit/roguetown/shirt/robe/bisht/purple",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-eee1d5f03baa4b",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/tool/needle",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-39daa2278719f4",
+      "type": "/obj/item/clothing/suit/roguetown/armor/skin_armor/stag_hide",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "handler-373a23c5f5b1ae",
+      "type": "/obj/item/clothing/suit/roguetown/armor/plate/cataphract/sultan",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "handler-bd244583d363ca",
+      "type": "/obj/item/clothing/head/roguetown/helmet/heavy/cataphract/sultan",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-1296c3f076e4c4",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/resting/body/thug",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-6176a3c12266a7",
+      "type": "/obj/item/clothing/suit/roguetown/shirt/robe/bisht/merchantbisht",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-e6814e4996266d",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/resting/chest/thug",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-8ac9be428130b4",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/arcyne_ward/barrier",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "handler-543401be0f3d15",
+      "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/janissary",
+      "reason": "Excluded artwork license directory."
+    },
+    {
+      "id": "item-16f58c28bd3734",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/arcyne_ward/bestowed",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-49312249958234",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/meditation/body/monk",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-cfa92c471b4219",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/meditation/chest/monk",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-4ad0b34684efce",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/arcyne_ward/dragonhide",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-0e8ba25e2428f4",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/resting/body/barbarian",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-8a4d722080e558",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/resting/body/berzerker",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-c065883fe842e0",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/resting/body/gladiator",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-ac3d51dc00e797",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/tool/needle/body/monke",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-3847d8ce4ad96d",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/arcyne_ward/crystalhide",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-e669654f5a9543",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/resting/chest/barbarian",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-8fda461c08324e",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/resting/chest/berzerker",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-301e094932e8c9",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/resting/chest/gladiator",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-f5137d6a2d9901",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/tool/needle/chest/monke",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-dc7c5622ff967b",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/meditation/body/disciple",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-aa519cab13bce6",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/tool/needle/chest/disciple",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-9959e48d8d1066",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/tool/needle/chest/confessor",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-07d27622189fba",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/meditation/chest/easttats/ruma",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "item-89a30fe8c26898",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/meditation/chest/easttats/mistwalker",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
       "id": "item-meat",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat",
       "sheet": "modular/Neu_Food/icons/raw/raw_meat.dmi",
@@ -1311,6 +1706,419 @@
       "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal",
       "sheet": "modular_helmsguard/icons/mob/horse.dmi",
       "state": "foal",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-53e110e01bde7c",
+      "type": "/obj/item/mold",
+      "sheet": "icons/roguetown/items/anvil_casting.dmi",
+      "state": "mold_blank",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-36b4ea4dda45e8",
+      "type": "/obj/item/bodybag",
+      "sheet": "icons/obj/bodybag.dmi",
+      "state": "bodybag_folded",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-12080850e240e1",
+      "type": "/obj/item/cigbutt",
+      "sheet": "icons/roguetown/items/lighting.dmi",
+      "state": "cigbutt",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-77d407abd89a80",
+      "type": "/obj/item/ammopouch",
+      "sheet": "icons/roguetown/weapons/ammo.dmi",
+      "state": "pouch0",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-746d0c50cf2f8b",
+      "type": "/obj/item/bee_smoker",
+      "sheet": "icons/obj/structures/apiary.dmi",
+      "state": "smoker",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-904b3e95cce24b",
+      "type": "/obj/item/ammo_casing",
+      "sheet": "icons/obj/items_and_weapons.dmi",
+      "state": "s-casing",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-1dd351a2a6423e",
+      "type": "/obj/item/book/mimery",
+      "sheet": "icons/obj/items_and_weapons.dmi",
+      "state": "bookmime",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-1423d616e92dcb",
+      "type": "/obj/item/mobilestove",
+      "sheet": "icons/roguetown/misc/lighting.dmi",
+      "state": "hobostovep",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-c7b463c12bf10b",
+      "type": "/obj/item/toy/snappop",
+      "sheet": "icons/obj/toy.dmi",
+      "state": "snappop",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-556861f16e63b5",
+      "type": "/obj/item/trash/plate",
+      "sheet": "icons/obj/items_and_weapons.dmi",
+      "state": "plate",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-f74f8241f750ae",
+      "type": "/obj/item/surgery_staple",
+      "sheet": "icons/roguetown/items/surgery.dmi",
+      "state": "staples",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-77f2ab82dc6b73",
+      "type": "/obj/item/bedsheet/random",
+      "sheet": "icons/obj/items_and_weapons.dmi",
+      "state": "random_bedsheet",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-2f6857f75e335f",
+      "type": "/obj/item/trash/pistachios",
+      "sheet": "icons/obj/items_and_weapons.dmi",
+      "state": "pistachios_pack",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-4d9ee55015de2b",
+      "type": "/obj/item/ammo_casing/spent",
+      "sheet": "icons/obj/items_and_weapons.dmi",
+      "state": "s-casing",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-e13ac97cc1ae15",
+      "type": "/obj/item/cigbutt/cigarbutt",
+      "sheet": "icons/roguetown/items/lighting.dmi",
+      "state": "cigarbutt",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "handler-b520a9c70a2cb6",
+      "type": "/obj/item/rogueweapon/hammer",
+      "sheet": "icons/roguetown/weapons/tools.dmi",
+      "state": "hammer",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-90291ab4f52f95",
+      "type": "/obj/item/carvedgem/porcelain",
+      "sheet": "icons/roguetown/items/cooking.dmi",
+      "state": "clayporcelaincup",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-8e401366d19d2a",
+      "type": "/obj/item/paper/scroll/bounty",
+      "sheet": "icons/obj/items_and_weapons.dmi",
+      "state": "scroll",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-1b6730cfa69159",
+      "type": "/obj/item/rogueweapon/surgery",
+      "sheet": "icons/roguetown/items/surgery.dmi",
+      "state": "sabre",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-f38df08a664ece",
+      "type": "/obj/item/toy/snappop/phoenix",
+      "sheet": "icons/obj/toy.dmi",
+      "state": "snappop",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-277d82a00041f8",
+      "type": "/obj/item/clothing/ring/active",
+      "sheet": "icons/roguetown/clothing/rings.dmi",
+      "state": "",
+      "reason": "The first referenced frame is transparent."
+    },
+    {
+      "id": "item-a89c86472f258e",
+      "type": "/obj/item/natural/dirtclod/snow",
+      "sheet": "icons/roguetown/items/natural.dmi",
+      "state": "snow1",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-4991c5ca9489e8",
+      "type": "/obj/item/rune/spell/blank_rune",
+      "sheet": "icons/roguetown/items/books.dmi",
+      "state": "spellbookpower1_0",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-9630cb874b0158",
+      "type": "/obj/item/rune/spell/water_rune",
+      "sheet": "icons/roguetown/items/books.dmi",
+      "state": "spellbookpower1_0",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-5dde406672d0b1",
+      "type": "/obj/item/book/rogue/secret/xylix",
+      "sheet": "icons/roguetown/items/books.dmi",
+      "state": "xylix_0",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-8f845b9c3b4c9d",
+      "type": "/obj/item/natural/rock/random_ore",
+      "sheet": "icons/roguetown/items/natural.dmi",
+      "state": "stonerandom",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-52108f1c6937dd",
+      "type": "/obj/item/surgery_staple/hemostat",
+      "sheet": "icons/roguetown/items/surgery.dmi",
+      "state": "staples",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-de7fdfeb29baac",
+      "type": "/obj/item/clothing/cloak/cape/hood",
+      "sheet": "icons/roguetown/clothing/cloaks.dmi",
+      "state": "hoodcape",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-c73813339e667e",
+      "type": "/obj/item/construction/bundle/nail",
+      "sheet": "icons/roguetown/items/crafting.dmi",
+      "state": "nail1",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-e240b1413c9ac4",
+      "type": "/obj/item/paper/magictranscription",
+      "sheet": "icons/obj/items_and_weapons.dmi",
+      "state": "paper",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-38170d6e02eaa8",
+      "type": "/obj/item/surgery_staple/retractor",
+      "sheet": "icons/roguetown/items/surgery.dmi",
+      "state": "staples",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-9f96fb41012b0a",
+      "type": "/obj/item/paper/scroll/ministry_writ",
+      "sheet": "icons/obj/items_and_weapons.dmi",
+      "state": "contractsigned",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-44c8271a35a5c2",
+      "type": "/obj/item/carvedgem/rose/statue/baotha",
+      "sheet": "icons/roguetown/gems/gem_amber.dmi",
+      "state": "statue_rose",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-87b28d484186f4",
+      "type": "/obj/item/clothing/mask/cigarette/cigar",
+      "sheet": "icons/roguetown/items/lighting.dmi",
+      "state": "cigaroff",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-539d8705355188",
+      "type": "/obj/item/clothing/head/roguetown/reqhat",
+      "sheet": "icons/roguetown/clothing/head.dmi",
+      "state": "reqhat",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "handler-9c3dcf82c8a428",
+      "type": "/obj/item/rogueweapon/greatsword/elfgsword",
+      "sheet": "icons/roguetown/weapons/64.dmi",
+      "state": "elfkriegmesser",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-8ea0ed0d0b2c79",
+      "type": "/obj/item/book/granter/spell/mimery_blockade",
+      "sheet": "icons/obj/items_and_weapons.dmi",
+      "state": "bookmime",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-e9eba970b949b9",
+      "type": "/obj/item/clothing/accessory/medal/gold/ordom",
+      "sheet": "icons/obj/clothing/accessories.dmi",
+      "state": "memorial",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-b009f96fd20c6b",
+      "type": "/obj/item/clothing/mask/cigarette/cigar/cohiba",
+      "sheet": "icons/roguetown/items/lighting.dmi",
+      "state": "cigar2off",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-c63d5f7175a1cb",
+      "type": "/obj/item/clothing/mask/cigarette/cigar/havana",
+      "sheet": "icons/roguetown/items/lighting.dmi",
+      "state": "cigar2off",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-67272a105b2735",
+      "type": "/obj/item/clothing/mask/cigarette/pipe/cobpipe",
+      "sheet": "icons/roguetown/items/lighting.dmi",
+      "state": "cobpipeoff",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-5d9afa81bcf165",
+      "type": "/obj/item/clothing/mask/rogue/spectacles/fancy/dark",
+      "sheet": "modular_rmh/icons/clothing/fancy_spectacles.dmi",
+      "state": "glassesb_dark",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-5026ebb2aa8405",
+      "type": "/obj/item/clothing/suit/roguetown/armor/leather/newkeep/duke",
+      "sheet": "icons/roguetown/clothing/armor.dmi",
+      "state": "duke",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-abf3d519f81d34",
+      "type": "/obj/item/clothing/suit/roguetown/armor/leather/newkeep/hand",
+      "sheet": "icons/roguetown/clothing/armor.dmi",
+      "state": "hand",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-63d65171f3ba38",
+      "type": "/obj/item/clothing/suit/roguetown/armor/leather/newkeep/heir",
+      "sheet": "icons/roguetown/clothing/armor.dmi",
+      "state": "heir",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "handler-2afcd525b2693a",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/cookie_unused",
+      "sheet": "modular/Neu_Food/icons/cooked/cooked_pastry.dmi",
+      "state": "cookie",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-e24bbf96faf2eb",
+      "type": "/obj/item/clothing/neck/roguetown/luckcharm/mercmedal/anthrax",
+      "sheet": "modular_azurepeak/icons/clothing/mercmedals.dmi",
+      "state": "spider",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-3ea1dc745d5382",
+      "type": "/obj/item/clothing/suit/roguetown/armor/leather/newkeep/magos",
+      "sheet": "icons/roguetown/clothing/armor.dmi",
+      "state": "magos",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-97ba22bf833770",
+      "type": "/obj/item/clothing/mask/rogue/spectacles/onyxa_lesser_summoned",
+      "sheet": "icons/roguetown/clothing/masks.dmi",
+      "state": "sglasses",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-4d62b50799b02b",
+      "type": "/obj/item/reagent_containers/glass/bucket/pot/teapot/porcelain",
+      "sheet": "modular/Neu_Food/icons/cookware/pot.dmi",
+      "state": "teapot_porcelain",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-eb0794bdfd8563",
+      "type": "/obj/item/clothing/suit/roguetown/armor/leather/newkeep/duchess",
+      "sheet": "icons/roguetown/clothing/armor.dmi",
+      "state": "duchess",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-f6a3b68bd20266",
+      "type": "/obj/item/clothing/suit/roguetown/armor/leather/newkeep/heiress",
+      "sheet": "icons/roguetown/clothing/armor.dmi",
+      "state": "heiress",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-0c21310ce073d4",
+      "type": "/obj/item/clothing/suit/roguetown/armor/leather/newkeep/steward",
+      "sheet": "icons/roguetown/clothing/armor.dmi",
+      "state": "steward",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-f6067feefdfaef",
+      "type": "/obj/item/clothing/suit/roguetown/armor/leather/newkeep/councillor",
+      "sheet": "icons/roguetown/clothing/armor.dmi",
+      "state": "councillor",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-72c6eeff2097eb",
+      "type": "/obj/item/reagent_containers/glass/bucket/pot/teapot/porcelain/decorative",
+      "sheet": "modular/Neu_Food/icons/cookware/pot.dmi",
+      "state": "teapot_porcelain",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-9b37a20e4ae355",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/meditation/body/easttats/ruma",
+      "sheet": "icons/roguetown/clothing/shirts.dmi",
+      "state": "easttats",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-4a2bf327667e13",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/meditation/body/easttats/mistwalker",
+      "sheet": "icons/roguetown/clothing/shirts.dmi",
+      "state": "easttats",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-daca1f8327ce36",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/meditation/body/easttats/ruma/padded",
+      "sheet": "icons/roguetown/clothing/shirts.dmi",
+      "state": "easttats",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "item-3e4856637596f1",
+      "type": "/obj/item/clothing/suit/roguetown/armor/manual/meditation/body/easttats/ruma/blacksteel",
+      "sheet": "icons/roguetown/clothing/shirts.dmi",
+      "state": "easttats",
       "reason": "The referenced state is absent from its sheet."
     }
   ]

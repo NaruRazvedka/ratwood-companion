@@ -110,3 +110,30 @@ test('natural sources come first in Where to get it',()=>{
   apply(data,{'/obj/item/grown/log/tree':[{from:'pine tree',how:'Gathered from'}]});
   assert.deepStrictEqual(data.topics[0].acquisition[0],{how:'Gathered from',title:'Pine tree'});
 });
+
+test('effects and missing item pages come from the game source',()=>{
+  const effects=require('../tools/effects-content.cjs'),missing=require('../tools/missing-items-content.cjs');
+  const data={topics:[
+    {id:'p',title:'Potion',section:'items',sourceObjectType:'/obj/item/bottle/str',sections:[],sources:[]},
+    {id:'s',title:'Mighty',sourceType:'/datum/status_effect/buff/str'},
+    {id:'tr',title:'Fireproof',sourceType:'TRAIT_NOFIRE'},
+    {id:'sp',title:'Heal',sourceType:'/obj/effect/proc_holder/spell/heal',sources:[]}]};
+  const row=(o={})=>({status:[],traits:[],damage:[],energy:[],stamina:[],stats:[],source:'code/x.dm#L1',...o});
+  effects.apply(data,{filled:{'/obj/item/bottle/str':'/datum/reagent/str'},statuses:{'/datum/status_effect/buff/str':{stats:{STR:3},duration:'3 SECONDS'}},effects:{
+    '/datum/reagent/str':{on_mob_life:row({status:[{type:'/datum/status_effect/buff/str'}],damage:[{kind:'poison',amount:2,cond:true}]})},
+    '/datum/status_effect/buff/str':{on_apply:row({traits:[{trait:'TRAIT_NOFIRE'}]})},
+    '/obj/effect/proc_holder/spell/heal':{cast:row({damage:[{kind:'burns',amount:-10}]})}}});
+  const facts=id=>data.topics.find(t=>t.id===id).sections.find(s=>s.title==='What it does').facts;
+  assert.equal(facts('p')[0].value,'Mighty: Strength +3; gives Fireproof. Deals 2 poison each tick (sometimes).');
+  assert.equal(facts('sp')[0].value,'Heals 10 burns.'); // a cast acts once, not per tick
+  const cat={topics:[{id:'a',title:'Iron Ring',section:'items',sourceObjectType:'/obj/item/clothing/ring/iron'}]};
+  missing.apply(cat,[
+    {type:'/obj/item/clothing/ring',name:'ring',description:{source:'https://x'}},
+    {type:'/obj/item/clothing/ring/iron',name:'iron ring',description:{source:'https://x'}},
+    {type:'/obj/item/clothing/ring/rosa',name:'ring of the rose',description:{source:'https://x'}},
+    {type:'/obj/item/clothing/ring/rosa/red',name:'ring of the rose',description:{source:'https://x'}},
+    {type:'/obj/item/organ/heart',name:'heart',description:{source:'https://x'}}]);
+  assert.deepEqual(cat.topics.slice(1).map(t=>[t.title,t.category]),[['Ring of the Rose','Clothing & armor']]); // base type, variant and organ skipped
+  cat.topics[0].related=[cat.topics[1].id];missing.adopt(cat,cat.topics[1],'handler-x');missing.finish(cat);
+  assert.deepEqual([cat.topics[1].id,cat.topics[0].related],['handler-x',['handler-x']]); // links made before the adoption follow it
+});

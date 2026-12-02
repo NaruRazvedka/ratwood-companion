@@ -82,6 +82,8 @@ function main(){
   }
   const current=path.join(root,'sources/current-content.json');
   if(fs.existsSync(current))require('./current-content.cjs').apply(data,JSON.parse(fs.readFileSync(current)));
+  // after the recipe catalogue, so its pages keep their ids, and before the modules that attach acquisition by type
+  if(fs.existsSync(path.join(root,'sources/ratwood2-item-text.json')))require('./missing-items-content.cjs').apply(data,load('ratwood2-item-text.json'),fs.existsSync(path.join(root,'sources/current-effects.json'))?load('current-effects.json').filled:{});
   const heartbeasts=path.join(root,'sources/current-heartbeasts.json');
   if(fs.existsSync(heartbeasts))require('./heartbeast-content.cjs').apply(data,JSON.parse(fs.readFileSync(heartbeasts)));
   const creatures=path.join(root,'sources/current-creatures.json');
@@ -103,6 +105,8 @@ function main(){
   if(fs.existsSync(worn))require('./worn-content.cjs').apply(data,JSON.parse(fs.readFileSync(worn)));
   const natural=path.join(root,'sources/current-natural.json');
   if(fs.existsSync(natural))require('./natural-content.cjs').apply(data,JSON.parse(fs.readFileSync(natural)));
+  const effects=path.join(root,'sources/current-effects.json');
+  if(fs.existsSync(effects))require('./effects-content.cjs').apply(data,JSON.parse(fs.readFileSync(effects)));
   const cookbook=path.join(root,'sources/cookbook-ledger.json');
   if(fs.existsSync(cookbook))require('./cookbook-content.cjs').apply(data,JSON.parse(fs.readFileSync(cookbook)));
   const textPath=path.join(root,'sources/ratwood2-item-text.json');
@@ -116,6 +120,7 @@ function main(){
   require('./engineering-content.cjs').apply(data);
   require('./guides-content.cjs').apply(data);
   require('./navigation-content.cjs').apply(data,fs.existsSync(textPath)?load('ratwood2-item-text.json'):[],fs.existsSync(properties)?load('ratwood2-item-properties.json.gz'):[]);
+  require('./missing-items-content.cjs').finish(data);
   const sprites=path.join(root,'sources/current-sprites.json');
   if(fs.existsSync(sprites)){
     const byType=new Map(JSON.parse(fs.readFileSync(sprites)).map(r=>[r.type,r]));
