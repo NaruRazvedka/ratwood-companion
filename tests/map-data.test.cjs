@@ -14,8 +14,8 @@ test('map index names a revision, both maps and existing atlas pages',()=>{
   for(const page of index.atlas)assert.ok(fs.existsSync(path.join(dir,page.file)),page.file);
 });
 
-test('map sprites leave out artwork not cleared for redistribution',()=>{
-  const bad=index.sprites.filter(s=>/licensed-infraredbaron|modular_deserttown\/icons\/clothing\/|sexcon/i.test(s.key));
+test('map sprites leave out editor helpers and artwork not cleared for redistribution',()=>{
+  const bad=index.sprites.filter(s=>/licensed-infraredbaron|modular_deserttown\/icons\/clothing\/|sexcon|\/helpers\//i.test(s.key));
   assert.deepEqual(bad.map(s=>s.key),[]);
 });
 

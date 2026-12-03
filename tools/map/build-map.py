@@ -329,11 +329,19 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
         return int(hashlib.md5(f'{name}{x},{y},{z}{salt}'.encode()).hexdigest()[:8], 16) % n
 
     def settle(atom, x, y, z):
-        """Random spawners ("random herb") pick a real type in Initialize and delete themselves: pick one too."""
-        init = nearest_proc(atom[0], 'Initialize')
-        m = 'INITIALIZE_HINT_QDEL' in init and re.search(r'pick\(\s*list\(([^()]*)\)\s*\)', init)
-        choices = values.paths(m[1]) if m else []
-        return (choices[seeded(x, y, z, 'pick', len(choices))], {}) if choices else atom
+        """Atoms that delete themselves on load ("random herb", "random gem") are never seen: draw one of the
+        types they create instead, or nothing."""
+        if atom[0].startswith('/obj/effect/turf_decal'):
+            return atom  # stamps itself onto the floor before it goes
+        for depth in range(3):
+            init = nearest_proc(atom[0], 'Initialize')
+            if not re.search(r'^\t(?:return|\. =) INITIALIZE_HINT_QDEL\b', init, re.M):  # unconditional only
+                return atom
+            choices = [p for p in dict.fromkeys(re.findall(r'(/(?:obj|mob)/[\w/]+)', init)) if p != atom[0] and p in resolved]
+            if not choices:
+                return None
+            atom = (choices[seeded(x, y, z, f'pick{depth}', len(choices))], {})
+        return atom
 
     def appearance(atom, x, y, z, is_turf):
         """[(icon, state, dir, dx, dy, layer, plane, color)] for one atom, with joining overlays."""
@@ -399,7 +407,7 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
                     continue
                 i = (y - 1) * width + (x - 1)
                 area, turf, objs = t
-                objs = [settle(o, x, y, z) for o in objs]
+                objs = [o for o in (settle(o, x, y, z) for o in objs) if o]
                 if area[0] not in area_ids:
                     a = resolved.get(area[0], {})
                     area_ids[area[0]] = len(area_rows) + 1
@@ -423,7 +431,7 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
                     if lr >= 1 and lp > 0:
                         lights.append((x, y, lr, values.number(var(atom, 'light_inner_range')) or 0, lp,
                                        values.color(var(atom, 'light_color')) or 'ffffffff', values.number(var(atom, 'light_falloff_curve')) or 3))
-                    if not is_turf and (HIDDEN.match(atom[0]) or (values.number(var(atom, 'invisibility')) or 0) > 0):
+                    if not is_turf and (HIDDEN.match(atom[0]) or '/helpers/' in (values.string(var(atom, 'icon')) or '') or (values.number(var(atom, 'invisibility')) or 0) > 0):
                         continue
                     for icon, state, direction, dx, dy, layer, plane, color in appearance(atom, x, y, z, is_turf):
                         image = sheets.frame(icon, state, direction)
