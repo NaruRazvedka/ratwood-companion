@@ -58,6 +58,9 @@ function writeBundles(data){
     if(JSON.stringify(profile)!==JSON.stringify(core.recipeProfile(out)))out.recipeProfile=profile; // the app works out the rest itself
     return out;
   });
+  // the map's item popups and the guide's "Show on the map" buttons look items up by game type
+  const links={};for(const t of data.topics)for(const p of [t.sourceObjectType,t.sourceType,t.itemInfo?.type])if(/^\/(obj\/item|mob\/living)\//.test(p||'')&&!links[p])links[p]=[t.id,(t.sprite||'').replace('assets/sprites/current/','')];
+  fs.writeFileSync(path.join(root,'map-links.json'),JSON.stringify(links)+'\n');
   const dir=path.join(root,'details');fs.mkdirSync(dir,{recursive:true});
   for(const [file,topics] of buckets)fs.writeFileSync(path.join(root,file),`/* Generated public topic details. */\nObject.assign(globalThis.GUIDE_TOPIC_DETAILS||(globalThis.GUIDE_TOPIC_DETAILS={}),${JSON.stringify(topics)});\n`);
   fs.writeFileSync(path.join(root,'search.js'),`/* Generated public search index. */\n(function(root){const data=${JSON.stringify(summary)};const bucketOf=${bucketOf};data.detailBundles={};for(const t of data.topics){data.detailBundles[t.id]='details/'+bucketOf(t.id)+'.js';t.detailLoaded=false;}if(typeof module!=='undefined'&&module.exports)module.exports=data;root.GUIDE_DATA=data;})(globalThis);\n`);
@@ -151,6 +154,17 @@ function main(){
   const processingCoverage=declarations.map(r=>({id:r.id,recipeType:r.recipeType,source:r.source,evidence:r.evidence,topicId:byType.get(r.outputType)?.id||null,reason:r.evidence==='source'?'Source procedure indexed; unmatched outputs retain an identity gap.':(r.gaps||[]).join(' ')}));
   fs.writeFileSync(path.join(root,'sources/recipe-guidance-audit.json'),JSON.stringify({reviewed:clean.updated,items:audit.audit(clean.topics),processingCoverage},null,2)+'\n');
   fs.writeFileSync(path.join(root,'sources/item-text-coverage.json'),JSON.stringify(clean.topics.filter(t=>t.section==='items').map(t=>({id:t.id,title:t.title,type:t.itemInfo?.type||null,status:t.itemInfo?.description?.text?'description':t.itemInfo?.description?'empty':t.itemInfo?.descriptionDynamic?'context-dependent':'unmatched',mechanics:t.itemInfo?.mechanics?.length||0})),null,2)+'\n');
+  // "Show on the map": items the map can find and named places it has, read from the map's own data
+  const mapDir=path.join(root,'../map/data');
+  if(fs.existsSync(path.join(mapDir,'items.json'))){
+    const mapNames=new Map(JSON.parse(fs.readFileSync(path.join(mapDir,'items.json'),'utf8')).items.map(([name,type])=>[type,name]));
+    const areaNames=new Set(Object.values(JSON.parse(fs.readFileSync(path.join(mapDir,'index.json'),'utf8')).maps).flatMap(m=>m.areas.map(a=>a.name)));
+    for(const t of clean.topics){
+      const name=[t.sourceObjectType,t.sourceType,t.itemInfo?.type].map(p=>mapNames.get(p)).find(Boolean);
+      if(name)t.mapFind=name;
+      if(t.id===require('./areas-content.cjs').ID)for(const s of t.sections||[])if(s.paragraphs?.length){s.places=s.paragraphs[0].split(' · ').map(n=>[n,[...areaNames].find(a=>a.toLowerCase()===n.toLowerCase())||'']);delete s.paragraphs;}
+    }
+  }
   const bundles=writeBundles(clean);
   fs.writeFileSync(path.join(root,'data.js'),`/* Generated public field guide. */\n(function(root){const data=${JSON.stringify(clean)};if(typeof module!=='undefined'&&module.exports)module.exports=data;root.GUIDE_DATA=data;})(globalThis);\n`);
   console.log(JSON.stringify(bundles));

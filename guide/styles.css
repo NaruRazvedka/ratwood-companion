@@ -350,3 +350,7 @@ button.item-tile{width:100%;font:inherit;color:#ead9d3;cursor:pointer}
 .compact .item-infobox .coverage-figure,.compact-inline .item-infobox .coverage-figure,.compact .item-infobox .storage-figure{flex-direction:row;text-align:left;justify-content:flex-start}
 .compact .item-infobox .coverage-figure svg,.compact-inline .item-infobox .coverage-figure svg{width:56px}
 @media(max-width:1180px){.item-infobox .coverage-figure,.item-infobox .storage-figure{flex-direction:row;text-align:left;justify-content:flex-start}.item-infobox .coverage-figure svg{width:60px}}
+.map-button{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;margin-left:4px;vertical-align:-5px;border:1px solid var(--line);border-radius:4px;background:var(--surface);color:var(--gold);transition:border-color var(--fast) var(--ease),background-color var(--fast) var(--ease)}
+.map-button:hover,.map-button:focus-visible{border-color:var(--line-strong);background:var(--surface-2)}
+.map-button svg{width:14px;height:14px}
+.entry-actions .map-button{width:36px;height:36px;margin:0}.entry-actions .map-button svg{width:18px;height:18px}

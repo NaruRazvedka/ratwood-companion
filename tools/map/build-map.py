@@ -747,6 +747,10 @@ def main():
     def item_id(path):
         if path not in ids:
             name = re.sub(r'\\(?:improper|proper) ?', '', values.string(var_of(path, 'name')) or path.rsplit('/', 1)[-1])
+            if name == 'Unknown':  # human NPCs get their name at runtime; the type says what they are
+                name = next(p for p in reversed(path.split('/')) if p != 'ambush').replace('_', ' ')
+            elif name == 'saddled':  # a modifier; name the animal it saddles
+                name = 'saddled ' + (values.string(var_of(path.rsplit('/tame/', 1)[0], 'name')) or 'animal')
             ids[path] = len(names); names.append([name, path, 1] if adult(path) else [name, path])
         return ids[path]
     var_of = lambda path, key: resolved.get(path, {}).get(key)

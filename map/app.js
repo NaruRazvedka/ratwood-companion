@@ -392,10 +392,11 @@
     }));
     const squash = t => t.toLowerCase().replace(/[\s'-]+/g, ''), sq = squash(q); // "long sword" finds "longsword"
     const finds = q.length > 1 ? itemGroups().filter(g => squash(g.name).includes(sq)).slice(0, 40) : [];
-    if (finds.length) {
-      const head = document.createElement('li'); head.className = 'group'; head.textContent = 'Items';
-      if (items.length) { const places = document.createElement('li'); places.className = 'group'; places.textContent = 'Places'; list.prepend(places); }
-      list.append(head, ...finds.map(g => {
+    if (finds.length && items.length) { const places = document.createElement('li'); places.className = 'group'; places.textContent = 'Places'; list.prepend(places); }
+    for (const [label, mob] of [['Items', false], ['Creatures', true]]) {
+      const some = finds.filter(g => g.mob === mob); if (!some.length) continue;
+      const head = document.createElement('li'); head.className = 'group'; head.textContent = label;
+      list.append(head, ...some.map(g => {
         const li = document.createElement('li'), b = document.createElement('button');
         b.innerHTML = '<span></span><small></small>'; b.firstChild.textContent = g.name; b.lastChild.textContent = g.spots.length + (g.spots.length === 1 ? ' spot' : ' spots');
         b.onclick = () => { showFind(g); list.hidden = true; search.blur(); };
@@ -410,8 +411,10 @@
   }
 
   // ---------- item search: where an item can turn up, shown as marks until closed ----------
-  let itemData = null, itemLoad = null, find = null;
+  let itemData = null, itemLoad = null, find = null, popSpot = null, links = null;
   const KIND = ['always here', 'may appear', 'in a container'];
+  // the guide's adult toggle (same site, same storage) decides whether restricted items are searchable at all
+  const adultOn = () => { try { return localStorage.getItem('ratwood-guide-adult') === 'on'; } catch { return false; } };
   function loadItems() {
     itemLoad = itemLoad || fetch('data/items.json?v=' + index.revision.slice(0, 12)).then(r => r.json()).then(d => { itemData = d; if (!$('zone-list').hidden) zoneList(); }).catch(() => {});
     return itemLoad;
@@ -422,8 +425,9 @@
     if (!m.finds) {
       const by = new Map(), flat = itemData.maps[state.map] || [];
       for (let i = 0; i < flat.length; i += 6) {
-        const name = itemData.items[flat[i]][0];
-        let g = by.get(name); if (!g) by.set(name, g = { name, spots: [] });
+        const [name, path, adult] = itemData.items[flat[i]];
+        if (adult && !adultOn()) continue;
+        let g = by.get(name); if (!g) by.set(name, g = { name, path, mob: path.startsWith('/mob'), spots: [] });
         g.spots.push({ x: flat[i + 1], y: flat[i + 2], z: flat[i + 3], kind: flat[i + 4], pct: flat[i + 5] });
       }
       m.finds = [...by.values()].sort((a, b) => a.name.localeCompare(b.name));
@@ -443,6 +447,7 @@
   }
   function renderFind() {
     const bar = $('find-bar');
+    if (popSpot && (!find || !find.spots.includes(popSpot))) { popSpot = null; $('mark-pop').hidden = true; }
     if (!find) { bar.hidden = true; return; }
     const counts = [0, 0, 0]; for (const s of find.spots) counts[s.kind]++;
     const layers = [...new Set(find.spots.map(s => s.z))].sort((a, b) => b - a);
@@ -464,11 +469,17 @@
     const c = $('marks'), dpr = window.devicePixelRatio || 1, w = view.clientWidth, h = view.clientHeight;
     if (c.width !== Math.round(w * dpr) || c.height !== Math.round(h * dpr)) { c.width = Math.round(w * dpr); c.height = Math.round(h * dpr); }
     const g = c.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, h);
+    const pop = $('mark-pop');
+    if (popSpot) {
+      const [px, py] = toScreen(popSpot);
+      pop.hidden = popSpot.z !== state.z + 1 || px < 0 || py < 0 || px > w || py > h;
+      pop.style.left = Math.min(px + 12, w - pop.offsetWidth - 8) + 'px'; pop.style.top = Math.min(py + 12, h - pop.offsetHeight - 8) + 'px';
+    }
     if (!find || !current) return;
     const r = Math.max(5, Math.min(10, TILE * state.zoom * 0.28));
     for (const s of find.spots) {
       if (s.z !== state.z + 1) continue;
-      const sx = ((s.x - 0.5) * TILE - state.cx) * state.zoom + w / 2, sy = ((current.H - s.y + 0.5) * TILE - state.cy) * state.zoom + h / 2;
+      const [sx, sy] = toScreen(s);
       if (sx < -r || sy < -r || sx > w + r || sy > h + r) continue;
       g.fillStyle = '#e2b17c33'; g.beginPath(); g.arc(sx, sy, r + 5, 0, Math.PI * 2); g.fill(); // soft halo so marks read at any zoom
       g.lineWidth = 2; g.strokeStyle = '#1a0f14'; g.fillStyle = '#e2b17c';
@@ -477,6 +488,29 @@
       if (s.kind === 1) { g.globalAlpha = 0.45 + 0.55 * s.pct / 100; g.stroke(); g.strokeStyle = '#ffd9a8'; g.lineWidth = 2; g.beginPath(); g.arc(sx, sy, r - 1, 0, Math.PI * 2); g.stroke(); g.globalAlpha = 1; }
       else { g.fill(); g.stroke(); }
     }
+  }
+  const toScreen = s => [((s.x - 0.5) * TILE - state.cx) * state.zoom + view.clientWidth / 2, ((current.H - s.y + 0.5) * TILE - state.cy) * state.zoom + view.clientHeight / 2];
+  // a click on a mark opens a small card: icon, odds and a way to the guide entry; the map stays put
+  async function openMark(cx, cy) {
+    if (!find || !current) return false;
+    const r = Math.max(5, Math.min(10, TILE * state.zoom * 0.28)) + 4;
+    let best = null, bd = r * r;
+    for (const s of find.spots) {
+      if (s.z !== state.z + 1) continue;
+      const [sx, sy] = toScreen(s), d = (sx - cx) ** 2 + (sy - cy) ** 2;
+      if (d <= bd) { best = s; bd = d; }
+    }
+    if (!best) return false;
+    links = links || await fetch('../guide/map-links.json?v=' + index.revision.slice(0, 12)).then(r => r.json()).catch(() => ({}));
+    const entry = links[find.path], pop = $('mark-pop');
+    const odds = best.kind === 2 ? 'In a container' + (best.pct < 100 ? ` · 1 in ${Math.round(100 / best.pct)}` : '') : best.pct >= 100 ? 'Always' : `1 in ${Math.round(100 / best.pct)}`;
+    pop.replaceChildren();
+    if (entry && entry[1]) { const img = document.createElement('img'); img.src = '../guide/assets/sprites/current/' + entry[1]; img.alt = ''; pop.append(img); }
+    const text = document.createElement('div'), name = document.createElement('strong'), chance = document.createElement('span');
+    name.textContent = find.name; chance.textContent = odds; text.append(name, chance);
+    if (entry) { const a = document.createElement('a'); a.href = '../guide/#topic=' + encodeURIComponent(entry[0]); a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Guide entry →'; text.append(a); }
+    pop.append(text); popSpot = best; renderMarks();
+    return true;
   }
   async function indexZones() {
     const m = index.maps[state.map];
@@ -550,7 +584,8 @@
   $('zoom-out').onclick = () => zoomAt(1 / 1.5, view.clientWidth / 2, view.clientHeight / 2);
   view.addEventListener('wheel', e => { e.preventDefault(); const r = view.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY * (e.deltaMode ? 0.05 : 0.0015)), e.clientX - r.left, e.clientY - r.top); }, { passive: false });
   const pointers = new Map(); let pinch = 0;
-  view.addEventListener('pointerdown', e => { view.setPointerCapture(e.pointerId); pointers.set(e.pointerId, [e.clientX, e.clientY]); view.classList.add('dragging'); if (pointers.size === 2) { const [a, b] = [...pointers.values()]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); } });
+  let press = null;
+  view.addEventListener('pointerdown', e => { press = pointers.size ? null : [e.clientX, e.clientY]; view.setPointerCapture(e.pointerId); pointers.set(e.pointerId, [e.clientX, e.clientY]); view.classList.add('dragging'); if (pointers.size === 2) { const [a, b] = [...pointers.values()]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); } });
   view.addEventListener('pointermove', e => {
     const r = view.getBoundingClientRect();
     if (!pointers.has(e.pointerId)) { hover(e.clientX - r.left, e.clientY - r.top); return; }
@@ -558,7 +593,14 @@
     if (pointers.size === 2) { const [a, b] = [...pointers.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pinch) zoomAt(d / pinch, (a[0] + b[0]) / 2 - r.left, (a[1] + b[1]) / 2 - r.top); pinch = d; return; }
     state.cx -= (e.clientX - px) / state.zoom; state.cy -= (e.clientY - py) / state.zoom; draw();
   });
-  const up = e => { pointers.delete(e.pointerId); pinch = 0; if (!pointers.size) view.classList.remove('dragging'); };
+  const up = e => {
+    pointers.delete(e.pointerId); pinch = 0; if (!pointers.size) view.classList.remove('dragging');
+    if (e.type === 'pointerup' && press && Math.hypot(e.clientX - press[0], e.clientY - press[1]) < 5) {
+      const r = view.getBoundingClientRect();
+      openMark(e.clientX - r.left, e.clientY - r.top).then(hit => { if (!hit && popSpot) { popSpot = null; $('mark-pop').hidden = true; } });
+    }
+    press = null;
+  };
   view.addEventListener('pointerup', up); view.addEventListener('pointercancel', up);
   view.addEventListener('pointerleave', () => { $('hover-zone').hidden = true; });
   view.addEventListener('keydown', e => {
@@ -579,7 +621,9 @@
 
   // ---------- address ----------
   function readHash() {
-    const [map, z, x, y, zoom] = location.hash.slice(1).split('/');
+    const [map, z, x, y, zoom, item] = location.hash.slice(1).split('/');
+    state.findName = item ? decodeURIComponent(item) : '';
+    if (map === 'find' && z) { state.findName = decodeURIComponent(z); state.findAny = true; } // from the guide: an item or place on whichever map has it
     if (index.maps[map]) { state.map = map; state.z = Math.max(0, Math.min(index.maps[map].levels.length - 1, (+z || index.maps[map].ground) - 1)); }
     else state.z = index.maps[state.map].ground - 1;
     if (isFinite(+x) && isFinite(+y) && +zoom > 0) { state.cx = +x * TILE; state.cy = +y * TILE; state.zoom = +zoom; state.fromHash = true; }
@@ -587,10 +631,26 @@
   let hashTimer = 0;
   function writeHash() {
     clearTimeout(hashTimer);
-    hashTimer = setTimeout(() => history.replaceState(null, '', `#${state.map}/${state.z + 1}/${(state.cx / TILE).toFixed(1)}/${(state.cy / TILE).toFixed(1)}/${state.zoom.toFixed(2)}`), 250);
+    hashTimer = setTimeout(() => history.replaceState(null, '', `#${state.map}/${state.z + 1}/${(state.cx / TILE).toFixed(1)}/${(state.cy / TILE).toFixed(1)}/${state.zoom.toFixed(2)}${find ? '/' + encodeURIComponent(find.name) : ''}`), 250);
   }
 
+  const wanted = state.findName.toLowerCase();
+  if (state.findAny) {
+    await loadItems();
+    const count = k => (itemData?.maps[k] || []).filter((v, i) => i % 6 === 0 && itemData.items[v][0].toLowerCase() === wanted).length;
+    const keys = Object.keys(index.maps), most = [...keys].sort((a, b) => count(b) - count(a))[0];
+    const key = count(most) ? most : keys.find(k => index.maps[k].areas.some(a => a.name.toLowerCase() === wanted));
+    if (key) { state.map = key; state.z = index.maps[key].ground - 1; }
+  }
   if (!state.fromHash) fit();
   await rebuild();
-  indexZones();
+  const zonesReady = indexZones();
+  // a link names an item or place: show it, framing it only when the link carries no view of its own
+  if (wanted) loadItems().then(async () => {
+    const g = itemGroups().find(g => g.name.toLowerCase() === wanted);
+    if (g) { if (state.fromHash) { find = g; renderFind(); draw(); } else showFind(g); return; }
+    await zonesReady;
+    const zone = index.maps[state.map].zones?.find(z => z.name.toLowerCase() === wanted);
+    if (zone && !state.fromHash) goTo(zone.parts[0]);
+  });
 })();
