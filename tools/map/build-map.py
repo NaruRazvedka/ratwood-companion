@@ -31,6 +31,7 @@ HELP = runpy.run_path(str(ROOT / 'guide/tools/import-preparation-routes.py'))
 MAPS = {'rockhill': 'Rockhill', 'dun_world': 'Dun World'}
 START = {'rockhill': 3, 'dun_world': 2}  # where most of each town's streets are
 PAGE = 4096
+PAGE_H = 1024  # short pages: a full page never changes again, so daily updates only rewrite the last one
 # artwork not cleared for redistribution (same rule as guide/tools/refresh-current-sprites.py), and adult content
 RESTRICTED = ('licensed-infraredbaron', 'modular_deserttown/icons/clothing/', 'sexcon')
 UPSTREAM = 'https://github.com/Rotwood-Vale/Ratwood-2.0.git'
@@ -245,7 +246,7 @@ class Atlas:
             s = self.state
             if s['x'] + image.width > PAGE:
                 s['x'], s['y'], s['shelf'] = 0, s['y'] + s['shelf'], 0
-            if s['y'] + image.height > PAGE:
+            if s['y'] + image.height > PAGE_H:
                 s['page'], s['x'], s['y'], s['shelf'] = s['page'] + 1, 0, 0, 0
             self.entries[key] = {'key': key, 'page': s['page'], 'x': s['x'], 'y': s['y'], 'w': image.width, 'h': image.height}
             s['x'] += image.width
@@ -261,7 +262,7 @@ class Atlas:
             e = self.entries[key]
             if key not in self.images:
                 continue  # kept for a stable layout; not drawn by the current maps
-            page = pages.setdefault(e['page'], Image.new('RGBA', (PAGE, PAGE)))
+            page = pages.setdefault(e['page'], Image.new('RGBA', (PAGE, PAGE_H)))
             page.paste(self.images[key], (e['x'], e['y']))
         names = []
         for n in sorted(pages):
@@ -624,7 +625,7 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
     def finds():
         """Where each item can turn up: placed by the mapper (kind 0), rolled by a loot spawner (kind 1, with the
         rough chance it is this item) or put inside a container when the round starts (kind 2)."""
-        PAIR = re.compile(r'(/obj/[\w/]+)\s*(?:=\s*([\d.]+))?')
+        PAIR = re.compile(r'(/(?:obj|mob)/[\w/]+)\s*(?:=\s*([\d.]+))?')
         def pool(atom, depth=0):
             raw = var(atom, 'loot')
             pairs = []
@@ -636,11 +637,11 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
                 pairs = [(p, min(1, w / total * count) * prob) for p, w in found]
             elif re.search(r'^\t(?:return|\. =) INITIALIZE_HINT_QDEL\b', nearest_proc(atom[0], 'Initialize'), re.M):
                 # "random gem" and the like: one of the types its Initialize names, each equally likely
-                found = [p for p in dict.fromkeys(re.findall(r'(/obj/[\w/]+)', nearest_proc(atom[0], 'Initialize'))) if p != atom[0] and p in resolved]
+                found = [p for p in dict.fromkeys(re.findall(r'(/(?:obj|mob)/[\w/]+)', nearest_proc(atom[0], 'Initialize'))) if p != atom[0] and p in resolved]
                 pairs = [(p, 1 / len(found)) for p in found]
             out = []
             for p, share in pairs:
-                if istype(p, '/obj/item'):
+                if istype(p, '/obj/item') or istype(p, '/mob/living'):
                     out.append((p, share))
                 elif depth < 2:
                     out += [(q, share * t) for q, t in pool((p, {}), depth + 1)]
@@ -655,7 +656,7 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
                 if rolled:
                     for item, share in rolled:
                         add(item, x, y, z, 1, share)
-                elif istype(o[0], '/obj/item'):
+                elif istype(o[0], '/obj/item') or istype(o[0], '/mob/living'):
                     add(o[0], x, y, z, 0, 1)
                 for item in re.findall(r'\bnew (/obj/item[\w/]*)', nearest_proc(o[0], 'PopulateContents')):
                     if item in resolved:
@@ -725,7 +726,7 @@ def main():
         print(f'The map already matches {revision[:10]}.')
         return
     previous = {} if args.prune or not index_path.exists() else json.loads(index_path.read_text())
-    resolved, _, defines, procs = load_code(checkout)
+    resolved, definitions, defines, procs = load_code(checkout)
     values, sheets, atlas = Values(defines), Sheets(checkout), Atlas(previous)
     index = {'revision': revision, 'maps': {}}
     built_maps = {}
@@ -746,9 +747,14 @@ def main():
     def item_id(path):
         if path not in ids:
             name = re.sub(r'\\(?:improper|proper) ?', '', values.string(var_of(path, 'name')) or path.rsplit('/', 1)[-1])
-            ids[path] = len(names); names.append([name, path])
+            ids[path] = len(names); names.append([name, path, 1] if adult(path) else [name, path])
         return ids[path]
     var_of = lambda path, key: resolved.get(path, {}).get(key)
+    def adult(path):
+        """Hidden on the map unless the guide's adult toggle is on: the guide's rule (defined in a lewd folder)
+        or artwork not cleared for redistribution."""
+        source = next((definitions[p]['source'] for p in [path] + [path.rsplit('/', k)[0] for k in range(1, path.count('/'))] if p in definitions), '')
+        return bool(re.search(r'/lewd/|/lewd\.dm', source)) or any(r in (values.string(var_of(path, 'icon')) or '').lower() for r in RESTRICTED)
     for name, built in built_maps.items():
         flat = finds[name] = []
         for (item, x, y, z, kind), share in sorted(built['finds'].items()):

@@ -477,3 +477,18 @@ test('backups carry other characters and import adds only new ones', async () =>
   assert.match(fresh.get('backup-status').textContent, /1 other character\(s\) added/);
   assert.deepEqual(fresh.get('character').children.map(o => o.value), ['My character', 'Other']);
 });
+
+test('export everything carries templates and gradients, and import adds the missing ones', async () => {
+  const records = new Map([['ratwood-flavor-templates-v1', JSON.stringify([{ name: 'Red tail', text: '-=AA0000Tail=-' }])], ['ratwood-flavor-gradients-v1', JSON.stringify([['112233', '445566']])]]);
+  const app = setup({ records, stored: JSON.stringify(draftData()) });
+  await app.get('export-drafts').fire('click');
+  const exported = JSON.parse(app.get('import-text').value);
+  assert.deepEqual(exported.templates, [{ name: 'Red tail', text: '-=AA0000Tail=-' }]);
+  assert.deepEqual(exported.gradients, [['112233', '445566']]);
+  const destination = new Map(), other = setup({ records: destination, stored: JSON.stringify(draftData()) });
+  await previewBackup(other, exported);
+  assert.match(other.get('backup-status').textContent, /1 template\(s\) and 1 gradient\(s\)/);
+  await other.get('apply-import').fire('click');
+  assert.deepEqual(JSON.parse(destination.get('ratwood-flavor-templates-v1')), [{ name: 'Red tail', text: '-=AA0000Tail=-' }]);
+  assert.deepEqual(JSON.parse(destination.get('ratwood-flavor-gradients-v1')), [['112233', '445566']]);
+});

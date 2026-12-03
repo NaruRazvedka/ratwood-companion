@@ -542,7 +542,7 @@
   });
   const backupKey = storageKey + '-backups';
   const sessionSnapshots = [];
-  let snapshotChoices = [], incoming = null, incomingCharacters = {};
+  let snapshotChoices = [], incoming = null, incomingCharacters = {}, incomingExtras = { templates: [], gradients: [] };
   function currentDrafts() {
     let saved = {};
     if (storageAvailable) {
@@ -552,12 +552,17 @@
     return { ...drafts, ...saved, [active]: drafts[active], activeTab: active };
   }
   function readImport(text) {
-    incomingCharacters = {};
+    incomingCharacters = {}; incomingExtras = { templates: [], gradients: [] };
     const value = JSON.parse(text);
     if (value?.format !== undefined) {
       if (value.format !== 'ratwood-flavor-workshop' || value.version !== 1) throw Error('Unsupported backup format');
       incomingCharacters = {};
       if (value.characters !== undefined) for (const [name, saved] of Object.entries(validCharacters({ active: '', others: value.characters }).others)) incomingCharacters[name.slice(0, 40)] = saved;
+      // templates and gradient presets are only added, never replaced
+      incomingExtras = {
+        templates: (Array.isArray(value.templates) ? value.templates : []).filter(t => t && typeof t.name === 'string' && typeof t.text === 'string' && !mine.some(m => m.name === t.name)).slice(0, 30),
+        gradients: (Array.isArray(value.gradients) ? value.gradients : []).filter(g => Array.isArray(g) && g.length === 2 && g.every(c => /^[0-9A-F]{6}$/.test(c)) && !myGradients.some(m => m.join() === g.join())).slice(0, 20)
+      };
       return readSaved(JSON.stringify(value.drafts));
     }
     return readSaved(text);
@@ -583,14 +588,15 @@
         $('import-' + tab).checked = false;
       }
       $('import-preview').hidden = false;
-      $('backup-status').textContent = 'Preview ready. Select only the drafts you want to replace, then choose Replace selected drafts.';
+      const extra = [incomingExtras.templates.length && `${incomingExtras.templates.length} template(s)`, incomingExtras.gradients.length && `${incomingExtras.gradients.length} gradient(s)`].filter(Boolean).join(' and ');
+      $('backup-status').textContent = 'Preview ready. Select only the drafts you want to replace, then choose Replace selected drafts.' + (extra ? ` The backup also has ${extra} you do not have yet; they are added when you apply.` : '');
     } catch {
       $('backup-status').textContent = 'This is not a supported draft backup. No drafts were changed.';
     }
   }
   $('export-drafts').addEventListener('click', () => {
     const saved = currentDrafts();
-    const text = JSON.stringify({ format: 'ratwood-flavor-workshop', version: 1, exportedAt: new Date().toISOString(), character: characters.active, drafts: Object.fromEntries(Object.keys(drafts).map(tab => [tab, saved[tab]])), characters: characters.others }, null, 2);
+    const text = JSON.stringify({ format: 'ratwood-flavor-workshop', version: 1, exportedAt: new Date().toISOString(), character: characters.active, drafts: Object.fromEntries(Object.keys(drafts).map(tab => [tab, saved[tab]])), characters: characters.others, templates: mine, gradients: myGradients, recentColors: recent }, null, 2);
     $('import-text').value = text;
     incoming = null;
     $('import-preview').hidden = true;
@@ -624,7 +630,12 @@
   });
   $('apply-import').addEventListener('click', () => {
     const chosen = Object.keys(drafts).filter(tab => $('import-' + tab).checked);
-    if (!incoming || !chosen.length) { $('backup-status').textContent = 'Preview a backup and select at least one draft first.'; return; }
+    const extras = incoming ? incomingExtras.templates.length + incomingExtras.gradients.length : 0;
+    if (!incoming || (!chosen.length && !extras)) { $('backup-status').textContent = 'Preview a backup and select at least one draft first.'; return; }
+    if (extras) {
+      mine = [...mine, ...incomingExtras.templates].slice(-30); keep(mineKey, mine); renderDecor();
+      myGradients = [...myGradients, ...incomingExtras.gradients].slice(0, 20); keep(gradientKey, myGradients); renderGradients();
+    }
     const previous = currentDrafts();
     const snapshot = JSON.stringify(previous);
     sessionSnapshots.push(snapshot);
@@ -658,7 +669,7 @@
     } else added.length = 0;
     showActiveDraft(); refreshSnapshots();
     incoming = null; $('import-preview').hidden = true;
-    $('backup-status').textContent = `${chosen.length} draft(s) replaced${added.length ? `; ${added.length} other character(s) added` : ''}. ${storageAvailable ? 'Saved; a safety snapshot is available below.' : 'Session only: export your drafts before closing. A safety snapshot remains available in this session.'}`;
+    $('backup-status').textContent = `${chosen.length} draft(s) replaced${added.length ? `; ${added.length} other character(s) added` : ''}${extras ? `; ${extras} template(s) and gradient(s) added` : ''}. ${storageAvailable ? 'Saved; a safety snapshot is available below.' : 'Session only: export your drafts before closing. A safety snapshot remains available in this session.'}`;
   });
   // Characters: the open one stays under storageKey exactly as before; the others wait whole in their own key.
   const charactersKey = storageKey + '-characters';

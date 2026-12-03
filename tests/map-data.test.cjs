@@ -56,7 +56,8 @@ test('passages lead to a real tile of the same map, or are marked as leading off
 test('item search points at real items and tiles, with a chance for each spot',()=>{
   const items=JSON.parse(fs.readFileSync(path.join(dir,'items.json'),'utf8'));
   assert.ok(items.items.length>100);
-  assert.ok(items.items.every(([name,p])=>name&&p.startsWith('/obj/item')&&!/sexcon/i.test(p)));
+  assert.ok(items.items.every(([name,p,adult])=>name&&/^\/(obj\/item|mob\/living)/.test(p)&&!/sexcon/i.test(p)&&(adult===undefined||adult===1)));
+  assert.ok(items.items.some(([,p])=>p.startsWith('/mob/living')),'creatures are searchable');
   for(const [name,flat] of Object.entries(items.maps)){
     const m=index.maps[name];
     assert.equal(flat.length%6,0,name);
