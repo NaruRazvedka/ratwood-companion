@@ -132,11 +132,22 @@ test('equipment, machines and construction recipes use actual source identities'
   assert.ok(declarations.filter(r=>!r.outputName).length<25,'A missing source subtree must not silently hide hundreds of craftable outputs.');
 });
 
+const normalizedTitle=title=>require('../core.js').normalize(title).split(' ').filter(Boolean);
 test('classic-script detail bundles reproduce the public topics without runtime fetch',()=>{
   const index=require('../search.js'),context={};
   vm.createContext(context);
   for(const file of new Set(Object.values(index.detailBundles)))vm.runInContext(fs.readFileSync(path.join(root,file),'utf8'),context);
   assert.equal(Object.keys(context.GUIDE_TOPIC_DETAILS).length,index.topics.length);
-  for(const t of index.topics){assert.ok(t.searchKey);assert.ok(t.recipeProfile);assert.equal(context.GUIDE_TOPIC_DETAILS[t.id].title,t.title);}
+  vm.runInContext(fs.readFileSync(path.join(root,'search-keys.js'),'utf8'),context);
+  assert.equal(context.GUIDE_SEARCH_KEYS.length,index.topics.length);
+  const core=require('../core.js'),indexed=core.indexTopics(index.topics);
+  index.topics.forEach((t,i)=>{
+    assert.equal(context.GUIDE_TOPIC_DETAILS[t.id].title,t.title);
+    assert.equal(index.detailBundles[t.id],'details/'+t.id.replace(/[^a-z0-9]/gi,'').slice(-1).toLowerCase()+'.js');
+    // a profile left out of the index must be the one the app works out for itself
+    if(!t.recipeProfile)assert.deepEqual(core.recipeProfile(t),core.recipeProfile(context.GUIDE_TOPIC_DETAILS[t.id]),t.title);
+    for(const word of normalizedTitle(t.title))assert.ok(context.GUIDE_SEARCH_KEYS[i].includes(word),t.title);
+    assert.ok(indexed[i].searchKey.includes(core.normalize(t.title)),'searchable by name before the full words load');
+  });
   assert.ok(fs.statSync(path.join(root,'search.js')).size<fs.statSync(path.join(root,'data.js')).size);
 });

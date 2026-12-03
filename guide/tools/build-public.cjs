@@ -29,6 +29,7 @@ function sanitize(data){
   clone.counts={topics:clone.topics.length,guides:clone.topics.filter(t=>t.section==='guides').length};
   return clone;
 }
+const bucketOf=id=>id.replace(/[^a-z0-9]/gi,'').slice(-1).toLowerCase()||'0';
 function writeBundles(data){
   const hash=require('node:crypto').createHash('sha256').update(JSON.stringify(data));
   for(const asset of ['app.js','core.js','styles.css','scenario-tools.js','tools-ui.js','tools.css'])if(fs.existsSync(path.join(root,asset)))hash.update(fs.readFileSync(path.join(root,asset)));
@@ -40,23 +41,28 @@ function writeBundles(data){
     fs.writeFileSync(file,html);
   }
   const core=require('../core.js'),buckets=new Map(),summary=structuredClone(data);
-  summary.detailBundles={};
+  // the index carries only what search, browse and tiles read; the page opens its full record from details/
+  for(const key of ['currentCoverage','cookbookCoverage','referenceMigrations'])delete summary[key];
+  const keys=[]; // full-text search words, in topic order; search-keys.js loads after the first paint
   summary.topics=data.topics.map(t=>{
-    const bucket=t.id.replace(/[^a-z0-9]/gi,'').slice(-1).toLowerCase()||'0';
-    const filename='details/'+bucket+'.js';
+    const filename='details/'+bucketOf(t.id)+'.js';
     if(!buckets.has(filename))buckets.set(filename,{});
-    buckets.get(filename)[t.id]=t;summary.detailBundles[t.id]=filename;
+    buckets.get(filename)[t.id]=t;
     const out={};for(const field of ['id','title','kind','section','category','summary','aliases','sprite','status','availability','adult'])if(t[field]!==undefined)out[field]=t[field];
     out.browseTags=core.itemTags(t);
-    out.searchKey=[...new Set(core.indexTopics([t])[0].searchKey.split(' '))].join(' ');
-    out.recipeProfile=core.recipeProfile(t);out.detailLoaded=false;
-    if(t.itemInfo?.description)out.itemInfo={description:t.itemInfo.description};
+    // search matches each word as a substring, so a word inside another word of the same key adds nothing
+    const words=[...new Set(core.indexTopics([t])[0].searchKey.split(' '))];
+    keys.push(words.filter(w=>!words.some(o=>o!==w&&o.includes(w))).join(' '));
+    if(t.itemInfo?.description?.text)out.itemInfo={description:{text:t.itemInfo.description.text}};
+    const profile=core.recipeProfile(t);
+    if(JSON.stringify(profile)!==JSON.stringify(core.recipeProfile(out)))out.recipeProfile=profile; // the app works out the rest itself
     return out;
   });
   const dir=path.join(root,'details');fs.mkdirSync(dir,{recursive:true});
   for(const [file,topics] of buckets)fs.writeFileSync(path.join(root,file),`/* Generated public topic details. */\nObject.assign(globalThis.GUIDE_TOPIC_DETAILS||(globalThis.GUIDE_TOPIC_DETAILS={}),${JSON.stringify(topics)});\n`);
-  fs.writeFileSync(path.join(root,'search.js'),`/* Generated public search index. */\n(function(root){const data=${JSON.stringify(summary)};if(typeof module!=='undefined'&&module.exports)module.exports=data;root.GUIDE_DATA=data;})(globalThis);\n`);
-  return {topics:data.topics.length,bundles:buckets.size,searchBytes:fs.statSync(path.join(root,'search.js')).size};
+  fs.writeFileSync(path.join(root,'search.js'),`/* Generated public search index. */\n(function(root){const data=${JSON.stringify(summary)};const bucketOf=${bucketOf};data.detailBundles={};for(const t of data.topics){data.detailBundles[t.id]='details/'+bucketOf(t.id)+'.js';t.detailLoaded=false;}if(typeof module!=='undefined'&&module.exports)module.exports=data;root.GUIDE_DATA=data;})(globalThis);\n`);
+  fs.writeFileSync(path.join(root,'search-keys.js'),`/* Generated full-text search words, in search.js topic order. */\nglobalThis.GUIDE_SEARCH_KEYS=${JSON.stringify(keys)};\n`);
+  return {topics:data.topics.length,bundles:buckets.size,searchBytes:fs.statSync(path.join(root,'search.js')).size,keyBytes:fs.statSync(path.join(root,'search-keys.js')).size};
 }
 function main(){
   const seed=path.join(root,'sources/public-seed.json');

@@ -74,6 +74,22 @@
     $('empty-preview').hidden = text.length !== 0;
     $('count').textContent = `${count} bytes`;
     $('preview-tab').textContent = labels[active];
+    const dim = dimColors(text);
+    $('dim-colors').hidden = !dim.length;
+    $('dim-count').textContent = `${dim.length} ${dim.length === 1 ? 'color is' : 'colors are'} hard to read on the black examine window.`;
+  }
+  // WCAG contrast against the game window's black; 3:1 lets the game's own red headings pass
+  function readable(hex) {
+    const luminance = [0, 2, 4].map(i => parseInt(hex.slice(i, i + 2), 16) / 255)
+      .map(c => c <= .04045 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4).reduce((sum, c, i) => sum + c * [.2126, .7152, .0722][i], 0);
+    return (luminance + .05) / .05 >= 3;
+  }
+  function dimColors(text) { return [...new Set([...text.matchAll(/-=([0-9a-f]{6})/gi)].map(m => m[1].toUpperCase()))].filter(hex => !readable(hex)); }
+  function brighten(hex) {
+    let out = hex;
+    // mixing toward white in small steps keeps the hue and stops at the first readable shade
+    for (let t = .05; !readable(out) && t <= 1; t += .05) out = [0, 2, 4].map(i => { const c = parseInt(hex.slice(i, i + 2), 16); return Math.round(c + (255 - c) * t).toString(16).padStart(2, '0'); }).join('').toUpperCase();
+    return out;
   }
   function commit(inputType = '') {
     const history = histories[active];
@@ -116,6 +132,13 @@
     } else rememberSelection();
   });
   editor.addEventListener('input', event => commit(event.inputType));
+  $('brighten-colors').addEventListener('click', () => {
+    if (editor.value !== drafts[active]) showActiveDraft();
+    const value = editor.value.replace(/-=([0-9a-f]{6})/gi, (all, hex) => readable(hex) ? all : '-=' + brighten(hex.toUpperCase()));
+    if (value === editor.value) return;
+    editor.setRangeText(value, 0, editor.value.length);
+    commit();
+  });
   editor.addEventListener('select', rememberSelection);
   editor.addEventListener('keyup', rememberSelection);
   editor.addEventListener('pointerup', rememberSelection);
@@ -519,7 +542,7 @@
   });
   const backupKey = storageKey + '-backups';
   const sessionSnapshots = [];
-  let snapshotChoices = [], incoming = null;
+  let snapshotChoices = [], incoming = null, incomingCharacters = {};
   function currentDrafts() {
     let saved = {};
     if (storageAvailable) {
@@ -529,9 +552,12 @@
     return { ...drafts, ...saved, [active]: drafts[active], activeTab: active };
   }
   function readImport(text) {
+    incomingCharacters = {};
     const value = JSON.parse(text);
     if (value?.format !== undefined) {
       if (value.format !== 'ratwood-flavor-workshop' || value.version !== 1) throw Error('Unsupported backup format');
+      incomingCharacters = {};
+      if (value.characters !== undefined) for (const [name, saved] of Object.entries(validCharacters({ active: '', others: value.characters }).others)) incomingCharacters[name.slice(0, 40)] = saved;
       return readSaved(JSON.stringify(value.drafts));
     }
     return readSaved(text);
@@ -564,7 +590,7 @@
   }
   $('export-drafts').addEventListener('click', () => {
     const saved = currentDrafts();
-    const text = JSON.stringify({ format: 'ratwood-flavor-workshop', version: 1, exportedAt: new Date().toISOString(), drafts: Object.fromEntries(Object.keys(drafts).map(tab => [tab, saved[tab]])) }, null, 2);
+    const text = JSON.stringify({ format: 'ratwood-flavor-workshop', version: 1, exportedAt: new Date().toISOString(), character: characters.active, drafts: Object.fromEntries(Object.keys(drafts).map(tab => [tab, saved[tab]])), characters: characters.others }, null, 2);
     $('import-text').value = text;
     incoming = null;
     $('import-preview').hidden = true;
@@ -624,10 +650,78 @@
       history.index++;
     }
     backedUp = true;
+    const added = Object.keys(incomingCharacters).filter(name => name && name !== characters.active && !Object.hasOwn(characters.others, name));
+    if (added.length && !$('character-bar').hidden) {
+      const next = { ...characters, others: { ...characters.others } };
+      for (const name of added) next.others[name] = incomingCharacters[name];
+      try { localStorage.setItem(charactersKey, JSON.stringify(next)); characters = next; renderCharacters(); } catch { added.length = 0; }
+    } else added.length = 0;
     showActiveDraft(); refreshSnapshots();
     incoming = null; $('import-preview').hidden = true;
-    $('backup-status').textContent = `${chosen.length} draft(s) replaced. ${storageAvailable ? 'Saved; a safety snapshot is available below.' : 'Session only: export your drafts before closing. A safety snapshot remains available in this session.'}`;
+    $('backup-status').textContent = `${chosen.length} draft(s) replaced${added.length ? `; ${added.length} other character(s) added` : ''}. ${storageAvailable ? 'Saved; a safety snapshot is available below.' : 'Session only: export your drafts before closing. A safety snapshot remains available in this session.'}`;
   });
+  // Characters: the open one stays under storageKey exactly as before; the others wait whole in their own key.
+  const charactersKey = storageKey + '-characters';
+  let characters = { active: 'My character', others: {} };
+  function validCharacters(value) {
+    if (!value || typeof value.active !== 'string' || !value.others || typeof value.others !== 'object' || Array.isArray(value.others)) throw Error('Invalid characters');
+    for (const saved of Object.values(value.others)) readSaved(JSON.stringify(saved));
+    return value;
+  }
+  try { const text = localStorage.getItem(charactersKey); if (text !== null) characters = validCharacters(JSON.parse(text)); }
+  catch { $('character-bar').hidden = true; } // never overwrite a store we could not read
+  if (!storageAvailable) $('character-bar').hidden = true;
+  function renderCharacters() {
+    const names = [characters.active, ...Object.keys(characters.others)].sort((a, b) => a.localeCompare(b));
+    $('character').replaceChildren(...names.map(name => Object.assign(document.createElement('option'), { value: name, textContent: name, selected: name === characters.active })));
+    $('delete-character').disabled = names.length < 2;
+  }
+  function keepSnapshot(text) {
+    sessionSnapshots.push(text);
+    try { const backups = JSON.parse(localStorage.getItem(backupKey) || '[]'); if (Array.isArray(backups) && backups.at(-1) !== text) { backups.push(text); localStorage.setItem(backupKey, JSON.stringify(backups.slice(-10))); } } catch {}
+  }
+  function openCharacter(name, saved, keepCurrent = true) {
+    const current = currentDrafts(); delete current.activeTab;
+    const others = { ...characters.others };
+    if (keepCurrent) others[characters.active] = current; else keepSnapshot(JSON.stringify(current));
+    delete others[name];
+    const next = { active: name, others };
+    const fresh = Object.fromEntries(Object.keys(drafts).map(tab => [tab, saved?.[tab] || '']));
+    const text = JSON.stringify({ ...fresh, activeTab: active });
+    try {
+      // the character list is written first, so a failure part-way leaves a copy rather than a loss
+      localStorage.setItem(charactersKey, JSON.stringify(next));
+      localStorage.setItem(storageKey, text);
+    } catch {
+      $('save-status').textContent = 'Could not switch characters: browser storage is unavailable. Nothing was changed.';
+      return;
+    }
+    characters = next;
+    for (const tab of Object.keys(drafts)) { drafts[tab] = fresh[tab]; histories[tab] = { entries: [{ value: fresh[tab], start: 0, end: 0 }], index: 0 }; }
+    startupSnapshot = text; backedUp = false;
+    renderCharacters(); showActiveDraft(); refreshSnapshots();
+    $('save-status').textContent = `${name} open · all drafts saved`;
+  }
+  function askName(title, current = '') {
+    const name = (window.prompt(title, current) ?? '').trim().slice(0, 40);
+    if (!name || name === current) return null;
+    if (name === characters.active || Object.hasOwn(characters.others, name)) { $('save-status').textContent = `There is already a character called ${name}.`; return null; }
+    return name;
+  }
+  $('character').addEventListener('change', () => { const name = $('character').value; if (name !== characters.active) openCharacter(name, characters.others[name]); });
+  $('new-character').addEventListener('click', () => { const name = askName('Name the new character'); if (name) openCharacter(name, null); else renderCharacters(); });
+  $('rename-character').addEventListener('click', () => {
+    const name = askName('Rename this character', characters.active); if (!name) return;
+    const next = { ...characters, active: name };
+    try { localStorage.setItem(charactersKey, JSON.stringify(next)); characters = next; renderCharacters(); }
+    catch { $('save-status').textContent = 'Could not rename: browser storage is unavailable.'; }
+  });
+  $('delete-character').addEventListener('click', () => {
+    const [other] = Object.keys(characters.others).sort((a, b) => a.localeCompare(b));
+    if (!other || !window.confirm(`Delete ${characters.active}? Its drafts stay in Earlier snapshots under Backups.`)) return;
+    openCharacter(other, characters.others[other], false);
+  });
+  renderCharacters();
   refreshSnapshots();
   updateGradientSwatch();
   showActiveDraft();

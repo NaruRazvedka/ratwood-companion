@@ -352,7 +352,7 @@
       showAdult=on;try{storage.setItem(adultKey,on?'on':'off');}catch{}
       state.family='';panels.forEach(p=>p.refresh());
     }
-    const panel={refresh:render,navigate,home,restore};panels.add(panel);
+    const panel={refresh:render,navigate,home,restore,query:()=>state.query};panels.add(panel);
     host.addEventListener('error',event=>{const img=event.target,icon=img.dataset?.spriteFallback;if(!icon)return;delete img.dataset.spriteFallback;img.src=new URL('assets/icons/'+icon+'.svg',location.href).href;img.alt=(iconNames[icon]||'Item')+' guide icon';img.title='Game sprite unavailable · guide icon';img.classList.add('liquid-icon');},true);
     q('input').addEventListener('input',event=>{request++;state.family='';state.query=event.target.value;state.id='';state.category='';state.limit=96;clearRoute();render();quickIndex=-1;showQuick();});
     const quick=q('.quick-results');
@@ -430,6 +430,10 @@
   const floating=core.floatingController({pip:window.documentPictureInPicture,openPopup:()=>window.open('','ratwood-guide-reference','popup,width=460,height=720,resizable=yes,scrollbars=yes'),mount:mountFloating,status:notice,inline:id=>{document.body.classList.add('compact-inline');if(id)mainPanel.navigate(id);}});
   const hashId=()=>{try{return new URLSearchParams(location.hash.slice(1)).get('topic')||'';}catch{return '';}};
   mainPanel=mount(document,document.getElementById('app'),{initial:hashId()});
+  // full-text search words arrive after the first paint; until then search matches names, aliases and summaries
+  const keys=document.createElement('script');keys.src=new URL('search-keys.js'+(data.contentVersion?'?v='+data.contentVersion:''),location.href).href;
+  keys.onload=()=>{const list=globalThis.GUIDE_SEARCH_KEYS||[];topics.forEach((t,i)=>{if(!list[i])return;t.searchKey=list[i];const live=byId.get(t.id);if(live)live.searchKey=list[i];});for(const p of panels)if(p.query())p.refresh();};
+  document.head.append(keys);
   const version=document.querySelector('.site-footer span');if(version&&data.currentSource)version.textContent=`Source ${data.currentSource.revision.slice(0,10)} · Reviewed ${data.currentSource.reviewed}`;
   document.querySelector('.wordmark')?.addEventListener('click',event=>{if(event.ctrlKey||event.metaKey||event.shiftKey)return;event.preventDefault();history.pushState?.(null,'',location.pathname+location.search);mainPanel.home({start:true});});
   document.querySelector('.skip')?.addEventListener('click',event=>{event.preventDefault();const content=document.getElementById('guide-content');content?.focus();content?.scrollIntoView({block:'start'});});
