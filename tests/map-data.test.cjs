@@ -38,5 +38,7 @@ test('every level decodes and points only at real stacks, sprites and zones',()=
     assert.ok(lv.sprite.every(s=>s<index.sprites.length),where+': sprite index');
     assert.ok(lv.areas.every(a=>a<=m.areas.length),where+': zone index');
     assert.equal(lv.lightXY.length/2,lv.lightColor.length,where);
+    // lamps light up through brightness/bulb_colour, not light_outer_range: their warm default colour must be present
+    assert.ok(lv.lightColor.some(c=>c===0xf9ad80ff),where+': lamp light');
   });
 });

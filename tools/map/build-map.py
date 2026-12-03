@@ -332,6 +332,22 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
     def seeded(x, y, z, salt, n):
         return int(hashlib.md5(f'{name}{x},{y},{z}{salt}'.encode()).hexdigest()[:8], 16) % n
 
+    def light_of(atom):
+        """(range, power, colour) an atom shines with once the round has started."""
+        path = atom[0]
+        if istype(path, '/obj/machinery/light'):
+            # lamps switch on in Initialize (seton) unless burnt out or broken, then set_light(brightness, ..., bulb_power, colour)
+            if values.number(var(atom, 'status')) or 0:
+                return 0, 0, None
+            power = values.number(var(atom, 'bulb_power'))
+            return (values.number(var(atom, 'brightness')) or 0, 1 if power is None else power,
+                    values.color(var(atom, 'color')) or values.color(var(atom, 'bulb_colour')) or 'ffffffff')
+        if istype(path, '/obj/item/flashlight') and not (values.number(var(atom, 'on')) or 0):
+            return 0, 0, None  # an unlit torch or lantern lying about
+        power = values.number(var(atom, 'light_power'))
+        return (values.number(var(atom, 'light_outer_range')) or values.number(var(atom, 'light_range')) or 0,
+                1 if power is None else power, values.color(var(atom, 'light_color')) or 'ffffffff')
+
     def settle(atom, x, y, z):
         """Atoms that delete themselves on load ("random herb", "random gem") are never seen: draw one of the
         types they create instead, or nothing."""
@@ -473,12 +489,10 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
                 instances = []
                 for k, atom in enumerate([turf] + objs):
                     is_turf = k == 0
-                    lr = values.number(var(atom, 'light_outer_range')) or values.number(var(atom, 'light_range')) or 0
-                    lp = values.number(var(atom, 'light_power'))
-                    lp = 1 if lp is None else lp
+                    lr, lp, lc = light_of(atom)
                     if lr >= 1 and lp > 0:
                         lights.append((x, y, lr, values.number(var(atom, 'light_inner_range')) or 0, lp,
-                                       values.color(var(atom, 'light_color')) or 'ffffffff', values.number(var(atom, 'light_falloff_curve')) or 3))
+                                       lc, values.number(var(atom, 'light_falloff_curve')) or 3))
                     if not is_turf and (HIDDEN.match(atom[0]) or '/helpers/' in (values.string(var(atom, 'icon')) or '') or (values.number(var(atom, 'invisibility')) or 0) > 0):
                         continue
                     for icon, state, direction, dx, dy, layer, plane, color in appearance(atom, x, y, z, is_turf):
