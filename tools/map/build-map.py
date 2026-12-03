@@ -439,8 +439,11 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
         if is_turf and istype(path, '/turf/open/water'):
             # the water itself is two tinted overlays the turf makes in Initialize
             level, tint, over = int(values.number(var(atom, 'water_level')) or 1), values.color(var(atom, 'water_color')) or '6a9295ff', ('/obj/effect/overlay/water', {})
+            # rivers swap in flowing overlays that face the way the current runs
+            river = istype(path, '/turf/open/water/river')
             for part in ('bottom', 'top'):
-                out.append(('icons/turf/newwater.dmi', f'{part}{level}', 2, 0, 0, values.number(var(over, 'layer')) or 4, values.number(var(over, 'plane')) or 0, tint))
+                state_ = ('riverbot' if part == 'bottom' else 'rivertop') if river else f'{part}{level}'
+                out.append(('icons/turf/newwater.dmi', state_, direction if river else 2, 0, 0, values.number(var(over, 'layer')) or 4, values.number(var(over, 'plane')) or 0, tint))
         smooth = int(values.number(var(atom, 'smooth')) or 0)
         if smooth & 3:
             adj = adjacencies(atom, is_turf, x, y, z)

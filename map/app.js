@@ -19,7 +19,7 @@
   try { index = await (await fetch('data/index.json')).json(); }
   catch { status('The map data could not be loaded.'); return; }
 
-  const state = { map: Object.keys(index.maps)[0], z: 0, light: 'day', show: { objects: true, creatures: false, below: true, zones: false, names: true, links: true, motion: !matchMedia('(prefers-reduced-motion: reduce)').matches }, cx: 0, cy: 0, zoom: 1 };
+  const state = { map: Object.keys(index.maps)[0], z: 0, light: 'day', show: { objects: true, creatures: false, below: true, zones: false, names: true, links: true, motion: true }, cx: 0, cy: 0, zoom: 1 };
   readHash();
 
   // ---------- GL ----------
