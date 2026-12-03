@@ -1,4 +1,11 @@
 {
+ "/obj/item/clothing/gloves/roguetown/fingerless_leather/muffle_matthios": {
+  "stats": {},
+  "traits": [
+   "TRAIT_SILENT_LOCKPICK"
+  ],
+  "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L751"
+ },
  "/obj/item/clothing/head/inqarticles/blackbag": {
   "stats": {},
   "traits": [
@@ -19,14 +26,14 @@
   "traits": [
    "TRAIT_BITERHELM"
   ],
-  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1348"
+  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1352"
  },
  "/obj/item/clothing/head/roguetown/helmet/heavy/jar": {
   "stats": {},
   "traits": [
    "TRAIT_THROWINGARM"
   ],
-  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1570"
+  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1574"
  },
  "/obj/item/clothing/head/roguetown/helmet/heavy/mimic": {
   "stats": {
@@ -34,7 +41,7 @@
    "Constitution": -5
   },
   "traits": [],
-  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1536"
+  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1540"
  },
  "/obj/item/clothing/head/roguetown/helmet/heavy/pestran": {
   "stats": {},
@@ -48,7 +55,7 @@
   "traits": [
    "TRAIT_BITERHELM"
   ],
-  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1086"
+  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1090"
  },
  "/obj/item/clothing/mask/rogue/facemask/prisoner": {
   "stats": {},
@@ -107,7 +114,7 @@
    "TRAIT_PACIFISM",
    "TRAIT_SPELLCOCKBLOCK"
   ],
-  "source": "code/modules/clothing/rogueclothes/neck.dm#L1126"
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L1139"
  },
  "/obj/item/clothing/neck/roguetown/dragon_scale": {
   "stats": {
@@ -119,14 +126,14 @@
    "TRAIT_IGNOREDAMAGESLOWDOWN",
    "TRAIT_PSYCHOSIS"
   ],
-  "source": "code/modules/clothing/rogueclothes/neck.dm#L1194"
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L1207"
  },
  "/obj/item/clothing/neck/roguetown/luckcharm": {
   "stats": {
    "Fortune": 1
   },
   "traits": [],
-  "source": "code/modules/clothing/rogueclothes/neck.dm#L976"
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L989"
  },
  "/obj/item/clothing/neck/roguetown/psicross/malum/secret": {
   "stats": {
@@ -138,14 +145,14 @@
    "TRAIT_FORGEBLESSED",
    "TRAIT_SMITHING_EXPERT"
   ],
-  "source": "code/modules/clothing/rogueclothes/neck.dm#L1016"
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L1029"
  },
  "/obj/item/clothing/neck/roguetown/psicross/silver": {
   "stats": {},
   "traits": [
    "TRAIT_WORN_SILVER_PSICROSS"
   ],
-  "source": "code/modules/clothing/rogueclothes/neck.dm#L716"
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L729"
  },
  "/obj/item/clothing/neck/roguetown/psicross/weeping": {
   "stats": {
@@ -160,7 +167,7 @@
    "TRAIT_STRENGTH_UNCAPPED",
    "TRAIT_STRONGKICK"
   ],
-  "source": "code/modules/clothing/rogueclothes/neck.dm#L1058"
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L1071"
  },
  "/obj/item/clothing/ring/dragon_ring": {
   "stats": {
@@ -220,6 +227,14 @@
   ],
   "source": "code/modules/clothing/rogueclothes/rings.dm#L490"
  },
+ "/obj/item/clothing/shoes/roguetown/boots/muffle_matthios": {
+  "stats": {},
+  "traits": [
+   "TRAIT_LIGHT_STEP",
+   "TRAIT_SILENT_FOOTSTEPS"
+  ],
+  "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L768"
+ },
  "/obj/item/clothing/suit/roguetown/armor/manual": {
   "stats": {},
   "traits": [
@@ -233,14 +248,14 @@
    "Speed": -1
   },
   "traits": [],
-  "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L747"
+  "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L750"
  },
  "/obj/item/clothing/suit/roguetown/shirt/robe/monk/holy": {
   "stats": {},
   "traits": [
    "TRAIT_MONK_ROBE"
   ],
-  "source": "code/modules/clothing/rogueclothes/robes.dm#L103"
+  "source": "code/modules/clothing/rogueclothes/robes.dm#L104"
  },
  "/obj/item/clothing/suit/roguetown/shirt/robe/priest": {
   "stats": {},

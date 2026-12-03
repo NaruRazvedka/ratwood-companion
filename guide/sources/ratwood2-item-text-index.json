@@ -272,6 +272,10 @@
     "file": "sources/ratwood-current/code/__DEFINES/dcs/signals/signals_spell.dm"
   },
   {
+    "path": "code/__DEFINES/dcs/signals/signals_subsystem.dm",
+    "file": "sources/ratwood-current/code/__DEFINES/dcs/signals/signals_subsystem.dm"
+  },
+  {
     "path": "code/__DEFINES/dcs/signals/signals_tgui.dm",
     "file": "sources/ratwood-current/code/__DEFINES/dcs/signals/signals_tgui.dm"
   },
@@ -1504,6 +1508,10 @@
     "file": "sources/ratwood-current/code/game/objects/items/granters.dm"
   },
   {
+    "path": "code/game/objects/items/holster_component.dm",
+    "file": "sources/ratwood-current/code/game/objects/items/holster_component.dm"
+  },
+  {
     "path": "code/game/objects/items/hourglass.dm",
     "file": "sources/ratwood-current/code/game/objects/items/hourglass.dm"
   },
@@ -2088,6 +2096,10 @@
     "file": "sources/ratwood-current/code/game/objects/structures/beds_chairs/roguechair.dm"
   },
   {
+    "path": "code/game/objects/structures/beds_chairs/silk_bed.dm",
+    "file": "sources/ratwood-current/code/game/objects/structures/beds_chairs/silk_bed.dm"
+  },
+  {
     "path": "code/game/objects/structures/crates_lockers/closets.dm",
     "file": "sources/ratwood-current/code/game/objects/structures/crates_lockers/closets.dm"
   },
@@ -2206,6 +2218,10 @@
   {
     "path": "code/game/objects/structures/plasticflaps.dm",
     "file": "sources/ratwood-current/code/game/objects/structures/plasticflaps.dm"
+  },
+  {
+    "path": "code/game/objects/structures/rescue_cocoon.dm",
+    "file": "sources/ratwood-current/code/game/objects/structures/rescue_cocoon.dm"
   },
   {
     "path": "code/game/objects/structures/roguetent.dm",
@@ -6072,6 +6088,10 @@
     "file": "sources/ratwood-current/code/modules/spells/spell_types/divine/projectiles_single/divine_blast.dm"
   },
   {
+    "path": "code/modules/spells/spell_types/divine/projectiles_single/psydonite_blast.dm",
+    "file": "sources/ratwood-current/code/modules/spells/spell_types/divine/projectiles_single/psydonite_blast.dm"
+  },
+  {
     "path": "code/modules/spells/spell_types/divine/projectiles_single/unholy_blast.dm",
     "file": "sources/ratwood-current/code/modules/spells/spell_types/divine/projectiles_single/unholy_blast.dm"
   },
@@ -7584,16 +7604,16 @@
     "file": "sources/ratwood-current/modular_azurepeak/code/game/objects/items/donator_modkit.dm"
   },
   {
-    "path": "modular_azurepeak/code/game/objects/items/holster_component.dm",
-    "file": "sources/ratwood-current/modular_azurepeak/code/game/objects/items/holster_component.dm"
-  },
-  {
     "path": "modular_azurepeak/code/game/objects/items/hurlstrap.dm",
     "file": "sources/ratwood-current/modular_azurepeak/code/game/objects/items/hurlstrap.dm"
   },
   {
     "path": "modular_azurepeak/code/game/objects/items/magic_staffs.dm",
     "file": "sources/ratwood-current/modular_azurepeak/code/game/objects/items/magic_staffs.dm"
+  },
+  {
+    "path": "modular_azurepeak/code/game/objects/items/matthios_tools.dm",
+    "file": "sources/ratwood-current/modular_azurepeak/code/game/objects/items/matthios_tools.dm"
   },
   {
     "path": "modular_azurepeak/code/game/objects/items/mercmedals.dm",

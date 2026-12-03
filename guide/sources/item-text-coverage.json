@@ -6017,28 +6017,28 @@
     "title": "Wooden Left Arm",
     "type": "/obj/item/bodypart/l_arm/prosthetic/woodleft",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-3d09d245ffd3",
     "title": "Wooden Left Leg",
     "type": "/obj/item/bodypart/l_leg/prosthetic",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-4565cce440ad",
     "title": "Wooden Right Arm",
     "type": "/obj/item/bodypart/r_arm/prosthetic/woodright",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-3dbe2f7b10f4",
     "title": "Wooden Right Leg",
     "type": "/obj/item/bodypart/r_leg/prosthetic",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-233689d4d2d4",
@@ -16173,7 +16173,7 @@
     "id": "prep-a8f2548fc8c2",
     "title": "Greatweapon Strap",
     "type": "/obj/item/rogueweapon/scabbard/gwstrap",
-    "status": "empty",
+    "status": "description",
     "mechanics": 0
   },
   {
@@ -21011,7 +21011,7 @@
     "title": "Limb",
     "type": "/obj/item/bodypart/head",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-71a9db011775",
@@ -21277,35 +21277,35 @@
     "title": "Head",
     "type": "/obj/item/bodypart/head/filled",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-92d18e862a8f",
     "title": "Left Arm",
     "type": "/obj/item/bodypart/l_arm",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-bb05b7f927cd",
     "title": "Left Leg",
     "type": "/obj/item/bodypart/l_leg",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-3752a3b03774",
     "title": "Right Arm",
     "type": "/obj/item/bodypart/r_arm",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-7c02ab831699",
     "title": "Right Leg",
     "type": "/obj/item/bodypart/r_leg",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-c31353bed1db",
@@ -21525,11 +21525,32 @@
     "mechanics": 0
   },
   {
+    "id": "prep-f447dfa9a7f3",
+    "title": "Psydonic Tomahawk",
+    "type": "/obj/item/rogueweapon/stoneaxe/handaxe/psy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-15df57d184af",
+    "title": "Psydonic Arming Sword",
+    "type": "/obj/item/rogueweapon/sword/psy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "prep-17c7046c7678",
     "title": "Mince",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince",
     "status": "description",
     "mechanics": 6
+  },
+  {
+    "id": "prep-f57356bf39c0",
+    "title": "ENDURING Stone",
+    "type": "/obj/item/natural/stone/enduring",
+    "status": "description",
+    "mechanics": 0
   },
   {
     "id": "item-216efe008d1060",
@@ -22827,6 +22848,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-c5e45bd6cba47e",
+    "title": "Gilded Alchemical Canister",
+    "type": "/obj/item/matthios_canister",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-318ade8ae2b0a5",
     "title": "Oat Stalks",
     "type": "/obj/item/natural/chaff/oat",
@@ -22844,6 +22872,13 @@
     "id": "item-25ee33364df6e8",
     "title": "Towner's Contract Scroll",
     "type": "/obj/item/quest_writ/towner",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-43fd29d46f9e2c",
+    "title": "Heavy Bolt Pouch",
+    "type": "/obj/item/quiver/bolt/heavy",
     "status": "description",
     "mechanics": 0
   },
@@ -22956,6 +22991,13 @@
     "id": "handler-02b516f251ab30",
     "title": "Auto Shears",
     "type": "/obj/item/contraption/shears",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-e432fc88b9f46a",
+    "title": "Litany",
+    "type": "/obj/item/inqarticles/litany",
     "status": "description",
     "mechanics": 0
   },
@@ -23208,6 +23250,13 @@
     "id": "item-1b6730cfa69159",
     "title": "Surgical Tool",
     "type": "/obj/item/rogueweapon/surgery",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-100312d9a83988",
+    "title": "Gilded Chain",
+    "type": "/obj/item/rope/chain/matthios",
     "status": "description",
     "mechanics": 0
   },
@@ -24437,6 +24486,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-39945b5fca9ca4",
+    "title": "Pocket Sand",
+    "type": "/obj/item/impact_grenade/pocketsand",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-9de97c964cdc41",
     "title": "Lesser Prayer",
     "type": "/obj/item/melee/touch_attack/orison",
@@ -24605,6 +24661,27 @@
     "mechanics": 0
   },
   {
+    "id": "item-4328b7c0ed3663",
+    "title": "Vial of Firstlaw",
+    "type": "/obj/item/matthios_canister/firstlaw",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-56c9171249a738",
+    "title": "Vial of Goodnite Base",
+    "type": "/obj/item/matthios_canister/goodnite",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-44760524f0f51d",
+    "title": "Vial of Warsmith Base",
+    "type": "/obj/item/matthios_canister/warsmith",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-e57e10633b5c51",
     "title": "Lux Ripper",
     "type": "/obj/item/melee/touch_attack/lacrima",
@@ -24710,6 +24787,20 @@
     "mechanics": 0
   },
   {
+    "id": "item-e6b6b20ed638b0",
+    "title": "Vial of Goodnite",
+    "type": "/obj/item/alchserum/matthios_goodnite",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-2c194dc9ac6f84",
+    "title": "Vial of Warsmith",
+    "type": "/obj/item/alchserum/matthios_warsmith",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-3a977744dd8c1a",
     "title": "Porcelain Obelisk",
     "type": "/obj/item/carvedgem/porcelain/obelisk",
@@ -24755,6 +24846,13 @@
     "id": "item-f66a2f684bc2b9",
     "title": "Runelock Firearm",
     "type": "/obj/item/gun/ballistic/revolver/rune",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-d6132c24e4ee66",
+    "title": "Vial of Kingswine Base",
+    "type": "/obj/item/matthios_canister/kingswine",
     "status": "description",
     "mechanics": 0
   },
@@ -24948,6 +25046,20 @@
     "mechanics": 0
   },
   {
+    "id": "item-15b74070251aae",
+    "title": "Vial of Kingsfeast Base",
+    "type": "/obj/item/matthios_canister/kingsfeast",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-8ef6971844b470",
+    "title": "Vial of Lyfestruth Base",
+    "type": "/obj/item/matthios_canister/lyfestruth",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-9327086a679d1f",
     "title": "Partially Refined Clay",
     "type": "/obj/item/natural/clay/refined_partial",
@@ -24979,6 +25091,13 @@
     "id": "handler-e80c52b33ddbc0",
     "title": "Zweihander",
     "type": "/obj/item/rogueweapon/greatsword/grenz",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-89fc5713911a25",
+    "title": "DRAKKYRMAW",
+    "type": "/obj/item/rogueweapon/katar/drakkyrmaw",
     "status": "description",
     "mechanics": 0
   },
@@ -25021,6 +25140,20 @@
     "id": "item-1b543c9aab8553",
     "title": "Inquiry Cordage",
     "type": "/obj/item/rope/inqarticles/inquirycord",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-5e9562ffd51f9f",
+    "title": "Vial of Kingsblood",
+    "type": "/obj/item/alchserum/matthios_kingsblood",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-3e4c62d480984d",
+    "title": "Vial of Lyfestruth",
+    "type": "/obj/item/alchserum/matthios_lyfestruth",
     "status": "description",
     "mechanics": 0
   },
@@ -25382,6 +25515,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-8c42172bc88147",
+    "title": "Hefty Tome of Psydon",
+    "type": "/obj/item/rogueweapon/mace/cudgel/psyble",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-9d68f8c88600c2",
     "title": "Enduring Mace",
     "type": "/obj/item/rogueweapon/mace/goden/psy/old",
@@ -25606,6 +25746,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-f92b3ebec2a5a8",
+    "title": "L'Melisende",
+    "type": "/obj/item/rogueweapon/mace/maul/grand/psy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-7c13899a548684",
     "title": "Arcyne Aegis",
     "type": "/obj/item/rogueweapon/shield/arcyne_aegis",
@@ -25644,6 +25791,13 @@
     "id": "handler-de871ee55febbc",
     "title": "Old Longsword",
     "type": "/obj/item/rogueweapon/sword/long/heirloom",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-b220a75ff7dd1a",
+    "title": "Emancipator",
+    "type": "/obj/item/rogueweapon/sword/long/matthios",
     "status": "description",
     "mechanics": 0
   },
@@ -25833,6 +25987,13 @@
     "id": "handler-168b83fccf4147",
     "title": "Cup-hilt Rapier",
     "type": "/obj/item/rogueweapon/sword/rapier/vaquero",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-3319a8a2f8fbbd",
+    "title": "Dragon Claw",
+    "type": "/obj/item/rogueweapon/twilight_dragon_claw",
     "status": "description",
     "mechanics": 0
   },
@@ -26425,6 +26586,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-4f843c469ab852",
+    "title": "Psydonic Flanged Mace",
+    "type": "/obj/item/rogueweapon/mace/cudgel/flanged/psy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-8dcb5c316a2c50",
     "title": "Simple Kazengun Scabbard",
     "type": "/obj/item/rogueweapon/scabbard/sword/kazengun",
@@ -26435,6 +26603,13 @@
     "id": "handler-0701336cb96c69",
     "title": "Avantyne Darkshield",
     "type": "/obj/item/rogueweapon/shield/tower/metal/zizo",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-55457f7453e43a",
+    "title": "People's Banner",
+    "type": "/obj/item/rogueweapon/spear/matthios_standard",
     "status": "description",
     "mechanics": 0
   },
@@ -26554,13 +26729,6 @@
     "id": "item-9aae1ddfccaa68",
     "title": "Shhig Zig",
     "type": "/obj/item/clothing/mask/cigarette/rollie/shhig",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-5cfb0ce47e481d",
-    "title": "Arbiter Hood",
-    "type": "/obj/item/clothing/mask/rogue/sack/psy/arbiter",
     "status": "description",
     "mechanics": 0
   },
@@ -26999,13 +27167,6 @@
     "mechanics": 0
   },
   {
-    "id": "handler-ed8ad6209a2e7a",
-    "title": "Arbiter Mask",
-    "type": "/obj/item/clothing/head/roguetown/helmet/arbiter",
-    "status": "description",
-    "mechanics": 1
-  },
-  {
     "id": "item-ae101e0bfeef6a",
     "title": "Soft-sided Papakha",
     "type": "/obj/item/clothing/head/roguetown/loadoutpapakha",
@@ -27128,6 +27289,13 @@
     "id": "handler-8f80d261d3a211",
     "title": "'De Tace'",
     "type": "/obj/item/rogueweapon/huntingknife/idagger/dtace",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-2689d7538d8d10",
+    "title": "Sharpened Stake",
+    "type": "/obj/item/rogueweapon/huntingknife/idagger/stake",
     "status": "description",
     "mechanics": 0
   },
@@ -27286,6 +27454,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-c73850c17ef122",
+    "title": "Gilded Spectacles",
+    "type": "/obj/item/clothing/mask/rogue/spectacles/matthios",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-f7bb03b94d0536",
     "title": "Castifico Collar",
     "type": "/obj/item/clothing/neck/roguetown/collar/prisoner",
@@ -27391,6 +27566,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-33e71b4e6d51c6",
+    "title": "Gilded Lockpick",
+    "type": "/obj/item/melee/touch_attack/lesserknock/matthios",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-088ed6051dd084",
     "title": "Temporary Moth Clothing Snack Item",
     "type": "/obj/item/reagent_containers/food/snacks/clothing",
@@ -27415,6 +27597,13 @@
     "id": "handler-b77aa287268453",
     "title": "Parrying Dagger",
     "type": "/obj/item/rogueweapon/huntingknife/idagger/virtue",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-263b0f5fb607f9",
+    "title": "Enduring Flanged Mace",
+    "type": "/obj/item/rogueweapon/mace/cudgel/flanged/psy/old",
     "status": "description",
     "mechanics": 0
   },
@@ -27559,6 +27748,13 @@
     "mechanics": 3
   },
   {
+    "id": "item-9e4a7178123303",
+    "title": "Leather Bracers",
+    "type": "/obj/item/clothing/wrists/roguetown/sheathebracers",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "item-4e8aab4b386dd2",
     "title": "Golgatha",
     "type": "/obj/item/flashlight/flare/torch/lantern/psycenser",
@@ -27583,6 +27779,13 @@
     "id": "handler-86aecf72614245",
     "title": "Drow Aruval",
     "type": "/obj/item/rogueweapon/sword/long/rhomphaia/stalker",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-6cd31f07a59e40",
+    "title": "Smuggling Bag",
+    "type": "/obj/item/storage/backpack/rogue/backpack/matthios",
     "status": "description",
     "mechanics": 0
   },
@@ -27704,6 +27907,13 @@
     "type": "/obj/item/clothing/under/roguetown/platelegs/baotha",
     "status": "description",
     "mechanics": 0
+  },
+  {
+    "id": "handler-e184fe2c75b743",
+    "title": "Blacksteeled Bracers",
+    "type": "/obj/item/clothing/wrists/roguetown/bracers/arbiter",
+    "status": "description",
+    "mechanics": 3
   },
   {
     "id": "handler-5181cd54945463",
@@ -27944,6 +28154,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-02f4668ab60a7a",
+    "title": "Gilded Bracers",
+    "type": "/obj/item/clothing/wrists/roguetown/bracers/matthios",
+    "status": "description",
+    "mechanics": 3
+  },
+  {
     "id": "item-e41e73578e2371",
     "title": "Psy-do-lamptern",
     "type": "/obj/item/flashlight/flare/torch/lantern/pumpkin/psy",
@@ -28047,6 +28264,13 @@
     "type": "/obj/item/rogueweapon/whip/urumi/silver/psydonic/old",
     "status": "description",
     "mechanics": 0
+  },
+  {
+    "id": "item-4af631551f26c5",
+    "title": "Siegestake",
+    "type": "/obj/item/ammo_casing/caseless/rogue/heavy_bolt/stake",
+    "status": "description",
+    "mechanics": 2
   },
   {
     "id": "item-e62b8858421e70",
@@ -28264,6 +28488,20 @@
     "type": "/obj/item/storage/backpack/rogue/backpack/timesoldier",
     "status": "description",
     "mechanics": 0
+  },
+  {
+    "id": "item-5f725948b31d40",
+    "title": "Otavan Short Satchel",
+    "type": "/obj/item/storage/backpack/rogue/satchel/otavan/short",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-b6e0f6fb1c964f",
+    "title": "Heavy Silver Bolt",
+    "type": "/obj/item/ammo_casing/caseless/rogue/heavy_bolt/silver",
+    "status": "description",
+    "mechanics": 2
   },
   {
     "id": "handler-8a43147d8779c4",
@@ -29645,6 +29883,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-eae2b9bbc43a9f",
+    "title": "Silver-tipped Siegestake",
+    "type": "/obj/item/ammo_casing/caseless/rogue/heavy_bolt/stake_silver",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
     "id": "item-bfd01c59e3529f",
     "title": "Light Leather Spaulders",
     "type": "/obj/item/clothing/cloak/volfmantle/shoulderpad/lightleather",
@@ -29655,13 +29900,6 @@
     "id": "handler-4e077b2fd329a7",
     "title": "Voltic Contraption Gauntlets",
     "type": "/obj/item/clothing/gloves/roguetown/chain/contraption/voltic",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-2fd021021a6691",
-    "title": "Arbiter Gloves",
-    "type": "/obj/item/clothing/gloves/roguetown/otavan/psygloves/arbiter",
     "status": "description",
     "mechanics": 0
   },
@@ -29702,7 +29940,7 @@
   },
   {
     "id": "handler-5d12786a8897de",
-    "title": "Inquisitorial Ordinator's Helmet",
+    "title": "Ordinator's Blessed Froggemund",
     "type": "/obj/item/clothing/head/roguetown/helmet/heavy/ordinatorhelm",
     "status": "description",
     "mechanics": 1
@@ -30191,6 +30429,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-dc3bd84fd9f97c",
+    "title": "Arbiter Vestments",
+    "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/arbiter",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-bfa0b58d2633d5",
     "title": "Padded Caftan",
     "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/chargah",
@@ -30236,13 +30481,6 @@
     "id": "handler-5715d588af3382",
     "title": "Goblin Mail",
     "type": "/obj/item/clothing/suit/roguetown/armor/plate/half/iron/goblin",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-35d78cb85c375d",
-    "title": "Heavy Trousers",
-    "type": "/obj/item/clothing/under/roguetown/heavy_leather_pants/arbiter",
     "status": "description",
     "mechanics": 0
   },
@@ -30490,6 +30728,13 @@
     "type": "/obj/item/clothing/head/roguetown/helmet/sallet/warden/rat/melee",
     "status": "description",
     "mechanics": 1
+  },
+  {
+    "id": "handler-483684e6fcf6d8",
+    "title": "Gilded Chain Mantle",
+    "type": "/obj/item/clothing/neck/roguetown/chaincoif/chainmantle/matthios",
+    "status": "description",
+    "mechanics": 0
   },
   {
     "id": "item-7be0a21ec48ec5",
@@ -30772,9 +31017,16 @@
     "mechanics": 0
   },
   {
-    "id": "item-423a2c5dff4ea5",
-    "title": "Arbiter Gambeson",
-    "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/inq/arbiter",
+    "id": "item-4dca102e16f0c4",
+    "title": "Ornate Amulet of Matthios",
+    "type": "/obj/item/clothing/neck/roguetown/psicross/inhumen/matthios/gilded",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-aaf591245772ae",
+    "title": "Gilded Hauberk",
+    "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/matthios",
     "status": "description",
     "mechanics": 0
   },
@@ -30868,13 +31120,6 @@
     "type": "/obj/item/clothing/suit/roguetown/armor/manual/meditation/body/monk",
     "status": "description",
     "mechanics": 1
-  },
-  {
-    "id": "handler-c4aa93aef544a6",
-    "title": "Arbiter Brigandine",
-    "type": "/obj/item/clothing/suit/roguetown/armor/plate/scale/inqcoat/arbiter",
-    "status": "description",
-    "mechanics": 0
   },
   {
     "id": "handler-121dd518a55fc1",
@@ -31248,6 +31493,13 @@
     "mechanics": 6
   },
   {
+    "id": "item-dbf92f3b10de0f",
+    "title": "Ornate Amulet of Astrata",
+    "type": "/obj/item/clothing/neck/roguetown/psicross/inhumen/matthios/gilded/astrata",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-9959e48d8d1066",
     "title": "Arbalist's Skin",
     "type": "/obj/item/clothing/suit/roguetown/armor/manual/tool/needle/chest/confessor",
@@ -31256,7 +31508,7 @@
   },
   {
     "id": "handler-d80867507df6f3",
-    "title": "Inquisitorial Ordinator's Plate",
+    "title": "Ordinator's Blessed Plate",
     "type": "/obj/item/clothing/suit/roguetown/armor/plate/full/fluted/ornate/ordinator",
     "status": "description",
     "mechanics": 0
@@ -31323,6 +31575,20 @@
     "type": "/obj/item/clothing/suit/roguetown/armor/manual/meditation/chest/easttats/ruma",
     "status": "description",
     "mechanics": 1
+  },
+  {
+    "id": "item-367970d8b874f9",
+    "title": "Dragon's Skin",
+    "type": "/obj/item/clothing/suit/roguetown/armor/manual/tool/needle/body/goldenserpent",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-805803cd76b967",
+    "title": "Draconic Scales",
+    "type": "/obj/item/clothing/suit/roguetown/armor/regenerating/skin/twilight_dragon_skin",
+    "status": "description",
+    "mechanics": 0
   },
   {
     "id": "handler-f7d1774dcae36f",

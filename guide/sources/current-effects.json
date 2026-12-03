@@ -4707,6 +4707,30 @@
     "source": "code/datums/status_effects/rogue/roguebuff.dm#L450"
    }
   },
+  "/datum/status_effect/buff/matthios_vision": {
+   "on_apply": {
+    "status": [],
+    "traits": [
+     {
+      "trait": "TRAIT_GILDED_SIGHT",
+      "cond": false
+     },
+     {
+      "trait": "TRAIT_NIGHT_VISION",
+      "cond": false
+     },
+     {
+      "trait": "TRAIT_PSYCHOSIS",
+      "cond": false
+     }
+    ],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L807"
+   }
+  },
   "/datum/status_effect/buff/moonlightdance": {
    "on_apply": {
     "status": [],
@@ -5011,6 +5035,26 @@
     "stamina": [],
     "stats": [],
     "source": "code/datums/status_effects/rogue/roguebuff.dm#L253"
+   }
+  },
+  "/datum/status_effect/buff/twilight_peoplesbanner": {
+   "on_apply": {
+    "status": [],
+    "traits": [
+     {
+      "trait": "TRAIT_IGNORESLOWDOWN",
+      "cond": false
+     },
+     {
+      "trait": "TRAIT_LONGSTRIDER",
+      "cond": false
+     }
+    ],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm#L432"
    }
   },
   "/datum/status_effect/buff/undermaidenbargain": {
@@ -5910,7 +5954,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L842"
+    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L843"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/convert_heretic_priest": {
@@ -5951,7 +5995,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/roguetown/acolyte/pestra.dm#L410"
+    "source": "code/modules/spells/roguetown/acolyte/pestra.dm#L412"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/divergence": {
@@ -5984,7 +6028,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/roguetown/acolyte/pestra.dm#L614"
+    "source": "code/modules/spells/roguetown/acolyte/pestra.dm#L625"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/eora_blessing": {
@@ -6573,7 +6617,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/roguetown/acolyte/pestra.dm#L545"
+    "source": "code/modules/spells/roguetown/acolyte/pestra.dm#L556"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/pestra_leech": {
@@ -6590,7 +6634,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/roguetown/acolyte/pestra.dm#L490"
+    "source": "code/modules/spells/roguetown/acolyte/pestra.dm#L501"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/psydonabsolve": {
@@ -6623,7 +6667,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/roguetown/oldgod.dm#L347"
+    "source": "code/modules/spells/roguetown/oldgod.dm#L349"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/refocusstudies": {
@@ -7026,6 +7070,22 @@
     "source": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm#L72"
    }
   },
+  "/obj/effect/proc_holder/spell/invoked/twilight_commieflag": {
+   "cast": {
+    "status": [],
+    "traits": [
+     {
+      "trait": "TRAIT_NODROP",
+      "cond": false
+     }
+    ],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm#L341"
+   }
+  },
   "/obj/effect/proc_holder/spell/invoked/wheel": {
    "cast": {
     "status": [
@@ -7354,7 +7414,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/roguetown/oldgod.dm#L551"
+    "source": "code/modules/spells/roguetown/oldgod.dm#L553"
    }
   },
   "/obj/effect/proc_holder/spell/self/psydonpersist": {
@@ -7371,7 +7431,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/roguetown/oldgod.dm#L235"
+    "source": "code/modules/spells/roguetown/oldgod.dm#L237"
    }
   },
   "/obj/effect/proc_holder/spell/self/psydonrespite": {
@@ -7388,7 +7448,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/roguetown/oldgod.dm#L124"
+    "source": "code/modules/spells/roguetown/oldgod.dm#L126"
    }
   },
   "/obj/effect/proc_holder/spell/self/rage": {
@@ -7437,6 +7497,22 @@
     "stamina": [],
     "stats": [],
     "source": "modular_azurepeak/virtues/saddleborn.dm#L246"
+   }
+  },
+  "/obj/effect/proc_holder/spell/self/skulduggery": {
+   "cast": {
+    "status": [
+     {
+      "type": "/datum/status_effect/buff/skulduggery",
+      "cond": false
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm#L1321"
    }
   },
   "/obj/effect/proc_holder/spell/self/soothing_bloom": {
@@ -7502,6 +7578,22 @@
     "stamina": [],
     "stats": [],
     "source": "modular_azurepeak/code/modules/spells/pantheon/divine/necra.dm#L87"
+   }
+  },
+  "/obj/item/clothing/gloves/roguetown/fingerless_leather/muffle_matthios": {
+   "equipped": {
+    "status": [],
+    "traits": [
+     {
+      "trait": "TRAIT_SILENT_LOCKPICK",
+      "cond": true
+     }
+    ],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L751"
    }
   },
   "/obj/item/clothing/head/inqarticles/blackbag": {
@@ -7585,7 +7677,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1348"
+    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1352"
    }
   },
   "/obj/item/clothing/head/roguetown/helmet/heavy/jar": {
@@ -7601,7 +7693,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1570"
+    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1574"
    }
   },
   "/obj/item/clothing/head/roguetown/helmet/heavy/mimic": {
@@ -7623,7 +7715,7 @@
       "cond": false
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1536"
+    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1540"
    }
   },
   "/obj/item/clothing/head/roguetown/helmet/heavy/pestran": {
@@ -7655,7 +7747,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1086"
+    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1090"
    }
   },
   "/obj/item/clothing/head/roguetown/wizhat/gen/wise": {
@@ -7800,6 +7892,22 @@
     "source": "code/modules/clothing/rogueclothes/mask.dm#L67"
    }
   },
+  "/obj/item/clothing/mask/rogue/spectacles/matthios": {
+   "equipped": {
+    "status": [
+     {
+      "type": "/datum/status_effect/buff/matthios_vision",
+      "cond": true
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L786"
+   }
+  },
   "/obj/item/clothing/neck/roguetown/collar/prisoner": {
    "equipped": {
     "status": [
@@ -7822,7 +7930,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L1126"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L1139"
    }
   },
   "/obj/item/clothing/neck/roguetown/dragon_scale": {
@@ -7856,7 +7964,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L1194"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L1207"
    }
   },
   "/obj/item/clothing/neck/roguetown/luckcharm": {
@@ -7873,7 +7981,24 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L976"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L989"
+   }
+  },
+  "/obj/item/clothing/neck/roguetown/psicross/inhumen/matthios/gilded": {
+   "equipped": {
+    "status": [],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [
+     {
+      "stat": "LCK",
+      "amount": 1,
+      "cond": true
+     }
+    ],
+    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L858"
    }
   },
   "/obj/item/clothing/neck/roguetown/psicross/malum/secret": {
@@ -7909,7 +8034,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L1016"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L1029"
    }
   },
   "/obj/item/clothing/neck/roguetown/psicross/silver": {
@@ -7925,7 +8050,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L716"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L729"
    }
   },
   "/obj/item/clothing/neck/roguetown/psicross/weeping": {
@@ -7973,7 +8098,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L1058"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L1071"
    }
   },
   "/obj/item/clothing/ring/dragon_ring": {
@@ -8179,6 +8304,26 @@
     "source": "code/modules/clothing/rogueclothes/rings.dm#L490"
    }
   },
+  "/obj/item/clothing/shoes/roguetown/boots/muffle_matthios": {
+   "equipped": {
+    "status": [],
+    "traits": [
+     {
+      "trait": "TRAIT_SILENT_FOOTSTEPS",
+      "cond": true
+     },
+     {
+      "trait": "TRAIT_LIGHT_STEP",
+      "cond": true
+     }
+    ],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L768"
+   }
+  },
   "/obj/item/clothing/suit/roguetown/armor/manual": {
    "equipped": {
     "status": [],
@@ -8214,7 +8359,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L747"
+    "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L750"
    }
   },
   "/obj/item/clothing/suit/roguetown/armor/plate/scale/inqcoat/armored": {
@@ -8230,7 +8375,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L699"
+    "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L702"
    }
   },
   "/obj/item/clothing/suit/roguetown/shirt/robe/monk/holy": {
@@ -8246,7 +8391,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/robes.dm#L103"
+    "source": "code/modules/clothing/rogueclothes/robes.dm#L104"
    }
   },
   "/obj/item/clothing/suit/roguetown/shirt/robe/priest": {
@@ -8506,7 +8651,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L1126"
+    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L1127"
    }
   },
   "/obj/projectile/bullet/spider": {
@@ -9941,6 +10086,16 @@
    "duration": "30 MINUTES",
    "source": "code/datums/status_effects/rogue/roguebuff.dm#L2528"
   },
+  "/datum/status_effect/buff/matthios_restful_sleep": {
+   "stats": {},
+   "duration": "60 SECONDS",
+   "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L321"
+  },
+  "/datum/status_effect/buff/matthios_vision": {
+   "stats": {},
+   "duration": "-1",
+   "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L801"
+  },
   "/datum/status_effect/buff/mealbuff": {
    "stats": {
     "CON": 1
@@ -10244,7 +10399,7 @@
     "WIL": 2,
     "CON": 2
    },
-   "duration": "2 MINUTES",
+   "duration": "3 MINUTES",
    "source": "code/modules/spells/roguetown/oldgod_martial.dm#L140"
   },
   "/datum/status_effect/buff/psyhealing": {
@@ -10332,6 +10487,11 @@
    },
    "duration": "20 MINUTES",
    "source": "code/datums/status_effects/rogue/roguebuff.dm#L2326"
+  },
+  "/datum/status_effect/buff/skulduggery": {
+   "stats": {},
+   "duration": "15 SECONDS",
+   "source": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm#L1355"
   },
   "/datum/status_effect/buff/snackbuff": {
    "stats": {
@@ -10502,6 +10662,23 @@
    "duration": "",
    "source": "code/modules/surgery/organs/eyes.dm#L573"
   },
+  "/datum/status_effect/buff/twilight_dragon_form": {
+   "stats": {},
+   "duration": "10 MINUTES",
+   "source": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm#L1124"
+  },
+  "/datum/status_effect/buff/twilight_dragon_form/short": {
+   "stats": {},
+   "duration": "30 SECONDS",
+   "source": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm#L1129"
+  },
+  "/datum/status_effect/buff/twilight_peoplesbanner": {
+   "stats": {
+    "WIL": 3
+   },
+   "duration": "",
+   "source": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm#L407"
+  },
   "/datum/status_effect/buff/undermaidenbargain": {
    "stats": {},
    "duration": "30 MINUTES",
@@ -10660,7 +10837,7 @@
     "LCK": -1
    },
    "duration": "100",
-   "source": "code/datums/character_flaw/_character_flaw.dm#L582"
+   "source": "code/datums/character_flaw/_character_flaw.dm#L588"
   },
   "/datum/status_effect/debuff/addiction/junkie": {
    "stats": {
@@ -10745,7 +10922,7 @@
     "SPD": -5
    },
    "duration": "10 SECONDS",
-   "source": "code/datums/character_flaw/_character_flaw.dm#L192"
+   "source": "code/datums/character_flaw/_character_flaw.dm#L198"
   },
   "/datum/status_effect/debuff/baitcd": {
    "stats": {},
@@ -10965,7 +11142,7 @@
   "/datum/status_effect/debuff/debt_indicator": {
    "stats": {},
    "duration": "45 MINUTES",
-   "source": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm#L428"
+   "source": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm#L1804"
   },
   "/datum/status_effect/debuff/decel": {
    "stats": {
@@ -11885,12 +12062,12 @@
   "/datum/status_effect/redolent": {
    "stats": {},
    "duration": "999 MINUTES",
-   "source": "modular_azurepeak/quirks/quirks.dm#L244"
+   "source": "modular_azurepeak/quirks/quirks.dm#L285"
   },
   "/datum/status_effect/redolent/stinky_contact": {
    "stats": {},
    "duration": "15 MINUTES",
-   "source": "modular_azurepeak/quirks/quirks.dm#L345"
+   "source": "modular_azurepeak/quirks/quirks.dm#L386"
   },
   "/datum/status_effect/regen/soothing_bloom": {
    "stats": {},

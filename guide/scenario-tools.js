@@ -1,7 +1,7 @@
 /* SPDX-License-Identifier: AGPL-3.0-or-later */
 (function(root){
   'use strict';
-  const revision='7685503bd357b95bd5c50379fb5edfd7f1cbf047';
+  const revision='134f67fdd510b905f23042fb21c5d98b783b039c';
   const source=file=>`https://github.com/Rotwood-Vale/Ratwood-2.0/blob/${revision}/${file}`;
   function number(value,name,min=0,max=Infinity){if(value===null||value===''||typeof value==='boolean'||!Number.isFinite(Number(value))||Number(value)<min||Number(value)>max)throw Error(`${name} must be a number between ${min} and ${max===Infinity?'no upper limit':max}.`);return Number(value);}
   const facts=t=>(t?.itemProperties?.useCases||[]).flatMap(g=>g.facts||[]);

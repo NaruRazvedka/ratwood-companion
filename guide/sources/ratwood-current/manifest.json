@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
-  "reviewed": "2026-12-01",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "reviewed": "2026-12-03",
   "files": [
     {
       "path": "LICENSE",
@@ -17,7 +17,7 @@
     },
     {
       "path": "code/__DEFINES/MC.dm",
-      "sha256": "f7a4b6389a26a8656f79c0a4906d5fe87d764ab107a7ca141180bff0a62fd9cf"
+      "sha256": "70ce916d7a2add7e051c8da01c179830687ac48e01d2a37df8a03f9906262059"
     },
     {
       "path": "code/__DEFINES/README.md",
@@ -41,7 +41,7 @@
     },
     {
       "path": "code/__DEFINES/_tick.dm",
-      "sha256": "7840667968a8257eae60fa210d6413e0797743c59fe97b9d9f2800ecb0313974"
+      "sha256": "cb4e7e2072e15a9a27777dd10f3e3899322f626fd39cdb52167f984d01978673"
     },
     {
       "path": "code/__DEFINES/access.dm",
@@ -117,7 +117,7 @@
     },
     {
       "path": "code/__DEFINES/charflaws.dm",
-      "sha256": "0cefd2da13940982560036d852f6e3e70f180dfda3fc83821a546a2c4b345582"
+      "sha256": "bdf5f02c64e74f2d23d717db86c8397cd440e922c7343b9e92d57b970eacdc05"
     },
     {
       "path": "code/__DEFINES/chat.dm",
@@ -153,7 +153,7 @@
     },
     {
       "path": "code/__DEFINES/components.dm",
-      "sha256": "bb2c9cafd900a29a718f4f527a34aa551a44b546c74ec4e9cc08f2ba4807d0a0"
+      "sha256": "ea9b392b7a76d3fc9963c94fad0cb9a1cc1cc0e11eac232433aa3eefc7994b99"
     },
     {
       "path": "code/__DEFINES/configuration.dm",
@@ -286,6 +286,10 @@
     {
       "path": "code/__DEFINES/dcs/signals/signals_spell.dm",
       "sha256": "22e5cf277eb0b5d20268fa2e899bc3beca3005327f85d0b35a5e79dbe0f62014"
+    },
+    {
+      "path": "code/__DEFINES/dcs/signals/signals_subsystem.dm",
+      "sha256": "a7b3913f078a1dd3712d03faebd441bfdab1422224076fc80149f0eded75b37a"
     },
     {
       "path": "code/__DEFINES/dcs/signals/signals_tgui.dm",
@@ -493,7 +497,7 @@
     },
     {
       "path": "code/__DEFINES/maths.dm",
-      "sha256": "8979347b0d1c3b6840bda2e746d857911fdd125c44756043eb3f5dac645a21ca"
+      "sha256": "8724ecfa25777f0002383a576a6c4661b720b5ab161f78cbc03d6fe242538fca"
     },
     {
       "path": "code/__DEFINES/mecha.dm",
@@ -545,7 +549,7 @@
     },
     {
       "path": "code/__DEFINES/movement.dm",
-      "sha256": "903d743aa438d2153c6719bf2c3e4a69de0b7a706e60054fb6e234380cdbcba4"
+      "sha256": "b18d733cc05b45bc5824fe512ae24d01572054114b9e359e30449b2856b8481f"
     },
     {
       "path": "code/__DEFINES/movement_info.dm",
@@ -677,7 +681,7 @@
     },
     {
       "path": "code/__DEFINES/roguetown/armor_defines.dm",
-      "sha256": "8368b7911d5596fe4685ab34caf6e2ae48cb47462decf806bdf219881e155ab9"
+      "sha256": "25b8bad88327cea3b45d6c6392d213be14f12a8421b9d6398f4695989e30ad54"
     },
     {
       "path": "code/__DEFINES/roguetown/chastity.dm",
@@ -721,7 +725,7 @@
     },
     {
       "path": "code/__DEFINES/sexcon_defines.dm",
-      "sha256": "5ed3d2bb573031eeacf2115e082c1954ef21bf7a019da7fe4d6e1ade5fc17c83"
+      "sha256": "e5287e1f1effd4d89df88039b9e28cd1ce4d36424813d9226cad79ad0d87569b"
     },
     {
       "path": "code/__DEFINES/sight.dm",
@@ -777,7 +781,7 @@
     },
     {
       "path": "code/__DEFINES/subsystems.dm",
-      "sha256": "738d0d5281ca6927ee6606642c7c4e476b6409087431913c56a4c116194736b5"
+      "sha256": "111b795dc026851d15768498a8d3d89a5513ee6b82be6bfaa5f2679ceb7729e2"
     },
     {
       "path": "code/__DEFINES/text.dm",
@@ -817,7 +821,7 @@
     },
     {
       "path": "code/__DEFINES/traits.dm",
-      "sha256": "6df7e1b8bce80573537012ac105adbe744cbb4461ce26b2f2bd497925258b09f"
+      "sha256": "7db83d145df7b06c7d6a299c93f1a0cd82548d04899b20cf60dad914dd4a031a"
     },
     {
       "path": "code/__DEFINES/treasury.dm",
@@ -869,7 +873,7 @@
     },
     {
       "path": "code/controllers/subsystem/processing/obj.dm",
-      "sha256": "f0f306ce86d5d9e8bd38bd198671ac8e162abd00969474c18dce316871bbe2b3"
+      "sha256": "4da75eed0b53f1eb8754cdb0cb7a0c5cf7f93dbaf244573d8408dbf3252e3d4f"
     },
     {
       "path": "code/controllers/subsystem/rogue/cooking/cooking_recipes.dm",
@@ -877,11 +881,11 @@
     },
     {
       "path": "code/controllers/subsystem/rogue/cooking_subsystem.dm",
-      "sha256": "5dc4c25ba41e0ab2d40330559b798f774649979daeb2b33df9535c5126704baf"
+      "sha256": "f42304fc4532704433833fb1a13f9c21ca596cb5534059b8c661ab0a574a6d8a"
     },
     {
       "path": "code/controllers/subsystem/rogue/heart_tech_subsystem.dm",
-      "sha256": "96fc45ab2f9a32004c6361dacd0d50fd6d96b5b84f8b9ad424492fed1e5cfa9f"
+      "sha256": "da5ea3cc454cb0ac22256af1c1fd36e61396d4e1c7ebb39a771a96284cb40b2c"
     },
     {
       "path": "code/datums/armor.dm",
@@ -949,7 +953,7 @@
     },
     {
       "path": "code/datums/character_flaw/_character_flaw.dm",
-      "sha256": "200d863ca8610f6403770511bdf1c2e2028f98f5aebc38906bb5e3aeb5311b1b"
+      "sha256": "e59303dd1757bc4f40272fe868875396de8a744d657ea6e872888398dafb415b"
     },
     {
       "path": "code/datums/character_flaw/addiction.dm",
@@ -961,7 +965,7 @@
     },
     {
       "path": "code/datums/character_flaw/limbloss.dm",
-      "sha256": "cdc8825ec06edd0a1902a3083b82184031a3e01191028ffc821d5a3c7238ca13"
+      "sha256": "757e83eb9ab95d2aa8401eba403026969193a2c1d487df539d4e8145f8c83c9b"
     },
     {
       "path": "code/datums/components/crafting/crafting.dm",
@@ -985,7 +989,7 @@
     },
     {
       "path": "code/datums/skill_holder.dm",
-      "sha256": "5fd58fc1f5b362b80ed013a8354550335270bec0b0c13efef4cedfa0456c23a0"
+      "sha256": "fac37c2caf5d100b4412e5519e681788dbeda74fdab52d5f776ee127230a1a44"
     },
     {
       "path": "code/datums/skills/_skill.dm",
@@ -1061,7 +1065,7 @@
     },
     {
       "path": "code/datums/status_effects/rogue/roguebuff.dm",
-      "sha256": "3c439892f7a3785c5b9b6df58ae0a015c5281c02b0ed6698f3bf269fe2ce4a61"
+      "sha256": "721ebea9e08424e452dbf35300f06935aeab2e42f35b70463294257f0a82638b"
     },
     {
       "path": "code/datums/status_effects/rogue/roguestatus.dm",
@@ -1449,7 +1453,7 @@
     },
     {
       "path": "code/game/objects/icons_cache.dm",
-      "sha256": "e6682058c3b5ee347b784f5e9f07c738455c9d0ab6e9d82c2acb4afebb95b33d"
+      "sha256": "474899901c120c0eefcc0f75aff9f2fdd9ba6d5e92902d8d5eb146c47df4a690"
     },
     {
       "path": "code/game/objects/inhands_rogue.dm",
@@ -1457,7 +1461,7 @@
     },
     {
       "path": "code/game/objects/items.dm",
-      "sha256": "74cd9b0a89c6319550a624397681e028264298702c7c8a195b9b6c323bdb17c5"
+      "sha256": "f6dad44a6d4a2e1c884475cd4f8ba550ceb5508756bb7faf0d8b1b6b59899de8"
     },
     {
       "path": "code/game/objects/items/bakers_dozen.dm",
@@ -1465,7 +1469,7 @@
     },
     {
       "path": "code/game/objects/items/beartraps.dm",
-      "sha256": "17aec7190e2cd253f8b8bc8bfb9506f6a81ae53937a8be5d45cc385fca2f6ed0"
+      "sha256": "4556802cc442d62d9f415cb505b4646fa2368964580f1f3ecee3a5be7f15485f"
     },
     {
       "path": "code/game/objects/items/bedsheets.dm",
@@ -1501,7 +1505,7 @@
     },
     {
       "path": "code/game/objects/items/dice.dm",
-      "sha256": "354ea6a1382ad253b94ef460e71fd5088410a08c7bc1235d6d070e75e5fa8465"
+      "sha256": "06a1d36fb346dfefbc5b673a0443528249bfce3c62f08a67a9ffcf4978abe836"
     },
     {
       "path": "code/game/objects/items/dice_poker.dm",
@@ -1521,7 +1525,11 @@
     },
     {
       "path": "code/game/objects/items/granters.dm",
-      "sha256": "5c0397ec1d431ca171d4c92890bace00b1ecf1025928602cfa3271e222ef335a"
+      "sha256": "7debe95b6428d37bd35101ebdc8c6499c27008f33b350af66d9dfd8a18b20863"
+    },
+    {
+      "path": "code/game/objects/items/holster_component.dm",
+      "sha256": "55f87f264e488d21bd32c2994287622c6c562a183f9ed52a6ae7d4fddde666bf"
     },
     {
       "path": "code/game/objects/items/hourglass.dm",
@@ -1573,7 +1581,7 @@
     },
     {
       "path": "code/game/objects/items/rogueitems/books.dm",
-      "sha256": "94de47153d58a9e939137c4ff0d273db33116a0bedee4c35fd72a643548233af"
+      "sha256": "1a05bbd1ff9531fbfc0de9db0cdec4f4da3129b95c8eae5943e57a51760bb3e3"
     },
     {
       "path": "code/game/objects/items/rogueitems/bouquet.dm",
@@ -1633,7 +1641,7 @@
     },
     {
       "path": "code/game/objects/items/rogueitems/inquisitionrelics.dm",
-      "sha256": "2e3fa3785802e094f9a764c60173334422b8c8989e22427f084b173045f131f3"
+      "sha256": "179e55b261130c7cc263f61a6e7dbc28eb6df0340b72903719499600b02bce39"
     },
     {
       "path": "code/game/objects/items/rogueitems/instruments.dm",
@@ -1645,7 +1653,7 @@
     },
     {
       "path": "code/game/objects/items/rogueitems/keys.dm",
-      "sha256": "b222b76329cac46ddf33b1c2cfab4ff0eb7b4b30082f9424179da8d486749ba2"
+      "sha256": "f6accdc6d5ec3d1a7f06ac2b0550560df87ce37f418cc6d588f30237d703070b"
     },
     {
       "path": "code/game/objects/items/rogueitems/leash.dm",
@@ -1713,7 +1721,7 @@
     },
     {
       "path": "code/game/objects/items/rogueitems/natural/stones.dm",
-      "sha256": "d620418e3e662bbe7f0dfc92d7be32bac02208950f141e615058416250a63b0c"
+      "sha256": "1d2b04b6c5d4e18a59f575ae2d1bb52268fbde23e0cce8639344dab8837b0516"
     },
     {
       "path": "code/game/objects/items/rogueitems/natural/wood.dm",
@@ -1757,7 +1765,7 @@
     },
     {
       "path": "code/game/objects/items/rogueitems/ropechainbola/net.dm",
-      "sha256": "b5d1c64fba3000a7c7e15cfd2ecf817e468ce119645a3bdcbefc03ab4e927209"
+      "sha256": "5c77e8c5c119a2f8c45f921fbb413952cdfc29261085b864c4210218ca8f8643"
     },
     {
       "path": "code/game/objects/items/rogueitems/ropechainbola/rope.dm",
@@ -1789,7 +1797,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/integrity.dm",
-      "sha256": "b1dace75054e4ad08b7c9d08b5552a31dbf3b35396185b02a7ea467acad61877"
+      "sha256": "4e87da1a07cbf0b7936efe4e1f7ce7b865880ce2eaa58f38eaf349a67372c706"
     },
     {
       "path": "code/game/objects/items/rogueweapons/intent_alert.dm",
@@ -1813,7 +1821,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/axe/axes.dm",
-      "sha256": "c8fd90786db6e9ffa7049bb50585af62b9f78dad9e5c9bc4837d61f259e4e2af"
+      "sha256": "821d2ca86b82e27d7c2d871c14586fb6ba4bcca7365625e27779f3e2d86ab3c1"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/bandit.dm",
@@ -1821,15 +1829,15 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/blunt.dm",
-      "sha256": "4da00d538510edfd93dd6fa8dd1a44cb9e0a8f2e172ecb890b79cd4d8693c964"
+      "sha256": "f3f463355c96480c27c8d61fc5990eb39cddac0dcb75250cd58eb5d1584d1a57"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/flail.dm",
-      "sha256": "2051a29bb6bfa7c80bb15a3e881eb3c2694dda128fad542ea8a32aaaea21477b"
+      "sha256": "a2139621f374bd829cc35abf1d85fba76661965df395be5cfcf0fe43069521c2"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/knives.dm",
-      "sha256": "90bbdb6c9ca906dc5346824ffca4fa7fcde8f8b8c90c598fdaf8569a7fb44779"
+      "sha256": "d285b6a77258dc746d3270bdb4a1e32c1f41e460db3e3b0466e55e0249b979a0"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/polearms/lance.dm",
@@ -1837,7 +1845,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm",
-      "sha256": "664fb2a5648ea2ba145dfe37a77222bc9e5d8fe7805958059bc6e240bf0d7c24"
+      "sha256": "8174f532efa6a9ed0dc678501ed5e7a68f4551256e126be109f92ef24ce436b7"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/special.dm",
@@ -1845,7 +1853,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/swords/greatswords.dm",
-      "sha256": "829f30754612d910264ed066680f000d90fb603753d135803d2233839b4577f9"
+      "sha256": "1641b47235ca1533af10247f72cb888d2d08a29d1e3c77536336a6e6ccc9ed59"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/swords/sword_intents.dm",
@@ -1853,11 +1861,11 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
-      "sha256": "f0558062b157f9777581066dd2ac6c432447bac8f5d19c1557e3f3ec5d75d49d"
+      "sha256": "f1c20e9353530494cdecb6250371de4225123955cdd6630c21554a607c14ea3b"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/unarmed.dm",
-      "sha256": "b3455023ea28e9a2374737aaa8847e7d59a44679c538b40d4a2805544ea68572"
+      "sha256": "1e7250aed82fb4167166faaa782cf26dc685cbd2d592d8287920f505d49a3e87"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/whip.dm",
@@ -1865,7 +1873,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/mmb/bite.dm",
-      "sha256": "bf0f76f2ecf2e119ef4ccbfaa35e3559b1d8061a300ca9a83b76b041dbb87f01"
+      "sha256": "21b257c65b577e6b94c1994f686a687e3f7be114c847c9830ead8d7f77236c66"
     },
     {
       "path": "code/game/objects/items/rogueweapons/mmb/jump.dm",
@@ -1885,7 +1893,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/ranged/ammo.dm",
-      "sha256": "b1eddc0a3aafca0314053cb6b444e86a427b670b4fa71fa3169fed905dbb201c"
+      "sha256": "0fc101858390462ab188fefa66441633f4625e18a2b788a828c1e9814f6bb7de"
     },
     {
       "path": "code/game/objects/items/rogueweapons/ranged/bows.dm",
@@ -1893,7 +1901,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/ranged/crossbows.dm",
-      "sha256": "7c86cdcddf7d60cce7a474a81c07db819e76b9cedeaa6a2ce2dc3c5b7406b43f"
+      "sha256": "4df04c5ab976f4df598e04d7a5f19f740716abf39ddf369986fd3f3519404347"
     },
     {
       "path": "code/game/objects/items/rogueweapons/ranged/firearms/arquebus.dm",
@@ -1937,7 +1945,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/shields.dm",
-      "sha256": "e8f683be4396ff77e7784e906d0ae794f879daa99b1ba97bf0476dbeca4302f0"
+      "sha256": "d36935542edb233141144094d0001f3511f02010daa839ca516939a994de85c5"
     },
     {
       "path": "code/game/objects/items/rogueweapons/stationary/_bombard_helpers.dm",
@@ -2065,7 +2073,7 @@
     },
     {
       "path": "code/game/objects/obj_defense.dm",
-      "sha256": "215a2f50c4183972d08501f1abd27e1d0dd1013c0cb075666486a6594f816a2d"
+      "sha256": "51eacf8d936c1188a0b82fc4621df38255209c012925a1c2999ac32a2a7c79ef"
     },
     {
       "path": "code/game/objects/objs.dm",
@@ -2105,11 +2113,15 @@
     },
     {
       "path": "code/game/objects/structures/beds_chairs/roguechair.dm",
-      "sha256": "8cfc28ab48f952684bbdddd66017c4944a9f1b98f9b2f273274e66a004362277"
+      "sha256": "7829579507d4996009121da0c64459eaf9d922eadaf7e28b7410dd1bcd2b2648"
+    },
+    {
+      "path": "code/game/objects/structures/beds_chairs/silk_bed.dm",
+      "sha256": "76aeddafff2b9fdda8a980943d9caca8eb792ea97d091c1eabcbab761ffeef29"
     },
     {
       "path": "code/game/objects/structures/crates_lockers/closets.dm",
-      "sha256": "82307988424df41361cb579bae745c466ba57004eb890dc9e8be7d11c472af16"
+      "sha256": "63ffb3aff2b853555093e3fe7341a7945cdb4f618b1a073c8703463578b6464b"
     },
     {
       "path": "code/game/objects/structures/crates_lockers/crates.dm",
@@ -2213,7 +2225,7 @@
     },
     {
       "path": "code/game/objects/structures/mineral_doors.dm",
-      "sha256": "226bccadbb397004edd241207436ddf8b022a8bc512d5062d2394349ba77b9e9"
+      "sha256": "d0662d047cc2d21f3c79b2f7991ff906e5dbe19fba6e9aa1c9529ebcafb76f69"
     },
     {
       "path": "code/game/objects/structures/mirror.dm",
@@ -2226,6 +2238,10 @@
     {
       "path": "code/game/objects/structures/plasticflaps.dm",
       "sha256": "820374288455c185d8b350869bb5b6c1056884f33b88cda767e5a84a68555905"
+    },
+    {
+      "path": "code/game/objects/structures/rescue_cocoon.dm",
+      "sha256": "84b6f75bc4333d2e976bd09fb0d72dff931938615bdf562223bce0df80cdb551"
     },
     {
       "path": "code/game/objects/structures/roguetent.dm",
@@ -2341,7 +2357,7 @@
     },
     {
       "path": "code/game/objects/structures/roguewindow.dm",
-      "sha256": "81544f85c33984b5a1c8257767945a0c88b5bbb4e303aee32e6ede5907568fe6"
+      "sha256": "95d1591d1ebaa12ea9f235f1c24ffd61283380ca2f64d929d09d250e905ebe94"
     },
     {
       "path": "code/game/objects/structures/rune_ward_structure.dm",
@@ -2497,7 +2513,7 @@
     },
     {
       "path": "code/game/turfs/open/water.dm",
-      "sha256": "eb4f0742108b2698323329d766773641e5f4093e50117dc74b0d793f8d7a688f"
+      "sha256": "c1e4e05dc8e3a6bc5dfe447b08017dbe49b6c2e83399b4a799af830af526a335"
     },
     {
       "path": "code/game/turfs/turf.dm",
@@ -2557,7 +2573,7 @@
     },
     {
       "path": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm",
-      "sha256": "a15a5b76fa933a268bd7ef760fdec41fb13819e25007288bddc89199c71b6335"
+      "sha256": "fbc180619be902c10b491519f19ac56983a9035c575b0255e297cc007507fed7"
     },
     {
       "path": "code/modules/cargo/packsrogue/bandit/classes/Sellsword.dm",
@@ -2573,7 +2589,7 @@
     },
     {
       "path": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm",
-      "sha256": "985161bd0937a2ab155695b847b32419789c953b588f4525c69cacbb54ec42e5"
+      "sha256": "9af19fb4657cc67ac6f843d6dd772771b2b17ccbe8f8e35dde299ad204cf29b7"
     },
     {
       "path": "code/modules/cargo/packsrogue/bathmatron/bath_toys.dm",
@@ -2829,11 +2845,11 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/armor/chainmail.dm",
-      "sha256": "0046e2b2e77a5ca403a201e0bdbd2c867c6b1b71d984883516cc55c0d21f6603"
+      "sha256": "45d297676ba71c9528cce5f4fb64657627879329264fffafefbef0514e3c9189"
     },
     {
       "path": "code/modules/clothing/rogueclothes/armor/gambeson.dm",
-      "sha256": "7c8eaa7373964b1fff93301799e195c27d0ec4ef6c7cd289137a8507d0d4a434"
+      "sha256": "74269dd7c2926283548c1b48f5283c88a31a7440453d60b4dbfff4b6c8aa8251"
     },
     {
       "path": "code/modules/clothing/rogueclothes/armor/gronn.dm",
@@ -2845,7 +2861,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/armor/manual.dm",
-      "sha256": "9f1676adba74e0f2c091ee0edfe61234bd55bf7c259a4c193e110a0ac4cfb715"
+      "sha256": "6b16dd990c5aa57222efa2dcb333a6db99c492926fa19c9e638c141e8ba37f53"
     },
     {
       "path": "code/modules/clothing/rogueclothes/armor/misc.dm",
@@ -2853,7 +2869,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/armor/plate.dm",
-      "sha256": "d5b36619574e9f86d70348f8022a645386ffeb35d39d24174f0fffe713d371cd"
+      "sha256": "e85e786623a28bd0b81c7827ea9e23bff48286f269eb5b11b612df15d89ae973"
     },
     {
       "path": "code/modules/clothing/rogueclothes/armor/regenerating.dm",
@@ -2929,7 +2945,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm",
-      "sha256": "ceefee4885c81e8a07de0bc50cf99b5d2d51c4b1a746f072d3bdc855f9d338a3"
+      "sha256": "39c38d8d8c2f275f6de5171c393bfdeb9b3811452253f6318067c84bf032ca0b"
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/helmet/light_helmet.dm",
@@ -2961,7 +2977,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/neck.dm",
-      "sha256": "81efea6303cdea09b1169d918f59ce9742d93ec9bb0443077fb03e29e2dc11f9"
+      "sha256": "3a6b27b6f1fd15822ffd200bbfa7679590608e9b97c8a0927db1f832fcd73ecd"
     },
     {
       "path": "code/modules/clothing/rogueclothes/npc/goblin.dm",
@@ -3005,7 +3021,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/robes.dm",
-      "sha256": "d0bc3e649a5762a92c02cce44049b9cce4f3642068b4a1425aca5aa4872b6b16"
+      "sha256": "5a8119967dd74fc55c988e9c990b4be0178904ca6363acf916286cd90cf755b2"
     },
     {
       "path": "code/modules/clothing/rogueclothes/shirts.dm",
@@ -3017,11 +3033,11 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/storage/storage.dm",
-      "sha256": "b25e7455cf4dfa14fb69c2490ed72fef47aa4ac6538d4406d09f68293ebf5dfe"
+      "sha256": "14cf22874e0b96233ad4b5b69d460b5060ea158f0ef261d3ff3c0ca3c5311c23"
     },
     {
       "path": "code/modules/clothing/rogueclothes/wrists.dm",
-      "sha256": "460c71db2c464c2d8a0d00fbdc7e4c636d8b380dbe15dc97aa13deff05e1eb4a"
+      "sha256": "743751f3b6b11a325e674e0bf5454ba7c8ba220bb51be45c14c74c07ee538ce4"
     },
     {
       "path": "code/modules/clothing/shoes/_shoes.dm",
@@ -3037,7 +3053,7 @@
     },
     {
       "path": "code/modules/clothing/suits/toggles.dm",
-      "sha256": "ef77d91ba0936f7be33ffd9361e2add9da00d3bb4c9dae80736a4ccdb55902e2"
+      "sha256": "9977e8c83283ae1094ce65c9f6520c7ea9457e615f2d8778bf06bff0294b00bf"
     },
     {
       "path": "code/modules/clothing/under/_under.dm",
@@ -3089,7 +3105,7 @@
     },
     {
       "path": "code/modules/farming/produce.dm",
-      "sha256": "b33a1acd65179783d5613b37a3895773b79afe625f614c4db754194246e8fa8d"
+      "sha256": "3846f9ec35a8a22931611627f0c2c5ea0ecadc84edd3e7464838f86883e05852"
     },
     {
       "path": "code/modules/farming/seeds.dm",
@@ -3121,7 +3137,7 @@
     },
     {
       "path": "code/modules/food_and_drinks/food/snacks.dm",
-      "sha256": "9da258a0ab7f9f614c5ce17d195a2787fce4a60ac501297a32242465ae85a05a"
+      "sha256": "d4267bdf6f06fa1c6b5b23ed90aac5ec71a8a3a1b1e9708fa1dca7ace3b5884b"
     },
     {
       "path": "code/modules/food_and_drinks/recipes/food_mixtures.dm",
@@ -3129,19 +3145,19 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/Inquisition/absolutionist.dm",
-      "sha256": "0e9994ae148cdb9d245c321f6ffa4cf02d0c2f4bf34d86d6579841576fd6be44"
+      "sha256": "8e4bb72e753c54ba2bd1cdacc370d53c78eff9f4a9cfffa8a9f204060bf2c6e3"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/adjudicator.dm",
-      "sha256": "4654f5b7670c0334084293339f03dec3205e4b6621690deb4848e520d885ab5f"
+      "sha256": "585a96545ee3abdef3e07fd8b67f63dc97557f36dd83260d610359db6c6fbe5c"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/arbalist.dm",
-      "sha256": "3ce5b9f46477b77f0d31d99a652640f09e0bd764277e4dde64c1e5f8d95dc783"
+      "sha256": "517c1167cf77039a802df3e9e723c5282f6eff56a96d3af6313d35ebd764cef3"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/confessor.dm",
-      "sha256": "08418de5e7eb39d2e9f5cb8e9ab985d9d2383929f304a010b5a7df9450eb0699"
+      "sha256": "85c324d61a6a2c55bbe7144046a0626d26ba60f4eb17dc421a31a6beb64d414f"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/disciple.dm",
@@ -3165,15 +3181,15 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm",
-      "sha256": "18950e755756a69da57c60f789c891bf54659039a7d095cf54c2e75a141953c5"
+      "sha256": "2651688098d497b15c9ec991e84a96cbaf8b6b65f719fab721bdf3390765c654"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm",
-      "sha256": "5580ae82e995047a188304963ffd9c5f959a32c6b68d65dd4f0abd5cc86591a0"
+      "sha256": "a703f66ef846b2af6d93a9a7a3e979f008e72bb0972c45d83d271ffb84629e68"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm",
-      "sha256": "4788d49a36baf3f08624668b6177a5121b1952e3da0562bb29cc96d6a870760a"
+      "sha256": "f8d2c9a70cf99ad382fc8d849c176d95b9e61ffcbf42480b10e7bd4f8657b8eb"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/adventurer.dm",
@@ -3201,7 +3217,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/Iconoclast.dm",
-      "sha256": "7208512afc1fd2019e0556650e11a1c3c0828d74445709bac680a253cf616abf"
+      "sha256": "8bc008e5a59aba3f0e9446ae02fabc900d89fb9eb2a3f9ff9ef2f78efd277b0f"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/assassin/hitman.dm",
@@ -3261,7 +3277,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/sawbones.dm",
-      "sha256": "edb270c4399dae7413f9c11d1a85e63e16b06502642c68c17f0a60ba3352fb3c"
+      "sha256": "97abc08dbf9b36d431213aa87b912ef7a1dcc351b8c3b8d228d1bbf424a080d8"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/sellsword.dm",
@@ -3269,7 +3285,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/cleric.dm",
-      "sha256": "f427d91a53558c07440b059c672d6701f9cfc82b6726b2581482bf6f11ffbacc"
+      "sha256": "c1111de409181df4a89967743438290ae2b2ef7d75ed074fe6e438c3c1002c1e"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/avar.dm",
@@ -3621,11 +3637,11 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/herald_of_progress.dm",
-      "sha256": "f9cdc5269d0d2b985672f39a1bed56540c5f6834bed86508cda98c7454e83fd3"
+      "sha256": "127cea56eb03f665f98a40b210b0fc1b1fff5d0603a8c914e2262db0d4876bb5"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm",
-      "sha256": "7f03d8dcdeb2483935aa71e67e11d081e7fc535933c4665c6b6430f3e97c22cd"
+      "sha256": "56da6e7783903f312155216a0a4537c9de556173f3c3db4aec7c836154085c75"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic_spellblade.dm",
@@ -4193,7 +4209,7 @@
     },
     {
       "path": "code/modules/mob/living/carbon/human/human_defense.dm",
-      "sha256": "1bbb5c9a91d186b7fcd69d9eb0aa24a0786bb32ba3f0dbb0f9baf454e7019cbf"
+      "sha256": "cb3a6648653ee45782291eaa659cc0def90b2b1b8d27b217c8b5f03c82bdceb8"
     },
     {
       "path": "code/modules/mob/living/carbon/human/species_types/roguetown/construct/_construct.dm",
@@ -4209,11 +4225,11 @@
     },
     {
       "path": "code/modules/mob/living/combat/dodge.dm",
-      "sha256": "d618dfee7b577e8a0db66f63ce9dfb89cf6236c05419a9c70d53d48f7d4cf5db"
+      "sha256": "2a38aa2c43cda43d718f8e97334462da8926ff7e5f4c274ccbc6ae13baeb4f75"
     },
     {
       "path": "code/modules/mob/living/combat/parry.dm",
-      "sha256": "31abf6f1ad2221d5eaf4f585feee5bc2d17f65b4a14338d217f3c8f7db65d49c"
+      "sha256": "157d8f39878233184d9f8f81fb0b1e8394b5249cf4996d9ca557cef20db8029b"
     },
     {
       "path": "code/modules/mob/living/living.dm",
@@ -4221,7 +4237,7 @@
     },
     {
       "path": "code/modules/mob/living/living_defense.dm",
-      "sha256": "ad7539dc18a3e45742530b7d323fad6b19aa7dd2cfc92a5f38b1db8c8fd23dc3"
+      "sha256": "eb94c01af6dddfb3bd95810b6c997d1e8a9a03261d6c0650c091391472cd1b12"
     },
     {
       "path": "code/modules/mob/living/simple_animal/rogue/creacher/badger.dm",
@@ -4413,7 +4429,7 @@
     },
     {
       "path": "code/modules/projectiles/projectile.dm",
-      "sha256": "2ed9abad9b8d131a94e6e763eaed2062bb472b234095aa9398bb9e04045d8135"
+      "sha256": "ba15a9990bbb1f373444e0f70f36dd8897aa7fcc8c5c7b53830283f9f56e5c5b"
     },
     {
       "path": "code/modules/projectiles/projectile/bullets.dm",
@@ -4513,7 +4529,7 @@
     },
     {
       "path": "code/modules/reagents/reagent_containers.dm",
-      "sha256": "7bb3beffe848222fb8e62b6886adf71cdf355cac7a4decedbe986c9ce7ed8778"
+      "sha256": "8fdee43a0c805473b40816df3e0f955c69affd55652c7bf75b81c9a8d6d2d427"
     },
     {
       "path": "code/modules/reagents/reagent_containers/bottle.dm",
@@ -4521,11 +4537,11 @@
     },
     {
       "path": "code/modules/reagents/reagent_containers/glass.dm",
-      "sha256": "d844b424d39db0cee5951216c4e9781e51ef5a696eba9237a4d68ba3decbdab7"
+      "sha256": "a4b5109755e363ebe57fc18dddc3a1dccb7a021beac28a8e9c27aa7255e29434"
     },
     {
       "path": "code/modules/reagents/reagent_containers/powderspice.dm",
-      "sha256": "50666fd2d28a61c0ec298aec614fe36192f461cb5d7f4faa2a99277152e57bda"
+      "sha256": "2c33ef5a2ffd9def156e0f417eed0d70f407158c2869e6421259dc7e7344c99f"
     },
     {
       "path": "code/modules/reagents/roguespill.dm",
@@ -4593,7 +4609,7 @@
     },
     {
       "path": "code/modules/roguetown/roguecrafting/alchemy.dm",
-      "sha256": "dc3d61b9b47cde26203ee185b20b2c53e515fbd7020cb5805a84cb9f1d2f1e97"
+      "sha256": "2af4bfe48b9260e1d9d9dda5093773c05d2c88514731359e001cd0cd0c3511bf"
     },
     {
       "path": "code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipe_base.dm",
@@ -4749,7 +4765,7 @@
     },
     {
       "path": "code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm",
-      "sha256": "f9acc58cdff9baf1061590df55dbe13a60e1101250d00656612042f83af00236"
+      "sha256": "15daba038771caeb1ca7d7243d7c44056f1c8d0346e8e1a7403aa626e23364f0"
     },
     {
       "path": "code/modules/roguetown/roguejobs/artificer/artificer_table.dm",
@@ -4801,7 +4817,7 @@
     },
     {
       "path": "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/weapons.dm",
-      "sha256": "c426fee6cbc9e5fcbfe5eb6ca926e8de7cc6d7746375acf6fffec0d1a2d7798c"
+      "sha256": "779ca53aaaf56529ac0e5dca868112c44840eacc727d17f37f55988a6024d7f1"
     },
     {
       "path": "code/modules/roguetown/roguejobs/blacksmith/casting.dm",
@@ -4829,7 +4845,7 @@
     },
     {
       "path": "code/modules/roguetown/roguejobs/blacksmith/tools.dm",
-      "sha256": "9b16a4a57f351e71160244103762eec4c88399b20c92fb9acead74f2f8c4e542"
+      "sha256": "a1676a51c125c7013abb0c515abb36b104cef4165ed3143e33efaecdb3720811"
     },
     {
       "path": "code/modules/roguetown/roguejobs/ceramicist/clay.dm",
@@ -4873,11 +4889,11 @@
     },
     {
       "path": "code/modules/roguetown/roguejobs/engineer/prosthetic.dm",
-      "sha256": "7cfa210624400b6ff32c83593e403fb989a78cbe0d363329d56b3473a9f0aa0b"
+      "sha256": "89973ed48ce88fe7abbb8ed5144e9e12773c54f7c64aef39fdc1b03c452da158"
     },
     {
       "path": "code/modules/roguetown/roguejobs/fisher/leeches.dm",
-      "sha256": "c4d3159a24eb771030588e8649066efff45ec45f0eef1ad05e3fb9dc8f014530"
+      "sha256": "52ed1f61f577b03efbe3ca267bb0f55dd4ffa01f3326d7318e5ab48b045d2298"
     },
     {
       "path": "code/modules/roguetown/roguejobs/fisher/rod.dm",
@@ -4897,7 +4913,7 @@
     },
     {
       "path": "code/modules/roguetown/roguejobs/gravedigger/tools.dm",
-      "sha256": "8ebb01a666eb0ee38cb0c96473719604a8b8915400cfad85266cfc8d388ab282"
+      "sha256": "1b4b2b97b927f4a7df5da1104e5a8f96a610c0b78d321042ed1d3615edd1facb"
     },
     {
       "path": "code/modules/roguetown/roguejobs/mages/arcana_crafting.dm",
@@ -5053,7 +5069,7 @@
     },
     {
       "path": "code/modules/roguetown/roguemachine/heartbeast/heart_quirks/quirk_hoarder.dm",
-      "sha256": "71235d238cecafa3e66f9815a718c9c27fcacc35fa3ee7146fa86cde5a71b3bf"
+      "sha256": "58a384e78077303ff1bdb218fcf4a6d36caaf44f507c8f89c723b9fee57b3f31"
     },
     {
       "path": "code/modules/roguetown/roguemachine/heartbeast/heart_rack.dm",
@@ -5081,7 +5097,7 @@
     },
     {
       "path": "code/modules/roguetown/roguemachine/inqports/inqshop.dm",
-      "sha256": "1cb11be0561c90a7480997a4b52bb15320bc8fb043a170e7ab040bd1010fa420"
+      "sha256": "7081089cac13ef63aec2f62686cb73809c184c4a71accedddc5c870e8abf7b57"
     },
     {
       "path": "code/modules/roguetown/roguemachine/lottery.dm",
@@ -5089,7 +5105,7 @@
     },
     {
       "path": "code/modules/roguetown/roguemachine/mail.dm",
-      "sha256": "ac6124619b4e19807a015abdf03ac5dcf999d147fac85d445c85f18e82bd28eb"
+      "sha256": "0d2ec8ab76bc22e726e9993414d903fad5bc81c2d31b9d5ec82769c0f8218f11"
     },
     {
       "path": "code/modules/roguetown/roguemachine/merchant/_goldface.dm",
@@ -5097,7 +5113,7 @@
     },
     {
       "path": "code/modules/roguetown/roguemachine/merchant/bathmaster.dm",
-      "sha256": "3faec1ce2c8447542f0e2de1c3aa4cd16ed083cfc3ed969e161b6bfaf7d0b52b"
+      "sha256": "f5aa6981ffe8970330b19b98f2795d891c6e6a2448ad330cc08f16bc6420e397"
     },
     {
       "path": "code/modules/roguetown/roguemachine/merchant/copperface.dm",
@@ -5453,11 +5469,11 @@
     },
     {
       "path": "code/modules/roguetown/roguemachine/scomm/scomm.dm",
-      "sha256": "105019c8b33f88f4e2e764b2aa0c9e6d9fda46cb37ed5e05c5896c8dc99d1a01"
+      "sha256": "6c7806934005635cf96ffcaa86e15491ae70280274ed2aa7e8f8d527531154e0"
     },
     {
       "path": "code/modules/roguetown/roguemachine/scomm/scomstone.dm",
-      "sha256": "35f24dcb138ff975042cfc172720156598ef07312ed68a419cbd6711e4c1020e"
+      "sha256": "5227ebc7986a175856aa783f44c162851e9191af45fc4fbadded7b14db2db289"
     },
     {
       "path": "code/modules/roguetown/roguemachine/scomm/whisperer.dm",
@@ -5781,7 +5797,7 @@
     },
     {
       "path": "code/modules/spells/roguetown/acolyte/general.dm",
-      "sha256": "b1ef64d3f80690ffdc0e4fda9d9dad5cfabf4ad3d6a33fdf436dcd32a2b7bbb1"
+      "sha256": "3f159bd098aa1e852bcf4cc23927a9eff9f8919fc3b31a263a66128da2e95d5e"
     },
     {
       "path": "code/modules/spells/roguetown/acolyte/malum.dm",
@@ -5789,7 +5805,7 @@
     },
     {
       "path": "code/modules/spells/roguetown/acolyte/necra.dm",
-      "sha256": "a68a434156a08dbbbb38454ddb10c5c555181b074bdc4c05ebe0b4ebbc2f1eec"
+      "sha256": "722065d33e6972cd556beae4d9b88b9ac5741fa3de542a231c3583ff63010803"
     },
     {
       "path": "code/modules/spells/roguetown/acolyte/noc.dm",
@@ -5797,7 +5813,7 @@
     },
     {
       "path": "code/modules/spells/roguetown/acolyte/pestra.dm",
-      "sha256": "4f2ae5da994c23f8431585a7102a11886a9da24f3da84fc1adb9c55bf01810e3"
+      "sha256": "d53029d46b767c25698abd64afb720191ba9afbed13c79516e4d5251402da3d7"
     },
     {
       "path": "code/modules/spells/roguetown/acolyte/pestra/pestra_components.dm",
@@ -5849,7 +5865,7 @@
     },
     {
       "path": "code/modules/spells/roguetown/necromancer.dm",
-      "sha256": "a6d9d12fa2d80a33d72f079cc393cb4c201a4c0230dddafa7316aa2688169f94"
+      "sha256": "cb02aded6284f094006e49075f9c6fbabb5fdd0125a545de176391a160069c1b"
     },
     {
       "path": "code/modules/spells/roguetown/necromancer/bone_chill.dm",
@@ -5861,11 +5877,11 @@
     },
     {
       "path": "code/modules/spells/roguetown/oldgod.dm",
-      "sha256": "65e32f6d8937beba7d7584a8a3d95b808d3009ae5101d34ad601e94522c7535f"
+      "sha256": "0b365fffdc20779077a269fa742a0a68e171346976784a898b53c384f8f7e245"
     },
     {
       "path": "code/modules/spells/roguetown/oldgod_martial.dm",
-      "sha256": "526588bc03c070a7610931a72ee5b4a2f4588b7200f07ee2a74baf1c8300baaf"
+      "sha256": "b0094046eca1f5d76859889a6539f509bd74bd9a59f11eb48d7086aa03023d1b"
     },
     {
       "path": "code/modules/spells/roguetown/ritual_butchery.dm",
@@ -5873,7 +5889,7 @@
     },
     {
       "path": "code/modules/spells/roguetown/spider.dm",
-      "sha256": "33e27971adfca09cd9c440bb8c479145160245cc28569378ccfb46a7c0c2d9db"
+      "sha256": "c6eaa4fda77405c6e75f2a818b967f99341f0c5a9183e1fa0fe3b6e56892539e"
     },
     {
       "path": "code/modules/spells/roguetown/vampire.dm",
@@ -6041,7 +6057,7 @@
     },
     {
       "path": "code/modules/spells/spell_types/classunique/spellblade/recall_weapon.dm",
-      "sha256": "061d6b5a56ac2f5801f71e33404348ace306e36f4e6ccd977505b715969393f7"
+      "sha256": "c5a6319a2103d147e79f54fa0a7cda3f4e8447ef06401da415df8ecc669ffc10"
     },
     {
       "path": "code/modules/spells/spell_types/classunique/spellblade/shatter.dm",
@@ -6090,6 +6106,10 @@
     {
       "path": "code/modules/spells/spell_types/divine/projectiles_single/divine_blast.dm",
       "sha256": "56a1a6d55b68dde5bded3b44f19253327de3597cc4343b2ed768803a86ec2fc0"
+    },
+    {
+      "path": "code/modules/spells/spell_types/divine/projectiles_single/psydonite_blast.dm",
+      "sha256": "38a4aefe949b109c0bf74fda4f7fb1fab4355cdd3277eacded012608db69feb1"
     },
     {
       "path": "code/modules/spells/spell_types/divine/projectiles_single/unholy_blast.dm",
@@ -6749,7 +6769,7 @@
     },
     {
       "path": "code/modules/spells/spell_types/wizard/utility/mending.dm",
-      "sha256": "1b0d85c604f391c18dce87614bd2dd5b6a3d9324a01a98a8b9f3bc83e5394022"
+      "sha256": "357960dd44781db6b4edbc0a13cd1b517913d947aa193d3d116f086020445716"
     },
     {
       "path": "code/modules/spells/spell_types/wizard/utility/message.dm",
@@ -6777,7 +6797,7 @@
     },
     {
       "path": "code/modules/spells/spell_types/wizard/utility/woundclosure.dm",
-      "sha256": "afbe153fc0bbe7339b7d00cca9ac1b358469d70c4c7b2916e2c5f13426be3b54"
+      "sha256": "0b7283b287107b27844acf9f51fdfc2771c599344d5846e67ff2dfb4bef5ce43"
     },
     {
       "path": "code/modules/spells/spell_types/wrestling/chokeslam.dm",
@@ -6805,15 +6825,15 @@
     },
     {
       "path": "code/modules/surgery/bodyparts/_bodyparts.dm",
-      "sha256": "dbf48d5ee4609bfb38b8e99e852a76ed95371691c9779334c2efb7856aa050a0"
+      "sha256": "fc1590b378f6b826bf609c6268fd4f0d96ddb5be3ff870a1af0dcd766646a6dd"
     },
     {
       "path": "code/modules/surgery/bodyparts/bodypart_dismemberment.dm",
-      "sha256": "3c95b1831097a3c4b408250dfb8ae9b55166e387e7fc7fed490bf726135befbd"
+      "sha256": "c12edb340409cc8abf75859a8f70ebc3d22377f8525d4ec64f3609baef8af72c"
     },
     {
       "path": "code/modules/surgery/bodyparts/bodypart_examine.dm",
-      "sha256": "df38813425aa231890442cae642974d010b30ae73f3c882cd8dd1da528e64970"
+      "sha256": "32badb65239aa03dfc67a8614820fb13ac728a8b8e88646bff5f3a4803f401cc"
     },
     {
       "path": "code/modules/surgery/bodyparts/bodypart_features/_bodypart_feature.dm",
@@ -6825,7 +6845,7 @@
     },
     {
       "path": "code/modules/surgery/bodyparts/bodypart_wounds.dm",
-      "sha256": "eb3f03f087bb6151c5a54eb6357e8f2d6eaa2ad732e2688b50cddc42d5aa05eb"
+      "sha256": "1f3a5420845ced67c479a09157fd139d1053d3053f0a4cb2abdbaa4a391cb8e8"
     },
     {
       "path": "code/modules/surgery/bodyparts/head.dm",
@@ -7005,7 +7025,7 @@
     },
     {
       "path": "code/modules/surgery/surgeries/prosthetic_replacement.dm",
-      "sha256": "28629ef11acca2cfeb7cf0ddc013819135ad912954541d5fda567c653dcbb1fd"
+      "sha256": "50dd8d0fc584b30dd7c9a75aa429d6dba61eca58dd3b6cf012877df0456acce2"
     },
     {
       "path": "code/modules/surgery/surgeries/remove_embedded_object.dm",
@@ -7034,46 +7054,6 @@
     {
       "path": "code/modules/surgery/surgery_tools_rogue.dm",
       "sha256": "3d1a3cc8d86d42a78fb644463d4214e498cf96d04d14bf8208b4928bdcc6596f"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3411.yml",
-      "sha256": "4b9687a7deb976684c9a6f5a877b0e21bc0fc42d0180ae6439f8f5248d0edd54"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3415.yml",
-      "sha256": "11062be6ea12dad79d0ba7a5f52d97f7cf7fb33c46c5f0b137e663faf060cede"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3424.yml",
-      "sha256": "aa867a46bd2beaa395563771fa7e52ec99efa3c2cb3263574893a3c72edc66df"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3427.yml",
-      "sha256": "25d4d91af16c9129e42ca53d9a6eff4baf538c6c678ace99dd85bc8646ebd2ec"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3436.yml",
-      "sha256": "3103442b2d08125db9cd42d939d397b389d3dc97f2b0feaf5a95046954a8e786"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3452.yml",
-      "sha256": "b87e9cb5892aab941be4359b8280656ff4bb5be4408726e549c61251c0469965"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3454.yml",
-      "sha256": "5b1e34f666f7134a50fbf5897efe0f5eae1d8c84f88e5a3677df759d69fdac28"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3456.yml",
-      "sha256": "0276eb66b53405c44cbbbed123efe141b9de6780ea8be40dbbad4f21a5a039ec"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3459.yml",
-      "sha256": "5391c6f9996af574cf4669cfa22b220959ae024b21b0aed9a1747c0799c3b2de"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3461.yml",
-      "sha256": "bab3fabc844b66a4457b21382e487faab69b0a529319cda13c33857a4db9e3dd"
     },
     {
       "path": "html/changelogs/archive/2015-04.yml",
@@ -7333,7 +7313,11 @@
     },
     {
       "path": "html/changelogs/archive/2026-11.yml",
-      "sha256": "e700650d63c7b0739dc7bccba0e4a3c65acfdd78fa95a19a61beb823c0ffc515"
+      "sha256": "53e5de9a1c9fd8565fab7090a4f45fa808b2239d3ecbd31619aabe3d711fb603"
+    },
+    {
+      "path": "html/changelogs/archive/2026-12.yml",
+      "sha256": "3dce5b218182c7fcc8a3578e1780b4344fcbbcbf2bced7f059b8d69f7af73b45"
     },
     {
       "path": "html/changelogs/example.yml",
@@ -7633,7 +7617,7 @@
     },
     {
       "path": "modular/code/controllers/subsystem/processing/sex.dm",
-      "sha256": "17bcfb1e5098a374805ca664214fbbf72c44ee38c536166fc8dd2d217a7e2894"
+      "sha256": "b4dcbe7e42bab5d075ae0daebff519e59720d9d0d1aef424b7605bb671f3ebc3"
     },
     {
       "path": "modular/code/datums/components/intimate_reaction.dm",
@@ -7693,7 +7677,7 @@
     },
     {
       "path": "modular/code/game/objects/items/rogueitems/keys_chastity_overrides.dm",
-      "sha256": "cd9d43261840f19588cf0f1fe7670e2bc96014ddd50a968e4adf074aa8751189"
+      "sha256": "6d5ab1d6e578e4628c75dace4d98468fc8bc4beae15351dab85331871a3f29c3"
     },
     {
       "path": "modular/code/game/objects/pillory.dm",
@@ -7709,7 +7693,7 @@
     },
     {
       "path": "modular/code/modules/admin/bunker_bypass.dm",
-      "sha256": "e148339ca65e09d8868a00f8cdb796203a457312595bbe6d0d44302a8a770835"
+      "sha256": "8b10a1b176318f780f4dc1f393408076e4120a97a69fc74274867642b1852902"
     },
     {
       "path": "modular/code/modules/crafting/lewd/chastity_crafting.dm",
@@ -7749,7 +7733,7 @@
     },
     {
       "path": "modular/code/modules/maturity-prompt/code/maturity_subsystem.dm",
-      "sha256": "9ea49b809e62f112e7293e822a044a34b8daea639c4d3f47f2c5fa4623256658"
+      "sha256": "79eb9025ab6913346d9ec3b619131c5b23e962aee13cc3c9f2915ada201f7609"
     },
     {
       "path": "modular/code/modules/mob/dead/new_player/sprite_accessory/chastity.dm",
@@ -7837,11 +7821,11 @@
     },
     {
       "path": "modular_azurepeak/_customization_trait.dm",
-      "sha256": "8f54ee05ef473a821bcc0619c4a9b86cc3c3a72229a620f4654b90458740bd3a"
+      "sha256": "629d9294472f86456e3a4775733a9230e3f3daf1eda1b792f88a3d6d09001803"
     },
     {
       "path": "modular_azurepeak/_quirk.dm",
-      "sha256": "75163b260d57fdfc029b777c0b96c6d0099633fcd174f9b5faf41565a9252f90"
+      "sha256": "14c541e320b4b436b7277305f31e97d12e687c4913d05dacbfd22bba2a467e9a"
     },
     {
       "path": "modular_azurepeak/_statpacks.dm",
@@ -7849,7 +7833,7 @@
     },
     {
       "path": "modular_azurepeak/_virtue.dm",
-      "sha256": "a87a740f86c906391ed7c1283b17f1f98964517e8a7161224097e4090cb910be"
+      "sha256": "836f81ab654a6d73c3c1456db0b1135f7298111670b2720d5bf265963b790def"
     },
     {
       "path": "modular_azurepeak/code/datums/autopunctuation.dm",
@@ -7908,16 +7892,16 @@
       "sha256": "e91f6284db27a2f7bae7f9d5dab5b845715e8e91d08a1de7940c6ac2139530d4"
     },
     {
-      "path": "modular_azurepeak/code/game/objects/items/holster_component.dm",
-      "sha256": "c7e111110f46021eb7e2f89e5b25a8867e8398d1ff662294aa59266081f9d9b0"
-    },
-    {
       "path": "modular_azurepeak/code/game/objects/items/hurlstrap.dm",
       "sha256": "7ad474f6ddb066cfb9c56abf70f49af9b8fc94c7d96bcd3bc5885221ac92c51b"
     },
     {
       "path": "modular_azurepeak/code/game/objects/items/magic_staffs.dm",
       "sha256": "8f95d381d253eebc4dfbd36ce4620f03c89ca1fa5cf37d3a834c0bbb00151387"
+    },
+    {
+      "path": "modular_azurepeak/code/game/objects/items/matthios_tools.dm",
+      "sha256": "7a6de727add286a44e7203b8bb4d624fc9a8570ee1645d6ff61dc40c891cded0"
     },
     {
       "path": "modular_azurepeak/code/game/objects/items/mercmedals.dm",
@@ -7933,7 +7917,7 @@
     },
     {
       "path": "modular_azurepeak/code/game/objects/items/quiver.dm",
-      "sha256": "5eff7ca82f472b7d50448d70736a179af82a2a13a70ecad41fab1156eb23d256"
+      "sha256": "cbc99b7e2c7dba07d0d44eb12fb8a26e5e98e1f849694de0a299390f72864895"
     },
     {
       "path": "modular_azurepeak/code/game/objects/items/ritechalk.dm",
@@ -7941,11 +7925,11 @@
     },
     {
       "path": "modular_azurepeak/code/game/objects/items/ritualcircles.dm",
-      "sha256": "da2e466d32cf0b5fcf75a42ab4e914f8669b63fb240f5e4e4c6a27f2aeac357c"
+      "sha256": "823381bc9137c20e514ae0f04deecb636a90f57e8ac801401482b27cad6af488"
     },
     {
       "path": "modular_azurepeak/code/game/objects/items/scabbard.dm",
-      "sha256": "7c71680b9340dcbbf1e6fc3143ad834c504e5c7093ec665327b981426764154c"
+      "sha256": "4face40d292e1b901bf2782109b63c30bcc53be286e4f0210432e3c47868947d"
     },
     {
       "path": "modular_azurepeak/code/game/objects/items/surgery_bag.dm",
@@ -8037,11 +8021,11 @@
     },
     {
       "path": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm",
-      "sha256": "2d2a0cd60942e87fbc294a24a29599b7766b8e7511b6fc6d48838e00dfd5d998"
+      "sha256": "68901108b8786f61966daa5dd5ec068eb170a79704a69f1c2d8c5d364403cc32"
     },
     {
       "path": "modular_azurepeak/code/modules/spells/pantheon/inhumen/zizo.dm",
-      "sha256": "05b2089582af74a078eb14277110c8bb849ea73638d2398e2c87c50d29617b92"
+      "sha256": "9ed198a52302345019e0d154113eec5f6fffd03b0e2111746cfd5afa5f334572"
     },
     {
       "path": "modular_azurepeak/code/modules/spells/warscholar.dm",
@@ -8049,7 +8033,7 @@
     },
     {
       "path": "modular_azurepeak/quirks/quirks.dm",
-      "sha256": "3f8781dd1f24c8c7b158eab75b84ca0682fc0469c69c6881754a1f1085b94f36"
+      "sha256": "49a13bef04f2e04dc4e5609822984c057465e362c5f1c703fc03a163894e39d9"
     },
     {
       "path": "modular_azurepeak/statpacks/agile.dm",
@@ -8085,7 +8069,7 @@
     },
     {
       "path": "modular_azurepeak/virtues/packs.dm",
-      "sha256": "afc6775d74c0ba8519010544e357cf018d2b363d1cd9c4dd9b8cb59abafd090a"
+      "sha256": "c7d3d6c106766635954bca809b0554328b1e40be8a867fb9c01aafc64f895bc6"
     },
     {
       "path": "modular_azurepeak/virtues/saddleborn.dm",
@@ -8101,7 +8085,7 @@
     },
     {
       "path": "modular_azurepeak/virtues/utility.dm",
-      "sha256": "5b73256b4040c196673a9a636ed362ae482800d94c82af14ce82325982745d43"
+      "sha256": "9d83af9c7873bd21e8bbf09c87c0b73a8f232888abed05087e2e83f694ad68a4"
     },
     {
       "path": "modular_deserttown/camel.dm",
@@ -8537,7 +8521,7 @@
     },
     {
       "path": "roguetown.dme",
-      "sha256": "451dbb9749451140c0a9102b833f2f409cbeb9bfcfbceb57fad0e921e7575037"
+      "sha256": "26bec5fae9f95cfbdbe52a1d202868f419d622b9a4e6958009ee4f9af3e3c8e7"
     }
   ],
   "excluded": [
@@ -8845,25 +8829,153 @@
   "changes": {
     "previousRevision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
     "added": [
-      "code/modules/surgery/_surgery.dm",
-      "code/modules/surgery/_surgery_step.dm",
-      "code/modules/surgery/surgeries/amputation.dm",
-      "code/modules/surgery/surgeries/bloodletting.dm",
-      "code/modules/surgery/surgeries/construct/construct_steps.dm",
-      "code/modules/surgery/surgeries/dislocation.dm",
-      "code/modules/surgery/surgeries/external_organs.dm",
-      "code/modules/surgery/surgeries/frostbite.dm",
-      "code/modules/surgery/surgeries/limb_replacement.dm",
-      "code/modules/surgery/surgeries/mouth_to_mouth.dm",
-      "code/modules/surgery/surgeries/organ_manipulation.dm",
-      "code/modules/surgery/surgeries/plastic_surgery.dm",
-      "code/modules/surgery/surgeries/prosthetic_replacement.dm",
-      "code/modules/surgery/surgeries/remove_embedded_object.dm",
-      "code/modules/surgery/surgeries_hearth/cure_black_rot.dm",
-      "code/modules/surgery/surgeries_hearth/extract_lux.dm",
-      "code/modules/surgery/surgeries_hearth/revival_big_fat_tick.dm"
+      "code/__DEFINES/dcs/signals/signals_subsystem.dm",
+      "code/game/objects/items/holster_component.dm",
+      "code/game/objects/structures/beds_chairs/silk_bed.dm",
+      "code/game/objects/structures/rescue_cocoon.dm",
+      "code/modules/spells/spell_types/divine/projectiles_single/psydonite_blast.dm",
+      "html/changelogs/archive/2026-12.yml",
+      "modular_azurepeak/code/game/objects/items/matthios_tools.dm"
     ],
-    "removed": [],
-    "changed": []
+    "removed": [
+      "html/changelogs/AutoChangeLog-pr-3411.yml",
+      "html/changelogs/AutoChangeLog-pr-3415.yml",
+      "html/changelogs/AutoChangeLog-pr-3424.yml",
+      "html/changelogs/AutoChangeLog-pr-3427.yml",
+      "html/changelogs/AutoChangeLog-pr-3436.yml",
+      "html/changelogs/AutoChangeLog-pr-3452.yml",
+      "html/changelogs/AutoChangeLog-pr-3454.yml",
+      "html/changelogs/AutoChangeLog-pr-3456.yml",
+      "html/changelogs/AutoChangeLog-pr-3459.yml",
+      "html/changelogs/AutoChangeLog-pr-3461.yml",
+      "modular_azurepeak/code/game/objects/items/holster_component.dm"
+    ],
+    "changed": [
+      "code/__DEFINES/MC.dm",
+      "code/__DEFINES/_tick.dm",
+      "code/__DEFINES/charflaws.dm",
+      "code/__DEFINES/components.dm",
+      "code/__DEFINES/maths.dm",
+      "code/__DEFINES/movement.dm",
+      "code/__DEFINES/roguetown/armor_defines.dm",
+      "code/__DEFINES/sexcon_defines.dm",
+      "code/__DEFINES/subsystems.dm",
+      "code/__DEFINES/traits.dm",
+      "code/controllers/subsystem/processing/obj.dm",
+      "code/controllers/subsystem/rogue/cooking_subsystem.dm",
+      "code/controllers/subsystem/rogue/heart_tech_subsystem.dm",
+      "code/datums/character_flaw/_character_flaw.dm",
+      "code/datums/character_flaw/limbloss.dm",
+      "code/datums/skill_holder.dm",
+      "code/datums/status_effects/rogue/roguebuff.dm",
+      "code/game/objects/icons_cache.dm",
+      "code/game/objects/items.dm",
+      "code/game/objects/items/beartraps.dm",
+      "code/game/objects/items/dice.dm",
+      "code/game/objects/items/granters.dm",
+      "code/game/objects/items/rogueitems/books.dm",
+      "code/game/objects/items/rogueitems/inquisitionrelics.dm",
+      "code/game/objects/items/rogueitems/keys.dm",
+      "code/game/objects/items/rogueitems/natural/stones.dm",
+      "code/game/objects/items/rogueitems/ropechainbola/net.dm",
+      "code/game/objects/items/rogueweapons/integrity.dm",
+      "code/game/objects/items/rogueweapons/melee/axe/axes.dm",
+      "code/game/objects/items/rogueweapons/melee/blunt.dm",
+      "code/game/objects/items/rogueweapons/melee/flail.dm",
+      "code/game/objects/items/rogueweapons/melee/knives.dm",
+      "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm",
+      "code/game/objects/items/rogueweapons/melee/swords/greatswords.dm",
+      "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
+      "code/game/objects/items/rogueweapons/melee/unarmed.dm",
+      "code/game/objects/items/rogueweapons/mmb/bite.dm",
+      "code/game/objects/items/rogueweapons/ranged/ammo.dm",
+      "code/game/objects/items/rogueweapons/ranged/crossbows.dm",
+      "code/game/objects/items/rogueweapons/shields.dm",
+      "code/game/objects/obj_defense.dm",
+      "code/game/objects/structures/beds_chairs/roguechair.dm",
+      "code/game/objects/structures/crates_lockers/closets.dm",
+      "code/game/objects/structures/mineral_doors.dm",
+      "code/game/objects/structures/roguewindow.dm",
+      "code/game/turfs/open/water.dm",
+      "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm",
+      "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm",
+      "code/modules/clothing/rogueclothes/armor/chainmail.dm",
+      "code/modules/clothing/rogueclothes/armor/gambeson.dm",
+      "code/modules/clothing/rogueclothes/armor/manual.dm",
+      "code/modules/clothing/rogueclothes/armor/plate.dm",
+      "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm",
+      "code/modules/clothing/rogueclothes/neck.dm",
+      "code/modules/clothing/rogueclothes/robes.dm",
+      "code/modules/clothing/rogueclothes/storage/storage.dm",
+      "code/modules/clothing/rogueclothes/wrists.dm",
+      "code/modules/clothing/suits/toggles.dm",
+      "code/modules/farming/produce.dm",
+      "code/modules/food_and_drinks/food/snacks.dm",
+      "code/modules/jobs/job_types/roguetown/Inquisition/absolutionist.dm",
+      "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/adjudicator.dm",
+      "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/arbalist.dm",
+      "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/confessor.dm",
+      "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm",
+      "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm",
+      "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm",
+      "code/modules/jobs/job_types/roguetown/adventurer/types/antag/Iconoclast.dm",
+      "code/modules/jobs/job_types/roguetown/adventurer/types/antag/sawbones.dm",
+      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/cleric.dm",
+      "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/herald_of_progress.dm",
+      "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm",
+      "code/modules/mob/living/carbon/human/human_defense.dm",
+      "code/modules/mob/living/combat/dodge.dm",
+      "code/modules/mob/living/combat/parry.dm",
+      "code/modules/mob/living/living_defense.dm",
+      "code/modules/projectiles/projectile.dm",
+      "code/modules/reagents/reagent_containers.dm",
+      "code/modules/reagents/reagent_containers/glass.dm",
+      "code/modules/reagents/reagent_containers/powderspice.dm",
+      "code/modules/roguetown/roguecrafting/alchemy.dm",
+      "code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm",
+      "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/weapons.dm",
+      "code/modules/roguetown/roguejobs/blacksmith/tools.dm",
+      "code/modules/roguetown/roguejobs/engineer/prosthetic.dm",
+      "code/modules/roguetown/roguejobs/fisher/leeches.dm",
+      "code/modules/roguetown/roguejobs/gravedigger/tools.dm",
+      "code/modules/roguetown/roguemachine/heartbeast/heart_quirks/quirk_hoarder.dm",
+      "code/modules/roguetown/roguemachine/inqports/inqshop.dm",
+      "code/modules/roguetown/roguemachine/mail.dm",
+      "code/modules/roguetown/roguemachine/merchant/bathmaster.dm",
+      "code/modules/roguetown/roguemachine/scomm/scomm.dm",
+      "code/modules/roguetown/roguemachine/scomm/scomstone.dm",
+      "code/modules/spells/roguetown/acolyte/general.dm",
+      "code/modules/spells/roguetown/acolyte/necra.dm",
+      "code/modules/spells/roguetown/acolyte/pestra.dm",
+      "code/modules/spells/roguetown/necromancer.dm",
+      "code/modules/spells/roguetown/oldgod.dm",
+      "code/modules/spells/roguetown/oldgod_martial.dm",
+      "code/modules/spells/roguetown/spider.dm",
+      "code/modules/spells/spell_types/classunique/spellblade/recall_weapon.dm",
+      "code/modules/spells/spell_types/wizard/utility/mending.dm",
+      "code/modules/spells/spell_types/wizard/utility/woundclosure.dm",
+      "code/modules/surgery/bodyparts/_bodyparts.dm",
+      "code/modules/surgery/bodyparts/bodypart_dismemberment.dm",
+      "code/modules/surgery/bodyparts/bodypart_examine.dm",
+      "code/modules/surgery/bodyparts/bodypart_wounds.dm",
+      "code/modules/surgery/surgeries/prosthetic_replacement.dm",
+      "html/changelogs/archive/2026-11.yml",
+      "modular/code/controllers/subsystem/processing/sex.dm",
+      "modular/code/game/objects/items/rogueitems/keys_chastity_overrides.dm",
+      "modular/code/modules/admin/bunker_bypass.dm",
+      "modular/code/modules/maturity-prompt/code/maturity_subsystem.dm",
+      "modular_azurepeak/_customization_trait.dm",
+      "modular_azurepeak/_quirk.dm",
+      "modular_azurepeak/_virtue.dm",
+      "modular_azurepeak/code/game/objects/items/quiver.dm",
+      "modular_azurepeak/code/game/objects/items/ritualcircles.dm",
+      "modular_azurepeak/code/game/objects/items/scabbard.dm",
+      "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm",
+      "modular_azurepeak/code/modules/spells/pantheon/inhumen/zizo.dm",
+      "modular_azurepeak/quirks/quirks.dm",
+      "modular_azurepeak/virtues/packs.dm",
+      "modular_azurepeak/virtues/utility.dm",
+      "roguetown.dme"
+    ]
   }
 }
