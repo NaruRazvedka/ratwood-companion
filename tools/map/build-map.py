@@ -42,8 +42,9 @@ DIR_INDEX = {2: 0, 1: 1, 4: 2, 8: 3, 6: 4, 10: 5, 5: 6, 9: 7}
 FOUR_DIR = {6: 4, 5: 4, 10: 8, 9: 8}  # a 4-direction sheet shows diagonals as east or west
 CARDINALS = [1, 2, 4, 8]
 STEP = {1: (0, 1), 2: (0, -1), 4: (1, 0), 8: (-1, 0), 5: (1, 1), 9: (-1, 1), 6: (1, -1), 10: (-1, -1)}
-# things that are not drawn: editor markers, spawners and helpers that delete themselves on load
-HIDDEN = re.compile(r'^/obj/effect/(landmark|spawner|mapping_helpers|baseturf_helper|turf_decal/weather)|^/obj/effect/step_trigger|^/obj/structure/fluff/traveltile/?$')
+# things that are not drawn: editor markers, spawners and helpers that delete themselves on load,
+# and painting spots, which the game fills with a random player painting from its archive each round
+HIDDEN = re.compile(r'^/obj/effect/(landmark|spawner|mapping_helpers|baseturf_helper|turf_decal/weather)|^/obj/effect/step_trigger|^/obj/structure/fluff/traveltile/?$|^/obj/item/canvas/random_painting')
 VOID = re.compile(r'^/turf/(closed/basic|template_noop|open/space)')  # filler never shown in the game
 ROCK = re.compile(r'^/turf/closed/(mineral|wall/mineral/rogue/bedrock)')
 
