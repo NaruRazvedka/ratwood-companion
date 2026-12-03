@@ -265,7 +265,9 @@
 
   // ---------- render ----------
   let frame = 0;
-  function draw() { if (!frame) frame = requestAnimationFrame(() => render(false)); }
+  // draw() asks for a full redraw (labels, marks, address); animation ticks only repaint the map
+  let full = false;
+  function draw() { full = true; if (!frame) frame = requestAnimationFrame(render); }
   // animation: redraw ten times a second, only while the tab is shown and something animated is on or near the screen
   let ticker = 0;
   function animating() {
@@ -275,8 +277,8 @@
     return false;
   }
   document.addEventListener('visibilitychange', draw);
-  function render(tick) {
-    frame = 0;
+  function render() {
+    frame = 0; const whole = full; full = false;
     const dpr = window.devicePixelRatio || 1, w = Math.round(view.clientWidth * dpr), h = Math.round(view.clientHeight * dpr);
     if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
     gl.viewport(0, 0, w, h); gl.clearColor(0.051, 0.039, 0.047, 1); gl.clear(gl.COLOR_BUFFER_BIT);
@@ -303,8 +305,8 @@
     }
     gl.bindVertexArray(null);
     clearTimeout(ticker);
-    if (animating()) ticker = setTimeout(() => { if (!frame) frame = requestAnimationFrame(() => render(true)); }, 100);
-    if (!tick) { renderLabels(); writeHash(); }
+    if (animating()) ticker = setTimeout(() => { if (!frame) frame = requestAnimationFrame(render); }, 100);
+    if (whole) { renderLabels(); renderMarks(); writeHash(); }
   }
 
   function renderLabels() {
@@ -356,9 +358,10 @@
 
   // ---------- controls ----------
   function renderControls() {
+    renderFind();
     $('map-switch').replaceChildren(...Object.entries(index.maps).map(([key, m]) => {
       const b = document.createElement('button'); b.textContent = m.title; b.setAttribute('aria-pressed', String(key === state.map));
-      b.onclick = () => { if (key === state.map) return; state.map = key; state.z = index.maps[key].ground - 1; fit(); rebuild().then(indexZones); };
+      b.onclick = () => { if (key === state.map) return; find = null; renderFind(); state.map = key; state.z = index.maps[key].ground - 1; fit(); rebuild().then(indexZones); };
       return b;
     }));
     const m = index.maps[state.map];
@@ -387,7 +390,93 @@
       b.onclick = () => { goTo(g.parts.find(p => p.z === state.z) || g.parts[0]); list.hidden = true; };
       li.append(b); return li;
     }));
-    if (!items.length) { const li = document.createElement('li'); li.className = 'empty'; li.textContent = m.zones ? 'No zone by that name.' : 'Loading zones…'; list.append(li); }
+    const squash = t => t.toLowerCase().replace(/[\s'-]+/g, ''), sq = squash(q); // "long sword" finds "longsword"
+    const finds = q.length > 1 ? itemGroups().filter(g => squash(g.name).includes(sq)).slice(0, 40) : [];
+    if (finds.length) {
+      const head = document.createElement('li'); head.className = 'group'; head.textContent = 'Items';
+      if (items.length) { const places = document.createElement('li'); places.className = 'group'; places.textContent = 'Places'; list.prepend(places); }
+      list.append(head, ...finds.map(g => {
+        const li = document.createElement('li'), b = document.createElement('button');
+        b.innerHTML = '<span></span><small></small>'; b.firstChild.textContent = g.name; b.lastChild.textContent = g.spots.length + (g.spots.length === 1 ? ' spot' : ' spots');
+        b.onclick = () => { showFind(g); list.hidden = true; search.blur(); };
+        li.append(b); return li;
+      }));
+    }
+    if (!items.length && !finds.length) {
+      const li = document.createElement('li'); li.className = 'empty';
+      li.textContent = !m.zones ? 'Loading zones…' : q.length > 1 && !itemData ? 'Loading items…' : 'Nothing by that name.';
+      list.append(li);
+    }
+  }
+
+  // ---------- item search: where an item can turn up, shown as marks until closed ----------
+  let itemData = null, itemLoad = null, find = null;
+  const KIND = ['always here', 'may appear', 'in a container'];
+  function loadItems() {
+    itemLoad = itemLoad || fetch('data/items.json?v=' + index.revision.slice(0, 12)).then(r => r.json()).then(d => { itemData = d; if (!$('zone-list').hidden) zoneList(); }).catch(() => {});
+    return itemLoad;
+  }
+  function itemGroups() {
+    if (!itemData) { loadItems(); return []; }
+    const m = index.maps[state.map];
+    if (!m.finds) {
+      const by = new Map(), flat = itemData.maps[state.map] || [];
+      for (let i = 0; i < flat.length; i += 6) {
+        const name = itemData.items[flat[i]][0];
+        let g = by.get(name); if (!g) by.set(name, g = { name, spots: [] });
+        g.spots.push({ x: flat[i + 1], y: flat[i + 2], z: flat[i + 3], kind: flat[i + 4], pct: flat[i + 5] });
+      }
+      m.finds = [...by.values()].sort((a, b) => a.name.localeCompare(b.name));
+    }
+    return m.finds;
+  }
+  function showFind(g) {
+    find = g;
+    const onLayer = z => g.spots.filter(s => s.z === z).length;
+    const z = onLayer(state.z + 1) ? state.z + 1 : [...new Set(g.spots.map(s => s.z))].sort((a, b) => onLayer(b) - onLayer(a))[0];
+    // a specific item (a handful of fixed spots) is worth framing; a loot pool is only revealed where you are looking
+    if (g.spots.length <= 12 && g.spots.every(s => s.kind !== 1)) {
+      const here = g.spots.filter(s => s.z === z), H = index.maps[state.map].height;
+      goTo({ z: z - 1, x0: Math.min(...here.map(s => s.x)) - 3, x1: Math.max(...here.map(s => s.x)) + 1, y0: Math.min(...here.map(s => H - s.y)) - 3, y1: Math.max(...here.map(s => H - s.y)) + 1 });
+    } else if (z !== state.z + 1) setLevel(z - 1);
+    renderFind(); draw();
+  }
+  function renderFind() {
+    const bar = $('find-bar');
+    if (!find) { bar.hidden = true; return; }
+    const counts = [0, 0, 0]; for (const s of find.spots) counts[s.kind]++;
+    const layers = [...new Set(find.spots.map(s => s.z))].sort((a, b) => b - a);
+    bar.replaceChildren();
+    const title = document.createElement('strong'); title.textContent = find.name;
+    const what = document.createElement('span'); what.className = 'find-kinds';
+    what.innerHTML = counts.map((n, k) => n ? `<span class="k${k}"><i></i>${n} ${KIND[k]}</span>` : '').join('');
+    const nav = document.createElement('span'); nav.className = 'find-layers';
+    nav.append(...layers.map(z => {
+      const b = document.createElement('button'), n = find.spots.filter(s => s.z === z).length;
+      b.textContent = `Layer ${z} · ${n}`; b.setAttribute('aria-pressed', String(z === state.z + 1)); b.onclick = () => setLevel(z - 1);
+      return b;
+    }));
+    const close = document.createElement('button'); close.className = 'find-close'; close.textContent = '×'; close.setAttribute('aria-label', 'Stop showing this item');
+    close.onclick = () => { find = null; renderFind(); draw(); };
+    bar.append(title, what, nav, close); bar.hidden = false;
+  }
+  function renderMarks() {
+    const c = $('marks'), dpr = window.devicePixelRatio || 1, w = view.clientWidth, h = view.clientHeight;
+    if (c.width !== Math.round(w * dpr) || c.height !== Math.round(h * dpr)) { c.width = Math.round(w * dpr); c.height = Math.round(h * dpr); }
+    const g = c.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, h);
+    if (!find || !current) return;
+    const r = Math.max(5, Math.min(10, TILE * state.zoom * 0.28));
+    for (const s of find.spots) {
+      if (s.z !== state.z + 1) continue;
+      const sx = ((s.x - 0.5) * TILE - state.cx) * state.zoom + w / 2, sy = ((current.H - s.y + 0.5) * TILE - state.cy) * state.zoom + h / 2;
+      if (sx < -r || sy < -r || sx > w + r || sy > h + r) continue;
+      g.fillStyle = '#e2b17c33'; g.beginPath(); g.arc(sx, sy, r + 5, 0, Math.PI * 2); g.fill(); // soft halo so marks read at any zoom
+      g.lineWidth = 2; g.strokeStyle = '#1a0f14'; g.fillStyle = '#e2b17c';
+      g.beginPath();
+      if (s.kind === 2) g.rect(sx - r * 0.8, sy - r * 0.8, r * 1.6, r * 1.6); else g.arc(sx, sy, r, 0, Math.PI * 2);
+      if (s.kind === 1) { g.globalAlpha = 0.45 + 0.55 * s.pct / 100; g.stroke(); g.strokeStyle = '#ffd9a8'; g.lineWidth = 2; g.beginPath(); g.arc(sx, sy, r - 1, 0, Math.PI * 2); g.stroke(); g.globalAlpha = 1; }
+      else { g.fill(); g.stroke(); }
+    }
   }
   async function indexZones() {
     const m = index.maps[state.map];
@@ -439,9 +528,9 @@
   };
   const search = $('zone-search'), results = $('zone-list');
   search.oninput = () => { zoneList(); results.hidden = false; };
-  search.onfocus = () => { zoneList(); results.hidden = false; };
+  search.onfocus = () => { loadItems(); zoneList(); results.hidden = false; };
   search.onkeydown = e => {
-    if (e.key === 'Escape') { e.preventDefault(); results.hidden = true; search.blur(); }
+    if (e.key === 'Escape') { e.preventDefault(); if (results.hidden && find) { find = null; renderFind(); draw(); } results.hidden = true; search.blur(); }
     else if (e.key === 'Enter') results.querySelector('button')?.click();
     else if (e.key === 'ArrowDown') { e.preventDefault(); results.hidden = false; results.querySelector('button')?.focus(); }
   };

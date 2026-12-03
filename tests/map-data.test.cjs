@@ -52,3 +52,17 @@ test('passages lead to a real tile of the same map, or are marked as leading off
     }
   }
 });
+
+test('item search points at real items and tiles, with a chance for each spot',()=>{
+  const items=JSON.parse(fs.readFileSync(path.join(dir,'items.json'),'utf8'));
+  assert.ok(items.items.length>100);
+  assert.ok(items.items.every(([name,p])=>name&&p.startsWith('/obj/item')&&!/sexcon/i.test(p)));
+  for(const [name,flat] of Object.entries(items.maps)){
+    const m=index.maps[name];
+    assert.equal(flat.length%6,0,name);
+    for(let i=0;i<flat.length;i+=6){
+      const [item,x,y,z,kind,pct]=flat.slice(i,i+6);
+      assert.ok(item<items.items.length&&x>=1&&x<=m.width&&y>=1&&y<=m.height&&z>=1&&z<=m.levels.length&&kind<=2&&pct>=1&&pct<=100,`${name} spot ${i/6}`);
+    }
+  }
+});

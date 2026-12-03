@@ -36,7 +36,7 @@ RESTRICTED = ('licensed-infraredbaron', 'modular_deserttown/icons/clothing/', 's
 UPSTREAM = 'https://github.com/Rotwood-Vale/Ratwood-2.0.git'
 CACHE = ROOT / '.cache' / 'ratwood-map'
 # only what the build reads: compiled code, the two maps, sprite sheets
-SPARSE = ['/roguetown.dme', '/code/', '/modular*/', '/icons/', '/strings/'] + [f'/_maps/map_files/{n}/' for n in ('rockhill', 'dun_world')]
+SPARSE = ['/roguetown.dme', '/code/', '/modular*/', '/icons/', '/strings/', '/_maps/*.dm', '/_maps/templates/*.dm'] + [f'/_maps/map_files/{n}/' for n in ('rockhill', 'dun_world')]
 DIR_INDEX = {2: 0, 1: 1, 4: 2, 8: 3, 6: 4, 10: 5, 5: 6, 9: 7}
 FOUR_DIR = {6: 4, 5: 4, 10: 8, 9: 8}  # a 4-direction sheet shows diagonals as east or west
 CARDINALS = [1, 2, 4, 8]
@@ -69,7 +69,7 @@ def load_code(checkout):
         # proc bodies the map needs: Initialize (random facing or variant), update_icon (state picked at load) and cardinal_smooth (edge style)
         lines = text.splitlines()
         for i, line in enumerate(lines):
-            m = re.match(r'^(/[\w/]+?)/(?:proc/)?(Initialize|update_icon|cardinal_smooth)\(', line)
+            m = re.match(r'^(/[\w/]+?)/(?:proc/)?(Initialize|update_icon|cardinal_smooth|PopulateContents)\(', line)
             if not m:
                 continue
             body = []
@@ -621,7 +621,48 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
             out.append({'x': q[0], 'y': q[1], 'z': q[2], 'to': list(at), 'name': kind})
         return out
 
-    return {'width': width, 'height': height, 'levels': levels, 'areas': area_rows, 'links': links() + climbs()}
+    def finds():
+        """Where each item can turn up: placed by the mapper (kind 0), rolled by a loot spawner (kind 1, with the
+        rough chance it is this item) or put inside a container when the round starts (kind 2)."""
+        PAIR = re.compile(r'(/obj/[\w/]+)\s*(?:=\s*([\d.]+))?')
+        def pool(atom, depth=0):
+            raw = var(atom, 'loot')
+            pairs = []
+            if raw:
+                count = values.number(var(atom, 'lootcount')) or 1
+                prob = (values.number(var(atom, 'probby')) or 100) / 100
+                found = [(p, float(w or 1)) for p, w in PAIR.findall(raw) if p in resolved]
+                total = sum(w for _, w in found) or 1
+                pairs = [(p, min(1, w / total * count) * prob) for p, w in found]
+            elif re.search(r'^\t(?:return|\. =) INITIALIZE_HINT_QDEL\b', nearest_proc(atom[0], 'Initialize'), re.M):
+                # "random gem" and the like: one of the types its Initialize names, each equally likely
+                found = [p for p in dict.fromkeys(re.findall(r'(/obj/[\w/]+)', nearest_proc(atom[0], 'Initialize'))) if p != atom[0] and p in resolved]
+                pairs = [(p, 1 / len(found)) for p in found]
+            out = []
+            for p, share in pairs:
+                if istype(p, '/obj/item'):
+                    out.append((p, share))
+                elif depth < 2:
+                    out += [(q, share * t) for q, t in pool((p, {}), depth + 1)]
+            return out
+        hits = {}
+        def add(item, x, y, z, kind, share):
+            k = (item, x, y, z, kind)
+            hits[k] = max(hits.get(k, 0), share)
+        for (x, y, z), (_, _, objs) in tiles.items():
+            for o in objs:
+                rolled = pool(o)
+                if rolled:
+                    for item, share in rolled:
+                        add(item, x, y, z, 1, share)
+                elif istype(o[0], '/obj/item'):
+                    add(o[0], x, y, z, 0, 1)
+                for item in re.findall(r'\bnew (/obj/item[\w/]*)', nearest_proc(o[0], 'PopulateContents')):
+                    if item in resolved:
+                        add(item, x, y, z, 2, 1)
+        return hits
+
+    return {'width': width, 'height': height, 'levels': levels, 'areas': area_rows, 'links': links() + climbs(), 'finds': finds()}
 
 
 def pack_level(lv):
@@ -661,7 +702,7 @@ def fetch(ref):
     if not (CACHE / '.git').exists():
         CACHE.parent.mkdir(parents=True, exist_ok=True)
         subprocess.run(['git', 'clone', '--filter=blob:none', '--no-checkout', '--depth=1', UPSTREAM, str(CACHE)], check=True)
-        git('sparse-checkout', 'set', '--no-cone', *SPARSE)
+    git('sparse-checkout', 'set', '--no-cone', *SPARSE)  # every run, so older caches pick up new folders
     git('fetch', '--depth=1', '--filter=blob:none', 'origin', ref)
     git('checkout', '--force', '--detach', 'FETCH_HEAD')
     return CACHE
@@ -687,8 +728,9 @@ def main():
     resolved, _, defines, procs = load_code(checkout)
     values, sheets, atlas = Values(defines), Sheets(checkout), Atlas(previous)
     index = {'revision': revision, 'maps': {}}
+    built_maps = {}
     for name, title in MAPS.items():
-        built = build_map(name, checkout, resolved, values, procs, sheets, atlas)
+        built = built_maps[name] = build_map(name, checkout, resolved, values, procs, sheets, atlas)
         levels = []
         for z, lv in enumerate(built['levels'], 1):
             data, meta = pack_level(lv)
@@ -699,6 +741,20 @@ def main():
         # the layer the map opens on: the town's main walking layer; for a new map, the one with the most open sky
         ground = START.get(name) or max(range(len(built['levels'])), key=lambda z: sum(1 for f in built['levels'][z]['flags'] if f & 2 and not f & 4)) + 1
         index['maps'][name] = {'title': title, 'ground': ground, 'width': built['width'], 'height': built['height'], 'levels': levels, 'areas': built['areas'], 'links': built['links']}
+    # item search: loaded by the viewer only when someone searches for an item
+    names, ids, finds = [], {}, {}
+    def item_id(path):
+        if path not in ids:
+            name = re.sub(r'\\(?:improper|proper) ?', '', values.string(var_of(path, 'name')) or path.rsplit('/', 1)[-1])
+            ids[path] = len(names); names.append([name, path])
+        return ids[path]
+    var_of = lambda path, key: resolved.get(path, {}).get(key)
+    for name, built in built_maps.items():
+        flat = finds[name] = []
+        for (item, x, y, z, kind), share in sorted(built['finds'].items()):
+            flat += [item_id(item), x, y, z, kind, max(1, round(share * 100))]
+    (OUT / 'items.json').write_text(json.dumps({'items': names, 'maps': finds}, separators=(',', ':')) + '\n')
+    print(f'{len(names)} items in {sum(len(f) // 6 for f in finds.values())} spots')
     index['atlas'] = atlas.write()
     index['sprites'] = [{**atlas.entries[k]} for k in atlas.order]
     index['packer'] = atlas.state
