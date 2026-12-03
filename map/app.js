@@ -112,7 +112,7 @@
     const links = (m.links || []).filter(l => l.z === state.z + 1).map(l => {
       if (!l.to) return { ...l, text: (l.name ? l.name + ' · ' : '') + 'leads off this map' };
       const [tx, ty, tz] = l.to, where = areaAt(tz, tx, ty);
-      return { ...l, text: '→ ' + (where && !GENERIC.test(where) ? where : l.name || 'passage') + (tz !== state.z + 1 ? ` (layer ${tz})` : '') };
+      return { ...l, text: (where || l.name || 'passage') + (tz !== state.z + 1 ? ` (layer ${tz})` : ''), arrow: tz > state.z + 1 ? '↑' : tz < state.z + 1 ? '↓' : '→' };
     });
     current = { m, lv, W, H, links };
     // every visible sprite of this level, plus what shows through open space from the levels below
@@ -300,11 +300,13 @@
     if (current && state.show.links && state.zoom >= 0.35) for (const l of current.links) {
       const [sx, sy] = at(l.x, l.y);
       if (sx < -150 || sy < -10 || sx > w + 150 || sy > h + 40) continue;
-      if (placed.some(([px, py]) => Math.abs(px - sx) < 90 && Math.abs(py - sy) < 26)) continue;
+      if (placed.some(([px, py]) => Math.abs(px - sx) < 22 && Math.abs(py - sy) < 22)) continue;
       placed.push([sx, sy]);
       const el = document.createElement(l.to ? 'button' : 'span');
-      el.textContent = l.text; el.style.left = sx + 'px'; el.style.top = sy - TILE * state.zoom / 2 + 'px';
-      if (l.to) { el.title = 'Go to where this passage leads'; el.onclick = () => goToTile(...l.to); } else el.className = 'off-map';
+      // a quiet arrow on the tile; the destination shows on hover or focus
+      el.textContent = l.to ? l.arrow : '×'; el.dataset.label = l.to ? 'To ' + l.text : l.text; el.setAttribute('aria-label', el.dataset.label);
+      el.style.left = sx + 'px'; el.style.top = sy + 'px';
+      if (l.to) el.onclick = () => goToTile(...l.to); else el.className = 'off-map';
       out.push(el);
     }
     if (current && arrival && arrival.z === state.z + 1) {

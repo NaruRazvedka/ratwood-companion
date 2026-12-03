@@ -28,8 +28,9 @@ a{color:#e5b68c}
 canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .labels,.links{position:absolute;inset:0;pointer-events:none}
 .labels span{position:absolute;transform:translate(-50%,-50%);font:600 14px var(--display);color:#fff3e4;text-shadow:0 0 3px #000,0 0 6px #000,0 1px 2px #000;white-space:nowrap;letter-spacing:.3px}
-.links>*{position:absolute;transform:translate(-50%,-100%);margin-top:-6px;pointer-events:auto;white-space:nowrap;font-size:13px;padding:3px 8px;border-radius:12px;border:1px solid #a06b72;background:#2a1a23ee;color:#ffe1c2;box-shadow:0 1px 4px #000a}
-.links button:hover{background:#50313f}
+.links>*{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;width:20px;height:20px;padding:0;display:grid;place-content:center;font-size:12px;line-height:1;border-radius:50%;border:1px solid #e2b17c88;background:#2a1a2366;color:#ffe1c2cc;cursor:pointer}
+.links>*:hover,.links>*:focus-visible{background:#50313f;color:#ffe1c2;border-color:var(--gold);z-index:1}
+.links>[data-label]:hover::after,.links>[data-label]:focus-visible::after{content:attr(data-label);position:absolute;left:50%;bottom:calc(100% + 6px);transform:translateX(-50%);white-space:nowrap;font-size:13px;padding:3px 8px;border-radius:4px;border:1px solid var(--line);background:#171216f2;color:var(--ink);pointer-events:none}
 .links .off-map{border-style:dashed;color:var(--muted);cursor:default}
 .links .arrival{width:34px;height:34px;padding:0;border:2px solid var(--gold);border-radius:50%;background:none;transform:translate(-50%,-50%);margin:0;pointer-events:none;animation:arrive 1.6s ease-out forwards}
 @keyframes arrive{from{opacity:1;scale:2.2}to{opacity:0;scale:.9}}
