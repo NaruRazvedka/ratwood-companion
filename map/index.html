@@ -14,39 +14,44 @@
     <header class="map-bar">
       <a class="wordmark" href="../index.html"><span class="crest">R<span>✦</span></span><span>RATWOOD<small>THE MAP · WORK IN PROGRESS</small></span></a>
       <div class="map-switch" role="group" aria-label="Map" id="map-switch"></div>
+      <p class="map-version" id="map-source"></p>
       <nav><a href="../guide/">Field guide</a><a href="../index.html">Flavor workshop</a><a href="../credits.html">About &amp; credits</a></nav>
     </header>
-    <aside class="map-panel" aria-label="Map controls">
-      <section>
-        <h2 class="eyebrow">LEVEL</h2>
-        <div class="level-list" role="group" aria-label="Level" id="levels"></div>
-      </section>
-      <section>
-        <h2 class="eyebrow">LIGHT</h2>
-        <div class="segmented" role="group" aria-label="Lighting" id="lighting">
-          <button data-light="bright">Bright</button><button data-light="day">Day</button><button data-light="night">Night</button>
-        </div>
-      </section>
-      <section>
-        <h2 class="eyebrow">SHOW</h2>
-        <label class="toggle"><input type="checkbox" data-show="objects" checked> Objects</label>
-        <label class="toggle"><input type="checkbox" data-show="creatures" checked> Creatures</label>
-        <label class="toggle"><input type="checkbox" data-show="below" checked> Levels below open space</label>
-        <label class="toggle"><input type="checkbox" data-show="zones"> Zone colours</label>
-        <label class="toggle"><input type="checkbox" data-show="names" checked> Zone names</label>
-      </section>
-      <section class="zone-finder">
-        <h2 class="eyebrow">GO TO A ZONE</h2>
-        <input id="zone-search" type="search" placeholder="Search zones…" aria-label="Search zones" autocomplete="off">
-        <ul id="zone-list"></ul>
-      </section>
-      <p class="map-source" id="map-source"></p>
-    </aside>
-    <main class="map-view" id="view" tabindex="0" aria-label="Map view. Drag to move, scroll or pinch to zoom, arrow keys to move, plus and minus to zoom.">
+    <main class="map-view" id="view" tabindex="0" aria-label="Map view. Drag to move, scroll or pinch to zoom, arrow keys to move, plus and minus to zoom, Page Up and Page Down to change level.">
       <canvas id="canvas"></canvas>
       <div class="labels" id="labels" aria-hidden="true"></div>
+      <div class="links" id="links"></div>
+
+      <div class="float zone-finder" role="search">
+        <input id="zone-search" type="search" placeholder="Search zones…" aria-label="Search zones" aria-controls="zone-list" autocomplete="off">
+        <ul id="zone-list" hidden></ul>
+      </div>
+
+      <div class="float layers">
+        <button id="layers-toggle" aria-expanded="false" aria-controls="layers-panel">Layers</button>
+        <div id="layers-panel" class="layers-panel" hidden>
+          <p class="eyebrow">LIGHT</p>
+          <div class="segmented" role="group" aria-label="Lighting">
+            <button data-light="bright">Bright</button><button data-light="day">Day</button><button data-light="night">Night</button>
+          </div>
+          <p class="eyebrow">SHOW</p>
+          <label class="toggle"><input type="checkbox" data-show="objects" checked> Objects</label>
+          <label class="toggle"><input type="checkbox" data-show="creatures"> Creatures</label>
+          <label class="toggle"><input type="checkbox" data-show="below" checked> Levels below open space</label>
+          <label class="toggle"><input type="checkbox" data-show="names" checked> Zone names</label>
+          <label class="toggle"><input type="checkbox" data-show="zones"> Zone colours</label>
+          <label class="toggle"><input type="checkbox" data-show="links" checked> Passages</label>
+        </div>
+      </div>
+
+      <div class="float floors" role="group" aria-label="Level">
+        <button id="level-up" aria-label="Level up">▲</button>
+        <div id="levels" class="floor-list"></div>
+        <button id="level-down" aria-label="Level down">▼</button>
+      </div>
+
       <div class="hover-zone" id="hover-zone" hidden></div>
-      <div class="zoom-buttons"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button></div>
+      <div class="float zoom-buttons"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button></div>
       <p class="map-status" id="status" role="status">Loading the map…</p>
     </main>
   </div>

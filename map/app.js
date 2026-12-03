@@ -8,6 +8,9 @@
   const TILE = 32;
   const SUN = { day: [0.867, 0.843, 0.741], night: [0.15, 0.17, 0.27] }; // daytime "#ddd7bd"; night adds faint moonlight so outdoors is not pitch black
   const status = text => { $('status').textContent = text; };
+  // broad zones that cover most of a map: named only when zone colours are on
+  const GENERIC = /^(indoors|roofs?|caves?|mountains?|keep unbuildable)$/i;
+  const plain = name => !state.show.zones && GENERIC.test(name.trim());
   const view = $('view'), canvas = $('canvas');
   const gl = canvas.getContext('webgl2', { antialias: false, premultipliedAlpha: true });
   if (!gl) { status('This map needs WebGL 2, which this browser does not offer.'); return; }
@@ -16,7 +19,7 @@
   try { index = await (await fetch('data/index.json')).json(); }
   catch { status('The map data could not be loaded.'); return; }
 
-  const state = { map: Object.keys(index.maps)[0], z: 0, light: 'day', show: { objects: true, creatures: true, below: true, zones: false, names: true }, cx: 0, cy: 0, zoom: 1 };
+  const state = { map: Object.keys(index.maps)[0], z: 0, light: 'day', show: { objects: true, creatures: false, below: true, zones: false, names: true, links: true }, cx: 0, cy: 0, zoom: 1 };
   readHash();
 
   // ---------- GL ----------
@@ -103,7 +106,13 @@
     status('Loading the map…');
     const all = await Promise.all(m.levels.map((_, z) => level(state.map, z)));
     const lv = all[state.z];
-    current = { m, lv, W, H };
+    const areaAt = (z, x, y) => { const id = all[z - 1].areas[(y - 1) * W + x - 1]; return id ? m.areas[id - 1].name : ''; };
+    const links = (m.links || []).filter(l => l.z === state.z + 1).map(l => {
+      if (!l.to) return { ...l, text: (l.name ? l.name + ' · ' : '') + 'leads off this map' };
+      const [tx, ty, tz] = l.to, where = areaAt(tz, tx, ty);
+      return { ...l, text: '→ ' + (where && !GENERIC.test(where) ? where : l.name || 'passage') + (tz !== state.z + 1 ? ` (level ${tz})` : '') };
+    });
+    current = { m, lv, W, H, links };
     // every visible sprite of this level, plus what shows through open space from the levels below
     const list = [];
     const push = (L, i, depth) => {
@@ -264,11 +273,11 @@
 
   function renderLabels() {
     const box = $('labels');
-    if (!state.show.names || !current) { box.replaceChildren(); return; }
+    if (!state.show.names || !current) { box.replaceChildren(); renderLinks(); return; }
     const w = view.clientWidth, h = view.clientHeight, cell = TILE * state.zoom, shown = [];
     const spans = [];
     for (const s of labels.sort((a, b) => b.n - a.n)) {
-      if (s.n * cell * cell < 1800) continue; // too small to name at this zoom
+      if (s.n * cell * cell < 1800 || plain(s.name)) continue; // too small to name at this zoom, or too broad
       const sx = ((s.lx + 0.5) * TILE - state.cx) * state.zoom + w / 2, sy = ((s.ly + 0.5) * TILE - state.cy) * state.zoom + h / 2;
       if (sx < -100 || sy < -20 || sx > w + 100 || sy > h + 20) continue;
       const half = s.name.length * 4 + 8;
@@ -277,53 +286,93 @@
       const span = document.createElement('span'); span.textContent = s.name; span.style.left = sx + 'px'; span.style.top = sy + 'px'; spans.push(span);
     }
     box.replaceChildren(...spans);
+    renderLinks();
+  }
+
+  // passages (travel tiles): a chip at each that jumps to where it leads
+  let arrival = null;
+  function renderLinks() {
+    const box = $('links'), w = view.clientWidth, h = view.clientHeight, out = [], placed = [];
+    const at = (x, y) => [((x - 0.5) * TILE - state.cx) * state.zoom + w / 2, ((current.H - y + 0.5) * TILE - state.cy) * state.zoom + h / 2];
+    if (current && state.show.links && state.zoom >= 0.35) for (const l of current.links) {
+      const [sx, sy] = at(l.x, l.y);
+      if (sx < -150 || sy < -10 || sx > w + 150 || sy > h + 40) continue;
+      if (placed.some(([px, py]) => Math.abs(px - sx) < 90 && Math.abs(py - sy) < 26)) continue;
+      placed.push([sx, sy]);
+      const el = document.createElement(l.to ? 'button' : 'span');
+      el.textContent = l.text; el.style.left = sx + 'px'; el.style.top = sy - TILE * state.zoom / 2 + 'px';
+      if (l.to) { el.title = 'Go to where this passage leads'; el.onclick = () => goToTile(...l.to); } else el.className = 'off-map';
+      out.push(el);
+    }
+    if (current && arrival && arrival.z === state.z + 1) {
+      const ring = document.createElement('span'), [sx, sy] = at(arrival.x, arrival.y);
+      ring.className = 'arrival'; ring.style.left = sx + 'px'; ring.style.top = sy + 'px'; out.push(ring);
+    }
+    box.replaceChildren(...out);
+  }
+  function goToTile(x, y, z) {
+    state.cx = (x - 0.5) * TILE; state.cy = (current.H - y + 0.5) * TILE; state.zoom = Math.max(state.zoom, 1);
+    arrival = { x, y, z }; setTimeout(() => { arrival = null; draw(); }, 1700);
+    if (z - 1 !== state.z) { state.z = z - 1; rebuild(); } else draw();
   }
 
   // ---------- controls ----------
   function renderControls() {
     $('map-switch').replaceChildren(...Object.entries(index.maps).map(([key, m]) => {
       const b = document.createElement('button'); b.textContent = m.title; b.setAttribute('aria-pressed', String(key === state.map));
-      b.onclick = () => { if (key === state.map) return; state.map = key; state.z = index.maps[key].ground - 1; fit(); rebuild(); };
+      b.onclick = () => { if (key === state.map) return; state.map = key; state.z = index.maps[key].ground - 1; fit(); rebuild().then(indexZones); };
       return b;
     }));
     const m = index.maps[state.map];
     $('levels').replaceChildren(...m.levels.map((_, z) => z).reverse().map(z => {
-      const b = document.createElement('button'); b.setAttribute('aria-pressed', String(z === state.z));
-      b.innerHTML = `<span>Level ${z + 1}</span><small>${z + 1 === m.ground ? 'ground' : z + 1 < m.ground ? 'below ground' : 'upper floors'}</small>`;
-      b.onclick = () => { state.z = z; rebuild(); };
+      const b = document.createElement('button'), where = z + 1 === m.ground ? 'ground' : z + 1 < m.ground ? 'below ground' : 'upper floor';
+      b.textContent = z + 1; b.title = `Level ${z + 1} · ${where}`; b.setAttribute('aria-label', b.title);
+      b.setAttribute('aria-pressed', String(z === state.z)); if (z + 1 === m.ground) b.className = 'ground';
+      b.onclick = () => setLevel(z);
       return b;
     }));
+    $('level-up').disabled = state.z >= m.levels.length - 1; $('level-down').disabled = state.z <= 0;
     for (const b of document.querySelectorAll('[data-light]')) b.setAttribute('aria-pressed', String(b.dataset.light === state.light));
     for (const c of document.querySelectorAll('[data-show]')) c.checked = state.show[c.dataset.show];
-    $('map-source').innerHTML = `Drawn from the game's map files at <a href="https://github.com/Rotwood-Vale/Ratwood-2.0/tree/${index.revision}">${index.revision.slice(0, 7)}</a>. Mobs and loot that appear during a round are not shown.`;
+    $('map-source').innerHTML = `Map from Ratwood <a href="https://github.com/Rotwood-Vale/Ratwood-2.0/tree/${index.revision}">${index.revision.slice(0, 7)}</a>`;
     zoneList();
   }
+  function setLevel(z) { const n = index.maps[state.map].levels.length; z = Math.max(0, Math.min(n - 1, z)); if (z !== state.z) { state.z = z; rebuild(); } }
+  // one entry per zone name; a zone spread over several levels opens on the current one if it is there, else where it is largest
+  const levelsText = zs => zs.length === 1 ? `Level ${zs[0]}` : zs.length === 2 ? `Levels ${zs[0]} & ${zs[1]}` : `Levels ${zs[0]}–${zs[zs.length - 1]}`;
   function zoneList() {
-    const q = $('zone-search').value.trim().toLowerCase(), m = index.maps[state.map];
-    const items = (m.zones || []).filter(s => !q || s.name.toLowerCase().includes(q)).slice(0, 200);
-    $('zone-list').replaceChildren(...items.map(s => {
+    const list = $('zone-list'), q = $('zone-search').value.trim().toLowerCase(), m = index.maps[state.map];
+    const items = (m.zones || []).filter(g => (!q || g.name.toLowerCase().includes(q)) && !plain(g.name)).slice(0, 200);
+    list.replaceChildren(...items.map(g => {
       const li = document.createElement('li'), b = document.createElement('button');
-      b.innerHTML = `<span></span><small>Level ${s.z + 1}</small>`; b.firstChild.textContent = s.name;
-      b.onclick = () => goTo(s);
+      b.innerHTML = '<span></span><small></small>'; b.firstChild.textContent = g.name; b.lastChild.textContent = levelsText(g.parts.map(p => p.z + 1).sort((a, b) => a - b));
+      b.onclick = () => { goTo(g.parts.find(p => p.z === state.z) || g.parts[0]); list.hidden = true; };
       li.append(b); return li;
     }));
+    if (!items.length) { const li = document.createElement('li'); li.className = 'empty'; li.textContent = m.zones ? 'No zone by that name.' : 'Loading zones…'; list.append(li); }
   }
   async function indexZones() {
     const m = index.maps[state.map];
     if (m.zones) return;
     const all = await Promise.all(m.levels.map((_, z) => level(state.map, z)));
-    const best = new Map();
+    const groups = new Map();
     all.forEach((lv, z) => {
       const W = m.width, H = m.height, stats = new Map();
       for (let i = 0; i < W * H; i++) {
         if (lv.flags[i] & 8 || !lv.areas[i]) continue;
         const id = lv.areas[i], x = i % W, row = H - 1 - Math.floor(i / W);
-        let s = stats.get(id); if (!s) stats.set(id, s = { id, z, n: 0, x0: 1e9, y0: 1e9, x1: -1, y1: -1, sx: 0, sy: 0 });
-        s.n++; s.sx += x; s.sy += row; s.x0 = Math.min(s.x0, x); s.x1 = Math.max(s.x1, x); s.y0 = Math.min(s.y0, row); s.y1 = Math.max(s.y1, row);
+        let s = stats.get(id); if (!s) stats.set(id, s = { z, n: 0, x0: 1e9, y0: 1e9, x1: -1, y1: -1 });
+        s.n++; s.x0 = Math.min(s.x0, x); s.x1 = Math.max(s.x1, x); s.y0 = Math.min(s.y0, row); s.y1 = Math.max(s.y1, row);
       }
-      for (const s of stats.values()) { const name = m.areas[s.id - 1].name, key = name + '|' + z; if (s.n >= 4 && (!best.has(key) || best.get(key).n < s.n)) best.set(key, { ...s, name }); }
+      for (const [id, s] of stats) {
+        if (s.n < 4) continue;
+        const name = m.areas[id - 1].name, g = groups.get(name) || { name, parts: [] }, same = g.parts.find(p => p.z === z);
+        if (!same) g.parts.push(s); else if (same.n < s.n) g.parts[g.parts.indexOf(same)] = s;
+        groups.set(name, g);
+      }
     });
-    m.zones = [...best.values()].sort((a, b) => a.name.localeCompare(b.name) || a.z - b.z);
+    for (const g of groups.values()) g.parts.sort((a, b) => b.n - a.n);
+    m.zones = [...groups.values()].sort((a, b) => a.name.localeCompare(b.name));
     zoneList();
   }
   function goTo(s) {
@@ -347,9 +396,28 @@
   for (const b of document.querySelectorAll('[data-light]')) b.onclick = () => { state.light = b.dataset.light; updateLight(); renderControls(); draw(); };
   for (const c of document.querySelectorAll('[data-show]')) c.onchange = () => {
     state.show[c.dataset.show] = c.checked;
-    if (['objects', 'creatures', 'below'].includes(c.dataset.show)) rebuild(); else draw();
+    if (['objects', 'creatures', 'below'].includes(c.dataset.show)) rebuild(); else { if (c.dataset.show === 'zones') zoneList(); draw(); }
   };
-  $('zone-search').oninput = zoneList;
+  const search = $('zone-search'), results = $('zone-list');
+  search.oninput = () => { zoneList(); results.hidden = false; };
+  search.onfocus = () => { zoneList(); results.hidden = false; };
+  search.onkeydown = e => {
+    if (e.key === 'Escape') { e.preventDefault(); results.hidden = true; search.blur(); }
+    else if (e.key === 'Enter') results.querySelector('button')?.click();
+    else if (e.key === 'ArrowDown') { e.preventDefault(); results.hidden = false; results.querySelector('button')?.focus(); }
+  };
+  results.onkeydown = e => {
+    const items = [...results.querySelectorAll('button')], i = items.indexOf(document.activeElement);
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); (items[i + (e.key === 'ArrowDown' ? 1 : -1)] || search).focus(); }
+    else if (e.key === 'Escape') { results.hidden = true; search.focus(); }
+  };
+  document.addEventListener('pointerdown', e => { if (!e.target.closest('.zone-finder')) results.hidden = true; if (!e.target.closest('.layers')) setLayers(false); }, true);
+  const setLayers = open => { $('layers-panel').hidden = !open; $('layers-toggle').setAttribute('aria-expanded', String(open)); };
+  $('layers-toggle').onclick = () => setLayers($('layers-panel').hidden);
+  $('level-up').onclick = () => setLevel(state.z + 1);
+  $('level-down').onclick = () => setLevel(state.z - 1);
+  for (const el of document.querySelectorAll('.float')) for (const t of ['pointerdown', 'wheel', 'keydown']) el.addEventListener(t, e => e.stopPropagation(), t === 'wheel' ? { passive: true } : false);
+  $('links').addEventListener('pointerdown', e => e.stopPropagation());
   $('zoom-in').onclick = () => zoomAt(1.5, view.clientWidth / 2, view.clientHeight / 2);
   $('zoom-out').onclick = () => zoomAt(1 / 1.5, view.clientWidth / 2, view.clientHeight / 2);
   view.addEventListener('wheel', e => { e.preventDefault(); const r = view.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY * (e.deltaMode ? 0.05 : 0.0015)), e.clientX - r.left, e.clientY - r.top); }, { passive: false });
@@ -370,6 +438,7 @@
     if (keys[e.key]) { e.preventDefault(); state.cx += keys[e.key][0]; state.cy += keys[e.key][1]; draw(); }
     else if (e.key === '+' || e.key === '=') zoomAt(1.25, view.clientWidth / 2, view.clientHeight / 2);
     else if (e.key === '-') zoomAt(0.8, view.clientWidth / 2, view.clientHeight / 2);
+    else if (e.key === 'PageUp' || e.key === 'PageDown') { e.preventDefault(); setLevel(state.z + (e.key === 'PageUp' ? 1 : -1)); }
   });
   function hover(sx, sy) {
     if (!current) return;

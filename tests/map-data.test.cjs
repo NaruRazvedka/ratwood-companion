@@ -42,3 +42,13 @@ test('every level decodes and points only at real stacks, sprites and zones',()=
     assert.ok(lv.lightColor.some(c=>c===0xf9ad80ff),where+': lamp light');
   });
 });
+
+test('passages lead to a real tile of the same map, or are marked as leading off it',()=>{
+  for(const [name,m] of Object.entries(index.maps)){
+    assert.ok(m.links.length>0,name);
+    for(const l of m.links){
+      assert.ok(l.offMap||Array.isArray(l.to),`${name} ${l.x},${l.y},${l.z}`);
+      if(l.to){const [x,y,z]=l.to;assert.ok(x>=1&&x<=m.width&&y>=1&&y<=m.height&&z>=1&&z<=m.levels.length,`${name} target`);}
+    }
+  }
+});

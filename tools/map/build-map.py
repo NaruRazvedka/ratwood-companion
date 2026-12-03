@@ -523,7 +523,43 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
                     sky = bool(above['flags'][i] & 4) and bool(above['flags'][i] & 2)
                 if sky:
                     lv['flags'][i] |= 2
-    return {'width': width, 'height': height, 'levels': levels, 'areas': area_rows}
+    def links():
+        """Passages that move you to another part of the map (travel tiles, often laid on stairs), one per group
+        of touching tiles, with where they lead: the tiles whose aportalid matches their aportalgoesto. Plain
+        stairs and ladders only go straight up or down, so they are left out."""
+        found = {p: o for p, (_, _, objs) in tiles.items() for o in objs if istype(o[0], '/obj/structure/fluff/traveltile')}
+        def portal(o, key):
+            v = values.string(var(o, key))
+            return None if v in (None, '', 'REPLACETHIS') else v
+        seen, out = set(), []
+        for start in sorted(found):
+            if start in seen:
+                continue
+            goes = portal(found[start], 'aportalgoesto')
+            members, todo = [], [start]
+            seen.add(start)
+            while todo:
+                p = todo.pop(); members.append(p)
+                for dx, dy in STEP.values():
+                    q = (p[0] + dx, p[1] + dy, p[2])
+                    if q in found and q not in seen and portal(found[q], 'aportalgoesto') == goes:
+                        seen.add(q); todo.append(q)
+            cx = sum(m[0] for m in members) / len(members); cy = sum(m[1] for m in members) / len(members)
+            at = min(members, key=lambda m: (m[0] - cx) ** 2 + (m[1] - cy) ** 2)
+            entry = {'x': at[0], 'y': at[1], 'z': at[2]}
+            own = set(members)
+            dest = next((p for p, o in sorted(found.items()) if goes and p not in own and portal(o, 'aportalid') == goes), None)
+            if dest:
+                entry['to'] = list(dest)
+            else:
+                entry['offMap'] = True  # leads to an area kept apart from the main maps
+            name = values.string(var(found[start], 'name')) or ''
+            if name and name not in ('travel', 'portal'):
+                entry['name'] = name
+            out.append(entry)
+        return out
+
+    return {'width': width, 'height': height, 'levels': levels, 'areas': area_rows, 'links': links()}
 
 
 def pack_level(lv):
@@ -600,7 +636,7 @@ def main():
             print(f'{title} level {z}: {len(lv["stacks"])} stacks, {len(lv["lights"])} lights, {len(data) // 1024} KB')
         # the ground floor: the level with the most open sky that is not open space
         ground = max(range(len(built['levels'])), key=lambda z: sum(1 for f in built['levels'][z]['flags'] if f & 2 and not f & 4)) + 1
-        index['maps'][name] = {'title': title, 'ground': ground, 'width': built['width'], 'height': built['height'], 'levels': levels, 'areas': built['areas']}
+        index['maps'][name] = {'title': title, 'ground': ground, 'width': built['width'], 'height': built['height'], 'levels': levels, 'areas': built['areas'], 'links': built['links']}
     index['atlas'] = atlas.write()
     index['sprites'] = [{**atlas.entries[k]} for k in atlas.order]
     index['packer'] = atlas.state
