@@ -57,6 +57,7 @@ def enrich(topics, ledger, definitions, resolved, texts, topic, uid, plain, sour
     def shown(value):
         return resolve(value) or re.sub(r'\b(SECONDS|MINUTES|HOURS)\b', lambda m: m[1].lower(), str(value))
 
+    DAMAGE_TYPES = {'BRUTE': 'brute', 'BURN': 'burn', 'TOX': 'poison', 'OXY': 'suffocation', 'STAMINA': 'stamina', 'CLONE': 'cell'}
     RESOURCES = {'0': None, '1': 'stamina', '2': 'energy', '3': 'devotion', '4': 'blood', '5': 'vitae'}
     INVOKE = {'"none"': 'Silently', '"shout"': 'Shouted aloud', '"whisper"': 'Whispered', '"emote"': 'With a gesture'}
     RULES = {'SPELL_REQUIRES_WIZARD_GARB': 'needs wizard clothes', 'SPELL_REQUIRES_HUMAN': 'humanoids only', 'SPELL_REQUIRES_NO_ANTIMAGIC': 'blocked by anti-magic',
@@ -85,6 +86,17 @@ def enrich(topics, ledger, definitions, resolved, texts, topic, uid, plain, sour
         how = INVOKE.get(constants.get(str(row.get('invocation_type')), '').strip() or str(row.get('invocation_type')))
         if how:
             fact(t, 'How it is cast', how)
+        projectile = str(row.get('projectile_type') or '').split('//')[0].strip()
+        shot = resolved.get(projectile)
+        if shot:
+            t['projectileType'] = projectile  # effects-content reads its on_hit
+            damage = resolve(shot.get('damage'))
+            if damage and damage != '0' and str(shot.get('nodamage')).strip() != 'TRUE':
+                kind = DAMAGE_TYPES.get(str(shot.get('damage_type')).split('//')[0].strip(), '')
+                fact(t, 'Damage on hit', f"{damage} {kind}".strip())
+            blast, radius = resolve(shot.get('arcyne_aoe_damage')), resolve(shot.get('arcyne_aoe_radius'))
+            if blast and blast != '0' and radius and radius != '0':
+                fact(t, 'Blast damage', f"{blast} to everyone within {radius} tile{'s' if radius != '1' else ''}")
         rules = [RULES[f] for f in re.findall(r'SPELL_\w+', row.get('spell_requirements') or '') if f in RULES]
         if rules:
             fact(t, 'Restrictions', '; '.join(rules).capitalize())

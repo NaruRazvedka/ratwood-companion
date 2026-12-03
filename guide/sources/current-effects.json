@@ -5,7 +5,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/attune_giant",
-      "cond": false
+      "cond": false,
+      "duration": "45 SECONDS"
      }
     ],
     "traits": [],
@@ -21,7 +22,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/attune_haste",
-      "cond": false
+      "cond": false,
+      "duration": "45 SECONDS"
      }
     ],
     "traits": [],
@@ -73,7 +75,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/fortitude",
-      "cond": false
+      "cond": false,
+      "duration": "1 MINUTES"
      }
     ],
     "traits": [],
@@ -89,7 +92,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/empowered_strike",
-      "cond": false
+      "cond": false,
+      "duration": "empowered_duration"
      }
     ],
     "traits": [],
@@ -175,7 +179,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/circumdatum",
-      "cond": false
+      "cond": false,
+      "duration": "orb_count"
      }
     ],
     "traits": [],
@@ -239,7 +244,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/fly",
-      "cond": false
+      "cond": false,
+      "duration": "dur"
      }
     ],
     "traits": [],
@@ -371,7 +377,8 @@
     "status": [
      {
       "type": "/datum/status_effect/seal_concentration",
-      "cond": true
+      "cond": true,
+      "duration": "field"
      }
     ],
     "traits": [],
@@ -387,11 +394,13 @@
     "status": [
      {
       "type": "/datum/status_effect/swingdelay/disrupt",
-      "cond": true
+      "cond": true,
+      "duration": "strike_duration + 2"
      },
      {
       "type": "/datum/status_effect/swingdelay/penalty/committed",
-      "cond": true
+      "cond": true,
+      "duration": "strike_duration + 2"
      }
     ],
     "traits": [],
@@ -411,7 +420,8 @@
      },
      {
       "type": "/datum/status_effect/verglas_concentration",
-      "cond": true
+      "cond": true,
+      "duration": "spawned"
      }
     ],
     "traits": [],
@@ -1455,7 +1465,8 @@
     "status": [
      {
       "type": "/datum/status_effect/zombie_infection",
-      "cond": true
+      "cond": true,
+      "duration": "3 MINUTES"
      }
     ],
     "traits": [],
@@ -4416,7 +4427,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/iron_skin",
-      "cond": false
+      "cond": false,
+      "duration": "duration"
      }
     ],
     "traits": [],
@@ -5469,7 +5481,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/healing",
-      "cond": false
+      "cond": false,
+      "duration": "5"
      },
      {
       "type": "/datum/status_effect/buff/pestra_care",
@@ -5602,7 +5615,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/healing",
-      "cond": true
+      "cond": true,
+      "duration": "healing"
      }
     ],
     "traits": [],
@@ -5634,7 +5648,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/accel",
-      "cond": true
+      "cond": true,
+      "duration": "16 SECONDS"
      },
      {
       "type": "/datum/status_effect/buff/accel",
@@ -5697,7 +5712,8 @@
     "status": [
      {
       "type": "/datum/status_effect/debuff/magical_blindness",
-      "cond": true
+      "cond": true,
+      "duration": "user.get_skill_level(associated_skill)"
      }
     ],
     "traits": [],
@@ -5943,7 +5959,8 @@
     "status": [
      {
       "type": "/datum/status_effect/debuff/divergence",
-      "cond": false
+      "cond": false,
+      "duration": "user"
      }
     ],
     "traits": [],
@@ -5975,7 +5992,8 @@
     "status": [
      {
       "type": "/datum/status_effect/eora_blessing",
-      "cond": true
+      "cond": true,
+      "duration": "assocskill"
      }
     ],
     "traits": [],
@@ -6031,7 +6049,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/healing",
-      "cond": true
+      "cond": true,
+      "duration": "14"
      }
     ],
     "traits": [
@@ -6145,7 +6164,8 @@
     "status": [
      {
       "type": "/datum/status_effect/debuff/vulnerable",
-      "cond": true
+      "cond": true,
+      "duration": "vulnerable_dur"
      }
     ],
     "traits": [],
@@ -6246,11 +6266,13 @@
      },
      {
       "type": "/datum/status_effect/buff/healing",
-      "cond": true
+      "cond": true,
+      "duration": "healing"
      },
      {
       "type": "/datum/status_effect/buff/healing",
-      "cond": false
+      "cond": false,
+      "duration": "healing"
      }
     ],
     "traits": [],
@@ -6538,7 +6560,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/healing",
-      "cond": true
+      "cond": true,
+      "duration": "healing"
      },
      {
       "type": "/datum/status_effect/buff/pestra_care",
@@ -6661,7 +6684,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/healing",
-      "cond": true
+      "cond": true,
+      "duration": "14"
      }
     ],
     "traits": [
@@ -7091,7 +7115,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/astrata_gaze",
-      "cond": false
+      "cond": false,
+      "duration": "user.get_skill_level(associated_skill)"
      }
     ],
     "traits": [],
@@ -7129,7 +7154,8 @@
     "status": [
      {
       "type": "/datum/status_effect/buff/empowered_strike",
-      "cond": false
+      "cond": false,
+      "duration": "bloodbuff_duration"
      }
     ],
     "traits": [],
@@ -7185,7 +7211,8 @@
     "status": [
      {
       "type": "/datum/status_effect/divine_strike",
-      "cond": false
+      "cond": false,
+      "duration": "user.get_active_held_item()"
      }
     ],
     "traits": [],
@@ -7217,7 +7244,8 @@
     "status": [
      {
       "type": "/datum/status_effect/debuff/harpy_flight",
-      "cond": false
+      "cond": false,
+      "duration": "stamina_cost_final"
      }
     ],
     "traits": [],
@@ -7301,7 +7329,8 @@
     "status": [
      {
       "type": "/datum/status_effect/psydonic_retribution",
-      "cond": false
+      "cond": false,
+      "duration": "user.get_active_held_item()"
      }
     ],
     "traits": [],
@@ -7463,7 +7492,8 @@
     "status": [
      {
       "type": "/datum/status_effect/churned",
-      "cond": true
+      "cond": true,
+      "duration": "user"
      }
     ],
     "traits": [],
@@ -8315,6 +8345,292 @@
      }
     ],
     "source": "code/game/objects/items/rogueweapons/melee/special.dm#L863"
+   }
+  },
+  "/obj/projectile/bullet/arrow/pyro": {
+   "on_hit": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "burns",
+      "amount": 10.0,
+      "cond": false
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L476"
+   }
+  },
+  "/obj/projectile/bullet/bolt/pyro": {
+   "on_hit": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "burns",
+      "amount": 15.0,
+      "cond": false
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L394"
+   }
+  },
+  "/obj/projectile/bullet/cannonball_straight": {
+   "on_hit": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "bruises and cuts",
+      "amount": 400.0,
+      "cond": true
+     },
+     {
+      "kind": "bruises and cuts",
+      "amount": 300.0,
+      "cond": true
+     },
+     {
+      "kind": "bruises and cuts",
+      "amount": 200.0,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular_twilight_axis/code/modules/structures/cannon.dm#L120"
+   }
+  },
+  "/obj/projectile/bullet/firearm/lead/runelock": {
+   "on_hit": {
+    "status": [],
+    "traits": [],
+    "damage": [],
+    "energy": [
+     {
+      "amount": -100.0,
+      "cond": true
+     }
+    ],
+    "stamina": [
+     {
+      "amount": 25.0,
+      "cond": true
+     }
+    ],
+    "stats": [],
+    "source": "code/game/objects/items/rogueweapons/ranged/firearms/firearm_ammo.dm#L439"
+   }
+  },
+  "/obj/projectile/bullet/firearm/lead/runelock/heavy/runed": {
+   "on_hit": {
+    "status": [
+     {
+      "type": "/datum/status_effect/debuff/psypowder/heavy",
+      "cond": true
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/game/objects/items/rogueweapons/ranged/firearms/firearm_ammo.dm#L415"
+   }
+  },
+  "/obj/projectile/bullet/firearm/lead/runelock/heavy/tracker": {
+   "on_hit": {
+    "status": [
+     {
+      "type": "/datum/status_effect/debuff/arbalest_hunt",
+      "cond": true
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/game/objects/items/rogueweapons/ranged/firearms/firearm_ammo.dm#L470"
+   }
+  },
+  "/obj/projectile/bullet/firearm/lead/runelock/runed": {
+   "on_hit": {
+    "status": [
+     {
+      "type": "/datum/status_effect/debuff/psypowder",
+      "cond": true
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/game/objects/items/rogueweapons/ranged/firearms/firearm_ammo.dm#L322"
+   }
+  },
+  "/obj/projectile/bullet/firearm/timesoldier_fire": {
+   "on_hit": {
+    "status": [
+     {
+      "type": "/datum/status_effect/debuff/timesoldier_scorcher_agony",
+      "cond": true
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/timesoldier/code/flammen.dm#L87"
+   }
+  },
+  "/obj/projectile/bullet/reusable/heavy_bolt/tempest": {
+   "on_hit": {
+    "status": [
+     {
+      "type": "/datum/status_effect/debuff/exposed",
+      "cond": true
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L1126"
+   }
+  },
+  "/obj/projectile/bullet/spider": {
+   "on_hit": {
+    "status": [
+     {
+      "type": "/datum/status_effect/debuff/vulnerable",
+      "cond": true
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L601"
+   }
+  },
+  "/obj/projectile/bullet/spider_shroom": {
+   "on_hit": {
+    "status": [
+     {
+      "type": "/datum/status_effect/debuff/vulnerable",
+      "cond": true
+     },
+     {
+      "type": "/datum/status_effect/buff/druqks",
+      "cond": true
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L616"
+   }
+  },
+  "/obj/projectile/energy/divineblast": {
+   "on_hit": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "burns",
+      "amount": 10.0,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/modules/spells/spell_types/divine/projectiles_single/divine_blast.dm#L54"
+   }
+  },
+  "/obj/projectile/energy/unholyblast": {
+   "on_hit": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "poison",
+      "amount": 10.0,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/modules/spells/spell_types/divine/projectiles_single/unholy_blast.dm#L33"
+   }
+  },
+  "/obj/projectile/magic/aoe/fireball/rogue": {
+   "on_hit": {
+    "status": [
+     {
+      "type": "/datum/status_effect/debuff/vulnerable",
+      "cond": true,
+      "duration": "(5 SECONDS)"
+     },
+     {
+      "type": "/datum/status_effect/debuff/vulnerable",
+      "cond": true,
+      "duration": "(5 SECONDS)"
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/modules/spells/spell_types/wizard/pyromancy/wyrmfire.dm#L79"
+   }
+  },
+  "/obj/projectile/magic/mockery_note": {
+   "on_hit": {
+    "status": [
+     {
+      "type": "/datum/status_effect/debuff/mockery_stack",
+      "cond": true
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/modules/spells/spell_types/bardic/vicious_mockery.dm#L71"
+   }
+  },
+  "/obj/projectile/magic/seeker_orb": {
+   "on_hit": {
+    "status": [
+     {
+      "type": "/datum/status_effect/debuff/seeker_marked",
+      "cond": true
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/modules/spells/spell_types/wizard/telomancy/seeker_volley.dm#L36"
    }
   }
  },

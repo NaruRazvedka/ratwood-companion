@@ -117,15 +117,19 @@ test('effects and missing item pages come from the game source',()=>{
     {id:'p',title:'Potion',section:'items',sourceObjectType:'/obj/item/bottle/str',sections:[],sources:[]},
     {id:'s',title:'Mighty',sourceType:'/datum/status_effect/buff/str'},
     {id:'tr',title:'Fireproof',sourceType:'TRAIT_NOFIRE'},
-    {id:'sp',title:'Heal',sourceType:'/obj/effect/proc_holder/spell/heal',sources:[]}]};
+    {id:'sp',title:'Heal',sourceType:'/obj/effect/proc_holder/spell/heal',sources:[]},
+    {id:'bolt',title:'Bolt',sourceType:'/datum/action/cooldown/spell/projectile/bolt',projectileType:'/obj/projectile/magic/bolt/big',sources:[]}]};
   const row=(o={})=>({status:[],traits:[],damage:[],energy:[],stamina:[],stats:[],source:'code/x.dm#L1',...o});
   effects.apply(data,{filled:{'/obj/item/bottle/str':'/datum/reagent/str'},statuses:{'/datum/status_effect/buff/str':{stats:{STR:3},duration:'3 SECONDS'}},effects:{
     '/datum/reagent/str':{on_mob_life:row({status:[{type:'/datum/status_effect/buff/str'}],damage:[{kind:'poison',amount:2,cond:true}]})},
     '/datum/status_effect/buff/str':{on_apply:row({traits:[{trait:'TRAIT_NOFIRE'}]})},
-    '/obj/effect/proc_holder/spell/heal':{cast:row({damage:[{kind:'burns',amount:-10}]})}}});
+    '/obj/effect/proc_holder/spell/heal':{cast:row({damage:[{kind:'burns',amount:-10}]})},
+    '/obj/projectile/magic/bolt':{on_hit:row({status:[{type:'/datum/status_effect/buff/str',duration:'(5 SECONDS)'},{type:'/datum/status_effect/buff/str',duration:'user',cond:true}]})}}});
   const facts=id=>data.topics.find(t=>t.id===id).sections.find(s=>s.title==='What it does').facts;
   assert.equal(facts('p')[0].value,'Mighty: Strength +3; gives Fireproof. Deals 2 poison each tick (sometimes).');
   assert.equal(facts('sp')[0].value,'Heals 10 burns.'); // a cast acts once, not per tick
+  // the hit comes from the projectile's nearest parent with on_hit; a passed time beats the default, a passed source does not
+  assert.deepEqual(facts('bolt'),[{label:'On hit',value:'Mighty: Strength +3; gives Fireproof for 5 seconds. Mighty: Strength +3; gives Fireproof for 3 seconds (sometimes).'}]);
   const cat={topics:[{id:'a',title:'Iron Ring',section:'items',sourceObjectType:'/obj/item/clothing/ring/iron'}]};
   missing.apply(cat,[
     {type:'/obj/item/clothing/ring',name:'ring',description:{source:'https://x'}},

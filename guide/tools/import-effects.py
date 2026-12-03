@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / 'sources' / 'ratwood-current'
-PROCS = {'on_mob_life', 'overdose_process', 'overdose_start', 'equipped', 'cast', 'on_mob_metabolize', 'reaction_mob', 'on_cast', 'invoke', 'on_life', 'on_apply','on_mob_add'}
+PROCS = {'on_mob_life', 'overdose_process', 'overdose_start', 'equipped', 'cast', 'on_mob_metabolize', 'reaction_mob', 'on_cast', 'invoke', 'on_life', 'on_apply','on_mob_add','on_hit'}
 DAMAGE = {'adjustToxLoss': 'poison', 'adjustBruteLoss': 'bruises and cuts', 'adjustFireLoss': 'burns', 'adjustOxyLoss': 'suffocation',
           'adjustCloneLoss': 'cell damage', 'adjustStaminaLoss': 'stamina'}
 
@@ -19,6 +19,10 @@ DAMAGE = {'adjustToxLoss': 'poison', 'adjustBruteLoss': 'bruises and cuts', 'adj
 def main():
     effects = {}
     files = [*BASE.joinpath('code').rglob('*.dm'), *[f for d in BASE.glob('modular*') for f in d.rglob('*.dm')]]
+    defines = {}
+    for file in files:
+        for name, value in re.findall(r'^#define\s+(\w+)\s+([^\n]+)', file.read_text(encoding='utf-8', errors='ignore'), re.M):
+            defines.setdefault(name, value.split('//')[0].strip())
     for file in files:
         rel = file.relative_to(BASE).as_posix()
         lines = file.read_text(encoding='utf-8', errors='ignore').splitlines()
@@ -34,8 +38,11 @@ def main():
             while i < len(lines) and (not lines[i] or lines[i][0].isspace() or lines[i].startswith('//')):
                 line = lines[i].split('//')[0]
                 cond = bool(re.match(r'^\t\t', line))  # nested under an if or loop
-                for st in re.findall(r'apply_status_effect\(\s*(/datum/status_effect/[\w/]+)', line):
-                    row['status'].append({'type': st.rstrip('/'), 'cond': cond})
+                for st, passed in re.findall(r'apply_status_effect\(\s*(/datum/status_effect/[\w/]+)\s*(?:,\s*((?:\([^()]*\)|[^,()])+))?', line):
+                    entry = {'type': st.rstrip('/'), 'cond': cond}
+                    if passed.strip():
+                        entry['duration'] = defines.get(passed.strip(), passed.strip())  # a call can override the effect's own duration
+                    row['status'].append(entry)
                 for tr in re.findall(r'ADD_TRAIT\(\s*\w+\s*,\s*(TRAIT_\w+)', line):
                     row['traits'].append({'trait': tr, 'cond': cond})
                 for fn, amount in re.findall(r'\b(' + '|'.join(DAMAGE) + r')\(\s*(-?[\d.]+)', line):
