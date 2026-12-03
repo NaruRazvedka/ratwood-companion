@@ -561,7 +561,9 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
 
     def climbs():
         """Stairs and ladders whose other end lies in a different zone (the town's stairs up into the woods, say),
-        one per group of touching ones, marked at both ends. Stairs that stay inside one zone are left out."""
+        one per group of touching ones, marked at both ends. Stairs inside one zone or between parts of a building
+        (basement, indoors, roofs) are left out."""
+        INSIDE = re.compile(r'indoors|roofs?\b|rooftops|basement|\bcell\b', re.I)
         def zone(p):
             return area_rows[area_ids[tiles[p][0][0]] - 1]['name']
         def stair_dir(o):
@@ -579,7 +581,7 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
                     t = (p[0], p[1], p[2] + 1)
                     if t in tiles and any(istype(s[0], '/obj/structure/ladder') for s in tiles[t][2]):
                         q = t
-                if q and zone(p) != zone(q):
+                if q and zone(p) != zone(q) and not INSIDE.search(zone(p)) and not INSIDE.search(zone(q)):
                     ends[p] = (q, 'ladder' if 'ladder' in o[0] else 'stairs')
         seen, out = set(), []
         for start in sorted(ends):
