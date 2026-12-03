@@ -65,10 +65,10 @@ def load_code(checkout):
                 definitions[key]['own'].update(row['own'])
             else:
                 definitions[key] = row
-        # proc bodies the map needs: Initialize (random facing or variant) and cardinal_smooth (edge style)
+        # proc bodies the map needs: Initialize (random facing or variant), update_icon (state picked at load) and cardinal_smooth (edge style)
         lines = text.splitlines()
         for i, line in enumerate(lines):
-            m = re.match(r'^(/[\w/]+?)/(?:proc/)?(Initialize|cardinal_smooth)\(', line)
+            m = re.match(r'^(/[\w/]+?)/(?:proc/)?(Initialize|update_icon|cardinal_smooth)\(', line)
             if not m:
                 continue
             body = []
@@ -192,6 +192,10 @@ class Sheets:
                 except Exception:
                     pass
         return self.cache[icon]
+
+    def has(self, icon, state):
+        s = self.sheet(icon)
+        return bool(s) and state in s[3]
 
     def frame(self, icon, state, direction):
         if any(r in icon.lower() for r in RESTRICTED):
@@ -343,6 +347,42 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
             atom = (choices[seeded(x, y, z, f'pick{depth}', len(choices))], {})
         return atom
 
+    def branch_state(atom, body):
+        """The icon_state an update_icon() body sets, following only if(var)/if(!var)/else on the atom's own vars."""
+        active, last_if, state = {}, {}, None
+        for line in body.splitlines():
+            text = line.lstrip('\t')
+            depth = len(line) - len(text)
+            if not text.strip():
+                continue
+            for d in [d for d in active if d > depth]:
+                del active[d]
+            m = re.match(r'if\(\s*(!?)\s*(\w+)\s*\)\s*$', text)
+            if m:
+                v = values.number(var(atom, m[2]))
+                last_if[depth] = active[depth + 1] = None if v is None else bool(v) != bool(m[1])
+            elif re.match(r'else\s*$', text):
+                c = last_if.get(depth)
+                active[depth + 1] = None if c is None else not c
+            elif re.match(r'(?:if|else|for|while|switch)\b', text):
+                last_if[depth] = active[depth + 1] = None  # a condition we cannot judge: ignore what it sets
+            else:
+                m = re.match(r'icon_state = "([^"]*)"\s*$', text)
+                if m and all(active.get(d) is True for d in range(2, depth + 1)):
+                    names = [values.string(var(atom, n)) for n in re.findall(r'\[(\w+)\]', m[1])]
+                    if None not in names:
+                        state = re.sub(r'\[\w+\]', lambda _: names.pop(0), m[1])
+        return state
+
+    def runtime_state(atom, init):
+        """The icon_state Initialize leaves: mappers see marker states (arrows, "W" for water) the game swaps out."""
+        found = None
+        for m in re.finditer(r'^\ticon_state = (?:"([^"\[]*)"|(\w+))\s*$', init, re.M):
+            found = m[1] if m[1] is not None else values.string(var(atom, m[2]))
+        if found is None and re.search(r'^\t(?:\. = )?update_icon\(\)', init, re.M):
+            found = branch_state(atom, nearest_proc(atom[0], 'update_icon'))
+        return found
+
     def appearance(atom, x, y, z, is_turf):
         """[(icon, state, dir, dx, dy, layer, plane, color)] for one atom, with joining overlays."""
         path = atom[0]
@@ -358,6 +398,9 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
             state = f'{m[1]}{lo + seeded(x, y, z, "state", hi - lo + 1)}{m[4]}'
         if not icon:
             return []
+        late = runtime_state(atom, init)
+        if late and sheets.has(icon, late):  # an empty frame is real: an open curtain seen from behind
+            state = late
         dx = int((values.number(var(atom, 'pixel_x')) or 0) + (values.number(var(atom, 'pixel_w')) or 0))
         dy = int((values.number(var(atom, 'pixel_y')) or 0) + (values.number(var(atom, 'pixel_z')) or 0))
         layer = values.number(var(atom, 'layer')) or (2 if is_turf else 3)
@@ -367,6 +410,11 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
         if alpha is not None:
             color = color[:6] + f'{int(max(0, min(255, alpha))):02x}'
         out = [(icon, state, direction, dx, dy, layer, plane, color)]
+        if is_turf and istype(path, '/turf/open/water'):
+            # the water itself is two tinted overlays the turf makes in Initialize
+            level, tint, over = int(values.number(var(atom, 'water_level')) or 1), values.color(var(atom, 'water_color')) or '6a9295ff', ('/obj/effect/overlay/water', {})
+            for part in ('bottom', 'top'):
+                out.append(('icons/turf/newwater.dmi', f'{part}{level}', 2, 0, 0, values.number(var(over, 'layer')) or 4, values.number(var(over, 'plane')) or 0, tint))
         smooth = int(values.number(var(atom, 'smooth')) or 0)
         if smooth & 3:
             adj = adjacencies(atom, is_turf, x, y, z)

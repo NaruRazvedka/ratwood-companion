@@ -19,6 +19,12 @@ test('map sprites leave out editor helpers and artwork not cleared for redistrib
   assert.deepEqual(bad.map(s=>s.key),[]);
 });
 
+test('map sprites show what the game shows after loading, not mapper markers',()=>{
+  // arrows on roofs, doors and curtains and "W" on water floors are swapped out when a round starts
+  const markers=index.sprites.filter(s=>/\|(?:roof\w*-arw|\w+dir|\w*[a-z]W\d?|rockwd)\|/.test(s.key));
+  assert.deepEqual(markers.map(s=>s.key),[]);
+});
+
 test('every level decodes and points only at real stacks, sprites and zones',()=>{
   for(const [name,m] of Object.entries(index.maps))m.levels.forEach((meta,z)=>{
     const raw=zlib.gunzipSync(fs.readFileSync(path.join(dir,meta.file)));
