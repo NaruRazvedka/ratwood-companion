@@ -89,7 +89,7 @@ function main(){
   const current=path.join(root,'sources/current-content.json');
   if(fs.existsSync(current))require('./current-content.cjs').apply(data,JSON.parse(fs.readFileSync(current)));
   // after the recipe catalogue, so its pages keep their ids, and before the modules that attach acquisition by type
-  if(fs.existsSync(path.join(root,'sources/ratwood2-item-text.json')))require('./missing-items-content.cjs').apply(data,load('ratwood2-item-text.json'),fs.existsSync(path.join(root,'sources/current-effects.json'))?load('current-effects.json').filled:{});
+  if(fs.existsSync(path.join(root,'sources/ratwood2-item-text.json')))require('./missing-items-content.cjs').apply(data,load('ratwood2-item-text.json'),fs.existsSync(path.join(root,'sources/current-effects.json'))?load('current-effects.json').filled:{},fs.existsSync(path.join(root,'sources/current-unspawned-items.json'))?load('current-unspawned-items.json').types:[]);
   const heartbeasts=path.join(root,'sources/current-heartbeasts.json');
   if(fs.existsSync(heartbeasts))require('./heartbeast-content.cjs').apply(data,JSON.parse(fs.readFileSync(heartbeasts)));
   const creatures=path.join(root,'sources/current-creatures.json');

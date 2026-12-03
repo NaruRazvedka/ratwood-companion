@@ -48,6 +48,10 @@ async function main(){
   run(process.env.PYTHON||'python',['guide/tools/import-worn-effects.py']);
   run(process.env.PYTHON||'python',['guide/tools/import-natural.py']);
   run(process.env.PYTHON||'python',['guide/tools/import-effects.py']);
+  // the leftover check reads maps and every compiled file, which the snapshot does not carry
+  const full=path.join(root,'lab/Ratwood-2.0');
+  if(fs.existsSync(path.join(full,'_maps')))run(process.env.PYTHON||'python',['guide/tools/import-item-uses.py','--checkout',full]);
+  else console.log('No full game checkout at lab/Ratwood-2.0: keeping guide/sources/current-unspawned-items.json as it is.');
   run(process.execPath,['guide/tools/build-data.cjs','--public']);
   if(process.env.GITHUB_ACTIONS==='true')console.log('Existing reviewed artwork is retained. Review changed DMI paths and licenses before importing new sprites.');
   else{

@@ -132,8 +132,10 @@ test('effects and missing item pages come from the game source',()=>{
     {type:'/obj/item/clothing/ring/iron',name:'iron ring',description:{source:'https://x'}},
     {type:'/obj/item/clothing/ring/rosa',name:'ring of the rose',description:{source:'https://x'}},
     {type:'/obj/item/clothing/ring/rosa/red',name:'ring of the rose',description:{source:'https://x'}},
-    {type:'/obj/item/organ/heart',name:'heart',description:{source:'https://x'}}]);
-  assert.deepEqual(cat.topics.slice(1).map(t=>[t.title,t.category]),[['Ring of the Rose','Clothing & armor']]); // base type, variant and organ skipped
+    {type:'/obj/item/organ/heart',name:'heart',description:{source:'https://x'}},
+    {type:'/obj/item/clothing/neck/cloak/cmo',name:"chief medical officer's cloak",description:{source:'https://x'}},
+    {type:'/obj/item/shaft',name:'debug shaft',description:{source:'https://x'}}],{},['/obj/item/clothing/neck/cloak/cmo']);
+  assert.deepEqual(cat.topics.slice(1).map(t=>[t.title,t.category]),[['Ring of the Rose','Clothing & armor']]); // base type, variant, organ, a leftover the game never creates and a code placeholder skipped
   cat.topics[0].related=[cat.topics[1].id];missing.adopt(cat,cat.topics[1],'handler-x');missing.finish(cat);
   assert.deepEqual([cat.topics[1].id,cat.topics[0].related],['handler-x',['handler-x']]); // links made before the adoption follow it
 });

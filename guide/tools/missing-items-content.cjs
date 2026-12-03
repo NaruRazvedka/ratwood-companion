@@ -6,6 +6,8 @@ const {createHash}=require('node:crypto');
 const {canonical}=require('./catalogue.cjs');
 // body parts, keys and mapping helpers are not things a player looks up
 const SKIP=/^\/obj\/item\/(organ|bodypart|roguekey|storage\/keyring|grown\/log\/tree\/stake|natural\/bundle|reagent_containers\/food\/snacks\/rogue\/meat\/mince\/fish)\b|\/(debug|admin|test|dummy|abstract|template|mapping|placeholder|spawner|kirbyplants)\b/i;
+// names that are code placeholders rather than things in the world
+const JUNK=/\b(debug|abstract|generic|null reference|parent|test)\b/i;
 const CATEGORY=[
   [/^\/obj\/item\/clothing\//,'Clothing & armor'],
   [/^\/obj\/item\/(rogueweapon|gun|ammo_casing|ammo_box|quiver)\b/,'Weapons'],
@@ -16,11 +18,11 @@ const CATEGORY=[
 const SMALL=new Set(['of','the','and','a','an','in','on','with','for','to','from']);
 const title=name=>name.replace(/\\(improper|proper|the|a|an) ?/g,'').trim().split(/\s+/).map((w,i)=>i&&SMALL.has(w.toLowerCase())?w.toLowerCase():w[0].toUpperCase()+w.slice(1)).join(' ');
 
-function apply(data,text,filled={}){
-  const taken=new Set(),types=new Set();
+function apply(data,text,filled={},unspawned=[]){
+  const taken=new Set(),types=new Set(),never=new Set(unspawned); // never: leftovers the game never creates (import-item-uses.py)
   for(const t of data.topics){if(t.section==='items')for(const n of [t.title,...(t.aliases||[])])if(n)taken.add(canonical(String(n)));for(const k of [t.sourceObjectType,t.sourceType])if(k)types.add(k);}
   // the shortest type path stands for a family that shares one name, such as colour variants
-  const rows=text.filter(r=>r.type.startsWith('/obj/item/')&&r.name&&!types.has(r.type)&&!SKIP.test(r.type)&&/[a-z]/i.test(r.name)).sort((a,b)=>a.type.length-b.type.length||a.type.localeCompare(b.type));
+  const rows=text.filter(r=>r.type.startsWith('/obj/item/')&&r.name&&!types.has(r.type)&&!never.has(r.type)&&!SKIP.test(r.type)&&!JUNK.test(r.name)&&/[a-z]/i.test(r.name)).sort((a,b)=>a.type.length-b.type.length||a.type.localeCompare(b.type));
   // a parent type named after its own path ("ring", "gun") is the shared base of its subtypes, not an item
   const all=text.map(r=>r.type);
   const base=r=>r.name.toLowerCase().replace(/\s+/g,'')===r.type.split('/').pop().replace(/_/g,'')&&all.some(t=>t.startsWith(r.type+'/'));
