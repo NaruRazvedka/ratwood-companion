@@ -187,7 +187,9 @@ class Sheets:
                     for m in re.finditer(r'state = "(.*?)"\n((?:\t.*\n?)*)', desc):
                         dirs = int(re.search(r'dirs = (\d+)', m[2])[1]); frames = int(re.search(r'frames = (\d+)', m[2])[1])
                         if 'movement = 1' not in m[2]:
-                            states.setdefault(m[1], (index, dirs))
+                            delay = re.search(r'delay = ([\d.,]+)', m[2])
+                            delays = [float(v) for v in delay[1].split(',')][:frames] if delay else []
+                            states.setdefault(m[1], (index, dirs, frames, delays + [1.0] * (frames - len(delays))))
                         index += dirs * frames
                     self.cache[icon] = (im, w, h, states)
                 except Exception:
@@ -198,7 +200,8 @@ class Sheets:
         s = self.sheet(icon)
         return bool(s) and state in s[3]
 
-    def frame(self, icon, state, direction):
+    def frame(self, icon, state, direction, k=0):
+        """Frame k of a state facing a direction; frame 0 is None when it is empty."""
         if any(r in icon.lower() for r in RESTRICTED):
             return None
         s = self.sheet(icon)
@@ -207,14 +210,20 @@ class Sheets:
         im, w, h, states = s
         if state not in states:
             return None
-        start, dirs = states[state]
+        start, dirs = states[state][:2]
         d = 0 if dirs == 1 else DIR_INDEX.get(FOUR_DIR.get(direction, direction) if dirs == 4 else direction, 0)
         if d >= dirs:
             d = 0
-        n = start + d
+        n = start + k * dirs + d  # a dmi stores each frame's directions together
         cols = im.width // w
         crop = im.crop((n % cols * w, n // cols * h, n % cols * w + w, n // cols * h + h))
-        return crop if crop.getchannel('A').getbbox() else None
+        return crop if k or crop.getchannel('A').getbbox() else None
+
+    def timing(self, icon, state):
+        """Frame delays in tenths of a second, or [] for a still state."""
+        s = self.sheet(icon)
+        st = s and s[3].get(state)
+        return st[3] if st and st[2] > 1 else []
 
 
 class Atlas:
@@ -500,7 +509,13 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
                         image = sheets.frame(icon, state, direction)
                         if image is None:
                             continue
-                        sprite = atlas.add(f'{icon}|{state}|{DIR_INDEX.get(direction, 0) if image else 0}|{image.width}x{image.height}', image)
+                        key = f'{icon}|{state}|{DIR_INDEX.get(direction, 0) if image else 0}|{image.width}x{image.height}'
+                        sprite = atlas.add(key, image)
+                        delays = sheets.timing(icon, state)
+                        if delays and f'{key}|1' not in atlas.images:
+                            # the other frames go in the atlas too; the viewer cycles them on a shared clock
+                            frames = [sprite] + [atlas.add(f'{key}|{k}', sheets.frame(icon, state, direction, k)) for k in range(1, len(delays))]
+                            atlas.entries[key].update(frames=frames, delays=delays)
                         instances.append((sprite, dx, dy, int(color, 16), round(plane * 100 + layer, 4), 0 if is_turf else 2 if atom[0].startswith('/mob') else 1))
                 key = tuple(instances)
                 if key not in stack_ids:

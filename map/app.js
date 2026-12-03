@@ -19,7 +19,7 @@
   try { index = await (await fetch('data/index.json')).json(); }
   catch { status('The map data could not be loaded.'); return; }
 
-  const state = { map: Object.keys(index.maps)[0], z: 0, light: 'day', show: { objects: true, creatures: false, below: true, zones: false, names: true, links: true }, cx: 0, cy: 0, zoom: 1 };
+  const state = { map: Object.keys(index.maps)[0], z: 0, light: 'day', show: { objects: true, creatures: false, below: true, zones: false, names: true, links: true, motion: !matchMedia('(prefers-reduced-motion: reduce)').matches }, cx: 0, cy: 0, zoom: 1 };
   readHash();
 
   // ---------- GL ----------
@@ -28,10 +28,16 @@
   const common = `uniform vec2 uCenter; uniform float uZoom; uniform vec2 uViewport;
     vec4 place(vec2 world){ vec2 s = floor((world - uCenter) * uZoom + 0.5 * uViewport + 0.5) - 0.5 * uViewport; return vec4(s.x * 2.0 / uViewport.x, -s.y * 2.0 / uViewport.y, 0.0, 1.0); }`;
   const spriteProgram = program(`#version 300 es
-    layout(location=0) in vec2 corner; layout(location=1) in vec4 rect; layout(location=2) in vec4 uvr; layout(location=3) in vec2 extra; layout(location=4) in vec4 color;
-    uniform vec2 uAtlas; ${common}
+    layout(location=0) in vec2 corner; layout(location=1) in vec4 rect; layout(location=2) in vec4 uvr; layout(location=3) in vec2 extra; layout(location=4) in vec4 color; layout(location=5) in vec2 anim;
+    uniform vec2 uAtlas; uniform highp sampler2D uAnim; uniform float uTime; ${common}
     out vec3 vUV; out vec4 vColor; out vec2 vWorld; out float vShade;
-    void main(){ vec2 world = rect.xy + corner * rect.zw; gl_Position = place(world); vUV = vec3((uvr.xy + corner * uvr.zw) / uAtlas, extra.x); vColor = color; vWorld = world; vShade = extra.y; }`,
+    vec4 frameAt(int i){ return texelFetch(uAnim, ivec2(i % 1024, i / 1024), 0); }
+    void main(){ vec2 world = rect.xy + corner * rect.zw; gl_Position = place(world);
+      vec2 at = uvr.xy; float page = extra.x;
+      // animated sprites: pick the frame from one shared clock, so anything scrolled into view is already in step
+      if (anim.y > 0.0) { int s = int(anim.x), n = int(anim.y); float t = mod(uTime, frameAt(s + n - 1).w);
+        for (int i = 0; i < 64; i++) { if (i >= n) break; vec4 f = frameAt(s + i); if (t < f.w || i == n - 1) { at = f.xy; page = f.z; break; } } }
+      vUV = vec3((at + corner * uvr.zw) / uAtlas, page); vColor = color; vWorld = world; vShade = extra.y; }`,
   `#version 300 es
     precision highp float; precision highp sampler2DArray;
     uniform sampler2DArray uTex; uniform sampler2D uLight; uniform int uLit; uniform vec2 uLightSize; uniform float uLift;
@@ -56,12 +62,13 @@
 
   const quad = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, quad); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]), gl.STATIC_DRAW);
   const spriteVAO = gl.createVertexArray(), zoneVAO = gl.createVertexArray(), instanceBuffer = gl.createBuffer();
-  const STRIDE = 44; // rect 4f, uv 4f, page+shade 2f, colour 4 bytes
+  const STRIDE = 52; // rect 4f, uv 4f, page+shade 2f, colour 4 bytes, animation start+count 2f
   gl.bindVertexArray(spriteVAO);
   gl.bindBuffer(gl.ARRAY_BUFFER, quad); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
   gl.bindBuffer(gl.ARRAY_BUFFER, instanceBuffer);
   [[1, 4, 0], [2, 4, 16], [3, 2, 32]].forEach(([loc, n, off]) => { gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, n, gl.FLOAT, false, STRIDE, off); gl.vertexAttribDivisor(loc, 1); });
   gl.enableVertexAttribArray(4); gl.vertexAttribPointer(4, 4, gl.UNSIGNED_BYTE, true, STRIDE, 40); gl.vertexAttribDivisor(4, 1);
+  gl.enableVertexAttribArray(5); gl.vertexAttribPointer(5, 2, gl.FLOAT, false, STRIDE, 44); gl.vertexAttribDivisor(5, 1);
   gl.bindVertexArray(zoneVAO);
   gl.bindBuffer(gl.ARRAY_BUFFER, quad); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
   gl.bindVertexArray(null);
@@ -81,6 +88,18 @@
   }))).catch(() => status('The map sprites could not be loaded.'));
   gl.bindTexture(gl.TEXTURE_2D_ARRAY, atlas); gl.generateMipmap(gl.TEXTURE_2D_ARRAY);
   const sprites = index.sprites;
+  // animation frames: one texel per frame (atlas x, y, page, time it ends in tenths of a second)
+  const animOf = new Map(), frames = [];
+  sprites.forEach((sp, i) => {
+    if (!sp.frames) return;
+    let t = 0; const start = frames.length / 4;
+    sp.frames.forEach((f, k) => { t += sp.delays[k] || 1; frames.push(sprites[f].x, sprites[f].y, sprites[f].page, t); });
+    animOf.set(i, [start, sp.frames.length]);
+  });
+  const animRows = Math.max(1, Math.ceil(frames.length / 4 / 1024)), animData = new Float32Array(1024 * animRows * 4); animData.set(frames);
+  const animTex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, animTex);
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA32F, 1024, animRows, 0, gl.RGBA, gl.FLOAT, animData);
+  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
 
   // ---------- data ----------
   const levels = new Map();
@@ -142,16 +161,17 @@
       idx[j] = j;
     }
     idx.sort((a, b) => keys[a] - keys[b]);
-    const data = new ArrayBuffer(n * STRIDE), f = new Float32Array(data), u = new Uint32Array(data);
+    const data = new ArrayBuffer(n * STRIDE), f = new Float32Array(data), u = new Uint32Array(data), moving = [];
     for (let o = 0; o < n; o++) {
       const j = idx[o], L = list[j * 4], k = list[j * 4 + 1], i = list[j * 4 + 2], depth = list[j * 4 + 3];
-      const sp = sprites[L.sprite[k]], x = i % W + 1, y = Math.floor(i / W) + 1, b = o * 11;
+      const sp = sprites[L.sprite[k]], x = i % W + 1, y = Math.floor(i / W) + 1, b = o * 13, a = animOf.get(L.sprite[k]);
       f[b] = (x - 1) * TILE + L.dx[k]; f[b + 1] = (H - y + 1) * TILE - sp.h - L.dy[k]; f[b + 2] = sp.w; f[b + 3] = sp.h;
       f[b + 4] = sp.x; f[b + 5] = sp.y; f[b + 6] = sp.w; f[b + 7] = sp.h; f[b + 8] = sp.page; f[b + 9] = Math.pow(0.62, depth);
       const c = L.color[k]; u[b + 10] = ((c >>> 24) | ((c >>> 16 & 255) << 8) | ((c >>> 8 & 255) << 16) | ((c & 255) << 24)) >>> 0;
+      if (a) { f[b + 11] = a[0]; f[b + 12] = a[1]; moving.push(f[b], f[b + 1]); }
     }
     gl.bindBuffer(gl.ARRAY_BUFFER, instanceBuffer); gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
-    drawCount = n;
+    drawCount = n; current.moving = moving;
     buildZones(); updateLight(); renderControls();
     status('');
     draw();
@@ -245,8 +265,17 @@
 
   // ---------- render ----------
   let frame = 0;
-  function draw() { if (!frame) frame = requestAnimationFrame(render); }
-  function render() {
+  function draw() { if (!frame) frame = requestAnimationFrame(() => render(false)); }
+  // animation: redraw ten times a second, only while the tab is shown and something animated is on or near the screen
+  let ticker = 0;
+  function animating() {
+    if (!state.show.motion || document.hidden || !current || !current.moving) return false;
+    const hw = view.clientWidth / state.zoom, hh = view.clientHeight / state.zoom, m = current.moving; // half a screen of grace on every side
+    for (let i = 0; i < m.length; i += 2) if (Math.abs(m[i] - state.cx) < hw + 8 * TILE && Math.abs(m[i + 1] - state.cy) < hh + 8 * TILE) return true;
+    return false;
+  }
+  document.addEventListener('visibilitychange', draw);
+  function render(tick) {
     frame = 0;
     const dpr = window.devicePixelRatio || 1, w = Math.round(view.clientWidth * dpr), h = Math.round(view.clientHeight * dpr);
     if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
@@ -257,6 +286,8 @@
     set(spriteProgram);
     gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D_ARRAY, atlas); gl.uniform1i(gl.getUniformLocation(spriteProgram, 'uTex'), 0);
     gl.uniform2f(gl.getUniformLocation(spriteProgram, 'uAtlas'), atlasW, atlasH);
+    gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D, animTex); gl.uniform1i(gl.getUniformLocation(spriteProgram, 'uAnim'), 2);
+    gl.uniform1f(gl.getUniformLocation(spriteProgram, 'uTime'), state.show.motion ? performance.now() / 100 % 1e5 : 0);
     const lit = state.light !== 'bright' && lightTex;
     gl.uniform1i(gl.getUniformLocation(spriteProgram, 'uLit'), lit ? 1 : 0);
     gl.uniform1f(gl.getUniformLocation(spriteProgram, 'uLift'), +$('brightness').value);
@@ -271,7 +302,9 @@
       gl.bindVertexArray(zoneVAO); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     }
     gl.bindVertexArray(null);
-    renderLabels(); writeHash();
+    clearTimeout(ticker);
+    if (animating()) ticker = setTimeout(() => { if (!frame) frame = requestAnimationFrame(() => render(true)); }, 100);
+    if (!tick) { renderLabels(); writeHash(); }
   }
 
   function renderLabels() {
