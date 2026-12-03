@@ -1,77 +1,386 @@
 {
- "pending": [
-  {
-   "kind": "Added",
-   "text": "Added five new dolabra types to be smithed, that being copper, iron, steel, silver and gold",
-   "author": "annikaRU"
-  },
-  {
-   "kind": "Quality of life",
-   "text": "Dolabras are now able to be smithed at an additional cost compared to visiting an engineer",
-   "author": "annikaRU"
-  },
-  {
-   "kind": "Balance",
-   "text": "Dolabras no longer has 1200 sharpness as this was an oversight when it was necessary",
-   "author": "annikaRU"
-  },
-  {
-   "kind": "Fixed",
-   "text": "Fixes broken matrix transformation with Advance! spell that caused inverted spellblades",
-   "author": "RandomGooberCoder"
-  },
-  {
-   "kind": "Fixed",
-   "text": "Fixes spellblade weapon recall that caused sheaths to still store the recalled weapon",
-   "author": "RandomGooberCoder"
-  },
-  {
-   "kind": "Fixed",
-   "text": "revenant soul no longer disappears when you take your head off a second time",
-   "author": "trueroguan"
-  },
-  {
-   "kind": "Fixed",
-   "text": "revenant soul sprite now goes out when they die headless",
-   "author": "trueroguan"
-  },
-  {
-   "kind": "Quality of life",
-   "text": "You can now edit Memories. IC Tab -> Notes.",
-   "author": "ronfino"
-  },
-  {
-   "kind": "Added",
-   "text": "Added Siegecrossbow and quiver of heavy bolts to Knave hordemaster",
-   "author": "AlucardHellsingChapel"
-  },
-  {
-   "kind": "Added",
-   "text": "Added a new hairstyle called \"Librarian\" for humanoid characters.",
-   "author": "Slav-ie"
-  },
-  {
-   "kind": "Added",
-   "text": "flick ears animations for \"Fennec (Big), Fennec (Bigger), Rabbit Ears (Large), Acrador (Long), Acrador (Short), Sandfox\" type ears.",
-   "author": "Ilmir037"
-  },
-  {
-   "kind": "Fixed",
-   "text": "Adds the Full chain coif and heavy leather boots to the silverface",
-   "author": "eirenxiv"
-  },
-  {
-   "kind": "Added",
-   "text": "Added ferentian pilum (freeze projectile) to the Newmoon",
-   "author": "AlucardHellsingChapel"
-  },
-  {
-   "kind": "Balance",
-   "text": "Removed -2 CON from Newmoon statline",
-   "author": "AlucardHellsingChapel"
-  }
- ],
+ "pending": [],
  "days": [
+  {
+   "date": "2026-12-02",
+   "changes": [
+    {
+     "kind": "Added",
+     "text": "Adds a quirk providing a custom seal, tallow pot and lump of soft tallow. Also adds these items to the intellectual virtue",
+     "author": "IronDragoon"
+    },
+    {
+     "kind": "Added",
+     "text": "Revenants can now select the Zorgoia tail during character creation.",
+     "author": "Nightily"
+    },
+    {
+     "kind": "Fixed",
+     "text": "fixed STR not scaling with swift balance as intended.",
+     "author": "SirSwagmeyer"
+    },
+    {
+     "kind": "Added",
+     "text": "You can now cure werewolves/.vampires without bloodied fyritius flowers or silver dust. Only one of the two is needed.",
+     "author": "chemistrymain3"
+    },
+    {
+     "kind": "Balance",
+     "text": "sawbones has legendary alchemy, from jman",
+     "author": "envoyin"
+    },
+    {
+     "kind": "Balance",
+     "text": "sawbones can now buy medium armor",
+     "author": "envoyin"
+    },
+    {
+     "kind": "Fixed",
+     "text": "fixed tame deadite + adjusted casttime and cooldown",
+     "author": "jgDarkWolf"
+    },
+    {
+     "kind": "Added",
+     "text": "Pestrian cure rot miracle now also heal tox damage and purgess all chems from the target (its aslo bit cheaper to cast)",
+     "author": "wikimody"
+    },
+    {
+     "kind": "Balance",
+     "text": "Bishop version doesnt do that and now deal minor burn damage on succesfull removal (Astarta is not a plesant goddes)",
+     "author": "wikimody"
+    },
+    {
+     "kind": "Quality of life",
+     "text": "Pestra denies all conotetions to light and leaves mass flashbanging people to Astarta",
+     "author": "wikimody"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "changes": [
+    {
+     "kind": "Added",
+     "text": "Added scroll of mirror transformation",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Fixed hairpin stab",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Added",
+     "text": "Added Golden Serpent new Iconoclast subclass!",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Added",
+     "text": "Added Raze (fire breath miracle)",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Added",
+     "text": "Added Wings of Freedom dragon form is cool!",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Added",
+     "text": "People's Banner miracle to inspire your fellow matthiosians",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Added",
+     "text": "Skulduggery Golden serpent unique t4 (CQC)",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Added",
+     "text": "Freeman's Tools new T0",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Balance",
+     "text": "Transact T0 -> T1",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Changed",
+     "text": "added new sprites",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Added",
+     "text": "New Longsword and Katar (Darkkyrmaw, and Emancipator)",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Balance",
+     "text": "Adventurer Missionary of Matthios does not get dragon transform",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Balance",
+     "text": "rebalanced avantyne weapon durability",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Balance",
+     "text": "Absolvers now have the Expert Homesteader trait.",
+     "author": "CentralSmith"
+    },
+    {
+     "kind": "Quality of life",
+     "text": "Absolvers can now fully repair and polish equipment.",
+     "author": "CentralSmith"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Cosmetic items attached to cloak hoods now drop on the ground when the hood is lowered or the cloak is removed, instead of being deleted.",
+     "author": "CentralSmith"
+    },
+    {
+     "kind": "Added",
+     "text": "Big rework of prosthetics. They act like you would expect now, can be repaired, don't bleed, can't be healed with miracles or be absolved. Single limb prosthetics added as quirks, the Golem virtue now costs 10 triumphs but gives 2+ engineering and replaces all four limbs",
+     "author": "IronDragoon"
+    },
+    {
+     "kind": "Added",
+     "text": "Arachnids can weave silk bedding and upgrade it with a second weave for better comfort and a translucent veil.",
+     "author": "Kaolin1234"
+    },
+    {
+     "kind": "Added",
+     "text": "Arachnids can weave rescue cocoons that suppress bleeding, support slow recovery, and smother flames on the occupant.",
+     "author": "Kaolin1234"
+    },
+    {
+     "kind": "Added",
+     "text": "Opened cocoons leave cut or broken shells that can be harvested for silk.",
+     "author": "Kaolin1234"
+    },
+    {
+     "kind": "Quality of life",
+     "text": "Weave Web lays thin webbing and continues into a second pass to reinforce it.",
+     "author": "Kaolin1234"
+    },
+    {
+     "kind": "Fixed",
+     "text": "readds revive potion from inqshop and fixes the 2-slot inquisitor bug",
+     "author": "SirSwagmeyer"
+    },
+    {
+     "kind": "Added",
+     "text": "Added new loadout options to Inquisition",
+     "author": "SirSwagmeyer"
+    },
+    {
+     "kind": "Added",
+     "text": "Added new marque options and additional gear",
+     "author": "SirSwagmeyer"
+    },
+    {
+     "kind": "Balance",
+     "text": "Reworked Arbiter",
+     "author": "SirSwagmeyer"
+    },
+    {
+     "kind": "Added",
+     "text": "Added ENDURING BLAST - the Psydonic equivalent of a Divine Bolt.",
+     "author": "SirSwagmeyer"
+    },
+    {
+     "kind": "Added",
+     "text": "Added a framework for custom-holster items - go nuts.",
+     "author": "SirSwagmeyer"
+    },
+    {
+     "kind": "Added",
+     "text": "Expanded the weapons repertoire of the Inquisition - say hello to the Psydonic Tomahawk, flanged mace, handmace, grand maul, arming sword, and siegebow.",
+     "author": "SirSwagmeyer"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Updated existing tomahawk behaviors to apply proper throwing damage.",
+     "author": "SirSwagmeyer"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Adjusted a variety of psydonite descriptions to have proper, coherent prose.",
+     "author": "SirSwagmeyer"
+    },
+    {
+     "kind": "Fixed",
+     "text": "masks now work for sunlight sensitivity if they reduce vision",
+     "author": "ThatReformedEngineer"
+    },
+    {
+     "kind": "Added",
+     "text": "Better name to revive spell",
+     "author": "jgDarkWolf"
+    },
+    {
+     "kind": "Added",
+     "text": "added invocation shout to casting it",
+     "author": "jgDarkWolf"
+    },
+    {
+     "kind": "Added",
+     "text": "Added new zizo T4 miracle",
+     "author": "jgDarkWolf"
+    },
+    {
+     "kind": "Added",
+     "text": "Several new lowtown additions like a dye bin near the bakery, some soilery peddler carts, a new well and brewer, lowtown inn improvements and fixes, and a stable.",
+     "author": "ophaq"
+    },
+    {
+     "kind": "Added",
+     "text": "Secret Noc Shrine room behind a waterfall at the mage tower. Mage tower's alchemy area revamped to be more convenient. Adds a stone table in the summoning room too.",
+     "author": "ophaq"
+    },
+    {
+     "kind": "Quality of life",
+     "text": "Necran portal and A Way Out now supports fireman carrying. You can just carry corpses through the portal with you.",
+     "author": "ophaq"
+    },
+    {
+     "kind": "Quality of life",
+     "text": "Changes scoop intent to the third option on two-handing the necran shovel. Adds it in as option three on one-handing it as well.",
+     "author": "ophaq"
+    },
+    {
+     "kind": "Balance",
+     "text": "Locate corpse's CD is now 5 seconds, costs 15 (about half less) devotion.",
+     "author": "ophaq"
+    },
+    {
+     "kind": "Quality of life",
+     "text": "Made locate corpse a bit more intuitive. It tells you their general location in the list when you cast it. When you confirm your choice, it tells you the directions as usual in addition to how many paces you need to walk! Sort of like quest scrolls but you have to re-cast it to check again. Locate corpse also reminds you of the name of the person such as 'Middling Person' in the information box in case you forgot after selecting.",
+     "author": "ophaq"
+    },
+    {
+     "kind": "Added",
+     "text": "Replaced the C variables so it is not a single letter var in necra.dm (not player-facing).",
+     "author": "ophaq"
+    },
+    {
+     "kind": "Added",
+     "text": "Attacked creatures play a flinching animation when they are hit.",
+     "author": "ronfino"
+    },
+    {
+     "kind": "Added",
+     "text": "You can drag items between turfs, turfs occupied by tables and such included.",
+     "author": "ronfino"
+    },
+    {
+     "kind": "Quality of life",
+     "text": "Item-dragging is smoothly animated.",
+     "author": "ronfino"
+    },
+    {
+     "kind": "Balance",
+     "text": "Sawbones is no longer luckiest man in the duthy, instead they can actualy aim with their rapier",
+     "author": "wikimody"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "changes": [
+    {
+     "kind": "Fixed",
+     "text": "fixed revenant head verbs!",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Fixed",
+     "text": "certain characters now render correctly in the mouserover text and item description tooltips",
+     "author": "Useroth"
+    },
+    {
+     "kind": "Quality of life",
+     "text": "Dust runner / Drug supply now grant their package when the cycle advances rather than only after you sleep",
+     "author": "Xander3359"
+    }
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "changes": [
+    {
+     "kind": "Added",
+     "text": "Added Siegecrossbow and quiver of heavy bolts to Knave hordemaster",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Added",
+     "text": "Added ferentian pilum (freeze projectile) to the Newmoon",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Balance",
+     "text": "Removed -2 CON from Newmoon statline",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Added",
+     "text": "flick ears animations for \"Fennec (Big), Fennec (Bigger), Rabbit Ears (Large), Acrador (Long), Acrador (Short), Sandfox\" type ears.",
+     "author": "Ilmir037"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Fixes broken matrix transformation with Advance! spell that caused inverted spellblades",
+     "author": "RandomGooberCoder"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Fixes spellblade weapon recall that caused sheaths to still store the recalled weapon",
+     "author": "RandomGooberCoder"
+    },
+    {
+     "kind": "Added",
+     "text": "Added a new hairstyle called \"Librarian\" for humanoid characters.",
+     "author": "Slav-ie"
+    },
+    {
+     "kind": "Added",
+     "text": "Added five new dolabra types to be smithed, that being copper, iron, steel, silver and gold",
+     "author": "annikaRU"
+    },
+    {
+     "kind": "Quality of life",
+     "text": "Dolabras are now able to be smithed at an additional cost compared to visiting an engineer",
+     "author": "annikaRU"
+    },
+    {
+     "kind": "Balance",
+     "text": "Dolabras no longer has 1200 sharpness as this was an oversight when it was necessary",
+     "author": "annikaRU"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Adds the Full chain coif and heavy leather boots to the silverface",
+     "author": "eirenxiv"
+    },
+    {
+     "kind": "Quality of life",
+     "text": "You can now edit Memories. IC Tab -> Notes.",
+     "author": "ronfino"
+    },
+    {
+     "kind": "Fixed",
+     "text": "revenant soul no longer disappears when you take your head off a second time",
+     "author": "trueroguan"
+    },
+    {
+     "kind": "Fixed",
+     "text": "revenant soul sprite now goes out when they die headless",
+     "author": "trueroguan"
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "changes": [
@@ -3324,2241 +3633,6 @@
      "kind": "Fixed",
      "text": "adds the new drow gear to the vendor, it was not added properly",
      "author": "sippykot"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-30",
-   "changes": [
-    {
-     "kind": "Added",
-     "text": "Ports AP hunting rework made by Ketrai: https://github.com/Azure-Peak/Azure-Peak/pull/6761",
-     "author": "Guidesu"
-    },
-    {
-     "kind": "Balance",
-     "text": "Makes Biome Wanderer a less forgotten class.",
-     "author": "Guidesu"
-    },
-    {
-     "kind": "Balance",
-     "text": "Gives the towner bow-hunter class options for main bow weapon.",
-     "author": "Guidesu"
-    },
-    {
-     "kind": "Changed",
-     "text": "Tusks now are hidden by clothing items that hide the snout, instead of being hidden by clothing items that hide the hair or ears. No longer will your coif hide those cute little tusks. Or uh, maybe menacing big tusks, your choice.",
-     "author": "Randumb-Phantomb"
-    },
-    {
-     "kind": "Fixed",
-     "text": "fixed kobold snout alignment",
-     "author": "awwliedacoder"
-    },
-    {
-     "kind": "Added",
-     "text": "Gave keepers extra 3 hearblood containers at roundstart",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Hearbeast tentacles are no longer is beaten by a gambelson",
-     "author": "wikimody"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-29",
-   "changes": [
-    {
-     "kind": "Fixed",
-     "text": "Fixed a bug with blood transfer that was causing it to increase the amount of blood restored every cast.",
-     "author": "FreeStylaLT"
-    },
-    {
-     "kind": "Added",
-     "text": "Face paint marking",
-     "author": "Mannybrado"
-    },
-    {
-     "kind": "Added",
-     "text": "Light Otavan accent, like Otavan but without overt french word replacements",
-     "author": "Mannybrado"
-    },
-    {
-     "kind": "Added",
-     "text": "Big Beak for the Head Physician.",
-     "author": "MarioTheShiba"
-    },
-    {
-     "kind": "Added",
-     "text": "New examine texts dependent on JOURNEYS END TIER",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Balance",
-     "text": "Mistwalker no longer has dodge expert.",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Balance",
-     "text": "Races and virtues with BREATHLESS are forbidden from Mistwalker.",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Changed",
-     "text": "Reckless hairstyle's forehead nerfed.",
-     "author": "Randumb-Phantomb"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Fixed the icon display for the inpeculate intent of Graggar's Assassin Dagger.",
-     "author": "trueroguan"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Fix stat market for the vilians",
-     "author": "trueroguan"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-27",
-   "changes": [
-    {
-     "kind": "Fixed",
-     "text": "golden circlet is now fireproof & nudist approved",
-     "author": "The-Sun-In-Splendour"
-    },
-    {
-     "kind": "Added",
-     "text": "Orison and Miracle now grant a glow based on the caster's selected patron",
-     "author": "Xander3359"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Fixed Crocs Armory and Rosewood/Blackoak foreign trade vessels coming to trade empty-handed.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Heretical wretches now have access to Holy/Unholy blast.",
-     "author": "chemistrymain3"
-    },
-    {
-     "kind": "Balance",
-     "text": "Holy Ground buff is gone.",
-     "author": "chemistrymain3"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Noticeboard posts expire in three hours now.",
-     "author": "chemistrymain3"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Xylixian masks no longer catch fire.",
-     "author": "ophaq"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Pestrian ability to turn werwolfs and gnolls into horific flesh abominations have been tuned down, their aility to do so to anyone with a title has been tuned up (some bugfixes on fleshaping miracle)",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Balance",
-     "text": "Intensity of bleeding from all types of fractures has been roughly cut by half.",
-     "author": "zoktiik"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-26",
-   "changes": [
-    {
-     "kind": "Quality of life",
-     "text": "Gossip and rumor character limit increased from 400 -> 750",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Fixed",
-     "text": "fixed drow urumi doing 0 damage",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "changed tainted-lux debuff to 30 mins, instead of 1 hour.",
-     "author": "awwliedacoder"
-    },
-    {
-     "kind": "Balance",
-     "text": "Made darkvision slightly brighter.",
-     "author": "mushy"
-    },
-    {
-     "kind": "Balance",
-     "text": "Absolver and stigmata once again bleed with 0.5 mod, instead of 0.8 they had post crit resistance nerf",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Added",
-     "text": "Master miner now spawns with lether belt and steel picaxe",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Balance",
-     "text": "Leveling mining is now restricted to expert outside of few selected classes (indicated by trained miner trait)",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Balance",
-     "text": "Miners lose jurneyman axes and maces, get jurneyman slings skill instead",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Master miner can now claim miners house",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Removed",
-     "text": "Miners aprientece no longer lets you level picaxes to legendary (still to expert)",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Balance",
-     "text": "makes short swords swift",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Balance",
-     "text": "Gargled speech (gained from throat crit, broken jaw, etc. The \"KHSSSHSH\" thing.) now blocks spells requiring a verbal component to cast, similar in nature to being silenced or gagged.",
-     "author": "zoktiik"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-25",
-   "changes": [
-    {
-     "kind": "Balance",
-     "text": "You can rip off gambeson sleeves.",
-     "author": "Kroto-Ker"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "low-town accent users can now say the word sire. Sir and ser are corrected to sire, and you also can now say butter without it being corrected to arseer.",
-     "author": "Randumb-Phantomb"
-    },
-    {
-     "kind": "Fixed",
-     "text": "animal butcher results have their unique meats properly set in their butcher results. Troll blubber, bear meat, ham, etc no longer unobtainable.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Added 12 new drow weapons available to drow mercs and drow adventurers",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "3 new drow armor pieces, a light armor vest and two helms",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "New drow-exclusive adventurer class Crocs de l'araignée Débroussaillage that gets journeyman skills + drow-specific gear",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "The drider mount can now climb up a single z-level by clicking with an empty hand on a wall (as you would with normal climbing)",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Driders now have natural armor barding with brigandine stats and a lengthy 40-second regen time per 20% integ.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Drow merc men gender stats changed from -1 STR, +1 LCK -> -1 STR/LCK, +1 SPD/WIL. You're unlucky to be a drow male, but extra beatings have made you more resilient.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Changed",
-     "text": "Drow merc combat music swapped to \"Tsukasa Saitoh - Bloodborne (Original Soundtrack) - Darkbeast\". Old combat track selectable under the name \"Drow Classic\"",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Transfix no longer permanently gets harder to resist every time you cast it on someone in combat mode.",
-     "author": "trueroguan"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Obfuscate's stealth powers now grant real invisibility - NPCs can no longer see and attack you while cloaked.",
-     "author": "trueroguan"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Kicking and pickpocketing now break your invisibility, same as other attacks already did.",
-     "author": "trueroguan"
-    },
-    {
-     "kind": "Balance",
-     "text": "Potence's punch damage bonus now scales 3x per level; higher tiers grant extra strength-related traits.",
-     "author": "trueroguan"
-    },
-    {
-     "kind": "Balance",
-     "text": "Celerity's higher tiers grant Leaper and Expert Dodger, with a visible warning when they trigger.",
-     "author": "trueroguan"
-    },
-    {
-     "kind": "Balance",
-     "text": "Scorpion's Touch (Quietus) now requires an actual bleeding wound to inflict its debuff, scaled by Blood Magic skill, instead of applying on any touch.",
-     "author": "trueroguan"
-    },
-    {
-     "kind": "Balance",
-     "text": "Successfully Diablerizing a vampire now grants their full lifetime Research Points, not just their unspent pool.",
-     "author": "trueroguan"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Phantom Speaker lets you choose which language to project your voice in.",
-     "author": "trueroguan"
-    },
-    {
-     "kind": "Added",
-     "text": "Naledi mercenary clothes no longer go up in flames at first oportunity",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Added",
-     "text": "Added Speech Mannerisms",
-     "author": "yupup123"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Fixed a bug that made accents apply to emotes when using `*` in `say`",
-     "author": "yupup123"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Being \"buckled\" to structures (sitting down in a chair, lying on a bed) no longer blocks spellcasting on its own. It also now respects spells that don't require a gesture component to cast. Now, you have to specifically be restrained, or buckled to a structure that restrains you (i.e. the rack, pillory, etc), or caught in a trap that you need to resist out of, for any of that to block gestural casting.",
-     "author": "zoktiik"
-    },
-    {
-     "kind": "Added",
-     "text": "Mounted casting has been opened up to anything you can \"ride\" (carried/piggyback on a human mob, riding a dinghy). However, these also require that you (and your \"mount\") stay still for 2 seconds before you can cast.",
-     "author": "zoktiik"
-    },
-    {
-     "kind": "Added",
-     "text": "i.ibb.co (imgbb.com) and file.garden (filegarden.com) are now among the approved character image hosts.",
-     "author": "zoktiik"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-24",
-   "changes": [
-    {
-     "kind": "Fixed",
-     "text": "a lot of harddels related to minds, factions, NPC enemies",
-     "author": "Arturlang"
-    },
-    {
-     "kind": "Added",
-     "text": "Malorodous is now much more configurable, can be gross/neutral or positive and is renamed to Redolent",
-     "author": "IronDragoon"
-    },
-    {
-     "kind": "Added",
-     "text": "Added some more things to the loadout.",
-     "author": "MarioTheShiba"
-    },
-    {
-     "kind": "Added",
-     "text": "Added new recipes for various kazen weaponry and armor",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Balance",
-     "text": "Soldier half-mask now only protects mouth and nose and the Ogre Mask, has full face protection but has an FOV reduction (half-mask doesn’t)",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Balance",
-     "text": "Increased Armored Sandals durab to 270 (Same as Plated Boots.)",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Builders can now plan structures via a TGUI interface and construct them by hammering the foundation rather than placing every tile manually.",
-     "author": "Risraivyn"
-    },
-    {
-     "kind": "Balance",
-     "text": "tweaked vanguard stats and skills just slightly.",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Added",
-     "text": "Added real wrasslin' moves to advanced unarmed builds.",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Balance",
-     "text": "READD LONGSWORD PEEL",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "confessors now get to choose between two different statlines",
-     "author": "The-Sun-In-Splendour"
-    },
-    {
-     "kind": "Text fix",
-     "text": "injects sovl into the psydonic weapon choice boxes",
-     "author": "The-Sun-In-Splendour"
-    },
-    {
-     "kind": "Balance",
-     "text": "Excommunication and Apostasy have had their stress values increased, with the former now being more than a small inconvinenence and the latter being a crippling mood debuff for any clergy afflicted.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Abyssorites and Dendorites are no longer immune to Apostasy or Divine Curse.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Legendary Blacksmith now has wrestling 3",
-     "author": "Xander3359"
-    },
-    {
-     "kind": "Added",
-     "text": "Arbiter description changed to remove explicit mention of having \"greater miracles\"",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Diabloring shoudl be posible again",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Added",
-     "text": "Tracking autohiglight is now baseline feature instead of needing Sleuch",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Added",
-     "text": "Pickpocketing while targeting an arm now pickpockets coresponding back zone (no longer will you roll a dice to see if you pick a shield instead)",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Added",
-     "text": "Pickpocketing chest now pickpockets cloak instead",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Added",
-     "text": "automatic free use toggle",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Fixed",
-     "text": "bladed weapons no longer magically become fully sharpened when you drop them",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Spell icons will now update more dynamically to reflect what you can and cannot cast at any given moment. This includes explicit update triggers for skullcracks, antimagic, \"buckling\" to objects, consciousness changes, mouthgrabs, gags, and so on.",
-     "author": "zoktiik"
-    },
-    {
-     "kind": "Added",
-     "text": "Miracles with an upfront devotion cost will display that in the spell's examine text.",
-     "author": "zoktiik"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-23",
-   "changes": [
-    {
-     "kind": "Quality of life",
-     "text": "Coif and Padded coif now needs Apprentice and Journeyman to craft them.(one less crafting level)",
-     "author": "CloverIsLucky"
-    },
-    {
-     "kind": "Added",
-     "text": "City watch armor reflects duchy colors.",
-     "author": "Kroto-Ker"
-    },
-    {
-     "kind": "Balance",
-     "text": "RMB DEFEND now applies a 3 sec EXPOSED and CLICKCD effect to con checks.",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Fixed",
-     "text": "fixed a bug that invalidated an intended mechanic; holy crosses now interrupt the prayers of Inhumen characters with the Devout vice if you are too close to them, regardless of whether you meet any other criteria (except being in the zchurch)",
-     "author": "Quink-Fix"
-    },
-    {
-     "kind": "Fixed",
-     "text": "various spelling errors, missing information, and inaccurate terminology with regards to warnings given for the Devout vice",
-     "author": "Quink-Fix"
-    },
-    {
-     "kind": "Added",
-     "text": "Added Arcyne Silver dagger to Merchant silver/goldface Magic Category",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Removed",
-     "text": "Removed silver daggers from Merchant silver/goldface catalogue",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Balance",
-     "text": "Arycne Silver Daggers no longer return silver ore on smelting",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Balance",
-     "text": "Adds miniscule passive blood regen. Procs when uncon, and not hungry/thirsty",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Balance",
-     "text": "Bandages are 0.5x more effective (compared to 0.25x at current).",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Balance",
-     "text": "Water regens blood more, now. (Just slightly more).",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Balance",
-     "text": "Cheeles start with more blood, and can carry as much blood as in a person.",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Balance",
-     "text": "reduced the slowdowns of mounted barding.",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Added",
-     "text": "Overhauled Noccite and Zizite miracles.",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Balance",
-     "text": "Makes Blacksteel urumi heavy balance",
-     "author": "Xander3359"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Fixed Kargrund Maul being invisible",
-     "author": "Xander3359"
-    },
-    {
-     "kind": "Added",
-     "text": "Allows the standard shirt to be wearable on the armor slot.",
-     "author": "ophaq"
-    },
-    {
-     "kind": "Added",
-     "text": "Adds footwraps to the loadout.",
-     "author": "ophaq"
-    },
-    {
-     "kind": "Added",
-     "text": "Added new ammo types for sling, steel, silver and blessed versions of both",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Added",
-     "text": "Added steel ones into smiths silverface",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "renamed archery enchantment into sharpshooter enchantment",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Balance",
-     "text": "blacksteel sling ammunition is made in 10ths not 5ths as before",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Fixed",
-     "text": "and is no longer deleted when impacting somone",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Balance",
-     "text": "Losing a limb or being disemboweled now rolls your CON and WIL to resist an immediate paincrit. Psydonites who pass this roll will be filled with a stirring of HIS energies for a last stand!",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Corrected a bunch of random pain screams in reaction to wounds not being forced, so you should be screaming more when someone's breaking all your bones.",
-     "author": "zeroisthebiggay"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-22",
-   "changes": [
-    {
-     "kind": "Added",
-     "text": "Added the psydonic urumi and paladin/psydonite heretic enduring equivalent.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Added urumi loadout options to the following: Psyalmist, Adjudicator, Duelist, Barbarian, Exorcist, Amazon, Spellblade, Paladin, Zephyr, Cataphract Shieldmaster, Knight Champion, Deserter Fighter, Wretch Outlaw, and Heretic Spy.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Pyris color for tieflings",
-     "author": "zeroisthebiggay"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-21",
-   "changes": [
-    {
-     "kind": "Fixed",
-     "text": "Navigator now actively checks for anything thats 'conjured' rather then worrying about conjured item sellprice",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Balance",
-     "text": "Naledi Complex is no longer optional",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Balance",
-     "text": "Divergence no longer has a 2 second immobilize. It now has a .5 second immobilize and a brief slowdown, like other spells.",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Fixed",
-     "text": "fixes conjured weapons being sold for value",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Added",
-     "text": "Added TGUI interface spell pick",
-     "author": "Risraivyn"
-    },
-    {
-     "kind": "Added",
-     "text": "FREIFECHTER REWORK - added master strikes, reworked Freifechters in general, and more.",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Added",
-     "text": "Added two new foreigner adventurers, some new, banger ass combat music, and more.",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Unfucked Flamberge's onmob sprite.",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Added",
-     "text": "Adds Self-Aware as a quirk option. Costs 1 point and lets you see your own damage numbers",
-     "author": "Xander3359"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Knives that have a chance to embed now can actually embed.",
-     "author": "Xander3359"
-    },
-    {
-     "kind": "Added",
-     "text": "Gronn mercs and items reflavored to use Mongol Khanate-inspired, rather than Norse-inspired, wording and naming conventions.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Former Atgervi, now Ba'atur, has their miracles once more following an accidental regression.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Werewolf skin and gnoll hide are now affected by blessed silver intdamage multiplier.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Added iron versions of the armet and roundface bascinet, plus iron snouted armets, iron snouted visored sallets and iron snouted roundface bascinets from AP. They can be forged at the anvil and chosen by the Ironclad. More iron for the iron warriors.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Changed",
-     "text": "The new iron helmets now match the colors of the other iron helmets on RW.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Adding a feather or cloth to an iron visored sallet now shows a plume or orle, instead of using up the item and showing nothing.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Rainbow orles on armets now show their proper colors and no longer remove an existing plume. Doesn't really fit the setting, but it needed a fix. Not up to me to decide, and I don't really care.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Plumes and orles now sit correctly on the iron snouted armet and on snouted visored sallets with the visor raised. The plume now \"sits\" behind the raised visor.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Balance",
-     "text": "gave keeper major devotion regen instead of minor",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Fixed",
-     "text": "fixed keepers double devotion bar",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Balance",
-     "text": "whips are now considered great weapons in length",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Text fix",
-     "text": "alters unsettling quirk verbiage",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "allows turf-click attacks for all melee intents.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Removed",
-     "text": "A number of \"important\" roles have been forbidden from taking Marked by Gnolls, due to gnolls' high potential for disappearing targets from the round.",
-     "author": "zoktiik"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-20",
-   "changes": [
-    {
-     "kind": "Fixed",
-     "text": "conjured items no longer have a sell value.",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Absolver's WEEP can now be used on someone who needs blood, but has no wounds.",
-     "author": "Shadow-Quill"
-    },
-    {
-     "kind": "Removed",
-     "text": "Removed the experimental jousting mechanic from the game, due to balance issues.",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Balance",
-     "text": "Assassin can spawn as more roles, and is a stronger antagonist now. This does not increase spawn frequency. It is just stronger and can kill people now.",
-     "author": "chemistrymain3"
-    },
-    {
-     "kind": "Balance",
-     "text": "duelist coat is now on par with the hardened leather coat",
-     "author": "envoyin"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Client-time timers now remain valid across midnight and timer subsystem recovery.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Fixed several lifecycle errors exposed by the stricter timer and integration tests.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Added",
-     "text": "Black Oak Pariah now has a ranged variant.",
-     "author": "mushy"
-    },
-    {
-     "kind": "Balance",
-     "text": "Black Oak Pariah now has two slots.",
-     "author": "mushy"
-    },
-    {
-     "kind": "Fixed",
-     "text": "fixed whip special only being usable on mobs",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Added",
-     "text": "Gnolls can now set their own flavortext & rumours in Gnoll Preferences. They have access to all the relevant features, as well as a fully-working preview. Headshot in Chat has NOT been enabled to show on gnolls at this time.",
-     "author": "zoktiik"
-    },
-    {
-     "kind": "Added",
-     "text": "Gnolls can now also set overrides for their statpack and name color in Gnoll Preferences. No more having to switch things around! By default, it is set to Fated (random +2/-2 all stats).",
-     "author": "zoktiik"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Preview Examine now works how you'd expect it to. Before, using it while you were spawned-in ignored what you currently had set in your preferences, because the \"human\" mob took precedence. Now the Examine Panel is told explicitly that it is previewing something, and displays what you have set in your prefs.",
-     "author": "zoktiik"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-19",
-   "changes": [
-    {
-     "kind": "Fixed",
-     "text": "fixes a bug (they should have master swords not expert)",
-     "author": "AlucardHellsingChapel"
-    },
-    {
-     "kind": "Added",
-     "text": "Feeling cute. Added some IC way to explain how to use the fulemnor chair, because I keep seeing new players get stumped without breaking OOC. Might delete later.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Added",
-     "text": "A severed head can be sewn onto a new body and bound to it in a Fulmenor chair. Takes a master physician and a full tank of elixir. Takes on the head's identity.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Added",
-     "text": "Bodies whose brain isn't their own refuse ordinary revival.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Added",
-     "text": "Deadite NPCs can infect you with their bite.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Searching now points out severed heads lying loose, not just bodies.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Curing a deadite (typically through admin revival) no longer leaves them permanently non-organic and unable to ever rot, rise or be infected again.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Decapitated deadites can be cured.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Curing a deadite now actually restores the body instead of leaving it undead while claiming to be cured.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Burying a deadite in a grave or coffin no longer deletes the body.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Headless deadite corpses are no longer deleted.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Players inhabiting an NPC body are no longer despawned (in theory).",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Corpses waiting to rise as a deadite can ghost once the rise clearly isn't coming, and admin-ghosting always works.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Deadite Seek Brains no longer says it smelled nothing when someone is standing on top of you.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Tongue surgery looks for tongue wounds instead of ear wounds.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Improvised scalpels work for plastic surgery again.",
-     "author": "hugmeorelse"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-18",
-   "changes": [
-    {
-     "kind": "Added",
-     "text": "Death Alarms for Admins.",
-     "author": "MarioTheShiba"
-    },
-    {
-     "kind": "Added",
-     "text": "Unsettling Quirk",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Added the Self Aware trait to Absolver and Stigmata, letting them examine themselves for full damage numbers, as they could do with others.",
-     "author": "Shadow-Quill"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Having caught the person who had been selling fake rosestones for two years they were promptly shot out of a cannon into mount decapitation",
-     "author": "annikaRU"
-    },
-    {
-     "kind": "Added",
-     "text": "New \"Jiggle\" emote - shake your chest and bounce on the spot.",
-     "author": "trueroguan"
-    },
-    {
-     "kind": "Added",
-     "text": "Jiggle Duration and Endless Jiggle settings in the Toggles menu. Long or endless jiggling drains stamina.",
-     "author": "trueroguan"
-    },
-    {
-     "kind": "Added",
-     "text": "Bathhouse Attendants don't tire from jiggling inside the bathhouse.",
-     "author": "trueroguan"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-17",
-   "changes": [
-    {
-     "kind": "Balance",
-     "text": "Psyaltrist now has proper devotion regeneration for a T2 miracle class. (250 -> 400 max devotion, 0.1 (weak) -> 0.5 (minor) regen)",
-     "author": "Ephemeralis"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "blindfolds are now far easier to create, so kidnappers can tie your eyes shut with 0 skill, tools, and just one cloth.",
-     "author": "Randumb-Phantomb"
-    },
-    {
-     "kind": "Added",
-     "text": "Inquisitors are now mechanically nobility. They were already totally nobles, but now you can shift-click them and it says it, cause like, come on, they were totally nobles before, trust.",
-     "author": "Randumb-Phantomb"
-    },
-    {
-     "kind": "Balance",
-     "text": "Nerfed thespian crit resistance, replacing it with bleed resistance. Gladitor loadout for thespian is now the only loadout that gets crit resistance.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Bronze heavy armor integ buffed to be on par with steel.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Guard hotkey. Press G to guard, or assign it in the hotkeys menu if it's not already.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Added",
-     "text": "With Journeyman unarmed, you can guard while barehanded.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Balance",
-     "text": "Guard expiring no longer has any form of penalty.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Balance",
-     "text": "Forcefully and intentionally ending a guard via attacking or swapping hands now always incurs a harsh penalty. It previously did so specifically when you tried to shoot a crossbow, but now it applies to everything done by the person guarding. Let your guard expire instead of trying to end it early.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Balance",
-     "text": "Disrupting a guard with a feint now incurs the stamina penalty of having your guard kicked or an item being thrown at you in addition to making you vulnerable.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Balance",
-     "text": "You can guard while sprinting.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Balance",
-     "text": "You can guard with mage armor.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Balance",
-     "text": "You can no longer guard while exposed. This shouldn't affect being feinted, but being baited will leave you vulnerable and without the ability to counterattack. Don't get baited.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Masochists/Sadists will no longer trigger ~3 screams in quick succession during rough+ interactions.",
-     "author": "zoktiik"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-16",
-   "changes": [
-    {
-     "kind": "Added",
-     "text": "Bandit pioneer gets squire knowledge and explosive specialist",
-     "author": "IronDragoon"
-    },
-    {
-     "kind": "Balance",
-     "text": "Bombstrap cannot hold blastpowder sticks any more",
-     "author": "IronDragoon"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "bombstrap and GW strap work with hotkeys",
-     "author": "IronDragoon"
-    },
-    {
-     "kind": "Fixed",
-     "text": "made the sprites for bombstrap work (inv was not set up right, and on person was just not used at all",
-     "author": "IronDragoon"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Sacks no longer sold at the navigator",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "when a price is provided while shift clicking an item, the navigator sales category is provided as well",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Balance",
-     "text": "most stockpile goods now have an export, import interior trade region",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Fixed",
-     "text": "containers now show the value of all items inside it+ the container",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Fixed",
-     "text": "smithed items now are marked as 'crafted' for navigator sales",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Balance",
-     "text": "reverts sojourner statline",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Balance",
-     "text": "bronze armor protections buffed to a uniform B+ across the board",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Brigandine family of armors (coat of plates, light brig, splint arms, etc.) all now use unique armor protection value var: 70 Blunt, 90 Slash, 40 Stab, 70 Pierce. Better blunt and arrow padding than plate, but sword stabs and above will pen. Best light armor gets for melee. Medium/heavy classes should still wear maille under it!",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Sisseans can now eat organs.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Fixes dolabra till intent not working; it now hoes around properly.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Ported cleave AOE weapon intents from Azure Peak",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Greatsword reworked - Removed Rend & Bash on gripped intents, gains Cleave and Sweep AOE intents",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Executioner's Sword gains Cleave and Sweep at 1.2 damfactor. No longer heavy balance.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Berserker sword, a MUCH lesser daemonslayer guts sword. In the Executioner sword subtype. Loses peel in exchange for a unique smash intent that does knockback and chop B-class damage.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "New crafting recipe for Daemonslayer, requires an anointed berserker sword which is crafted from glut harvested from dead gnolls, alongside the other uberrare loot the recipe already needed. Go kill gnoll players!",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Greataxe gains frontal arc Sweep at 1.1 damfactor with Massive clickCD",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Maul gains frontal arc Sweep with Glacial clickCD, loses Daze",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Axes cut damfactor increased to 1.3 (from 1.1), loses penfactor, clickCD increased in general",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Greatflail / Matthios Flail gain charged horizontal Sweep at 1.5 damfactor",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Bardiche gains Cleave and Sweep, loses gripped Chop. AOE intents are 2 tiles reach.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Glaive gains Sweep, thrust moved to bad thrust subtype (penfactor 20, no effective range). AOE intents are 2 tiles reach.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Naginata gains Sweep, loses Peel. AOE intent is 2 tile reach.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Attack Speed display is now color-coded across six granular tiers (including new Extremely Sluggish and Glacial)",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Cleave examine shows max additional targets, living priority note, and diagonal pattern info",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Changed",
-     "text": "Intent icons split out to dedicated rogueintents.dmi. rather than being lumped into roguehud.dmi",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Changed",
-     "text": "draconic ingot and enduring ingot now have unique sprites rather than reusing recolored blacksteel and silver ingot icon states.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Fixed",
-     "text": "fixed thespian knowing kazengunese, they know Etruscan instead",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Keyimprinter now looks to earth not space for keys (it wanted wrong key type)",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Added",
-     "text": "Quirks! Essentially lesser virtues unlocked by having additional vices. They typically provide very little mechanical benefit, but contain some neat ways to give your character some extra flavor.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Removed",
-     "text": "Ugly virtue. It was already a vice, and dead nose has been reworked into a quirk.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Removed",
-     "text": "Second Voice virtue. It's been reworked into a quirk.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Removed",
-     "text": "Nobility virtue. It's been reworked into a quirk.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Removed",
-     "text": "High Society virtue. It's been made redundant and is now dead.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Removed",
-     "text": "Annoying Voice, Malodorous, Marked by Gnolls, Marked for Death Scarred, and Ugly vices. They've all been reworked into quirks. !!!!!If you were using these before MAKE SURE THEY'RE SELECTED!!!!!",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Balance",
-     "text": "Those granted nobility from the noble quirk are considered minor nobles.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Balance",
-     "text": "Minor nobles and foreign nobles are subjected to the poll tax.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Added",
-     "text": "expanded character song preview",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Added",
-     "text": "psicrosses can be right clicked with an empty hand to toggle their wrist/neck display state",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Fixed",
-     "text": "The Fortitude spell that is supposed to halve stamina usage was also halving stamina regen. Fixed now. It was possible to cast this spell on someone offensively, for the purposes of debuffing their stamina regen (like during a fight).",
-     "author": "zoktiik"
-    },
-    {
-     "kind": "Balance",
-     "text": "To compensate for Fortitude actually working as-written, stamina usage reduction is now -30% down from -50%.",
-     "author": "zoktiik"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-15",
-   "changes": [
-    {
-     "kind": "Balance",
-     "text": "Removed Ronin Retainer, replaced with a culturally agnostic version - Retired Duelist.",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Fixed",
-     "text": "The dastardly inqusition lost thier axcess to stealth weponry from 24th century (arbalest crosbow no longer goes invisible when loaded, looks a bit off though)",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Fixed",
-     "text": "consorts are actually nobles",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Added",
-     "text": "braziers are destructible now",
-     "author": "zeroisthebiggay"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-14",
-   "changes": [
-    {
-     "kind": "Balance",
-     "text": "T3 Journey's end buff now grants immunity to grabs.",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Added",
-     "text": "Flavour texts that appear in your chat at different stages of your \"Journey.\"",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Balance",
-     "text": "readjusted the stats granted by Journey's End buffs to take into account them no longer being debuffed by blood loss",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Fixed",
-     "text": "fixed T3 Journey's End Buff sometimes giving the incorrect stats",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Added",
-     "text": "Dolls get plain marking for their face.",
-     "author": "Randumb-Phantomb"
-    },
-    {
-     "kind": "Added",
-     "text": "Added 4 new axes, bronze war axe, bronze greataxe, bronze double-headed handaxe, and the dolabra.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Added two new shields, bronze hoplon shield and hoplon greatshield. No longer locked behind Gilbranze. Hoplon shield and greatshield are uniquely very heavy, requiring much higher minstr than other shields, but gain the ability to daze intent AND have very high passive projectile blocking.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Added broadswords, longsword sidegrade with slower attacks focused on chopping and slashing rather than nimble peeling/thrusting. Comes in iron, bronze, and steel.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Added new bronze combat knife, the sydarmme, also gave bronze knife a unique icon.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "New blunt weapons: Bronze flail, bronze warclubs (bronze variant of warhammers), a unique sprite for the bronze mace, and a steel variant of the iron war flail.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "New winged bronze spear and new sprite for the existing bronze spear. Click with cloth to add a banner!",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "New bronze projectiles. Focused on faster projectile speed and high damage, but far, far less penetration power. Comes in bronze bolts, arrows, and javelins. Additionally, bronze sling bullets now have unique icons.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Added Kopis, a bronze variant/upgrade of the peasant maciejowski that exchanges peel for a thrust.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Added bronze kopesh and bronze great kopesh, which are saber and kriegmesser analogs, respectively.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Bronze arming sword and gladius now have new sprites; gladius also now has a decorated variant.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Added bronze makhaira, a bronze variant of the one-handed messer.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Added the arbelos, a gladiatorial bronze axe-gauntlet focused on unarmed chopping as a slower sidegrade to Katar's cut-and-thrust focus.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "3 new greatflails. Steel greatflail, silver greatflail, and blacksteel greatflail with a unique weapon special.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Gilded flail now has the new greatflail swing special",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Merchant goldface and smithy silverface now have bronze weapon catalog. Steel and iron weapon catalogs also updated with broadswords, greatfails, and some other misc. existing weapons for parity with AP.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Bronze cookware added by #1821 now have recipes, meaning they are no longer unobtainable",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Blacksteel shield coverage increased to 85 so as not to be outcompeted by hoplon greatshield, and its ancient counterpart.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Changed",
-     "text": "Intent icons split out to dedicated rogueintents.dmi, rather than being lumped into roguehud.dmi",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Changed",
-     "text": "Copper pitchfork no longer wired to a nonexistence iconstate in the wrong dmi file",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Changed",
-     "text": "Bronze katar changed to bronze pata, unique icon but otherwise identical to prior katar",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Changed",
-     "text": "crossbow and saturelle no longer use placeholder sprites; ghost role skeletons now have gilbranze crossbow",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Changed",
-     "text": "baothan ritual whip no longer uses a placeholder sprite",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Changed",
-     "text": "Shotel icons updated, far less",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Changed",
-     "text": "some minor icon reorganizing. Shotel icons live in swords64.dmi. Mauls and greatflails in blunt64.dmi.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Added 13 new helmets from Azure Peak",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Added",
-     "text": "Snouted helmets are craftable at the anvil",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Masks and neckwear now toggle their snout fitting with Alt+RMB, the same as helmets.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Open faced helms like the visored sallet, warden skull helms and psydonic sallet no longer hide your snout.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Your snout no longer stays hidden after your helm and mask are removed.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "The plain bascinet no longer hides your ears.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Bathouse smuglers entrance no longer stops building",
-     "author": "wikimody"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-13",
-   "changes": [
-    {
-     "kind": "Balance",
-     "text": "changes required skill for scabbard blocking.",
-     "author": "AlucardHellsingChapel"
-    },
-    {
-     "kind": "Balance",
-     "text": "adds smash intent for sword scabbards",
-     "author": "AlucardHellsingChapel"
-    },
-    {
-     "kind": "Added",
-     "text": "Check for enchant weapon",
-     "author": "AlucardHellsingChapel"
-    },
-    {
-     "kind": "Balance",
-     "text": "made new zizo weapons unenchantable",
-     "author": "AlucardHellsingChapel"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Gnolls should now be similarly difficult to reveal from stealth as before.",
-     "author": "CameronWoof"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Instruments now play their last-played song immediately if used in combat, instead of needing you to navigate two dialogs while completely still.",
-     "author": "Ephemeralis"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Instruments now have helpful examine text for characters with inspiration to explain the above change, and other QoL changes made recently.",
-     "author": "Ephemeralis"
-    },
-    {
-     "kind": "Added",
-     "text": "Adds portable Hookah to Purity.",
-     "author": "MarioTheShiba"
-    },
-    {
-     "kind": "Added",
-     "text": "Added the Portable Hookah to the loadout.",
-     "author": "MarioTheShiba"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Enchantment cooldown properly ends.",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Fixed",
-     "text": "loan payments now pay properly",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Fixed",
-     "text": "stockpile now presumes theres 100 players in round when setting limits at the start, rather then defaulting to 0.",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Community Contribution now is only visible and usable by peasants, sidefolk, and yeoman",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Fixed",
-     "text": "stockpile community point exploit",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Removed",
-     "text": "Removed bloodloss immunity from ooze",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Balance",
-     "text": "rondel dagger's quick thrust is no longer \"literally the worst thing in the game\"",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Balance",
-     "text": "Warden Master has recieved perfect_Tracker and slueth trait.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Sergeant has had their constitution buffed from 1 -> 2, sergeant axes & shields skill improved from journeyman -> expert, the Sergeant now spawns with a chain mantle instead of an iron gorget.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Fixed",
-     "text": "iron and steel maille boots no longer uncraftable",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Veteran tarnished knight's now have the mount selection spell",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Frostbite status no longer drains 5 stamina per tick.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Adds bulk wooden cog, bulk bronze cog, golem exhibitor, and bodkin arrow recipes to artificer table's recipes.",
-     "author": "ophaq"
-    },
-    {
-     "kind": "Balance",
-     "text": "redid the way integrity damage is calculated when piercing armor. the short of it is that you won't be dealing single digit integrity damage to armor for the crime of doing too much damage and penetrating it. spear and rapier users rejoice",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "The Examine Panel (\"Examine closer\") window is now collapsible, hiding the flavortext section and giving you a slim window profile that allows for reading OOC Notes without taking up the whole screen (on 1080p displays). Resizing the collapsed window will also resize the OOC Notes pane.",
-     "author": "zoktiik"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Headshots in the Examine Panel can now be hidden, giving that space to the OOC Notes pane.",
-     "author": "zoktiik"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "You can now zoom in/out on Flavortext & OOC notes, increasing or decreasing the font size proportionally.",
-     "author": "zoktiik"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-12",
-   "changes": [
-    {
-     "kind": "Added",
-     "text": "Two new traits, Journey End (gets stronger as they get closer to death aka fully blood depleted) and Blood Resistance (reduces rate of blood loss)",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Added",
-     "text": "Mistwalker a unique Kazen themed Wretch.",
-     "author": "MrShibaa"
-    },
-    {
-     "kind": "Balance",
-     "text": "Only a single enchantment can trigger before a cooldown applies to all other active enchantments that use cooldowns.",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Fixed",
-     "text": "fixed Matthios dagger penetrating all armor",
-     "author": "SirSwagmeyer"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-11",
-   "changes": [
-    {
-     "kind": "Added",
-     "text": "Var on jobs for checking if they should have pref virtues",
-     "author": "maaacha"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Made it so that skeletons no longer get pref virtues",
-     "author": "maaacha"
-    },
-    {
-     "kind": "Added",
-     "text": "Visseir stasis now remeber whether you were up or down when spell was cast",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Balance",
-     "text": "INCREDIBLE, IMPROPABLE, IMPOSIBLE ABSOLVER UPSCALE: +1 miracle skill",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Fixed",
-     "text": "skeleton voicepacks",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Fixed",
-     "text": "skeleton vocal barks",
-     "author": "zeroisthebiggay"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-10",
-   "changes": [
-    {
-     "kind": "Added",
-     "text": "Added examine text to show how long someone was disconnected, and admin warning at certain times",
-     "author": "IronDragoon"
-    },
-    {
-     "kind": "Added",
-     "text": "Added a variety of new daggers into the game, including the kampfmesser, the rondel, kris, and kukri.",
-     "author": "SirSwagmeyer"
-    },
-    {
-     "kind": "Added",
-     "text": "The Silver amulet of the Ten may be purchased from the merchants silverface/goldface.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Added",
-     "text": "Added psydonic volfskull and greatplumed psydonic armet",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Creed, stigmata, silver war axe, and psydonic war axe all have 25 force wielded or unwielded since they either pair with a shield or are forced one-handed.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Inspector Daybreak whip minstr changed to 11; Inspector Daybreak loadout now +1 STR/+1 PER",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Ordinator can now take stigmata and covenant, or covenant and a war axe. They also get a new studded leather cuirbolli vest underarmor and psydonic blacksteel chains in their mask slot.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Adjudicator can now take either +2 CON/+2 WIL and the psydonic haubrek or +2 INT/+2 PER and the psydonic cuirass. They also get access to the two new psydonic helms.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Confessor stats changed to AP values: 3 SPD, 3 WIL, 2 PER, -1 STR",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Arbalist stat weight changed from +10 to +9: 3 PER, 2 STR, 2 WIL",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "Sojourner statweight changed from +1 to +7: 3 INT, 2 WIL, 1 SPD, 1 PER, -1 CON. (Same as Naledi Hiero -1 speed)",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Remaining duration is now displayed on status effects as a countdown, except things like thirsty / hungry.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Added",
-     "text": "Add velvet dress and noble dress crafting recipes.",
-     "author": "zoktiik"
-    },
-    {
-     "kind": "Balance",
-     "text": "The Tailor now gets the \"Efficient Weaver\" trait exclusive to the job, allowing them to make cloth on a loom from 1 fibers instead of 2.",
-     "author": "zoktiik"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-09",
-   "changes": [
-    {
-     "kind": "Added",
-     "text": "Eoran buds are now valid for Nudism wear.",
-     "author": "Shadow-Quill"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Fixes naledi mask looking weird when worn on belt slot. Now it is hidden completely.",
-     "author": "ophaq"
-    },
-    {
-     "kind": "Added",
-     "text": "Added Skincrafting Journeyman to sheltered princess, Novice to inbred princess to match their Sewing skills",
-     "author": "sippykot"
-    },
-    {
-     "kind": "Added",
-     "text": "Gives the sheltered princess a needle, scissors and some fibers",
-     "author": "sippykot"
-    },
-    {
-     "kind": "Added",
-     "text": "Gives the sneaky and inbred princess steel daggers and noble sheathes",
-     "author": "sippykot"
-    },
-    {
-     "kind": "Fixed",
-     "text": "you can swift intent objects",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Fixed",
-     "text": "strong intenting objects now drains stamina",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Fixed",
-     "text": "fixes humans having an unconditional plus fifty to all their parry roles",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Changed",
-     "text": "Added a short sound effect heard when you send or recieve a message in Subtle LOOC.",
-     "author": "zoktiik"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Did you know that hearts needed you to \"squeeze\" them (use the heart item in-hand) before you inserted them, or else they wouldn't work again? Now they get restarted from the \"stopped\" state (where possible) if you surgically insert them back in, or revive your dead-but-rehearted patient through any means.",
-     "author": "zoktiik"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-08",
-   "changes": [
-    {
-     "kind": "Added",
-     "text": "Tanto to Ruma-Clan Gun-in's backpack",
-     "author": "JustMeTheIInd"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "Now druids can sanctify trees on DT and dont drops all clothes in wildshape.",
-     "author": "SillyMoff"
-    },
-    {
-     "kind": "Added",
-     "text": "New light-armor chainmail-esque option for Black Oak's Ranger, new steel elven dagger for Black Oak mercenaries. New light armor variant of the woad elven helm.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Removed",
-     "text": "Elven sallet is removed.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Black Oak Pariah has been rebalanced with a more fitting stat distribution. Their vicious mockery spell has been replaced with darkvision. Pariah climbing skill from journeyman -> expert. Pariah sewing skill from none -> apprentice.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Black oak classes have been given the woodwalker trait.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Black oak mercenaries are given a unique padded gambeson & leather bracers.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Unique woad armor items fireproofed + some have had their integrity increased slightly.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Black oak classes have carpentry increased from apprentice -> journeyman to allow for self-repair of their unique woad armor items.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Elven swordspear has had its weapon sharpenss increased from 150 -> 200. It has also been given a superior peel intent (requiring 4 to peel instead of 5)",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Elven curveblade has had its blade sharpness increased from 300 -> 350.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Elven longsword sharpness increased from 280 -> 330.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Elven shortsword has had its weapon defense changed from 4 -> 9, its integrity changed from 150 -> 200 and its sharpness/blade integrity changed from 200 -> 300",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Elven saber has had its weapon defense decreased from 9 -> 7. It is also one of the few elvish weapons to not recieve a sharpness increase.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Elven weapons are more expensive in the merchants silverface, now.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Changed",
-     "text": "New sprite for the steppesman fur robes, old sprite now utilized by Black Oak mercenaries gambeson. New icons for the elven barbutes, including colorable details for the wings and nasal guard!",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Iconoclast flail skill increased from expert -> master",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Added",
-     "text": "Disciple reworked, +9 weighted statspread with 3 distinct loadout options for pure unarmed, unarmed weapons, and quarterstaffs.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Removed",
-     "text": "Removed katar and knuckleduster as distinct loadout options from disciple. Now part of the pugilist loadout.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Ported golden armor from Azure Peak. Armor that protects against everything but with a dreadfully low integrity that is irreparable and unenchantable.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Ported the golden mace, sword, and shield from Azure Peak. These weapons have high force and protective values but possess dreadfully low integrity that is irreparable and unenchantable.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Ported the decorated axe, decorated silver khadga, and decorated silver mace. These 3 weapons of Naledi origin are functionally identical to their undecorated steel and silver counterparts, save for a higher sell price.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Removed",
-     "text": "LOOC no longer works after death. SLOOC still works while your body is on the floor, but ghosts lose both.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Apostrophes and quotes no longer show up as &#39; when sending SLOOC through the @ prefix.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "The SLOOC target list no longer offers NPCs or disconnected players.",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Quality of life",
-     "text": "The SLOOC target window is no longer titled \"Subtle Emote\".",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Added",
-     "text": "Added new Migrant Wave: Hammerholdian Reavers.",
-     "author": "kimesik"
-    },
-    {
-     "kind": "Balance",
-     "text": "Bandit classes skill adjustments (too many to list).",
-     "author": "kimesik"
-    },
-    {
-     "kind": "Balance",
-     "text": "Bandit classes stat rebalance (everyone is weighted +10 now, or +13 if visible bounty).",
-     "author": "kimesik"
-    },
-    {
-     "kind": "Balance",
-     "text": "Iconoclast devotion regen is Minor, down from Major.",
-     "author": "kimesik"
-    },
-    {
-     "kind": "Balance",
-     "text": "Bandit-Sellsword no longer has subclasses. They get Expert in almost every weapon type instead.",
-     "author": "kimesik"
-    },
-    {
-     "kind": "Added",
-     "text": "Second wind (abyssors T0) has now emote incantation (so usable when under water)",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Balance",
-     "text": "some mobility reducing effects are now clensed instead of stoping the cast of second wind",
-     "author": "wikimody"
-    },
-    {
-     "kind": "Fixed",
-     "text": "You should no longer have to worry about instantly falling down after using the second wind",
-     "author": "wikimody"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-07",
-   "changes": [
-    {
-     "kind": "Fixed",
-     "text": "rebel team datum making constant timers",
-     "author": "Arturlang"
-    },
-    {
-     "kind": "Added",
-     "text": "Added Gronnic Patron list, a subtype of inhumen that also includes Abyssor and Dendor.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Gronnic roles (Atgervi, Fjall Járnklæddur, and Gronn Itinerant) now permit Abyssor and Dendor as valid patrons.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Added",
-     "text": "Added Gronnic Patron amulets from Azure Peak for all 6 of the Gronnic Patron Spirits.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Changed",
-     "text": "added missing patron cross wrist on mob icons for the majority of patron amulets.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Infernal now uses ,z to avoid conflicting with Hammerholdian's ,h shortcut.",
-     "author": "rockliz"
-    },
-    {
-     "kind": "Balance",
-     "text": "Removed the fifty-fifty when bumping someone on fire to avoid getting lit on fire.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Balance",
-     "text": "You need more than two firestacks to halve and pass them to another person, making it so you can't infinitely pass firestacks, e.g. (10 / 2 = 5 / 2 = 2.5 / 2 = 1.25 / 2 = 0.625 / 2 = 0.31... etc) If you are below two firestacks, they just won't pass when you bump into someone.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Balance",
-     "text": "If someone is lying down, they can't ignite you by bumping into you. You also step over them if they're on fire and you walk over them, avoiding getting ignited. Sprinting over their body will still ignite you however.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Balance",
-     "text": "Makes medical EXP scale with wound severity and the time spent sewing.",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Added",
-     "text": "the clap once emote",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Added",
-     "text": "the slow clap emote",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Fixes some material duplication exploits that involve scissors refunding more material than the item cost to make.",
-     "author": "zoktiik"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-06",
-   "changes": [
-    {
-     "kind": "Balance",
-     "text": "rebalanced the marque shop prices",
-     "author": "AzuriteEchelons"
-    },
-    {
-     "kind": "Added",
-     "text": "loadout and craftable decorative versions of mentor hat, robe and flowery robe",
-     "author": "IronDragoon"
-    },
-    {
-     "kind": "Added",
-     "text": "Replaced old way bushes impact mobility to a slowdown lessened by STR",
-     "author": "NPC1314"
-    },
-    {
-     "kind": "Added",
-     "text": "Thornbushes got mechanics now, work like above with extra thorns even if walking. LCK helps against getting stung.",
-     "author": "NPC1314"
-    },
-    {
-     "kind": "Added",
-     "text": "Weepwine added a weak slowdown lessened by STR",
-     "author": "NPC1314"
-    },
-    {
-     "kind": "Added",
-     "text": "Grass and Kneestinger objects layering fixed",
-     "author": "NPC1314"
-    },
-    {
-     "kind": "Changed",
-     "text": "slightly less loud grass crossing",
-     "author": "NPC1314"
-    },
-    {
-     "kind": "Changed",
-     "text": "spectacles new breaksound. Tiny reduction in glass shatter volume.",
-     "author": "NPC1314"
-    },
-    {
-     "kind": "Changed",
-     "text": "minor modifications to weeds for QoL",
-     "author": "NPC1314"
-    },
-    {
-     "kind": "Fixed",
-     "text": "mudcrabs and subtypes got correct animal size and density removed so you dont get bodyblocked by a frog",
-     "author": "NPC1314"
-    },
-    {
-     "kind": "Fixed",
-     "text": "one sidetype of bush had crazy 150 integrity (thorn bush got 35 for reference) due to incorrect inheritance, set to 30",
-     "author": "NPC1314"
-    },
-    {
-     "kind": "Balance",
-     "text": "Zizo heretics/necromancers can have limited active dark crystals at one time",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Fixed almost every NPC being harder to parry than intended",
-     "author": "Xander3359"
-    },
-    {
-     "kind": "Fixed",
-     "text": "fixed projectiles passing their entire scaled damage when doing any amount of penetrating damage.",
-     "author": "Yuckuza"
-    },
-    {
-     "kind": "Balance",
-     "text": "(steel) fluted armor (made of steel) now requires steel instead of iron",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Added",
-     "text": "adds hammer and tongs to blacksmith apprentice stash",
-     "author": "zeroisthebiggay"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-05",
-   "changes": [
-    {
-     "kind": "Fixed",
-     "text": "Oathmarked plate armor sleeves.",
-     "author": "Kroto-Ker"
-    },
-    {
-     "kind": "Added",
-     "text": "Ports repair kits to the game.",
-     "author": "SirSwagmeyer"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-04",
-   "changes": [
-    {
-     "kind": "Fixed",
-     "text": "corroded dagger sheathed sprite",
-     "author": "Coolgat3"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Fixed Harpy flight not properly channeling",
-     "author": "Xander3359"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Fixes ponchos worn on arachnid and lamia races.",
-     "author": "ophaq"
-    },
-    {
-     "kind": "Added",
-     "text": "toggle for halfkins to swap to mutant colors",
-     "author": "zeroisthebiggay"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-03",
-   "changes": [
-    {
-     "kind": "Balance",
-     "text": "Fire Cascade and Firewalker can no longer be learned",
-     "author": "CameronWoof"
-    },
-    {
-     "kind": "Balance",
-     "text": "Gave Arbalist Sleuth",
-     "author": "MickDick1"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Dustdevils won't spawn inside the town on DT",
-     "author": "RadiantFlash7"
-    },
-    {
-     "kind": "Balance",
-     "text": "City watch armor nerfed by 50 points, it now matches brigandine integrity. City Watch helmet now offers full head coverage.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Changed",
-     "text": "New sprites for the City Watch's helmets and armor.",
-     "author": "UntoldTactics"
-    },
-    {
-     "kind": "Balance",
-     "text": "Harpies can now move while taking flight.",
-     "author": "Xander3359"
-    },
-    {
-     "kind": "Balance",
-     "text": "Harpies can now move down z levels faster while in flight, and can move while doing so",
-     "author": "Xander3359"
-    },
-    {
-     "kind": "Added",
-     "text": "Adds footwraps and a padded/leather version",
-     "author": "Xander3359"
-    },
-    {
-     "kind": "Fixed",
-     "text": "Fixed shove logs printing their description in the weapon slot",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Fixed",
-     "text": "sanitized inputs further and addressed some issues involving html encoding with logs",
-     "author": "hugmeorelse"
-    },
-    {
-     "kind": "Balance",
-     "text": "Bards of T2 and above can now play instruments with an occupied offhand.",
-     "author": "mushy"
-    },
-    {
-     "kind": "Text fix",
-     "text": "renamed 'vial of Reanimation Elixir' to 'bottle of Reanimation Elixir'",
-     "author": "zeroisthebiggay"
-    },
-    {
-     "kind": "Added",
-     "text": "custom descriptors for everything",
-     "author": "zeroisthebiggay"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-02",
-   "changes": [
-    {
-     "kind": "Balance",
-     "text": "Gnolls now have baseline sneaking and better crafting skills. Gnolls now have an unlocked right back slot, as well as a satchel to go with it. Mind, the right back slot does not allow for larger storage like backpacks.",
-     "author": "zoktiik"
-    },
-    {
-     "kind": "Balance",
-     "text": "On SNEAK intent, Gnolls produce a far quieter, more indistinct speech sound when talking.",
-     "author": "zoktiik"
-    },
-    {
-     "kind": "Added",
-     "text": "Added a \"Remember Your Prey\" verb for Gnolls that pulls up their current target's flavortext window, allowing them to view that target's notes before actually finding them in-person.",
-     "author": "zoktiik"
-    }
-   ]
-  },
-  {
-   "date": "2026-09-01",
-   "changes": [
-    {
-     "kind": "Balance",
-     "text": "Eastern Warrior gets Enduring.",
-     "author": "kimesik"
     }
    ]
   }

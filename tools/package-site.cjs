@@ -3,7 +3,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const root=path.resolve(__dirname,'..');
 const runtimeRoot=new Set(['index.html','app.js','parser.js','gradient.js','palette.js','styles.css','credits.html','LICENSE','NOTICE.md','README.md','CHANGELOG.md']);
-const runtimeGuide=new Set(['index.html','app.js','core.js','recipe-ui.js','styles.css','search.js','README.md','NOTICE.md','coverage-report.json','tools.html','tools.css','scenario-tools.js','tools-ui.js']);
+const runtimeGuide=new Set(['index.html','app.js','core.js','recipe-ui.js','styles.css','search.js','search-keys.js','README.md','NOTICE.md','coverage-report.json','tools.html','tools.css','scenario-tools.js','tools-ui.js']);
 function permitted(name,repository=false){
   if(name.split('/').some(p=>p.startsWith('.')||p==='node_modules'||p==='__pycache__'))return repository&&(['.gitignore','.gitattributes'].includes(name)||/^\.github\/workflows\/[\w.-]+\.ya?ml$/.test(name));
   if(/(?:^|\/)(?:client-pack|licensed-infraredbaron)(?:\/|$)/i.test(name)||/pterra\.ttf$/i.test(name))return false;
@@ -11,6 +11,7 @@ function permitted(name,repository=false){
   if(name.startsWith('guide/')&&runtimeGuide.has(name.slice(6)))return true;
   if(/^guide\/assets\/social\/(?:guide|workshop)\.png$/.test(name))return true;
   if(/^guide\/details\/[\w.-]+\.js$/.test(name))return true;
+  if(/^map\/(?:index\.html|app\.js|styles\.css|data\/[\w.-]+\.(?:json|bin|png))$/.test(name))return true;
   if(/^guide\/assets\/fonts\//.test(name))return /\.(?:woff2|txt)$/i.test(name);
   if(/^guide\/assets\/(?:icons|sprites)\//.test(name))return /\.(?:png|svg|dmi|md|txt|json|dm)$/i.test(name);
   if(name==='guide/sources/current-native-mechanics.json')return true;

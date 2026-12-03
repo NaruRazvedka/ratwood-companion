@@ -6017,28 +6017,28 @@
     "title": "Wooden Left Arm",
     "type": "/obj/item/bodypart/l_arm/prosthetic/woodleft",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-3d09d245ffd3",
     "title": "Wooden Left Leg",
     "type": "/obj/item/bodypart/l_leg/prosthetic",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-4565cce440ad",
     "title": "Wooden Right Arm",
     "type": "/obj/item/bodypart/r_arm/prosthetic/woodright",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-3dbe2f7b10f4",
     "title": "Wooden Right Leg",
     "type": "/obj/item/bodypart/r_leg/prosthetic",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-233689d4d2d4",
@@ -16173,7 +16173,7 @@
     "id": "prep-a8f2548fc8c2",
     "title": "Greatweapon Strap",
     "type": "/obj/item/rogueweapon/scabbard/gwstrap",
-    "status": "empty",
+    "status": "description",
     "mechanics": 0
   },
   {
@@ -21011,7 +21011,7 @@
     "title": "Limb",
     "type": "/obj/item/bodypart/head",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-71a9db011775",
@@ -21277,35 +21277,35 @@
     "title": "Head",
     "type": "/obj/item/bodypart/head/filled",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-92d18e862a8f",
     "title": "Left Arm",
     "type": "/obj/item/bodypart/l_arm",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-bb05b7f927cd",
     "title": "Left Leg",
     "type": "/obj/item/bodypart/l_leg",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-3752a3b03774",
     "title": "Right Arm",
     "type": "/obj/item/bodypart/r_arm",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-7c02ab831699",
     "title": "Right Leg",
     "type": "/obj/item/bodypart/r_leg",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "prep-c31353bed1db",
@@ -21525,11 +21525,32 @@
     "mechanics": 0
   },
   {
+    "id": "prep-f447dfa9a7f3",
+    "title": "Psydonic Tomahawk",
+    "type": "/obj/item/rogueweapon/stoneaxe/handaxe/psy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-15df57d184af",
+    "title": "Psydonic Arming Sword",
+    "type": "/obj/item/rogueweapon/sword/psy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "prep-17c7046c7678",
     "title": "Mince",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince",
     "status": "description",
     "mechanics": 6
+  },
+  {
+    "id": "prep-f57356bf39c0",
+    "title": "ENDURING Stone",
+    "type": "/obj/item/natural/stone/enduring",
+    "status": "description",
+    "mechanics": 0
   },
   {
     "id": "item-216efe008d1060",
@@ -21567,20 +21588,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-8a5657c2ca5d6b",
-    "title": "Debug Shaft",
-    "type": "/obj/item/shaft",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-473affa147f32c",
-    "title": "Wizard Staff",
-    "type": "/obj/item/staff",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-f64f9046659e48",
     "title": "Parcel Wrapping Paper",
     "type": "/obj/item/parcel",
@@ -21598,13 +21605,6 @@
     "id": "item-e0218bdb33c3bc",
     "title": "Shooting Target",
     "type": "/obj/item/target",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-b48fc3e7f47115",
-    "title": "Taster",
-    "type": "/obj/item/taster",
     "status": "empty",
     "mechanics": 0
   },
@@ -21627,13 +21627,6 @@
     "title": "Covetous Crown",
     "type": "/obj/item/coveter",
     "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-a3d7cafc7e6bf7",
-    "title": "Zippo Lighter",
-    "type": "/obj/item/lighter",
-    "status": "empty",
     "mechanics": 0
   },
   {
@@ -21707,13 +21700,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-280452441d5c87",
-    "title": "Red Lipstick",
-    "type": "/obj/item/lipstick",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-fa2cebcc657bf9",
     "title": "Rontz Ring",
     "type": "/obj/item/mattcoin",
@@ -21725,20 +21711,6 @@
     "title": "Fibre Tripwire",
     "type": "/obj/item/tripwire",
     "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-7a14ce5bdecc10",
-    "title": "Generic War Horn",
-    "type": "/obj/item/war_horn",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-77d407abd89a80",
-    "title": "Bullet Pouch",
-    "type": "/obj/item/ammopouch",
-    "status": "empty",
     "mechanics": 0
   },
   {
@@ -21959,13 +21931,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-1dd351a2a6423e",
-    "title": "Guide to Dank Mimery",
-    "type": "/obj/item/book/mimery",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-e2c11c15553f71",
     "title": "Gold Candle",
     "type": "/obj/item/candle/gold",
@@ -22106,13 +22071,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-6848a613f1d117",
-    "title": "Generic Animal Head",
-    "type": "/obj/item/natural/head",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-d5da5b5274728a",
     "title": "Necra's Censer",
     "type": "/obj/item/necra_censer",
@@ -22211,20 +22169,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-bb00818c58143b",
-    "title": "Orcish War Horn",
-    "type": "/obj/item/war_horn/orc",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-0791ded6661741",
-    "title": "Bee Medication",
-    "type": "/obj/item/bee_treatment",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-6023403d37516f",
     "title": "Trip Bomb",
     "type": "/obj/item/bomb/tripbomb",
@@ -22295,13 +22239,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-b2d269f004a000",
-    "title": "Jade Lipstick",
-    "type": "/obj/item/lipstick/jade",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-b29b3cbe378c67",
     "title": "Freeform Miniature Flagpole",
     "type": "/obj/item/mini_flagpole",
@@ -22348,6 +22285,13 @@
     "title": "Donut Box",
     "type": "/obj/item/storage/fancy",
     "status": "empty",
+    "mechanics": 0
+  },
+  {
+    "id": "item-e4a35ded4391a3",
+    "title": "Red Lipstick",
+    "type": "/obj/item/azure_lipstick",
+    "status": "description",
     "mechanics": 0
   },
   {
@@ -22407,13 +22351,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-9eb989bf9343a3",
-    "title": "Black Lipstick",
-    "type": "/obj/item/lipstick/black",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-4a90db0967b8d7",
     "title": "Cherry Perfume",
     "type": "/obj/item/perfume/cherry",
@@ -22463,24 +22400,10 @@
     "mechanics": 0
   },
   {
-    "id": "item-cbae0573b5b458",
-    "title": "Bronze War Horn",
-    "type": "/obj/item/war_horn/human",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "equipment-f875296a890b1d",
     "title": "Harvest Bloomstone",
     "type": "/obj/item/alch/bloomstone",
     "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-77f2ab82dc6b73",
-    "title": "Random Bedsheet",
-    "type": "/obj/item/bedsheet/random",
-    "status": "empty",
     "mechanics": 0
   },
   {
@@ -22568,31 +22491,10 @@
     "mechanics": 0
   },
   {
-    "id": "item-afd6ef36b3d624",
-    "title": "Purple Lipstick",
-    "type": "/obj/item/lipstick/purple",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-a33aa5c3f4eab8",
-    "title": "Lipstick",
-    "type": "/obj/item/lipstick/random",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-a16d6270c481a9",
     "title": "Listener",
     "type": "/obj/item/listeningdevice",
     "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-220dd09fb9f6c7",
-    "title": "Firebrand",
-    "type": "/obj/item/match/firebrand",
-    "status": "empty",
     "mechanics": 0
   },
   {
@@ -22743,20 +22645,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-860151a2eaee6f",
-    "title": "Lockpickring",
-    "type": "/obj/item/lockpickring/one",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-d0eb24353df2dc",
-    "title": "Magnifying Glass",
-    "type": "/obj/item/magnifying_glass",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-a45079cb5cb338",
     "title": "Visceral Net",
     "type": "/obj/item/net/unholy_grasp",
@@ -22848,13 +22736,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-4d9ee55015de2b",
-    "title": "Spent Bullet Casing",
-    "type": "/obj/item/ammo_casing/spent",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-87312a4c8a6ff1",
     "title": "Steel Knife Blade",
     "type": "/obj/item/blade/steel_knife",
@@ -22925,13 +22806,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-70ac4d4505f458",
-    "title": "Pig Mask",
-    "type": "/obj/item/clothing/mask/pig",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-510127240b2ac3",
     "title": "Rat Mask",
     "type": "/obj/item/clothing/mask/rat",
@@ -22942,13 +22816,6 @@
     "id": "item-7218feda0f09b8",
     "title": "'Handcrafted Harp' Morphing Elixir",
     "type": "/obj/item/enchantingkit/bat",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-4a1dddd2b4db05",
-    "title": "'Shroud of the Undermaiden' Morphing Elixir",
-    "type": "/obj/item/enchantingkit/zoe",
     "status": "description",
     "mechanics": 0
   },
@@ -22981,10 +22848,10 @@
     "mechanics": 0
   },
   {
-    "id": "item-8bac181eb48297",
-    "title": "Cheap Lighter",
-    "type": "/obj/item/lighter/greyscale",
-    "status": "empty",
+    "id": "item-c5e45bd6cba47e",
+    "title": "Gilded Alchemical Canister",
+    "type": "/obj/item/matthios_canister",
+    "status": "description",
     "mechanics": 0
   },
   {
@@ -23009,10 +22876,10 @@
     "mechanics": 0
   },
   {
-    "id": "item-620101d83cc71c",
-    "title": "Reverse Bear Trap",
-    "type": "/obj/item/reverse_bear_trap",
-    "status": "empty",
+    "id": "item-43fd29d46f9e2c",
+    "title": "Heavy Bolt Pouch",
+    "type": "/obj/item/quiver/bolt/heavy",
+    "status": "description",
     "mechanics": 0
   },
   {
@@ -23100,20 +22967,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-2dcd05a6597d3e",
-    "title": "Parent Candlestick",
-    "type": "/obj/item/candle/candlestick",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-f2df6eac763101",
-    "title": "Bombard Charge (CLS)",
-    "type": "/obj/item/cannonball/cluster",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-7042ccac0061e5",
     "title": "Sealed Card Packet",
     "type": "/obj/item/ccg_card_generator",
@@ -23142,9 +22995,9 @@
     "mechanics": 0
   },
   {
-    "id": "item-c8f93901991e3c",
-    "title": "'Weeper's Lathe' Morphing Elixir",
-    "type": "/obj/item/enchantingkit/waff",
+    "id": "item-e432fc88b9f46a",
+    "title": "Litany",
+    "type": "/obj/item/inqarticles/litany",
     "status": "description",
     "mechanics": 0
   },
@@ -23261,6 +23114,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-528759ce4ae9a9",
+    "title": "Jade Lipstick",
+    "type": "/obj/item/azure_lipstick/jade",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-704c198e0ed32c",
     "title": "Steel Polearm Blade",
     "type": "/obj/item/blade/steel_polearm",
@@ -23289,20 +23149,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-38e8cc8b552e99",
-    "title": "Brown Cloak",
-    "type": "/obj/item/clothing/neck/cloak",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-6137af93a740ce",
-    "title": "White Scarf",
-    "type": "/obj/item/clothing/neck/scarf",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "handler-661de51a60657a",
     "title": "Portable Smelter",
     "type": "/obj/item/contraption/smelter",
@@ -23313,13 +23159,6 @@
     "id": "item-641b232f93be7b",
     "title": "Lock",
     "type": "/obj/item/customlock/finished",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-6f73dda55288f8",
-    "title": "'Regret' Morphing Elixir",
-    "type": "/obj/item/enchantingkit/eiren",
     "status": "description",
     "mechanics": 0
   },
@@ -23415,6 +23254,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-100312d9a83988",
+    "title": "Gilded Chain",
+    "type": "/obj/item/rope/chain/matthios",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-f1498ded087ce7",
     "title": "Knight Captain's Seal",
     "type": "/obj/item/seal/knight_captain",
@@ -23436,13 +23282,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-c0e69296620516",
-    "title": "Ninja Throwing Star",
-    "type": "/obj/item/throwing_star/ninja",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-f38df08a664ece",
     "title": "Magic Powder Pack",
     "type": "/obj/item/toy/snappop/phoenix",
@@ -23460,6 +23299,13 @@
     "id": "item-85e8e759e04a41",
     "title": "Dendor's Endless Hose",
     "type": "/obj/item/artefact/dendor_hose",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-2bd44b1659be03",
+    "title": "Black Lipstick",
+    "type": "/obj/item/azure_lipstick/black",
     "status": "description",
     "mechanics": 0
   },
@@ -23513,13 +23359,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-26f640e58876bc",
-    "title": "Otavan Nocshade Eyepiece",
-    "type": "/obj/item/inqarticles/spyglass",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-2910597e720c9f",
     "title": "Carved Spoon",
     "type": "/obj/item/kitchen/spoon/carved",
@@ -23532,6 +23371,13 @@
     "type": "/obj/item/kitchen/spoon/silver",
     "status": "description",
     "mechanics": 2
+  },
+  {
+    "id": "item-370416927a1fdf",
+    "title": "Lockpickring",
+    "type": "/obj/item/lockpickring/mundane",
+    "status": "description",
+    "mechanics": 0
   },
   {
     "id": "item-3e89dc5585b1f3",
@@ -23625,13 +23471,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-16dc0662bba2cb",
-    "title": "Scroll of Teleportation",
-    "type": "/obj/item/teleportation_scroll",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-8f915044107e49",
     "title": "Card",
     "type": "/obj/item/toy/cards/singlecard",
@@ -23642,6 +23481,13 @@
     "id": "item-d9a8e27ce4797d",
     "title": "Star of Astrata",
     "type": "/obj/item/artifact/astrata_star",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-9036286c28875f",
+    "title": "Purple Lipstick",
+    "type": "/obj/item/azure_lipstick/purple",
     "status": "description",
     "mechanics": 0
   },
@@ -23709,30 +23555,9 @@
     "mechanics": 0
   },
   {
-    "id": "item-c1f9652dfdb98d",
-    "title": "Bat Mask",
-    "type": "/obj/item/clothing/mask/rat/bat",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-6872101ef886f2",
     "title": "Bee Mask",
     "type": "/obj/item/clothing/mask/rat/bee",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-ed502ea9f452eb",
-    "title": "Fox Mask",
-    "type": "/obj/item/clothing/mask/rat/fox",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-777879a34c2a83",
-    "title": "Red Tie",
-    "type": "/obj/item/clothing/neck/tie/red",
     "status": "empty",
     "mechanics": 0
   },
@@ -23754,20 +23579,6 @@
     "id": "item-06d7ba93605355",
     "title": "'Grenzelhoft Mage Vest' Morphing Elixir",
     "type": "/obj/item/enchantingkit/strudle",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-0724e1c206586c",
-    "title": "Blacksteel Fishing Rod",
-    "type": "/obj/item/fishingrod/blacksteel",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "handler-ab16a6b9527757",
-    "title": "PARENT FIREARM",
-    "type": "/obj/item/gun/ballistic/firearm",
     "status": "description",
     "mechanics": 0
   },
@@ -23842,20 +23653,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-0f45765e9eb51e",
-    "title": "Bee Miticide",
-    "type": "/obj/item/bee_treatment/miticide",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-918fe6cf9252eb",
-    "title": "Arcyne Compendium",
-    "type": "/obj/item/book/arcyne_compendium",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-146c18f3adce50",
     "title": "Scroll of Fly",
     "type": "/obj/item/book/granter/spell/fly",
@@ -23917,41 +23714,6 @@
     "type": "/obj/item/clothing/cloak/templar",
     "status": "description",
     "mechanics": 1
-  },
-  {
-    "id": "item-281210078a7f33",
-    "title": "Bear Mask",
-    "type": "/obj/item/clothing/mask/rat/bear",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-10ea7896834abb",
-    "title": "Chief Engineer's Cloak",
-    "type": "/obj/item/clothing/neck/cloak/ce",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-58dc65f37cfbb7",
-    "title": "Quartermaster's Cloak",
-    "type": "/obj/item/clothing/neck/cloak/qm",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-6f4a1f3fa1b515",
-    "title": "Research Director's Cloak",
-    "type": "/obj/item/clothing/neck/cloak/rd",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-cc81614bc2dcb0",
-    "title": "Blue Tie",
-    "type": "/obj/item/clothing/neck/tie/blue",
-    "status": "empty",
-    "mechanics": 0
   },
   {
     "id": "item-53c2ee24a96fbb",
@@ -24108,13 +23870,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-dd8669acaa47a4",
-    "title": "Bee Antiviral",
-    "type": "/obj/item/bee_treatment/antiviral",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-5dde406672d0b1",
     "title": "Book of Gold",
     "type": "/obj/item/book/rogue/secret/xylix",
@@ -24213,41 +23968,6 @@
     "mechanics": 1
   },
   {
-    "id": "item-beed4e26cde6fe",
-    "title": "Raven Mask",
-    "type": "/obj/item/clothing/mask/rat/raven",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-5c4dea21c1d22a",
-    "title": "Captain's Cloak",
-    "type": "/obj/item/clothing/neck/cloak/cap",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-637a6bd603c984",
-    "title": "Chief Medical Officer's Cloak",
-    "type": "/obj/item/clothing/neck/cloak/cmo",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-352ed3e8fc9285",
-    "title": "Head of Personnel's Cloak",
-    "type": "/obj/item/clothing/neck/cloak/hop",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-35e48d32a1f23e",
-    "title": "Head of Security's Cloak",
-    "type": "/obj/item/clothing/neck/cloak/hos",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-82fb18b33ea482",
     "title": "Pet Collar",
     "type": "/obj/item/clothing/neck/petcollar",
@@ -24258,20 +23978,6 @@
     "id": "item-aff6b4e0ccc0e8",
     "title": "Necklace",
     "type": "/obj/item/clothing/neck/roguetown",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-959ad34a23e26d",
-    "title": "Red Scarf",
-    "type": "/obj/item/clothing/neck/scarf/red",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-b84ac21ee9476a",
-    "title": "Black Tie",
-    "type": "/obj/item/clothing/neck/tie/black",
     "status": "empty",
     "mechanics": 0
   },
@@ -24500,13 +24206,6 @@
     "mechanics": 1
   },
   {
-    "id": "item-de7fdfeb29baac",
-    "title": "Hooded Cape",
-    "type": "/obj/item/clothing/cloak/cape/hood",
-    "status": "description",
-    "mechanics": 1
-  },
-  {
     "id": "item-9d5cfcdf86cdd9",
     "title": "Citywatch Cape",
     "type": "/obj/item/clothing/cloak/citywatch",
@@ -24542,37 +24241,9 @@
     "mechanics": 1
   },
   {
-    "id": "item-6dd66cb82d0d1e",
-    "title": "Pig Face",
-    "type": "/obj/item/clothing/mask/pig/cursed",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-e0a3173ad11103",
-    "title": "Jackal Mask",
-    "type": "/obj/item/clothing/mask/rat/jackal",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-0b75a1202b800d",
     "title": "Tribal Mask",
     "type": "/obj/item/clothing/mask/rat/tribal",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-5cfe72a91eb019",
-    "title": "Cyan Scarf",
-    "type": "/obj/item/clothing/neck/scarf/cyan",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-ccd2fe4c234dec",
-    "title": "Pink Scarf",
-    "type": "/obj/item/clothing/neck/scarf/pink",
     "status": "empty",
     "mechanics": 0
   },
@@ -24587,20 +24258,6 @@
     "id": "item-c73813339e667e",
     "title": "Pile of Nails",
     "type": "/obj/item/construction/bundle/nail",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-5a409d0dcb016a",
-    "title": "'Lunae' Morphing Elixir",
-    "type": "/obj/item/enchantingkit/eirensabre",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-e83d000aa3052e",
-    "title": "'Votive Thorns' Morphing Elixir",
-    "type": "/obj/item/enchantingkit/inverserun",
     "status": "description",
     "mechanics": 0
   },
@@ -24675,13 +24332,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-1c0e5563fdbe9f",
-    "title": "Naledic Amythortz",
-    "type": "/obj/item/roguegem/amethyst/naledi",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-0b3d860a264d2e",
     "title": "Steam Shield",
     "type": "/obj/item/rogueweapon/shield/steam",
@@ -24727,13 +24377,6 @@
     "id": "item-da900626c7ee50",
     "title": "Cards",
     "type": "/obj/item/toy/cards/deck/syndicate",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-b6cbed3cb21069",
-    "title": "Targeted Insecticide",
-    "type": "/obj/item/bee_treatment/insecticide",
     "status": "description",
     "mechanics": 0
   },
@@ -24801,27 +24444,6 @@
     "mechanics": 1
   },
   {
-    "id": "item-7857056beb8e65",
-    "title": "Black Scarf",
-    "type": "/obj/item/clothing/neck/scarf/black",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-6942ff4d73250b",
-    "title": "Green Scarf",
-    "type": "/obj/item/clothing/neck/scarf/green",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-6026b5fd16a379",
-    "title": "Zebra Scarf",
-    "type": "/obj/item/clothing/neck/scarf/zebra",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-9de1a3702dc9e3",
     "title": "Stethoscope",
     "type": "/obj/item/clothing/neck/stethoscope",
@@ -24832,13 +24454,6 @@
     "id": "item-65062f4e2c0dd7",
     "title": "Bronze Weddingband",
     "type": "/obj/item/clothing/ring/band/bronze",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-8b8cda3df03ea1",
-    "title": "Fate Weaver",
-    "type": "/obj/item/clothing/ring/fate_weaver",
     "status": "description",
     "mechanics": 0
   },
@@ -24864,16 +24479,16 @@
     "mechanics": 0
   },
   {
-    "id": "item-95a0276b312020",
-    "title": "'Cinis' Morphing Elixir",
-    "type": "/obj/item/enchantingkit/eirensabre2",
+    "id": "item-6a35dab9d5a0ab",
+    "title": "KZ-41 'Last Rites'",
+    "type": "/obj/item/gun/ballistic/heavysniper",
     "status": "description",
     "mechanics": 0
   },
   {
-    "id": "item-6a35dab9d5a0ab",
-    "title": "KZ-41 'Last Rites'",
-    "type": "/obj/item/gun/ballistic/heavysniper",
+    "id": "item-39945b5fca9ca4",
+    "title": "Pocket Sand",
+    "type": "/obj/item/impact_grenade/pocketsand",
     "status": "description",
     "mechanics": 0
   },
@@ -24937,13 +24552,6 @@
     "id": "item-488d052adcd73b",
     "title": "Stielhandgranate",
     "type": "/obj/item/timesoldier/grenade/stick",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-ad3b976188810a",
-    "title": "Bombard Charge (SMK-E)",
-    "type": "/obj/item/cannonball/smoke_emberwine",
     "status": "description",
     "mechanics": 0
   },
@@ -25025,34 +24633,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-fd46a140bc55a2",
-    "title": "Orange Scarf",
-    "type": "/obj/item/clothing/neck/scarf/orange",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-20dbd87b1ec0da",
-    "title": "Purple Scarf",
-    "type": "/obj/item/clothing/neck/scarf/purple",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-332a800a4953e7",
-    "title": "Yellow Scarf",
-    "type": "/obj/item/clothing/neck/scarf/yellow",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-19dc072f29cabb",
-    "title": "Horrible Tie",
-    "type": "/obj/item/clothing/neck/tie/horrible",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "handler-d7242e99240446",
     "title": "Golden Prosthetic",
     "type": "/obj/item/contraption/goldprosthetic",
@@ -25077,6 +24657,27 @@
     "id": "handler-4ad5b032799961",
     "title": "Wood Metalizer",
     "type": "/obj/item/contraption/wood_metalizer",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-4328b7c0ed3663",
+    "title": "Vial of Firstlaw",
+    "type": "/obj/item/matthios_canister/firstlaw",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-56c9171249a738",
+    "title": "Vial of Goodnite Base",
+    "type": "/obj/item/matthios_canister/goodnite",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-44760524f0f51d",
+    "title": "Vial of Warsmith Base",
+    "type": "/obj/item/matthios_canister/warsmith",
     "status": "description",
     "mechanics": 0
   },
@@ -25186,9 +24787,16 @@
     "mechanics": 0
   },
   {
-    "id": "item-4e24e6f4684e14",
-    "title": "PARENT SPHERE",
-    "type": "/obj/item/ammo_casing/caseless/bullet",
+    "id": "item-e6b6b20ed638b0",
+    "title": "Vial of Goodnite",
+    "type": "/obj/item/alchserum/matthios_goodnite",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-2c194dc9ac6f84",
+    "title": "Vial of Warsmith",
+    "type": "/obj/item/alchserum/matthios_warsmith",
     "status": "description",
     "mechanics": 0
   },
@@ -25221,20 +24829,6 @@
     "mechanics": 1
   },
   {
-    "id": "item-7087bf1c280658",
-    "title": "Gold Necklace",
-    "type": "/obj/item/clothing/neck/necklace/dope",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-966c16319f399c",
-    "title": "Loose Tie",
-    "type": "/obj/item/clothing/neck/tie/detective",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-071728643d2cea",
     "title": "Arcane Minister's Signet",
     "type": "/obj/item/clothing/ring/minister/mage",
@@ -25252,6 +24846,13 @@
     "id": "item-f66a2f684bc2b9",
     "title": "Runelock Firearm",
     "type": "/obj/item/gun/ballistic/revolver/rune",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-d6132c24e4ee66",
+    "title": "Vial of Kingswine Base",
+    "type": "/obj/item/matthios_canister/kingswine",
     "status": "description",
     "mechanics": 0
   },
@@ -25417,13 +25018,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-776a44b1511297",
-    "title": "Dark Blue Scarf",
-    "type": "/obj/item/clothing/neck/scarf/darkblue",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-03729eaee8e9be",
     "title": "Guild Minister's Signet",
     "type": "/obj/item/clothing/ring/minister/guild",
@@ -25448,6 +25042,20 @@
     "id": "handler-5cad5cda48dbf8",
     "title": "Essence of Lumber",
     "type": "/obj/item/grown/log/tree/small/essence",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-15b74070251aae",
+    "title": "Vial of Kingsfeast Base",
+    "type": "/obj/item/matthios_canister/kingsfeast",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-8ef6971844b470",
+    "title": "Vial of Lyfestruth Base",
+    "type": "/obj/item/matthios_canister/lyfestruth",
     "status": "description",
     "mechanics": 0
   },
@@ -25483,6 +25091,13 @@
     "id": "handler-e80c52b33ddbc0",
     "title": "Zweihander",
     "type": "/obj/item/rogueweapon/greatsword/grenz",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-89fc5713911a25",
+    "title": "DRAKKYRMAW",
+    "type": "/obj/item/rogueweapon/katar/drakkyrmaw",
     "status": "description",
     "mechanics": 0
   },
@@ -25529,6 +25144,20 @@
     "mechanics": 0
   },
   {
+    "id": "item-5e9562ffd51f9f",
+    "title": "Vial of Kingsblood",
+    "type": "/obj/item/alchserum/matthios_kingsblood",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-3e4c62d480984d",
+    "title": "Vial of Lyfestruth",
+    "type": "/obj/item/alchserum/matthios_lyfestruth",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-5be510e33c3b0b",
     "title": "Fancy Porcelain Vase",
     "type": "/obj/item/carvedgem/porcelain/fancyvase",
@@ -25564,20 +25193,6 @@
     "mechanics": 1
   },
   {
-    "id": "item-79596fa60bb874",
-    "title": "Zybantine Magos Hat",
-    "type": "/obj/item/clothing/head/roguetown/jafar",
-    "status": "description",
-    "mechanics": 1
-  },
-  {
-    "id": "item-87b28d484186f4",
-    "title": "Premium Cigar",
-    "type": "/obj/item/clothing/mask/cigarette/cigar",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-45f2fb0132b5d9",
     "title": "Jester Mask",
     "type": "/obj/item/clothing/mask/rogue/xylixmask",
@@ -25589,13 +25204,6 @@
     "title": "Amulet of Appraisal",
     "type": "/obj/item/clothing/neck/roguetown/horus",
     "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-3209f8fade1ca7",
-    "title": "Christmas Scarf",
-    "type": "/obj/item/clothing/neck/scarf/christmas",
-    "status": "empty",
     "mechanics": 0
   },
   {
@@ -25665,13 +25273,6 @@
     "id": "handler-028bad89cb888e",
     "title": "Elvish Curveblade",
     "type": "/obj/item/rogueweapon/greatsword/elvish",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "handler-dbf8b6e4841b35",
-    "title": "Silver Greatsword",
-    "type": "/obj/item/rogueweapon/greatsword/silver",
     "status": "description",
     "mechanics": 0
   },
@@ -25837,13 +25438,6 @@
     "mechanics": 1
   },
   {
-    "id": "item-539d8705355188",
-    "title": "Serpent Crown",
-    "type": "/obj/item/clothing/head/roguetown/reqhat",
-    "status": "empty",
-    "mechanics": 1
-  },
-  {
     "id": "item-455187fe1da36f",
     "title": "Sultan's Turban",
     "type": "/obj/item/clothing/head/roguetown/sultan",
@@ -25921,16 +25515,16 @@
     "mechanics": 0
   },
   {
-    "id": "handler-9d68f8c88600c2",
-    "title": "Enduring Mace",
-    "type": "/obj/item/rogueweapon/mace/goden/psy/old",
+    "id": "handler-8c42172bc88147",
+    "title": "Hefty Tome of Psydon",
+    "type": "/obj/item/rogueweapon/mace/cudgel/psyble",
     "status": "description",
     "mechanics": 0
   },
   {
-    "id": "handler-1d58c23cc26d7c",
-    "title": "Iron Assegai",
-    "type": "/obj/item/rogueweapon/spear/assegai/iron",
+    "id": "handler-9d68f8c88600c2",
+    "title": "Enduring Mace",
+    "type": "/obj/item/rogueweapon/mace/goden/psy/old",
     "status": "description",
     "mechanics": 0
   },
@@ -25959,13 +25553,6 @@
     "id": "handler-e542547e3a66b5",
     "title": "Stalker Falx",
     "type": "/obj/item/rogueweapon/sword/falx/stalker",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "handler-fbdbf74e29515c",
-    "title": "Eclipsum Sword",
-    "type": "/obj/item/rogueweapon/sword/long/holysee",
     "status": "description",
     "mechanics": 0
   },
@@ -26030,13 +25617,6 @@
     "title": "Cook Hat",
     "type": "/obj/item/clothing/head/roguetown/cookhat",
     "status": "description",
-    "mechanics": 1
-  },
-  {
-    "id": "item-593a5c6553b48b",
-    "title": "Flat Hat",
-    "type": "/obj/item/clothing/head/roguetown/flathat",
-    "status": "empty",
     "mechanics": 1
   },
   {
@@ -26131,13 +25711,6 @@
     "mechanics": 0
   },
   {
-    "id": "handler-fb43817105c479",
-    "title": "Blessed Depthseeker",
-    "type": "/obj/item/rogueweapon/fishspear/depthseek",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-49493edbf4b957",
     "title": "Otherworldly Axe",
     "type": "/obj/item/rogueweapon/greataxe/dreamscape",
@@ -26169,6 +25742,13 @@
     "id": "handler-a3ce041ca18156",
     "title": "Deep Duke's Staff",
     "type": "/obj/item/rogueweapon/mace/goden/deepduke",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-f92b3ebec2a5a8",
+    "title": "L'Melisende",
+    "type": "/obj/item/rogueweapon/mace/maul/grand/psy",
     "status": "description",
     "mechanics": 0
   },
@@ -26215,6 +25795,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-b220a75ff7dd1a",
+    "title": "Emancipator",
+    "type": "/obj/item/rogueweapon/sword/long/matthios",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-0822b5a2995b50",
     "title": "Rapier Di Aliseo",
     "type": "/obj/item/rogueweapon/sword/rapier/aliseo",
@@ -26240,13 +25827,6 @@
     "title": "Bag of Farkle Dice",
     "type": "/obj/item/storage/pill_bottle/dice/farkle",
     "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-c97989ee6feb49",
-    "title": "Lesser Scroll of Teleportation",
-    "type": "/obj/item/teleportation_scroll/apprentice",
-    "status": "empty",
     "mechanics": 0
   },
   {
@@ -26276,13 +25856,6 @@
     "type": "/obj/item/clothing/cloak/templar/undivided",
     "status": "description",
     "mechanics": 1
-  },
-  {
-    "id": "item-bfc583757c3444",
-    "title": "Blind Personnel Blindfold",
-    "type": "/obj/item/clothing/glasses/blindfold/white",
-    "status": "empty",
-    "mechanics": 0
   },
   {
     "id": "item-9ecb5cf8584445",
@@ -26383,13 +25956,6 @@
     "mechanics": 0
   },
   {
-    "id": "handler-9c3dcf82c8a428",
-    "title": "Elven Kriegsmesser",
-    "type": "/obj/item/rogueweapon/greatsword/elfgsword",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-e29aba9da76dc1",
     "title": "Silver-decorated Scabbard",
     "type": "/obj/item/rogueweapon/scabbard/sword/noble",
@@ -26421,6 +25987,13 @@
     "id": "handler-168b83fccf4147",
     "title": "Cup-hilt Rapier",
     "type": "/obj/item/rogueweapon/sword/rapier/vaquero",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-3319a8a2f8fbbd",
+    "title": "Dragon Claw",
+    "type": "/obj/item/rogueweapon/twilight_dragon_claw",
     "status": "description",
     "mechanics": 0
   },
@@ -26775,13 +26348,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-2fc38b1841f315",
-    "title": "Seed of Zizo",
-    "type": "/obj/item/necro_relics/necro_crystal/cultist",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-ce09c9718b8822",
     "title": "Gold Bowl",
     "type": "/obj/item/reagent_containers/glass/bowl/gold",
@@ -26880,13 +26446,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-e9eba970b949b9",
-    "title": "Tomb of the Paperwork Employee",
-    "type": "/obj/item/clothing/accessory/medal/gold/ordom",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-28a74f81939e97",
     "title": "Vanguard Cloak",
     "type": "/obj/item/clothing/cloak/shadowcloak/vanguard",
@@ -26954,20 +26513,6 @@
     "title": "Fencing Guard",
     "type": "/obj/item/clothing/neck/roguetown/fencerguard",
     "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-8adb6534f7dcdf",
-    "title": "Zybantine Magos Robes",
-    "type": "/obj/item/clothing/suit/roguetown/shirt/jafar",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-6bf598f7d9b347",
-    "title": "Tights",
-    "type": "/obj/item/clothing/under/roguetown/tights/red",
-    "status": "description",
     "mechanics": 0
   },
   {
@@ -27041,9 +26586,9 @@
     "mechanics": 0
   },
   {
-    "id": "handler-23195a26694cc0",
-    "title": "Debug Long Dolabra",
-    "type": "/obj/item/rogueweapon/pick/woodcutter/dolabra",
+    "id": "handler-4f843c469ab852",
+    "title": "Psydonic Flanged Mace",
+    "type": "/obj/item/rogueweapon/mace/cudgel/flanged/psy",
     "status": "description",
     "mechanics": 0
   },
@@ -27058,6 +26603,13 @@
     "id": "handler-0701336cb96c69",
     "title": "Avantyne Darkshield",
     "type": "/obj/item/rogueweapon/shield/tower/metal/zizo",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-55457f7453e43a",
+    "title": "People's Banner",
+    "type": "/obj/item/rogueweapon/spear/matthios_standard",
     "status": "description",
     "mechanics": 0
   },
@@ -27153,27 +26705,6 @@
     "mechanics": 1
   },
   {
-    "id": "item-b009f96fd20c6b",
-    "title": "Cohiba Robusto Cigar",
-    "type": "/obj/item/clothing/mask/cigarette/cigar/cohiba",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-c63d5f7175a1cb",
-    "title": "Premium Havanian Cigar",
-    "type": "/obj/item/clothing/mask/cigarette/cigar/havana",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
-    "id": "item-67272a105b2735",
-    "title": "Corn Cob Pipe",
-    "type": "/obj/item/clothing/mask/cigarette/pipe/cobpipe",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-91d23c41cb2149",
     "title": "Westman Pipe",
     "type": "/obj/item/clothing/mask/cigarette/pipe/westman",
@@ -27198,13 +26729,6 @@
     "id": "item-9aae1ddfccaa68",
     "title": "Shhig Zig",
     "type": "/obj/item/clothing/mask/cigarette/rollie/shhig",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-5cfb0ce47e481d",
-    "title": "Arbiter Hood",
-    "type": "/obj/item/clothing/mask/rogue/sack/psy/arbiter",
     "status": "description",
     "mechanics": 0
   },
@@ -27254,6 +26778,13 @@
     "id": "item-902745d7097c44",
     "title": "Sultans Robes",
     "type": "/obj/item/clothing/suit/roguetown/shirt/sultan",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-45c25c1b979990",
+    "title": "Tights",
+    "type": "/obj/item/clothing/under/roguetown/tights/lord",
     "status": "description",
     "mechanics": 0
   },
@@ -27359,13 +26890,6 @@
     "id": "item-27228d06c071c1",
     "title": "Blessed Forrester Cloak",
     "type": "/obj/item/clothing/cloak/forrestercloak/blessed",
-    "status": "description",
-    "mechanics": 1
-  },
-  {
-    "id": "item-93449e08e493a5",
-    "title": "Captain's Tabard",
-    "type": "/obj/item/clothing/cloak/tabard/retinue/captain",
     "status": "description",
     "mechanics": 1
   },
@@ -27643,25 +27167,11 @@
     "mechanics": 0
   },
   {
-    "id": "handler-ed8ad6209a2e7a",
-    "title": "Arbiter Mask",
-    "type": "/obj/item/clothing/head/roguetown/helmet/arbiter",
-    "status": "description",
-    "mechanics": 1
-  },
-  {
     "id": "item-ae101e0bfeef6a",
     "title": "Soft-sided Papakha",
     "type": "/obj/item/clothing/head/roguetown/loadoutpapakha",
     "status": "empty",
     "mechanics": 1
-  },
-  {
-    "id": "item-99e240789da50a",
-    "title": "Tarnished Golden Halfmask",
-    "type": "/obj/item/clothing/mask/rogue/lordmask/tarnished",
-    "status": "description",
-    "mechanics": 0
   },
   {
     "id": "item-331380c7cfdb1b",
@@ -27762,13 +27272,6 @@
     "mechanics": 0
   },
   {
-    "id": "handler-6e0fa524a5aa4a",
-    "title": "Fusil",
-    "type": "/obj/item/gun/ballistic/firearm/flintgonne/fusil",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-1e8ef5781c3ebc",
     "title": "Porcelain Teacup",
     "type": "/obj/item/reagent_containers/glass/cup/porcelain",
@@ -27786,6 +27289,13 @@
     "id": "handler-8f80d261d3a211",
     "title": "'De Tace'",
     "type": "/obj/item/rogueweapon/huntingknife/idagger/dtace",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-2689d7538d8d10",
+    "title": "Sharpened Stake",
+    "type": "/obj/item/rogueweapon/huntingknife/idagger/stake",
     "status": "description",
     "mechanics": 0
   },
@@ -27944,6 +27454,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-c73850c17ef122",
+    "title": "Gilded Spectacles",
+    "type": "/obj/item/clothing/mask/rogue/spectacles/matthios",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-f7bb03b94d0536",
     "title": "Castifico Collar",
     "type": "/obj/item/clothing/neck/roguetown/collar/prisoner",
@@ -28049,6 +27566,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-33e71b4e6d51c6",
+    "title": "Gilded Lockpick",
+    "type": "/obj/item/melee/touch_attack/lesserknock/matthios",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-088ed6051dd084",
     "title": "Temporary Moth Clothing Snack Item",
     "type": "/obj/item/reagent_containers/food/snacks/clothing",
@@ -28073,6 +27597,13 @@
     "id": "handler-b77aa287268453",
     "title": "Parrying Dagger",
     "type": "/obj/item/rogueweapon/huntingknife/idagger/virtue",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-263b0f5fb607f9",
+    "title": "Enduring Flanged Mace",
+    "type": "/obj/item/rogueweapon/mace/cudgel/flanged/psy/old",
     "status": "description",
     "mechanics": 0
   },
@@ -28182,13 +27713,6 @@
     "mechanics": 0
   },
   {
-    "id": "handler-1ad335d3e56d0b",
-    "title": "Royal Golden Gorget",
-    "type": "/obj/item/clothing/neck/roguetown/gorget/gold/king",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "equipment-feccc404eb618a",
     "title": "Amulet of Astrata",
     "type": "/obj/item/clothing/neck/roguetown/psicross/astrata",
@@ -28224,6 +27748,13 @@
     "mechanics": 3
   },
   {
+    "id": "item-9e4a7178123303",
+    "title": "Leather Bracers",
+    "type": "/obj/item/clothing/wrists/roguetown/sheathebracers",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "item-4e8aab4b386dd2",
     "title": "Golgatha",
     "type": "/obj/item/flashlight/flare/torch/lantern/psycenser",
@@ -28245,16 +27776,16 @@
     "mechanics": 0
   },
   {
-    "id": "item-57b769d927313d",
-    "title": "Gold-stained Xinyi Scabbard",
-    "type": "/obj/item/rogueweapon/scabbard/sword/kazengun/gold",
+    "id": "handler-86aecf72614245",
+    "title": "Drow Aruval",
+    "type": "/obj/item/rogueweapon/sword/long/rhomphaia/stalker",
     "status": "description",
     "mechanics": 0
   },
   {
-    "id": "handler-86aecf72614245",
-    "title": "Drow Aruval",
-    "type": "/obj/item/rogueweapon/sword/long/rhomphaia/stalker",
+    "id": "item-6cd31f07a59e40",
+    "title": "Smuggling Bag",
+    "type": "/obj/item/storage/backpack/rogue/backpack/matthios",
     "status": "description",
     "mechanics": 0
   },
@@ -28273,25 +27804,11 @@
     "mechanics": 0
   },
   {
-    "id": "item-e2013906f92b5a",
-    "title": "PARENT RUNELOCK SPHERE",
-    "type": "/obj/item/ammo_casing/caseless/bullet/lead/runelock",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-19d4f27055d0ec",
     "title": "Lux Bolt",
     "type": "/obj/item/ammo_casing/caseless/rogue/heavy_bolt/lux",
     "status": "description",
     "mechanics": 2
-  },
-  {
-    "id": "item-c9b441b18102c9",
-    "title": "Generic Carved Gem Circlet",
-    "type": "/obj/item/clothing/head/roguetown/circlet/carvedgem",
-    "status": "description",
-    "mechanics": 1
   },
   {
     "id": "item-df733ed170ea1e",
@@ -28392,6 +27909,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-e184fe2c75b743",
+    "title": "Blacksteeled Bracers",
+    "type": "/obj/item/clothing/wrists/roguetown/bracers/arbiter",
+    "status": "description",
+    "mechanics": 3
+  },
+  {
     "id": "handler-5181cd54945463",
     "title": "Vicious Bracers",
     "type": "/obj/item/clothing/wrists/roguetown/bracers/graggar",
@@ -28430,13 +27954,6 @@
     "id": "handler-917c170bd7d209",
     "title": "Ruma Hwando",
     "type": "/obj/item/rogueweapon/sword/sabre/mulyeog/rumahench",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-bfccf610a5dae7",
-    "title": "Pouch-fitted Cloth Sash",
-    "type": "/obj/item/storage/belt/rogue/leather/cloth/upgraded",
     "status": "description",
     "mechanics": 0
   },
@@ -28497,13 +28014,6 @@
     "mechanics": 1
   },
   {
-    "id": "handler-43521e3214f2a4",
-    "title": "Symbol of Avarice",
-    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/mimic",
-    "status": "description",
-    "mechanics": 1
-  },
-  {
     "id": "handler-f0157568b45d47",
     "title": "Nomad Helmet",
     "type": "/obj/item/clothing/head/roguetown/helmet/nomadhelmet",
@@ -28535,13 +28045,6 @@
     "id": "handler-92a42b2d115ee5",
     "title": "Vicious Jawmask",
     "type": "/obj/item/clothing/mask/rogue/facemask/steel/graggar",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-67bb468bec8a72",
-    "title": "Naledian Runed Mask",
-    "type": "/obj/item/clothing/mask/rogue/lordmask/naledi/lesser",
     "status": "description",
     "mechanics": 0
   },
@@ -28602,13 +28105,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-f028717bff8e3c",
-    "title": "Abstract Emote Skin",
-    "type": "/obj/item/clothing/suit/roguetown/armor/manual/emote",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "handler-5ef1b43e378496",
     "title": "Baothan Cuirass",
     "type": "/obj/item/clothing/suit/roguetown/armor/plate/baotha",
@@ -28658,6 +28154,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-02f4668ab60a7a",
+    "title": "Gilded Bracers",
+    "type": "/obj/item/clothing/wrists/roguetown/bracers/matthios",
+    "status": "description",
+    "mechanics": 3
+  },
+  {
     "id": "item-e41e73578e2371",
     "title": "Psy-do-lamptern",
     "type": "/obj/item/flashlight/flare/torch/lantern/pumpkin/psy",
@@ -28668,13 +28171,6 @@
     "id": "item-e311702b5ffaf1",
     "title": "Tennite Pumpkin Lamptern",
     "type": "/obj/item/flashlight/flare/torch/lantern/pumpkin/ten",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "handler-9bd149f2608459",
-    "title": "Generic Fruit",
-    "type": "/obj/item/reagent_containers/food/snacks/grown/fruit",
     "status": "description",
     "mechanics": 0
   },
@@ -28698,13 +28194,6 @@
     "type": "/obj/item/reagent_containers/glass/bucket/pot/carved",
     "status": "description",
     "mechanics": 6
-  },
-  {
-    "id": "item-fd6cca41e2f989",
-    "title": "Pewter Goblet",
-    "type": "/obj/item/reagent_containers/glass/cup/silver/pewter",
-    "status": "description",
-    "mechanics": 2
   },
   {
     "id": "handler-85a4f31e39183d",
@@ -28775,6 +28264,13 @@
     "type": "/obj/item/rogueweapon/whip/urumi/silver/psydonic/old",
     "status": "description",
     "mechanics": 0
+  },
+  {
+    "id": "item-4af631551f26c5",
+    "title": "Siegestake",
+    "type": "/obj/item/ammo_casing/caseless/rogue/heavy_bolt/stake",
+    "status": "description",
+    "mechanics": 2
   },
   {
     "id": "item-e62b8858421e70",
@@ -28903,13 +28399,6 @@
     "mechanics": 0
   },
   {
-    "id": "handler-195965bf639abf",
-    "title": "Royal Golden Bracers",
-    "type": "/obj/item/clothing/wrists/roguetown/bracers/gold/king",
-    "status": "description",
-    "mechanics": 3
-  },
-  {
     "id": "handler-7fb70bb8c229f4",
     "title": "Psydonic Thorns",
     "type": "/obj/item/clothing/wrists/roguetown/bracers/psythorns",
@@ -29001,6 +28490,20 @@
     "mechanics": 0
   },
   {
+    "id": "item-5f725948b31d40",
+    "title": "Otavan Short Satchel",
+    "type": "/obj/item/storage/backpack/rogue/satchel/otavan/short",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-b6e0f6fb1c964f",
+    "title": "Heavy Silver Bolt",
+    "type": "/obj/item/ammo_casing/caseless/rogue/heavy_bolt/silver",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
     "id": "handler-8a43147d8779c4",
     "title": "Captain's Helmet",
     "type": "/obj/item/clothing/head/roguetown/helmet/heavy/captain",
@@ -29025,13 +28528,6 @@
     "id": "handler-a6022071ad02cc",
     "title": "Janissary Helmet",
     "type": "/obj/item/clothing/head/roguetown/helmet/janissaryhelm",
-    "status": "description",
-    "mechanics": 1
-  },
-  {
-    "id": "item-3cc2d7daf894f3",
-    "title": "Lucky Tricorn",
-    "type": "/obj/item/clothing/head/roguetown/helmet/tricorn/lucky",
     "status": "description",
     "mechanics": 1
   },
@@ -29099,13 +28595,6 @@
     "mechanics": 1
   },
   {
-    "id": "item-d9b403fb3d6a22",
-    "title": "Abstract Resting Skin",
-    "type": "/obj/item/clothing/suit/roguetown/armor/manual/resting",
-    "status": "description",
-    "mechanics": 1
-  },
-  {
     "id": "item-9d3a961ce49017",
     "title": "Grenzelhoftian Mages Vest",
     "type": "/obj/item/clothing/suit/roguetown/shirt/robe/sofiavest",
@@ -29151,13 +28640,6 @@
     "id": "item-8328e468ef401e",
     "title": "Martyr Axe",
     "type": "/obj/item/rogueweapon/greataxe/steel/doublehead/martyr",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "handler-c0dd8aaeb79b1c",
-    "title": "Forgefiend Flamberge",
-    "type": "/obj/item/rogueweapon/greatsword/grenz/flamberge/malum",
     "status": "description",
     "mechanics": 0
   },
@@ -29477,13 +28959,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-331c69504ab5a2",
-    "title": "Staff of the Serpent",
-    "type": "/obj/item/rogueweapon/woodstaff/riddle_of_steel/serpent",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-68f66c2ad09166",
     "title": "Fancy Gold Belt",
     "type": "/obj/item/storage/belt/rogue/leather/plaquegold/steward",
@@ -29519,13 +28994,6 @@
     "mechanics": 1
   },
   {
-    "id": "handler-50c211474a25bb",
-    "title": "Blacksteel Helmet",
-    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/blkknight",
-    "status": "description",
-    "mechanics": 1
-  },
-  {
     "id": "item-354ec70e99d806",
     "title": "Chapeau a Naled",
     "type": "/obj/item/clothing/head/roguetown/helmet/leather/chapeau",
@@ -29543,13 +29011,6 @@
     "id": "handler-074d4488f62a4c",
     "title": "Darkened Steel Boots",
     "type": "/obj/item/clothing/shoes/roguetown/boots/armor/blkknight",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "handler-428fba380ab1cf",
-    "title": "Royal Golden Greaves",
-    "type": "/obj/item/clothing/shoes/roguetown/boots/armor/gold/king",
     "status": "description",
     "mechanics": 0
   },
@@ -30422,6 +29883,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-eae2b9bbc43a9f",
+    "title": "Silver-tipped Siegestake",
+    "type": "/obj/item/ammo_casing/caseless/rogue/heavy_bolt/stake_silver",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
     "id": "item-bfd01c59e3529f",
     "title": "Light Leather Spaulders",
     "type": "/obj/item/clothing/cloak/volfmantle/shoulderpad/lightleather",
@@ -30432,13 +29900,6 @@
     "id": "handler-4e077b2fd329a7",
     "title": "Voltic Contraption Gauntlets",
     "type": "/obj/item/clothing/gloves/roguetown/chain/contraption/voltic",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-2fd021021a6691",
-    "title": "Arbiter Gloves",
-    "type": "/obj/item/clothing/gloves/roguetown/otavan/psygloves/arbiter",
     "status": "description",
     "mechanics": 0
   },
@@ -30479,7 +29940,7 @@
   },
   {
     "id": "handler-5d12786a8897de",
-    "title": "Inquisitorial Ordinator's Helmet",
+    "title": "Ordinator's Blessed Froggemund",
     "type": "/obj/item/clothing/head/roguetown/helmet/heavy/ordinatorhelm",
     "status": "description",
     "mechanics": 1
@@ -30968,6 +30429,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-dc3bd84fd9f97c",
+    "title": "Arbiter Vestments",
+    "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/arbiter",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-bfa0b58d2633d5",
     "title": "Padded Caftan",
     "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/chargah",
@@ -31015,20 +30483,6 @@
     "type": "/obj/item/clothing/suit/roguetown/armor/plate/half/iron/goblin",
     "status": "description",
     "mechanics": 0
-  },
-  {
-    "id": "item-35d78cb85c375d",
-    "title": "Heavy Trousers",
-    "type": "/obj/item/clothing/under/roguetown/heavy_leather_pants/arbiter",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "handler-f8d18bef365d38",
-    "title": "Munition Crossbow",
-    "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow/iron",
-    "status": "description",
-    "mechanics": 2
   },
   {
     "id": "handler-5fdc9bf93c7f8e",
@@ -31234,13 +30688,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-0df757d9d517bd",
-    "title": "Cerulite Teapot",
-    "type": "/obj/item/reagent_containers/glass/bucket/pot/carved/teapotturq",
-    "status": "description",
-    "mechanics": 6
-  },
-  {
     "id": "item-20de602716b182",
     "title": "Individiual Aid Satchel",
     "type": "/obj/item/storage/backpack/rogue/satchel/short/timesoldier_ifak",
@@ -31281,6 +30728,13 @@
     "type": "/obj/item/clothing/head/roguetown/helmet/sallet/warden/rat/melee",
     "status": "description",
     "mechanics": 1
+  },
+  {
+    "id": "handler-483684e6fcf6d8",
+    "title": "Gilded Chain Mantle",
+    "type": "/obj/item/clothing/neck/roguetown/chaincoif/chainmantle/matthios",
+    "status": "description",
+    "mechanics": 0
   },
   {
     "id": "item-7be0a21ec48ec5",
@@ -31563,9 +31017,16 @@
     "mechanics": 0
   },
   {
-    "id": "item-423a2c5dff4ea5",
-    "title": "Arbiter Gambeson",
-    "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/inq/arbiter",
+    "id": "item-4dca102e16f0c4",
+    "title": "Ornate Amulet of Matthios",
+    "type": "/obj/item/clothing/neck/roguetown/psicross/inhumen/matthios/gilded",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-aaf591245772ae",
+    "title": "Gilded Hauberk",
+    "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/matthios",
     "status": "description",
     "mechanics": 0
   },
@@ -31661,13 +31122,6 @@
     "mechanics": 1
   },
   {
-    "id": "handler-c4aa93aef544a6",
-    "title": "Arbiter Brigandine",
-    "type": "/obj/item/clothing/suit/roguetown/armor/plate/scale/inqcoat/arbiter",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "handler-121dd518a55fc1",
     "title": "Armored Inquisitorial Duster",
     "type": "/obj/item/clothing/suit/roguetown/armor/plate/scale/inqcoat/armored",
@@ -31687,13 +31141,6 @@
     "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/rat/fried",
     "status": "description",
     "mechanics": 8
-  },
-  {
-    "id": "item-673422d412100e",
-    "title": "Silver Tankard",
-    "type": "/obj/item/reagent_containers/glass/bucket/pot/kettle/tankard/silver",
-    "status": "description",
-    "mechanics": 6
   },
   {
     "id": "item-0c25c69cf3bcd0",
@@ -31755,13 +31202,6 @@
     "id": "handler-6ef5682ca11ae1",
     "title": "Ferentian Ration Can",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/timesoldier/ferenchow",
-    "status": "description",
-    "mechanics": 6
-  },
-  {
-    "id": "item-eb6c15e0939536",
-    "title": "Fancy Porcelain Teapot",
-    "type": "/obj/item/reagent_containers/glass/bucket/pot/teapot/porcelain/fancy",
     "status": "description",
     "mechanics": 6
   },
@@ -31976,13 +31416,6 @@
     "mechanics": 0
   },
   {
-    "id": "handler-d62d85593daa32",
-    "title": "Ancient Siegebow",
-    "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow/heavy/ancient",
-    "status": "description",
-    "mechanics": 2
-  },
-  {
     "id": "handler-6fa068037795a2",
     "title": "Royal Venison Ribs",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_w/cooked",
@@ -32000,13 +31433,6 @@
     "id": "handler-e86af2b589bb46",
     "title": "Lemony Sweetglass",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins/sweetglass/lemon",
-    "status": "description",
-    "mechanics": 6
-  },
-  {
-    "id": "handler-0ec645a0fc4a3c",
-    "title": "Blacksteel Tankard",
-    "type": "/obj/item/reagent_containers/glass/bucket/pot/kettle/tankard/blacksteel",
     "status": "description",
     "mechanics": 6
   },
@@ -32039,13 +31465,6 @@
     "mechanics": 6
   },
   {
-    "id": "item-7b8c42f66eea17",
-    "title": "Tooth Necklace",
-    "type": "/obj/item/clothing/neck/roguetown/psicross/inhumen/matthios/gronn/generic",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-aa519cab13bce6",
     "title": "Enduring Chest",
     "type": "/obj/item/clothing/suit/roguetown/armor/manual/tool/needle/chest/disciple",
@@ -32074,6 +31493,13 @@
     "mechanics": 6
   },
   {
+    "id": "item-dbf92f3b10de0f",
+    "title": "Ornate Amulet of Astrata",
+    "type": "/obj/item/clothing/neck/roguetown/psicross/inhumen/matthios/gilded/astrata",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-9959e48d8d1066",
     "title": "Arbalist's Skin",
     "type": "/obj/item/clothing/suit/roguetown/armor/manual/tool/needle/chest/confessor",
@@ -32082,7 +31508,7 @@
   },
   {
     "id": "handler-d80867507df6f3",
-    "title": "Inquisitorial Ordinator's Plate",
+    "title": "Ordinator's Blessed Plate",
     "type": "/obj/item/clothing/suit/roguetown/armor/plate/full/fluted/ornate/ordinator",
     "status": "description",
     "mechanics": 0
@@ -32151,9 +31577,16 @@
     "mechanics": 1
   },
   {
-    "id": "handler-51007d6ed507c6",
-    "title": "Decrepit Plate-and-maille",
-    "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/heavy/ancient/decrepit",
+    "id": "item-367970d8b874f9",
+    "title": "Dragon's Skin",
+    "type": "/obj/item/clothing/suit/roguetown/armor/manual/tool/needle/body/goldenserpent",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-805803cd76b967",
+    "title": "Draconic Scales",
+    "type": "/obj/item/clothing/suit/roguetown/armor/regenerating/skin/twilight_dragon_skin",
     "status": "description",
     "mechanics": 0
   },

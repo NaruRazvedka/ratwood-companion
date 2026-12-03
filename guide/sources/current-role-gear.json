@@ -32,7 +32,7 @@
    "/obj/item/bedroll": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/absolutionist.dm#L86",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/absolutionist.dm#L88",
   "age": {
    "old": [
     {
@@ -122,7 +122,7 @@
    "/obj/item/storage/belt/rogue/pouch/coins/mid": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/arbalist.dm#L49",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/arbalist.dm#L50",
   "age": {}
  },
  "/datum/advclass/archivist": {
@@ -1118,7 +1118,7 @@
    "/obj/item/ritechalk": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/cleric.dm#L789",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/cleric.dm#L791",
   "age": {}
  },
  "/datum/advclass/clerk": {
@@ -1150,7 +1150,7 @@
    "shirt": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/inq",
    "backl": "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow/slurbow",
    "cloak": "/obj/item/storage/backpack/rogue/satchel/beltpack",
-   "wrists": "/obj/item/clothing/neck/roguetown/psicross/silver",
+   "wrists": "/obj/item/clothing/wrists/roguetown/sheathebracers",
    "gloves": "/obj/item/clothing/gloves/roguetown/otavan/psygloves",
    "neck": "/obj/item/clothing/neck/roguetown/gorget",
    "backr": "/obj/item/storage/backpack/rogue/satchel/otavan",
@@ -1170,14 +1170,15 @@
    "/obj/item/grapplinghook": 1,
    "/obj/item/paper/inqslip/arrival/ortho": 1,
    "/obj/item/inqhound": 1,
-   "/obj/item/inqscanner": 1
+   "/obj/item/inqscanner": 1,
+   "/obj/item/clothing/neck/roguetown/psicross/silver": 1
   },
   "varies": [
    "beltl",
    "l_hand",
    "r_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/confessor.dm#L51",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/confessor.dm#L52",
   "age": {}
  },
  "/datum/advclass/cook": {
@@ -3380,13 +3381,7 @@
   "gear": {
    "belt": "/obj/item/storage/belt/rogue/leather",
    "pants": "/obj/item/clothing/under/roguetown/trou/leather",
-   "r_hand": "/obj/item/rogueweapon/woodstaff",
-   "shoes": "/obj/item/clothing/shoes/roguetown/shortboots",
-   "cloak": "/obj/item/clothing/cloak/raincloak/furcloak/brown",
-   "armor": "/obj/item/clothing/suit/roguetown/armor/plate",
-   "shirt": "/obj/item/clothing/suit/roguetown/shirt/undershirt/random",
    "backr": "/obj/item/storage/backpack/rogue/satchel",
-   "head": "/obj/item/clothing/head/roguetown/roguehood",
    "id": "/obj/item/mattcoin"
   },
   "pack": {
@@ -3396,10 +3391,18 @@
    "/obj/item/ritechalk": 1
   },
   "varies": [
+   "armor",
    "beltr",
-   "gloves"
+   "cloak",
+   "gloves",
+   "head",
+   "mask",
+   "r_hand",
+   "shirt",
+   "shoes",
+   "wrists"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/Iconoclast.dm#L42",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/Iconoclast.dm#L35",
   "age": {}
  },
  "/datum/advclass/janissary/flagbearer": {
@@ -6234,39 +6237,41 @@
   },
   "pack": {
    "/obj/item/roguekey/inquisition": 1,
-   "/obj/item/paper/inqslip/arrival/adju": 1,
+   "/obj/item/paper/inqslip/arrival/ortho": 1,
    "/obj/item/storage/belt/rogue/pouch/coins/mid": 1,
    "/obj/item/clothing/ring/signet/silver/inqscomm": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/adjudicator.dm#L48",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/adjudicator.dm#L49",
   "age": {}
  },
  "/datum/advclass/puritan/arbiter": {
   "outfit": "/datum/outfit/job/roguetown/puritan/arbiter",
   "gear": {
-   "cloak": "/obj/item/clothing/cloak/cape/inquisitor",
-   "shirt": "/obj/item/clothing/suit/roguetown/shirt/undershirt/arbiter",
-   "belt": "/obj/item/storage/belt/rogue/leather/arbiter",
+   "shirt": "/obj/item/clothing/suit/roguetown/armor/chainmail",
+   "armor": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/arbiter",
+   "belt": "/obj/item/storage/belt/rogue/leather/double",
    "neck": "/obj/item/clothing/neck/roguetown/psicross/silver",
    "shoes": "/obj/item/clothing/shoes/roguetown/boots/otavan/inqboots",
-   "pants": "/obj/item/clothing/under/roguetown/heavy_leather_pants/arbiter",
+   "pants": "/obj/item/clothing/under/roguetown/heavy_leather_pants/otavan",
    "backr": "/obj/item/storage/backpack/rogue/satchel/otavan",
-   "backl": "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow",
-   "beltl": "/obj/item/quiver/bolts",
-   "mask": "/obj/item/clothing/mask/rogue/sack/psy/arbiter",
-   "wrists": "/obj/item/clothing/wrists/roguetown/bracers/jackchain",
+   "beltl": "/obj/item/flashlight/flare/torch/lantern",
+   "mask": "/obj/item/clothing/mask/rogue/facemask/steel/maille/fluted",
+   "head": "/obj/item/clothing/head/roguetown/helmet/blacksteel/psythorns",
+   "wrists": "/obj/item/clothing/wrists/roguetown/bracers/arbiter",
+   "gloves": "/obj/item/clothing/gloves/roguetown/otavan/psygloves",
    "id": "/obj/item/clothing/ring/signet/silver/inqscomm"
   },
   "pack": {
    "/obj/item/storage/keyring/puritan": 1,
    "/obj/item/rogueweapon/huntingknife/idagger/silver/psydagger": 1,
-   "/obj/item/storage/belt/rogue/pouch/coins/rich": 1,
+   "/obj/item/storage/belt/rogue/pouch/coins/veryrich": 1,
    "/obj/item/paper/inqslip/arrival/inq": 1,
-   "/obj/item/rogueweapon/scabbard/sheath": 1
+   "/obj/item/rogueweapon/scabbard/sheath": 1,
+   "/obj/item/scomstone": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm#L51",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm#L76",
   "age": {}
  },
  "/datum/advclass/puritan/inspector": {
@@ -6274,14 +6279,14 @@
   "gear": {
    "shirt": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/inq",
    "neck": "/obj/item/clothing/neck/roguetown/gorget/steel",
+   "cloak": "/obj/item/storage/backpack/rogue/satchel/beltpack",
    "shoes": "/obj/item/clothing/shoes/roguetown/boots/otavan/inqboots",
    "pants": "/obj/item/clothing/under/roguetown/heavy_leather_pants/otavan",
-   "cloak": "/obj/item/storage/backpack/rogue/satchel/beltpack",
    "backr": "/obj/item/storage/backpack/rogue/satchel/otavan",
    "head": "/obj/item/clothing/head/roguetown/inqhat",
    "mask": "/obj/item/clothing/mask/rogue/spectacles/inq/spawnpair",
    "gloves": "/obj/item/clothing/gloves/roguetown/otavan/psygloves",
-   "wrists": "/obj/item/clothing/neck/roguetown/psicross/silver",
+   "wrists": "/obj/item/clothing/wrists/roguetown/sheathebracers",
    "id": "/obj/item/clothing/ring/signet/silver/inqscomm",
    "armor": "/obj/item/clothing/suit/roguetown/armor/plate/scale/inqcoat"
   },
@@ -6295,10 +6300,11 @@
    "/obj/item/grapplinghook": 1,
    "/obj/item/storage/belt/rogue/pouch/coins/rich": 1,
    "/obj/item/paper/inqslip/arrival/inq": 1,
-   "/obj/item/rogueweapon/scabbard/sheath": 1
+   "/obj/item/clothing/ring/signet/silver": 1,
+   "/obj/item/clothing/neck/roguetown/psicross/silver": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L53",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L55",
   "age": {}
  },
  "/datum/advclass/puritan/ordinator": {
@@ -6324,7 +6330,7 @@
    "/obj/item/paper/inqslip/arrival/inq": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm#L46",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm#L47",
   "age": {}
  },
  "/datum/advclass/ranger": {
@@ -9248,7 +9254,7 @@
    "shoes",
    "wrists"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L604",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L605",
   "age": {}
  },
  "/datum/advclass/wretch/heretic/spy": {
@@ -9275,7 +9281,7 @@
    "l_hand",
    "r_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L351",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L352",
   "age": {}
  },
  "/datum/advclass/wretch/heretic_spellblade": {

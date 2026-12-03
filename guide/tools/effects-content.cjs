@@ -5,7 +5,7 @@
 const {revision}=require('./handler-content.cjs');
 const base=`https://github.com/Rotwood-Vale/Ratwood-2.0/blob/${revision}/`;
 const STATS={STR:'Strength',PER:'Perception',INT:'Intelligence',CON:'Constitution',WIL:'Willpower',END:'Endurance',SPD:'Speed',LCK:'Fortune',LUC:'Fortune'};
-const WHEN={on_mob_life:'While it is in you',on_mob_add:'When you drink it',on_mob_metabolize:'When it takes effect',overdose_start:'If you take too much',overdose_process:'If you take too much',reaction_mob:'When it touches you',equipped:'While worn',cast:'When cast',on_cast:'When cast',invoke:'When cast',on_life:'While active'};
+const WHEN={on_mob_life:'While it is in you',on_mob_add:'When you drink it',on_mob_metabolize:'When it takes effect',overdose_start:'If you take too much',overdose_process:'If you take too much',reaction_mob:'When it touches you',equipped:'While worn',cast:'When cast',on_cast:'When cast',invoke:'When cast',on_life:'While active',on_hit:'On hit'};
 const num=n=>+Math.abs(n).toFixed(2);
 const time=v=>{const m=String(v||'').match(/^\(?\s*(\d+(?:\.\d+)?)\s*(SECONDS|MINUTES|HOURS)\s*\)?$/);if(!m)return null;const n=+m[1],u=m[2].toLowerCase();return `${n} ${n===1?u.slice(0,-1):u}`;};
 
@@ -14,14 +14,15 @@ function apply(data,src){
   const statuses=new Map(data.topics.filter(t=>/^\/datum\/status_effect/.test(t.sourceType||'')).map(t=>[t.sourceType,t]));
   const traitName=x=>traits.get(x)?.title||null;
   // a status effect in words: its stats, the traits it adds, and how long it lasts outside a potion
-  const describe=(type,inPotion)=>{
+  const describe=(type,inPotion,passed)=>{
     const info=src.statuses[type]||{},parts=[];
     const stats=Object.entries(info.stats||{}).map(([k,n])=>`${STATS[k]||k} ${n>0?'+':''}${n}`);
     if(stats.length)parts.push(stats.join(', '));
     const added=(src.effects[type]?.on_apply?.traits||[]).map(x=>traitName(x.trait)).filter(Boolean);
     if(added.length)parts.push('gives '+added.join(', '));
     const name=statuses.get(type)?.title;
-    const lasts=time(info.duration);
+    // a time the call passes wins; other arguments (a source, a count) leave the effect's own duration
+    const lasts=time(passed)||time(info.duration);
     // effects with no page of their own still get named, from their code name
     const head=name||(parts.length?'':type.split('/').pop().replace(/_/g,' ').replace(/^./,c=>c.toUpperCase()));
     return `${head}${parts.length?(head?': ':'')+parts.join('; '):''}${inPotion?'':lasts?` for ${lasts}`:''}`;
@@ -29,7 +30,7 @@ function apply(data,src){
   const lines=(proc,row)=>{
     const out=[],some=x=>x.cond?' (sometimes)':'',potion=proc==='on_mob_life';
     const tick=['on_mob_life','overdose_process','on_life'].includes(proc)?' each tick':''; // once-off procs such as a spell cast act a single time
-    for(const s of row.status){const d=describe(s.type,potion);if(d)out.push(d+some(s));}
+    for(const s of row.status){const d=describe(s.type,potion,s.duration);if(d)out.push(d+some(s));}
     for(const d of row.damage){if(!d.amount)continue;out.push(d.kind==='stamina'?`${d.amount<0?'Lowers':'Raises'} fatigue by ${num(d.amount)} ${tick}${some(d)}`:`${d.amount<0?'Heals':'Deals'} ${num(d.amount)} ${d.kind}${tick}${some(d)}`);}
     for(const e of row.energy)out.push(`${e.amount<0?'Drains':'Restores'} ${num(e.amount)} energy${tick}${some(e)}`);
     for(const e of row.stamina)out.push(`${e.amount<0?'Lowers':'Raises'} fatigue by ${num(e.amount)}${tick}${some(e)}`);
@@ -41,7 +42,9 @@ function apply(data,src){
   for(const t of data.topics){
     const own=t.sourceObjectType||t.sourceType;if(!own)continue;
     const type=src.effects[own]?own:src.filled[own];
-    const procs=type&&src.effects[type];if(!procs)continue;
+    // a projectile spell's hit lives on its projectile, or the nearest parent that defines on_hit
+    let shot=t.projectileType;while(shot&&!src.effects[shot]?.on_hit)shot=shot.replace(/\/[^/]+$/,'').replace(/^\/obj\/projectile$/,'');
+    const procs=(type||shot)&&{...(type&&src.effects[type]),...(shot&&{on_hit:src.effects[shot].on_hit})};if(!procs)continue;
     const handWritten=(t.facts||[]).some(f=>f.label==='Effect while in you');
     const facts=[],links=new Set(),sources=[];
     for(const [proc,row] of Object.entries(procs)){

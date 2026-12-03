@@ -14,7 +14,7 @@ HELP = runpy.run_path(str(ROOT / 'tools/import-preparation-routes.py'))
 ACTION_HELP = runpy.run_path(str(ROOT / 'tools/action-spells.py'))
 
 
-STAT_NAMES = {'STR': 'Strength', 'PER': 'Perception', 'INT': 'Intelligence', 'CON': 'Constitution', 'WIL': 'Willpower', 'SPD': 'Speed', 'LUC': 'Fortune', 'END': 'Endurance'}
+STAT_NAMES = {'STR': 'Strength', 'PER': 'Perception', 'INT': 'Intelligence', 'CON': 'Constitution', 'WIL': 'Willpower', 'SPD': 'Speed', 'LUC': 'Fortune', 'LCK': 'Fortune', 'END': 'Endurance'}
 
 
 def duration_text(value):

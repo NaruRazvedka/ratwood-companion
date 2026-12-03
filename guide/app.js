@@ -171,7 +171,7 @@
   const comparable=t=>t.section==='items'&&['weapon','armor'].includes(core.itemSummary(t).primary)&&(t.itemProperties?.useCases||[]).length;
   function actionsHTML(t,compact){
     const report=`https://github.com/NaruRazvedka/ratwood-companion/issues/new?title=${encodeURIComponent('Mistake in '+t.title)}&body=${encodeURIComponent(`Entry: ${t.title} (${t.id})\n\nWhat is wrong:\n\nWhat the game does instead (a source link helps):\n`)}`;
-    return `<div class="entry-actions">${!compact?`<button class="float-article" data-float="${esc(t.id)}">↗ Float this entry</button>`:''}<button data-copy-link="${esc(t.id)}">Copy link</button>${t.section==='items'&&core.recipeRoutes(t).length?`<button data-copy-recipe="${esc(t.id)}">Copy recipe</button>`:''}${comparable(t)?`<button data-compare="${esc(t.id)}" aria-pressed="${compared.includes(t.id)}">${compared.includes(t.id)?'Comparing':'Compare'}</button>`:''}<a class="report-link" href="${esc(report)}" target="_blank" rel="noopener noreferrer">Report a mistake ↗</a></div>`;
+    return `<div class="entry-actions">${!compact?`<button class="float-article" data-float="${esc(t.id)}">↗ Float this entry</button>`:''}<button data-copy-link="${esc(t.id)}">Copy link</button>${t.section==='items'&&core.recipeRoutes(t).length?`<button data-copy-recipe="${esc(t.id)}">Copy recipe</button>`:''}${comparable(t)?`<button data-compare="${esc(t.id)}" aria-pressed="${compared.includes(t.id)}">${compared.includes(t.id)?'Comparing':'Compare'}</button>`:''}${t.mapFind?mapButton(t.mapFind):''}<a class="report-link" href="${esc(report)}" target="_blank" rel="noopener noreferrer">Report a mistake ↗</a></div>`;
   }
   function compareHTML(){
     const topics=compared.map(id=>byId.get(id)).filter(Boolean),rows=topics.map(t=>core.itemSummary(t).facts);
@@ -203,7 +203,9 @@
   // renamed entries keep their old name as an alias, so links written with it still resolve
   for(const t of topics)for(const a of t.aliases||[])if(!byTitle.has(String(a).toLowerCase()))byTitle.set(String(a).toLowerCase(),t.id);
   const guideLinks=names=>{const ids=(names||[]).map(n=>byTitle.get(n.toLowerCase())).filter(Boolean);return ids.length?`<div class="chips guide-links">${ids.map(id=>chipHTML(byId.get(id))).join('')}</div>`:'';};
-  function sectionsHTML(sections,anchors=false){return (sections||[]).map((s,i)=>s.collapsed?`<details class="guide-section reference-notes"><summary>${esc(s.title)} (${(s.facts||[]).length})</summary>${factsHTML(s.facts)}</details>`:`<section class="guide-section"${anchors?` id="part-${i}"`:''}><h2>${esc(s.title)}</h2>${s.text&&s.steps?.length?'':s.text?`<p>${esc(s.text)}</p>`:''}${(s.paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${writtenSteps(s.steps)}${s.text&&s.steps?.length?`<p>${esc(s.text)}</p>`:''}${factsHTML(s.facts)}${guideLinks(s.links)}</section>`).join('');}
+  // one small button per thing the map can show; the map opens on it
+  const mapButton=name=>`<a class="map-button" href="../map/#find/${encodeURIComponent(name)}" title="Show on the map" aria-label="Show on the map"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" fill-rule="evenodd" d="M1 2h5v11h-5zm1 1v9h3v-9zM6 4h5v11h-5zm1 1v9h3v-9zM11 2h4v11h-4zm1 1v9h2v-9z"/><path fill="currentColor" opacity=".45" d="M7 5h3v9h-3z"/></svg></a>`;
+  function sectionsHTML(sections,anchors=false){return (sections||[]).map((s,i)=>s.collapsed?`<details class="guide-section reference-notes"><summary>${esc(s.title)} (${(s.facts||[]).length})</summary>${factsHTML(s.facts)}</details>`:`<section class="guide-section"${anchors?` id="part-${i}"`:''}><h2>${esc(s.title)}</h2>${s.text&&s.steps?.length?'':s.text?`<p>${esc(s.text)}</p>`:''}${(s.paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${s.places?`<p class="places">${s.places.map(([n,m])=>esc(n)+(m?mapButton(m):'')).join(' · ')}</p>`:''}${writtenSteps(s.steps)}${s.text&&s.steps?.length?`<p>${esc(s.text)}</p>`:''}${factsHTML(s.facts)}${guideLinks(s.links)}</section>`).join('');}
   function articleHTML(t,compact){
     const titled=new Map((t.related||[]).filter(id=>visible(byId.get(id))).map(id=>[byId.get(id).title.toLowerCase(),id]));
     const named=new Set((t.facts||[]).map(f=>String(f.value).toLowerCase()).filter(v=>titled.has(v)));
@@ -352,7 +354,7 @@
       showAdult=on;try{storage.setItem(adultKey,on?'on':'off');}catch{}
       state.family='';panels.forEach(p=>p.refresh());
     }
-    const panel={refresh:render,navigate,home,restore};panels.add(panel);
+    const panel={refresh:render,navigate,home,restore,query:()=>state.query};panels.add(panel);
     host.addEventListener('error',event=>{const img=event.target,icon=img.dataset?.spriteFallback;if(!icon)return;delete img.dataset.spriteFallback;img.src=new URL('assets/icons/'+icon+'.svg',location.href).href;img.alt=(iconNames[icon]||'Item')+' guide icon';img.title='Game sprite unavailable · guide icon';img.classList.add('liquid-icon');},true);
     q('input').addEventListener('input',event=>{request++;state.family='';state.query=event.target.value;state.id='';state.category='';state.limit=96;clearRoute();render();quickIndex=-1;showQuick();});
     const quick=q('.quick-results');
@@ -430,6 +432,10 @@
   const floating=core.floatingController({pip:window.documentPictureInPicture,openPopup:()=>window.open('','ratwood-guide-reference','popup,width=460,height=720,resizable=yes,scrollbars=yes'),mount:mountFloating,status:notice,inline:id=>{document.body.classList.add('compact-inline');if(id)mainPanel.navigate(id);}});
   const hashId=()=>{try{return new URLSearchParams(location.hash.slice(1)).get('topic')||'';}catch{return '';}};
   mainPanel=mount(document,document.getElementById('app'),{initial:hashId()});
+  // full-text search words arrive after the first paint; until then search matches names, aliases and summaries
+  const keys=document.createElement('script');keys.src=new URL('search-keys.js'+(data.contentVersion?'?v='+data.contentVersion:''),location.href).href;
+  keys.onload=()=>{const list=globalThis.GUIDE_SEARCH_KEYS||[];topics.forEach((t,i)=>{if(!list[i])return;t.searchKey=list[i];const live=byId.get(t.id);if(live)live.searchKey=list[i];});for(const p of panels)if(p.query())p.refresh();};
+  document.head.append(keys);
   const version=document.querySelector('.site-footer span');if(version&&data.currentSource)version.textContent=`Source ${data.currentSource.revision.slice(0,10)} · Reviewed ${data.currentSource.reviewed}`;
   document.querySelector('.wordmark')?.addEventListener('click',event=>{if(event.ctrlKey||event.metaKey||event.shiftKey)return;event.preventDefault();history.pushState?.(null,'',location.pathname+location.search);mainPanel.home({start:true});});
   document.querySelector('.skip')?.addEventListener('click',event=>{event.preventDefault();const content=document.getElementById('guide-content');content?.focus();content?.scrollIntoView({block:'start'});});

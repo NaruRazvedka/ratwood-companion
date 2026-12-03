@@ -4859,7 +4859,7 @@
     "/obj/item/reagent_containers/glass/bottle/rogue/strong_antidote": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L217"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L262"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/bedroll",
@@ -4871,7 +4871,7 @@
     "/obj/item/bedroll": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L154"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L199"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/botbomb",
@@ -4883,7 +4883,19 @@
     "/obj/item/bomb": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L140"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L185"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/Sawbones/bracers",
+   "name": "Steel Bracers",
+   "group": "Sawbones",
+   "seller": "Bandit hideout",
+   "cost": 20,
+   "contains": {
+    "/obj/item/clothing/wrists/roguetown/bracers": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L138"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/bronzeprosthetic",
@@ -4895,7 +4907,19 @@
     "/obj/item/contraption/bronzeprosthetic": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L241"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L286"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/Sawbones/chainchausses",
+   "name": "Chain Chausses",
+   "group": "Sawbones",
+   "seller": "Bandit hideout",
+   "cost": 20,
+   "contains": {
+    "/obj/item/clothing/under/roguetown/chainlegs": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L162"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/coif/steel",
@@ -4907,7 +4931,7 @@
     "/obj/item/clothing/neck/roguetown/chaincoif": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L30"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L40"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/conpot",
@@ -4919,7 +4943,7 @@
     "/obj/item/reagent_containers/glass/bottle/alchemical/conpot": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L197"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L242"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/emberwine",
@@ -4931,7 +4955,7 @@
     "/obj/item/reagent_containers/glass/bottle/rogue/emberwine": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L227"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L272"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/endpot",
@@ -4943,7 +4967,7 @@
     "/obj/item/reagent_containers/glass/bottle/alchemical/endpot": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L202"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L247"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/estoc",
@@ -4955,7 +4979,7 @@
     "/obj/item/rogueweapon/estoc": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L131"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L176"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/gambeson",
@@ -4967,7 +4991,7 @@
     "/obj/item/clothing/suit/roguetown/armor/gambeson": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L54"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L64"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/gbottle",
@@ -4979,7 +5003,7 @@
     "/obj/item/reagent_containers/glass/bottle": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L159"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L204"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/gorget",
@@ -4991,7 +5015,19 @@
     "/obj/item/clothing/neck/roguetown/gorget": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L35"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L45"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/Sawbones/hauberk",
+   "name": "Hauberk",
+   "group": "Sawbones",
+   "seller": "Bandit hideout",
+   "cost": 20,
+   "contains": {
+    "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L89"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/heartblood",
@@ -5003,7 +5039,7 @@
     "/obj/item/heart_blood_canister/filled": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L232"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L277"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/herozium",
@@ -5015,7 +5051,7 @@
     "/obj/item/reagent_containers/powder/herozium": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L168"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L213"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/hgambeson",
@@ -5027,7 +5063,7 @@
     "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L59"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L69"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/icoif",
@@ -5039,7 +5075,7 @@
     "/obj/item/clothing/neck/roguetown/chaincoif/iron": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L25"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L35"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/intpot",
@@ -5051,7 +5087,7 @@
     "/obj/item/reagent_containers/glass/bottle/alchemical/intpot": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L192"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L237"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/leather",
@@ -5063,7 +5099,7 @@
     "/obj/item/clothing/suit/roguetown/armor/leather": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L64"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L74"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/leather/Lbracers",
@@ -5075,19 +5111,19 @@
     "/obj/item/clothing/wrists/roguetown/bracers/leather": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L83"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L113"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/leather/Lhelmet",
    "name": "Leather Helmet",
    "group": "Sawbones",
    "seller": "Bandit hideout",
-   "cost": 5,
+   "cost": 10,
    "contains": {
     "/obj/item/clothing/head/roguetown/helmet/leather": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L16"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L21"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/leather/flgloves",
@@ -5099,7 +5135,19 @@
     "/obj/item/clothing/gloves/roguetown/fingerless_leather": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L103"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L133"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/Sawbones/leather/hboots",
+   "name": "Heavy Leather Boots",
+   "group": "Sawbones",
+   "seller": "Bandit hideout",
+   "cost": 10,
+   "contains": {
+    "/obj/item/clothing/shoes/roguetown/boots/leather/reinforced": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L157"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/leather/hbracers",
@@ -5111,7 +5159,7 @@
     "/obj/item/clothing/wrists/roguetown/bracers/leather/heavy": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L88"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L118"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/leather/heavy",
@@ -5123,7 +5171,7 @@
     "/obj/item/clothing/suit/roguetown/armor/leather/heavy": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L74"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L84"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/leather/hlgloves",
@@ -5135,7 +5183,7 @@
     "/obj/item/clothing/gloves/roguetown/angle": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L98"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L128"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/leather/hpants",
@@ -5147,7 +5195,7 @@
     "/obj/item/clothing/under/roguetown/heavy_leather_pants": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L117"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L152"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/leather/lgloves",
@@ -5159,7 +5207,7 @@
     "/obj/item/clothing/gloves/roguetown/leather": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L93"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L123"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/leather/pants",
@@ -5171,7 +5219,7 @@
     "/obj/item/clothing/under/roguetown/trou/leather": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L112"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L147"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/leather/studded",
@@ -5183,7 +5231,7 @@
     "/obj/item/clothing/suit/roguetown/armor/leather/studded": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L69"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L79"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/lucpot",
@@ -5195,7 +5243,19 @@
     "/obj/item/reagent_containers/glass/bottle/alchemical/lucpot": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L212"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L257"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/Sawbones/metal/khelmet",
+   "name": "Kettle Helmet",
+   "group": "Sawbones",
+   "seller": "Bandit hideout",
+   "cost": 20,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/kettle": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L26"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/perpot",
@@ -5207,7 +5267,7 @@
     "/obj/item/reagent_containers/glass/bottle/alchemical/perpot": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L187"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L232"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/rapier",
@@ -5219,7 +5279,7 @@
     "/obj/item/rogueweapon/sword/rapier": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L126"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L171"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/rotcure",
@@ -5231,7 +5291,19 @@
     "/obj/item/reagent_containers/glass/bottle/alchemical/rogue/rotcure": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L222"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L267"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/Sawbones/scuirass",
+   "name": "Scalemail",
+   "group": "Sawbones",
+   "seller": "Bandit hideout",
+   "cost": 40,
+   "contains": {
+    "/obj/item/clothing/suit/roguetown/armor/plate/scale": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L104"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/sgorget",
@@ -5243,7 +5315,7 @@
     "/obj/item/clothing/neck/roguetown/gorget/steel": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L40"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L50"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/spdpot",
@@ -5255,7 +5327,7 @@
     "/obj/item/reagent_containers/glass/bottle/alchemical/spdpot": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L207"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L252"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/starsugar",
@@ -5267,7 +5339,7 @@
     "/obj/item/reagent_containers/powder/starsugar": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L173"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L218"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/strpot",
@@ -5279,7 +5351,7 @@
     "/obj/item/reagent_containers/glass/bottle/alchemical/strpot": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L182"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L227"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/surgery_bag",
@@ -5291,7 +5363,7 @@
     "/obj/item/storage/belt/rogue/surgery_bag/full/physician": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L145"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L190"
   },
   {
    "type": "/datum/supply_pack/rogue/Sawbones/trustworthyhat",
@@ -5306,16 +5378,28 @@
    "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L11"
   },
   {
+   "type": "/datum/supply_pack/rogue/Sawbones/trustworthymask",
+   "name": "Trustworthy Mask",
+   "group": "Sawbones",
+   "seller": "Bandit hideout",
+   "cost": 20,
+   "contains": {
+    "/obj/item/clothing/mask/rogue/physician/plaguebearer": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L16"
+  },
+  {
    "type": "/datum/supply_pack/rogue/Sawbones/trustworthyrobes",
    "name": "Trustworthy Robes",
    "group": "Sawbones",
    "seller": "Bandit hideout",
-   "cost": 5,
+   "cost": 20,
    "contains": {
-    "/obj/item/clothing/suit/roguetown/shirt/robe/physician": 1
+    "/obj/item/clothing/suit/roguetown/shirt/robe/physician/plaguebearer": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L49"
+   "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L59"
   },
   {
    "type": "/datum/supply_pack/rogue/Sellsword/Bevor",
@@ -9878,7 +9962,7 @@
     "/obj/item/rogueweapon/surgery/cautery/branding": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L98"
+   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L99"
   },
   {
    "type": "/datum/supply_pack/rogue/bath_rogue/chains",
@@ -9902,7 +9986,7 @@
     "/obj/item/clothing/climbing_gear": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L88"
+   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L89"
   },
   {
    "type": "/datum/supply_pack/rogue/bath_rogue/goldpin",
@@ -9926,7 +10010,19 @@
     "/obj/item/grapplinghook": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L83"
+   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L84"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/bath_rogue/mirrortransform",
+   "name": "Scroll of Mirror Transform",
+   "group": "Roguery",
+   "seller": "Bathhouse",
+   "cost": 50,
+   "contains": {
+    "/obj/item/book/granter/spell/blackstone/mirror_transform": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L37"
   },
   {
    "type": "/datum/supply_pack/rogue/bath_rogue/net",
@@ -9938,7 +10034,7 @@
     "/obj/item/net": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L78"
+   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L79"
   },
   {
    "type": "/datum/supply_pack/rogue/bath_rogue/quiver",
@@ -9950,7 +10046,7 @@
     "/obj/item/quiver": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L73"
+   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L74"
   },
   {
    "type": "/datum/supply_pack/rogue/bath_rogue/silverpin",
@@ -9986,7 +10082,7 @@
     "/obj/item/ammo_casing/caseless/rogue/arrow/water": 10
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L41"
+   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L42"
   },
   {
    "type": "/datum/supply_pack/rogue/bath_rogue/waterbolts",
@@ -9999,7 +10095,7 @@
     "/obj/item/ammo_casing/caseless/rogue/arrow/water": 9
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L57"
+   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L58"
   },
   {
    "type": "/datum/supply_pack/rogue/bath_rogue/whip",
@@ -10011,7 +10107,7 @@
     "/obj/item/rogueweapon/whip": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L93"
+   "source": "code/modules/cargo/packsrogue/bathmatron/bath_rogue.dm#L94"
   },
   {
    "type": "/datum/supply_pack/rogue/bath_toys/candle",

@@ -282,7 +282,7 @@
     "r leg",
     "l leg"
    ],
-   "source": "code/modules/surgery/surgeries/prosthetic_replacement.dm#L127"
+   "source": "code/modules/surgery/surgeries/prosthetic_replacement.dm#L130"
   },
   {
    "type": "/datum/surgery/prosthetic_replacement",
@@ -1031,7 +1031,7 @@
    "skillMedian": "Expert",
    "lyingRequired": false,
    "ignoreClothes": false,
-   "source": "code/modules/surgery/surgeries/prosthetic_replacement.dm#L142"
+   "source": "code/modules/surgery/surgeries/prosthetic_replacement.dm#L145"
   },
   "/datum/surgery_step/remove_object": {
    "name": "Remove embedded objects",

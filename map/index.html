@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#522b3b">
+  <meta name="description" content="Explore Rockhill and Dun World layer by layer, with the game's own lighting, zone colours and names.">
+  <title>Ratwood · Map</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="map-shell">
+    <header class="map-bar">
+      <a class="wordmark" href="../index.html"><span class="crest">R<span>✦</span></span><span>RATWOOD<small>THE MAP · WORK IN PROGRESS</small></span></a>
+      <div class="map-switch" role="group" aria-label="Map" id="map-switch"></div>
+      <p class="map-version" id="map-source"></p>
+      <nav><a href="../guide/">Field guide</a><a href="../index.html">Flavor workshop</a><a href="../credits.html">About &amp; credits</a></nav>
+    </header>
+    <main class="map-view" id="view" tabindex="0" aria-label="Map view. Drag to move, scroll or pinch to zoom, arrow keys to move, plus and minus to zoom, Page Up and Page Down to change layer.">
+      <canvas id="canvas"></canvas>
+      <canvas class="marks" id="marks" aria-hidden="true"></canvas>
+      <div class="labels" id="labels" aria-hidden="true"></div>
+      <div class="links" id="links"></div>
+
+      <div class="float zone-finder" role="search">
+        <input id="zone-search" type="search" placeholder="Search zones or items…" aria-label="Search zones or items" aria-controls="zone-list" autocomplete="off">
+        <ul id="zone-list" hidden></ul>
+      </div>
+
+      <div class="float layers">
+        <button id="layers-toggle" aria-expanded="false" aria-controls="layers-panel">Layers</button>
+        <div id="layers-panel" class="layers-panel" hidden>
+          <p class="eyebrow">LIGHT</p>
+          <div class="segmented" role="group" aria-label="Lighting">
+            <button data-light="bright">Bright</button><button data-light="day">Day</button><button data-light="night">Night</button>
+          </div>
+          <label class="slider">Brighten dark areas <input id="brightness" type="range" min="0" max="6" step="0.5" value="0"></label>
+          <p class="eyebrow">SHOW</p>
+          <label class="toggle"><input type="checkbox" data-show="objects" checked> Objects</label>
+          <label class="toggle"><input type="checkbox" data-show="creatures"> Creatures</label>
+          <label class="toggle"><input type="checkbox" data-show="below" checked> Layers below open space</label>
+          <label class="toggle"><input type="checkbox" data-show="names" checked> Zone names</label>
+          <label class="toggle"><input type="checkbox" data-show="zones"> Zone colours</label>
+          <label class="toggle"><input type="checkbox" data-show="links" checked> Passages</label>
+          <label class="toggle"><input type="checkbox" data-show="motion" checked> Animation</label>
+        </div>
+      </div>
+
+      <div class="float find-bar" id="find-bar" role="status" hidden></div>
+      <div class="float mark-pop" id="mark-pop" hidden></div>
+
+      <div class="float floors" role="group" aria-label="Layer">
+        <button id="level-up" aria-label="Layer up">▲</button>
+        <div id="levels" class="floor-list"></div>
+        <button id="level-down" aria-label="Layer down">▼</button>
+      </div>
+
+      <div class="hover-zone" id="hover-zone" hidden></div>
+      <div class="float zoom-buttons"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button></div>
+      <p class="map-status" id="status" role="status">Loading the map…</p>
+    </main>
+  </div>
+</body>
+</html>
