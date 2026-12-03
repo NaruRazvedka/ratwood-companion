@@ -34,10 +34,12 @@
     void main(){ vec2 world = rect.xy + corner * rect.zw; gl_Position = place(world); vUV = vec3((uvr.xy + corner * uvr.zw) / uAtlas, extra.x); vColor = color; vWorld = world; vShade = extra.y; }`,
   `#version 300 es
     precision highp float; precision highp sampler2DArray;
-    uniform sampler2DArray uTex; uniform sampler2D uLight; uniform int uLit; uniform vec2 uLightSize;
+    uniform sampler2DArray uTex; uniform sampler2D uLight; uniform int uLit; uniform vec2 uLightSize; uniform float uLift;
     in vec3 vUV; in vec4 vColor; in vec2 vWorld; in float vShade; out vec4 o;
     void main(){ vec4 t = texture(uTex, vUV) * vColor; if (t.a < 0.004) discard; vec3 c = t.rgb * vShade;
       if (uLit == 1) c *= texture(uLight, (vWorld / ${TILE}.0 + 0.5) / uLightSize).rgb;
+      // the game's sprites are very dark; this curve lifts shadows and leaves bright colours alone
+      if (uLift > 0.0) c = (1.0 - exp(-uLift * c)) / (1.0 - exp(-uLift));
       o = vec4(c * t.a, t.a); }`);
   const zoneProgram = program(`#version 300 es
     layout(location=0) in vec2 corner; uniform vec2 uSize; ${common} out vec2 vWorld;
@@ -110,7 +112,7 @@
     const links = (m.links || []).filter(l => l.z === state.z + 1).map(l => {
       if (!l.to) return { ...l, text: (l.name ? l.name + ' · ' : '') + 'leads off this map' };
       const [tx, ty, tz] = l.to, where = areaAt(tz, tx, ty);
-      return { ...l, text: '→ ' + (where && !GENERIC.test(where) ? where : l.name || 'passage') + (tz !== state.z + 1 ? ` (level ${tz})` : '') };
+      return { ...l, text: '→ ' + (where && !GENERIC.test(where) ? where : l.name || 'passage') + (tz !== state.z + 1 ? ` (layer ${tz})` : '') };
     });
     current = { m, lv, W, H, links };
     // every visible sprite of this level, plus what shows through open space from the levels below
@@ -257,6 +259,7 @@
     gl.uniform2f(gl.getUniformLocation(spriteProgram, 'uAtlas'), atlasW, atlasH);
     const lit = state.light !== 'bright' && lightTex;
     gl.uniform1i(gl.getUniformLocation(spriteProgram, 'uLit'), lit ? 1 : 0);
+    gl.uniform1f(gl.getUniformLocation(spriteProgram, 'uLift'), +$('brightness').value);
     if (lit) { gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, lightTex); gl.uniform1i(gl.getUniformLocation(spriteProgram, 'uLight'), 1); gl.uniform2f(gl.getUniformLocation(spriteProgram, 'uLightSize'), current.W + 1, current.H + 1); }
     gl.bindVertexArray(spriteVAO); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, drawCount);
     if (state.show.zones) {
@@ -326,7 +329,7 @@
     const m = index.maps[state.map];
     $('levels').replaceChildren(...m.levels.map((_, z) => z).reverse().map(z => {
       const b = document.createElement('button'), where = z + 1 === m.ground ? 'ground' : z + 1 < m.ground ? 'below ground' : 'upper floor';
-      b.textContent = z + 1; b.title = `Level ${z + 1} · ${where}`; b.setAttribute('aria-label', b.title);
+      b.textContent = z + 1; b.title = `Layer ${z + 1} · ${where}`; b.setAttribute('aria-label', b.title);
       b.setAttribute('aria-pressed', String(z === state.z)); if (z + 1 === m.ground) b.className = 'ground';
       b.onclick = () => setLevel(z);
       return b;
@@ -339,7 +342,7 @@
   }
   function setLevel(z) { const n = index.maps[state.map].levels.length; z = Math.max(0, Math.min(n - 1, z)); if (z !== state.z) { state.z = z; rebuild(); } }
   // one entry per zone name; a zone spread over several levels opens on the current one if it is there, else where it is largest
-  const levelsText = zs => zs.length === 1 ? `Level ${zs[0]}` : zs.length === 2 ? `Levels ${zs[0]} & ${zs[1]}` : `Levels ${zs[0]}–${zs[zs.length - 1]}`;
+  const levelsText = zs => zs.length === 1 ? `Layer ${zs[0]}` : zs.length === 2 ? `Layers ${zs[0]} & ${zs[1]}` : `Layers ${zs[0]}–${zs[zs.length - 1]}`;
   function zoneList() {
     const list = $('zone-list'), q = $('zone-search').value.trim().toLowerCase(), m = index.maps[state.map];
     const items = (m.zones || []).filter(g => (!q || g.name.toLowerCase().includes(q)) && !plain(g.name)).slice(0, 200);
@@ -393,6 +396,7 @@
     state.cx = wx - (sx - w / 2) / state.zoom; state.cy = wy - (sy - h / 2) / state.zoom; draw();
   }
 
+  $('brightness').oninput = draw;
   for (const b of document.querySelectorAll('[data-light]')) b.onclick = () => { state.light = b.dataset.light; updateLight(); renderControls(); draw(); };
   for (const c of document.querySelectorAll('[data-show]')) c.onchange = () => {
     state.show[c.dataset.show] = c.checked;

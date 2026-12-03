@@ -559,7 +559,48 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
             out.append(entry)
         return out
 
-    return {'width': width, 'height': height, 'levels': levels, 'areas': area_rows, 'links': links()}
+    def climbs():
+        """Stairs and ladders whose other end lies in a different zone (the town's stairs up into the woods, say),
+        one per group of touching ones, marked at both ends. Stairs that stay inside one zone are left out."""
+        def zone(p):
+            return area_rows[area_ids[tiles[p][0][0]] - 1]['name']
+        def stair_dir(o):
+            return int(values.number(var(o, 'dir')) or 2)
+        ends = {}
+        for p, (_, _, objs) in tiles.items():
+            for o in objs:
+                q = None
+                if istype(o[0], '/obj/structure/stairs') and stair_dir(o) in STEP:
+                    # the game moves you onto the matching stair one step ahead on the level above
+                    d = stair_dir(o); dx, dy = STEP[d]; t = (p[0] + dx, p[1] + dy, p[2] + 1)
+                    if t in tiles and any(istype(s[0], '/obj/structure/stairs') and stair_dir(s) == d for s in tiles[t][2]):
+                        q = t
+                elif istype(o[0], '/obj/structure/ladder'):
+                    t = (p[0], p[1], p[2] + 1)
+                    if t in tiles and any(istype(s[0], '/obj/structure/ladder') for s in tiles[t][2]):
+                        q = t
+                if q and zone(p) != zone(q):
+                    ends[p] = (q, 'ladder' if 'ladder' in o[0] else 'stairs')
+        seen, out = set(), []
+        for start in sorted(ends):
+            if start in seen:
+                continue
+            key = lambda p: (zone(p), zone(ends[p][0]), ends[p][1])
+            members, todo = [], [start]
+            seen.add(start)
+            while todo:
+                p = todo.pop(); members.append(p)
+                for dx, dy in STEP.values():
+                    n = (p[0] + dx, p[1] + dy, p[2])
+                    if n in ends and n not in seen and key(n) == key(start):
+                        seen.add(n); todo.append(n)
+            at = sorted(members)[len(members) // 2]
+            q, kind = ends[at]
+            out.append({'x': at[0], 'y': at[1], 'z': at[2], 'to': list(q), 'name': kind})
+            out.append({'x': q[0], 'y': q[1], 'z': q[2], 'to': list(at), 'name': kind})
+        return out
+
+    return {'width': width, 'height': height, 'levels': levels, 'areas': area_rows, 'links': links() + climbs()}
 
 
 def pack_level(lv):
