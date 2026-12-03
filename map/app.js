@@ -1,0 +1,399 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later */
+// The Ratwood map: draws the game's maps from map/data with WebGL2. Each level is a grid of tile stacks
+// (built by tools/map/build-map.py); lighting follows the game's own formula and is baked into a small
+// texture per level and light mode.
+(async function () {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const TILE = 32;
+  const SUN = { day: [0.867, 0.843, 0.741], night: [0.15, 0.17, 0.27] }; // daytime "#ddd7bd"; night adds faint moonlight so outdoors is not pitch black
+  const status = text => { $('status').textContent = text; };
+  const view = $('view'), canvas = $('canvas');
+  const gl = canvas.getContext('webgl2', { antialias: false, premultipliedAlpha: true });
+  if (!gl) { status('This map needs WebGL 2, which this browser does not offer.'); return; }
+
+  let index;
+  try { index = await (await fetch('data/index.json')).json(); }
+  catch { status('The map data could not be loaded.'); return; }
+
+  const state = { map: Object.keys(index.maps)[0], z: 0, light: 'day', show: { objects: true, creatures: true, below: true, zones: false, names: true }, cx: 0, cy: 0, zoom: 1 };
+  readHash();
+
+  // ---------- GL ----------
+  function shader(type, src) { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(s)); return s; }
+  function program(vs, fs) { const p = gl.createProgram(); gl.attachShader(p, shader(gl.VERTEX_SHADER, vs)); gl.attachShader(p, shader(gl.FRAGMENT_SHADER, fs)); gl.linkProgram(p); if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw Error(gl.getProgramInfoLog(p)); return p; }
+  const common = `uniform vec2 uCenter; uniform float uZoom; uniform vec2 uViewport;
+    vec4 place(vec2 world){ vec2 s = floor((world - uCenter) * uZoom + 0.5 * uViewport + 0.5) - 0.5 * uViewport; return vec4(s.x * 2.0 / uViewport.x, -s.y * 2.0 / uViewport.y, 0.0, 1.0); }`;
+  const spriteProgram = program(`#version 300 es
+    layout(location=0) in vec2 corner; layout(location=1) in vec4 rect; layout(location=2) in vec4 uvr; layout(location=3) in vec2 extra; layout(location=4) in vec4 color;
+    uniform vec2 uAtlas; ${common}
+    out vec3 vUV; out vec4 vColor; out vec2 vWorld; out float vShade;
+    void main(){ vec2 world = rect.xy + corner * rect.zw; gl_Position = place(world); vUV = vec3((uvr.xy + corner * uvr.zw) / uAtlas, extra.x); vColor = color; vWorld = world; vShade = extra.y; }`,
+  `#version 300 es
+    precision highp float; precision highp sampler2DArray;
+    uniform sampler2DArray uTex; uniform sampler2D uLight; uniform int uLit; uniform vec2 uLightSize;
+    in vec3 vUV; in vec4 vColor; in vec2 vWorld; in float vShade; out vec4 o;
+    void main(){ vec4 t = texture(uTex, vUV) * vColor; if (t.a < 0.004) discard; vec3 c = t.rgb * vShade;
+      if (uLit == 1) c *= texture(uLight, (vWorld / ${TILE}.0 + 0.5) / uLightSize).rgb;
+      o = vec4(c * t.a, t.a); }`);
+  const zoneProgram = program(`#version 300 es
+    layout(location=0) in vec2 corner; uniform vec2 uSize; ${common} out vec2 vWorld;
+    void main(){ vWorld = corner * uSize * ${TILE}.0; gl_Position = place(vWorld); }`,
+  `#version 300 es
+    precision highp float; precision highp usampler2D;
+    uniform usampler2D uArea; uniform sampler2D uPalette; uniform vec2 uSize; uniform float uLine;
+    in vec2 vWorld; out vec4 o;
+    uint at(vec2 w){ ivec2 t = ivec2(floor(w / ${TILE}.0)); if (t.x < 0 || t.y < 0 || t.x >= int(uSize.x) || t.y >= int(uSize.y)) return 0u; return texelFetch(uArea, t, 0).r; }
+    void main(){ uint id = at(vWorld); if (id == 0u) discard;
+      vec4 c = texelFetch(uPalette, ivec2(int(id), 0), 0);
+      bool edge = at(vWorld + vec2(uLine, 0.0)) != id || at(vWorld - vec2(uLine, 0.0)) != id || at(vWorld + vec2(0.0, uLine)) != id || at(vWorld - vec2(0.0, uLine)) != id;
+      float a = edge ? 0.85 : 0.26; o = vec4(c.rgb * a, a); }`);
+
+  const quad = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, quad); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([0, 0, 1, 0, 0, 1, 1, 1]), gl.STATIC_DRAW);
+  const spriteVAO = gl.createVertexArray(), zoneVAO = gl.createVertexArray(), instanceBuffer = gl.createBuffer();
+  const STRIDE = 44; // rect 4f, uv 4f, page+shade 2f, colour 4 bytes
+  gl.bindVertexArray(spriteVAO);
+  gl.bindBuffer(gl.ARRAY_BUFFER, quad); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+  gl.bindBuffer(gl.ARRAY_BUFFER, instanceBuffer);
+  [[1, 4, 0], [2, 4, 16], [3, 2, 32]].forEach(([loc, n, off]) => { gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, n, gl.FLOAT, false, STRIDE, off); gl.vertexAttribDivisor(loc, 1); });
+  gl.enableVertexAttribArray(4); gl.vertexAttribPointer(4, 4, gl.UNSIGNED_BYTE, true, STRIDE, 40); gl.vertexAttribDivisor(4, 1);
+  gl.bindVertexArray(zoneVAO);
+  gl.bindBuffer(gl.ARRAY_BUFFER, quad); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+  gl.bindVertexArray(null);
+
+  // atlas pages as one texture array
+  const atlasW = Math.max(...index.atlas.map(p => p.width)), atlasH = Math.max(...index.atlas.map(p => p.height));
+  const atlas = gl.createTexture();
+  gl.bindTexture(gl.TEXTURE_2D_ARRAY, atlas);
+  // mipmaps keep the zoomed-out map from sparkling; close up it stays pixel-sharp
+  gl.texStorage3D(gl.TEXTURE_2D_ARRAY, 6, gl.RGBA8, atlasW, atlasH, index.atlas.length);
+  gl.texParameteri(gl.TEXTURE_2D_ARRAY, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+  gl.texParameteri(gl.TEXTURE_2D_ARRAY, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
+  gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+  await Promise.all(index.atlas.map((page, n) => new Promise((resolve, reject) => {
+    const img = new Image(); img.onload = () => { gl.bindTexture(gl.TEXTURE_2D_ARRAY, atlas); gl.texSubImage3D(gl.TEXTURE_2D_ARRAY, 0, 0, 0, n, img.width, img.height, 1, gl.RGBA, gl.UNSIGNED_BYTE, img); resolve(); };
+    img.onerror = reject; img.src = 'data/' + page.file + '?v=' + index.revision.slice(0, 12);
+  }))).catch(() => status('The map sprites could not be loaded.'));
+  gl.bindTexture(gl.TEXTURE_2D_ARRAY, atlas); gl.generateMipmap(gl.TEXTURE_2D_ARRAY);
+  const sprites = index.sprites;
+
+  // ---------- data ----------
+  const levels = new Map();
+  async function level(map, z) {
+    const key = map + z;
+    if (!levels.has(key)) levels.set(key, (async () => {
+      const meta = index.maps[map].levels[z];
+      let buf = await (await fetch('data/' + meta.file + '?v=' + index.revision.slice(0, 12))).arrayBuffer();
+      const head = new Uint8Array(buf, 0, 2);
+      if (head[0] === 0x1f && head[1] === 0x8b) buf = await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+      const types = { cells: Uint32Array, areas: Uint16Array, flags: Uint8Array, stackStart: Uint32Array, sprite: Uint32Array, dx: Int16Array, dy: Int16Array, color: Uint32Array, order: Float32Array, kind: Uint8Array, lightXY: Uint16Array, lightRange: Float32Array, lightColor: Uint32Array };
+      const lv = { lights: {} };
+      for (const [name, [offset, length]] of Object.entries(meta.sections)) lv[name] = new types[name](buf, offset, length);
+      return lv;
+    })());
+    return levels.get(key);
+  }
+
+  // ---------- drawing state ----------
+  let drawCount = 0, lightTex = null, areaTex = null, paletteTex = null, current = null, labels = [];
+  const lightCache = new Map();
+
+  async function rebuild() {
+    const m = index.maps[state.map], W = m.width, H = m.height;
+    status('Loading the map…');
+    const all = await Promise.all(m.levels.map((_, z) => level(state.map, z)));
+    const lv = all[state.z];
+    current = { m, lv, W, H };
+    // every visible sprite of this level, plus what shows through open space from the levels below
+    const list = [];
+    const push = (L, i, depth) => {
+      const s = L.cells[i];
+      for (let k = L.stackStart[s]; k < L.stackStart[s + 1]; k++) {
+        const kind = L.kind[k];
+        if ((kind === 1 && !state.show.objects) || (kind === 2 && !state.show.creatures)) continue;
+        list.push(L, k, i, depth);
+      }
+    };
+    for (let i = 0; i < W * H; i++) {
+      if (lv.flags[i] & 8) continue;
+      if (state.show.below && lv.flags[i] & 4) for (let d = 1, below = state.z - 1; below >= 0; d++, below--) {
+        const B = all[below]; if (B.flags[i] & 8) break;
+        push(B, i, d); if (!(B.flags[i] & 4)) break;
+      }
+      push(lv, i, 0);
+    }
+    const n = list.length / 4, keys = new Float64Array(n), idx = new Uint32Array(n);
+    for (let j = 0; j < n; j++) {
+      const L = list[j * 4], k = list[j * 4 + 1], i = list[j * 4 + 2], depth = list[j * 4 + 3];
+      const row = H - 1 - Math.floor(i / W), col = i % W;
+      // lower levels first; then the game's plane and layer; then north before south, west before east
+      keys[j] = ((10 - depth) * 1e8 + Math.round((L.order[k] + 2000) * 1e3)) * 1e6 + row * 1e3 + col + (k - L.stackStart[L.cells[i]]) / 100;
+      idx[j] = j;
+    }
+    idx.sort((a, b) => keys[a] - keys[b]);
+    const data = new ArrayBuffer(n * STRIDE), f = new Float32Array(data), u = new Uint32Array(data);
+    for (let o = 0; o < n; o++) {
+      const j = idx[o], L = list[j * 4], k = list[j * 4 + 1], i = list[j * 4 + 2], depth = list[j * 4 + 3];
+      const sp = sprites[L.sprite[k]], x = i % W + 1, y = Math.floor(i / W) + 1, b = o * 11;
+      f[b] = (x - 1) * TILE + L.dx[k]; f[b + 1] = (H - y + 1) * TILE - sp.h - L.dy[k]; f[b + 2] = sp.w; f[b + 3] = sp.h;
+      f[b + 4] = sp.x; f[b + 5] = sp.y; f[b + 6] = sp.w; f[b + 7] = sp.h; f[b + 8] = sp.page; f[b + 9] = Math.pow(0.62, depth);
+      const c = L.color[k]; u[b + 10] = ((c >>> 24) | ((c >>> 16 & 255) << 8) | ((c >>> 8 & 255) << 16) | ((c & 255) << 24)) >>> 0;
+    }
+    gl.bindBuffer(gl.ARRAY_BUFFER, instanceBuffer); gl.bufferData(gl.ARRAY_BUFFER, data, gl.STATIC_DRAW);
+    drawCount = n;
+    buildZones(); updateLight(); renderControls();
+    status('');
+    draw();
+  }
+
+  function texture(w, h, internal, format, type, pixels, filter) {
+    const t = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t);
+    gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
+    gl.texImage2D(gl.TEXTURE_2D, 0, internal, w, h, 0, format, type, pixels);
+    [gl.TEXTURE_MIN_FILTER, gl.TEXTURE_MAG_FILTER].forEach(p => gl.texParameteri(gl.TEXTURE_2D, p, filter));
+    [gl.TEXTURE_WRAP_S, gl.TEXTURE_WRAP_T].forEach(p => gl.texParameteri(gl.TEXTURE_2D, p, gl.CLAMP_TO_EDGE));
+    return t;
+  }
+
+  // ---------- zones ----------
+  function hue(n) { const h = (n * 137.508) % 360, s = 0.55, l = 0.55, a = s * Math.min(l, 1 - l), f = k => { const q = (k + h / 30) % 12; return l - a * Math.max(-1, Math.min(q - 3, 9 - q, 1)); }; return [f(0), f(8), f(4)]; }
+  function buildZones() {
+    const { m, lv, W, H } = current, ids = new Uint16Array(W * H);
+    const stats = new Map();
+    for (let i = 0; i < W * H; i++) {
+      if (lv.flags[i] & 8) continue;
+      const id = lv.areas[i], x = i % W, y = Math.floor(i / W), row = H - 1 - y;
+      ids[row * W + x] = id;
+      if (!id) continue;
+      let s = stats.get(id); if (!s) stats.set(id, s = { id, n: 0, sx: 0, sy: 0, x0: 1e9, y0: 1e9, x1: -1, y1: -1 });
+      s.n++; s.sx += x; s.sy += row; s.x0 = Math.min(s.x0, x); s.x1 = Math.max(s.x1, x); s.y0 = Math.min(s.y0, row); s.y1 = Math.max(s.y1, row);
+    }
+    // a label sits on the zone's own tile nearest its middle
+    for (const s of stats.values()) { s.cx = s.sx / s.n; s.cy = s.sy / s.n; s.best = 1e18; }
+    for (let row = 0; row < H; row++) for (let x = 0; x < W; x++) { const s = stats.get(ids[row * W + x]); if (!s) continue; const d = (x - s.cx) ** 2 + (row - s.cy) ** 2; if (d < s.best) { s.best = d; s.lx = x; s.ly = row; } }
+    labels = [...stats.values()].map(s => ({ ...s, name: m.areas[s.id - 1].name }));
+    if (areaTex) gl.deleteTexture(areaTex);
+    areaTex = texture(W, H, gl.R16UI, gl.RED_INTEGER, gl.UNSIGNED_SHORT, ids, gl.NEAREST);
+    const pal = new Uint8Array((m.areas.length + 1) * 4);
+    m.areas.forEach((_, n) => { const c = hue(n + 1); pal.set([c[0] * 255, c[1] * 255, c[2] * 255, 255], (n + 1) * 4); });
+    if (paletteTex) gl.deleteTexture(paletteTex);
+    paletteTex = texture(m.areas.length + 1, 1, gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE, pal, gl.NEAREST);
+    renderLabels();
+  }
+
+  // ---------- lighting (the game's falloff, line of sight and sunlight spread) ----------
+  function computeLight(lv, W, H, mode) {
+    const CW = W + 1, CH = H + 1, R = new Float32Array(CW * CH), G = new Float32Array(CW * CH), B = new Float32Array(CW * CH), sunF = new Float32Array(CW * CH);
+    const opaque = (x, y) => x < 1 || y < 1 || x > W || y > H || (lv.flags[(y - 1) * W + x - 1] & 1);
+    const sky = (x, y) => x >= 1 && y >= 1 && x <= W && y <= H && (lv.flags[(y - 1) * W + x - 1] & 2);
+    const corners = (x, y) => { const i0 = x - 1, j0 = H - y; return [j0 * CW + i0, j0 * CW + i0 + 1, (j0 + 1) * CW + i0, (j0 + 1) * CW + i0 + 1]; };
+    const cornerXY = c => [c % CW + 0.5, H - Math.floor(c / CW) + 0.5];
+    const los = (x0, y0, x1, y1) => { let dx = Math.abs(x1 - x0), dy = -Math.abs(y1 - y0), sx = x0 < x1 ? 1 : -1, sy = y0 < y1 ? 1 : -1, err = dx + dy, x = x0, y = y0;
+      while (true) { if (x === x1 && y === y1) return true; if ((x !== x0 || y !== y0) && opaque(x, y)) return false; const e2 = 2 * err; if (e2 >= dy) { err += dy; x += sx; } if (e2 <= dx) { err += dx; y += sy; } } };
+    const stamp = new Int32Array(CW * CH).fill(-1);
+    // sunlight: sky tiles are fully lit; it spreads 3 tiles indoors from sky tiles on the border
+    for (let y = 1; y <= H; y++) for (let x = 1; x <= W; x++) {
+      if (!sky(x, y)) continue;
+      for (const c of corners(x, y)) sunF[c] = 1;
+      if (sky(x + 1, y) && sky(x - 1, y) && sky(x, y + 1) && sky(x, y - 1)) continue;
+      const id = y * CW + x + 1e7;
+      for (let ty = y - 3; ty <= y + 3; ty++) for (let tx = x - 3; tx <= x + 3; tx++) {
+        if (opaque(tx, ty) || !los(x, y, tx, ty)) continue;
+        for (const c of corners(tx, ty)) { if (stamp[c] === id) continue; stamp[c] = id; const [cx, cy] = cornerXY(c); const f = 1 - Math.min(1, Math.max(0, Math.sqrt(Math.max(0, (cx - x) ** 2 + (cy - y) ** 2 - 0.5)) / 3)); if (f > sunF[c]) sunF[c] = f; }
+      }
+    }
+    const L = lv.lightXY.length / 2;
+    for (let n = 0; n < L; n++) {
+      const x = lv.lightXY[n * 2], y = lv.lightXY[n * 2 + 1], outer = lv.lightRange[n * 4], inner = lv.lightRange[n * 4 + 1], power = lv.lightRange[n * 4 + 2], curve = lv.lightRange[n * 4 + 3];
+      const c32 = lv.lightColor[n], cr = (c32 >>> 24) / 255, cg = (c32 >>> 16 & 255) / 255, cb = (c32 >>> 8 & 255) / 255;
+      const div = Math.max(outer - inner, 1), r = Math.ceil(outer);
+      for (let ty = y - r; ty <= y + r; ty++) for (let tx = x - r; tx <= x + r; tx++) {
+        if (opaque(tx, ty) || !los(x, y, tx, ty)) continue;
+        for (const c of corners(tx, ty)) {
+          if (stamp[c] === n) continue; stamp[c] = n;
+          const [cx, cy] = cornerXY(c), v = Math.pow(Math.min(1, Math.max(0, (outer - Math.sqrt((cx - x) ** 2 + (cy - y) ** 2 + 1)) / div)), curve) * power;
+          if (v > 0) { R[c] += v * cr; G[c] += v * cg; B[c] += v * cb; }
+        }
+      }
+    }
+    // shortcut: unlit places are pitch black in the game; a faint floor keeps their layout readable here
+    const sun = SUN[mode], amb = 0.15, out = new Uint8Array(CW * CH * 4);
+    for (let c = 0; c < CW * CH; c++) {
+      out[c * 4] = Math.min(1, amb + sunF[c] * sun[0] + R[c]) * 255; out[c * 4 + 1] = Math.min(1, amb + sunF[c] * sun[1] + G[c]) * 255;
+      out[c * 4 + 2] = Math.min(1, amb * 1.3 + sunF[c] * sun[2] + B[c]) * 255; out[c * 4 + 3] = 255;
+    }
+    return out;
+  }
+  function updateLight() {
+    if (state.light === 'bright') return;
+    const key = state.map + state.z + state.light;
+    if (!lightCache.has(key)) lightCache.set(key, computeLight(current.lv, current.W, current.H, state.light));
+    if (lightTex) gl.deleteTexture(lightTex);
+    lightTex = texture(current.W + 1, current.H + 1, gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE, lightCache.get(key), gl.LINEAR);
+  }
+
+  // ---------- render ----------
+  let frame = 0;
+  function draw() { if (!frame) frame = requestAnimationFrame(render); }
+  function render() {
+    frame = 0;
+    const dpr = window.devicePixelRatio || 1, w = Math.round(view.clientWidth * dpr), h = Math.round(view.clientHeight * dpr);
+    if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
+    gl.viewport(0, 0, w, h); gl.clearColor(0.051, 0.039, 0.047, 1); gl.clear(gl.COLOR_BUFFER_BIT);
+    if (!current) return;
+    gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+    const set = p => { gl.useProgram(p); gl.uniform2f(gl.getUniformLocation(p, 'uCenter'), state.cx, state.cy); gl.uniform1f(gl.getUniformLocation(p, 'uZoom'), state.zoom * dpr); gl.uniform2f(gl.getUniformLocation(p, 'uViewport'), w, h); };
+    set(spriteProgram);
+    gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D_ARRAY, atlas); gl.uniform1i(gl.getUniformLocation(spriteProgram, 'uTex'), 0);
+    gl.uniform2f(gl.getUniformLocation(spriteProgram, 'uAtlas'), atlasW, atlasH);
+    const lit = state.light !== 'bright' && lightTex;
+    gl.uniform1i(gl.getUniformLocation(spriteProgram, 'uLit'), lit ? 1 : 0);
+    if (lit) { gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, lightTex); gl.uniform1i(gl.getUniformLocation(spriteProgram, 'uLight'), 1); gl.uniform2f(gl.getUniformLocation(spriteProgram, 'uLightSize'), current.W + 1, current.H + 1); }
+    gl.bindVertexArray(spriteVAO); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, drawCount);
+    if (state.show.zones) {
+      set(zoneProgram);
+      gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, areaTex); gl.uniform1i(gl.getUniformLocation(zoneProgram, 'uArea'), 0);
+      gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, paletteTex); gl.uniform1i(gl.getUniformLocation(zoneProgram, 'uPalette'), 1);
+      gl.uniform2f(gl.getUniformLocation(zoneProgram, 'uSize'), current.W, current.H);
+      gl.uniform1f(gl.getUniformLocation(zoneProgram, 'uLine'), Math.max(1, 2 / (state.zoom * dpr)));
+      gl.bindVertexArray(zoneVAO); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    }
+    gl.bindVertexArray(null);
+    renderLabels(); writeHash();
+  }
+
+  function renderLabels() {
+    const box = $('labels');
+    if (!state.show.names || !current) { box.replaceChildren(); return; }
+    const w = view.clientWidth, h = view.clientHeight, cell = TILE * state.zoom, shown = [];
+    const spans = [];
+    for (const s of labels.sort((a, b) => b.n - a.n)) {
+      if (s.n * cell * cell < 1800) continue; // too small to name at this zoom
+      const sx = ((s.lx + 0.5) * TILE - state.cx) * state.zoom + w / 2, sy = ((s.ly + 0.5) * TILE - state.cy) * state.zoom + h / 2;
+      if (sx < -100 || sy < -20 || sx > w + 100 || sy > h + 20) continue;
+      const half = s.name.length * 4 + 8;
+      if (shown.some(o => Math.abs(o[0] - sx) < half + o[2] && Math.abs(o[1] - sy) < 18)) continue; // keep labels from overlapping
+      shown.push([sx, sy, half]);
+      const span = document.createElement('span'); span.textContent = s.name; span.style.left = sx + 'px'; span.style.top = sy + 'px'; spans.push(span);
+    }
+    box.replaceChildren(...spans);
+  }
+
+  // ---------- controls ----------
+  function renderControls() {
+    $('map-switch').replaceChildren(...Object.entries(index.maps).map(([key, m]) => {
+      const b = document.createElement('button'); b.textContent = m.title; b.setAttribute('aria-pressed', String(key === state.map));
+      b.onclick = () => { if (key === state.map) return; state.map = key; state.z = index.maps[key].ground - 1; fit(); rebuild(); };
+      return b;
+    }));
+    const m = index.maps[state.map];
+    $('levels').replaceChildren(...m.levels.map((_, z) => z).reverse().map(z => {
+      const b = document.createElement('button'); b.setAttribute('aria-pressed', String(z === state.z));
+      b.innerHTML = `<span>Level ${z + 1}</span><small>${z + 1 === m.ground ? 'ground' : z + 1 < m.ground ? 'below ground' : 'upper floors'}</small>`;
+      b.onclick = () => { state.z = z; rebuild(); };
+      return b;
+    }));
+    for (const b of document.querySelectorAll('[data-light]')) b.setAttribute('aria-pressed', String(b.dataset.light === state.light));
+    for (const c of document.querySelectorAll('[data-show]')) c.checked = state.show[c.dataset.show];
+    $('map-source').innerHTML = `Drawn from the game's map files at <a href="https://github.com/Rotwood-Vale/Ratwood-2.0/tree/${index.revision}">${index.revision.slice(0, 7)}</a>. Mobs and loot that appear during a round are not shown.`;
+    zoneList();
+  }
+  function zoneList() {
+    const q = $('zone-search').value.trim().toLowerCase(), m = index.maps[state.map];
+    const items = (m.zones || []).filter(s => !q || s.name.toLowerCase().includes(q)).slice(0, 200);
+    $('zone-list').replaceChildren(...items.map(s => {
+      const li = document.createElement('li'), b = document.createElement('button');
+      b.innerHTML = `<span></span><small>Level ${s.z + 1}</small>`; b.firstChild.textContent = s.name;
+      b.onclick = () => goTo(s);
+      li.append(b); return li;
+    }));
+  }
+  async function indexZones() {
+    const m = index.maps[state.map];
+    if (m.zones) return;
+    const all = await Promise.all(m.levels.map((_, z) => level(state.map, z)));
+    const best = new Map();
+    all.forEach((lv, z) => {
+      const W = m.width, H = m.height, stats = new Map();
+      for (let i = 0; i < W * H; i++) {
+        if (lv.flags[i] & 8 || !lv.areas[i]) continue;
+        const id = lv.areas[i], x = i % W, row = H - 1 - Math.floor(i / W);
+        let s = stats.get(id); if (!s) stats.set(id, s = { id, z, n: 0, x0: 1e9, y0: 1e9, x1: -1, y1: -1, sx: 0, sy: 0 });
+        s.n++; s.sx += x; s.sy += row; s.x0 = Math.min(s.x0, x); s.x1 = Math.max(s.x1, x); s.y0 = Math.min(s.y0, row); s.y1 = Math.max(s.y1, row);
+      }
+      for (const s of stats.values()) { const name = m.areas[s.id - 1].name, key = name + '|' + z; if (s.n >= 4 && (!best.has(key) || best.get(key).n < s.n)) best.set(key, { ...s, name }); }
+    });
+    m.zones = [...best.values()].sort((a, b) => a.name.localeCompare(b.name) || a.z - b.z);
+    zoneList();
+  }
+  function goTo(s) {
+    const w = view.clientWidth, h = view.clientHeight;
+    state.cx = (s.x0 + s.x1 + 1) / 2 * TILE; state.cy = (s.y0 + s.y1 + 1) / 2 * TILE;
+    state.zoom = Math.max(0.25, Math.min(3, Math.min(w / ((s.x1 - s.x0 + 5) * TILE), h / ((s.y1 - s.y0 + 5) * TILE))));
+    if (s.z !== state.z) { state.z = s.z; rebuild(); } else draw();
+  }
+  function fit() {
+    const m = index.maps[state.map], w = view.clientWidth, h = view.clientHeight;
+    state.cx = m.width * TILE / 2; state.cy = m.height * TILE / 2;
+    state.zoom = Math.max(0.02, Math.min(w / (m.width * TILE), h / (m.height * TILE)));
+  }
+  const minZoom = () => { const m = index.maps[state.map]; return Math.min(0.5, Math.min(view.clientWidth / (m.width * TILE), view.clientHeight / (m.height * TILE)) * 0.8); };
+  function zoomAt(factor, sx, sy) {
+    const w = view.clientWidth, h = view.clientHeight, wx = state.cx + (sx - w / 2) / state.zoom, wy = state.cy + (sy - h / 2) / state.zoom;
+    state.zoom = Math.max(minZoom(), Math.min(8, state.zoom * factor));
+    state.cx = wx - (sx - w / 2) / state.zoom; state.cy = wy - (sy - h / 2) / state.zoom; draw();
+  }
+
+  for (const b of document.querySelectorAll('[data-light]')) b.onclick = () => { state.light = b.dataset.light; updateLight(); renderControls(); draw(); };
+  for (const c of document.querySelectorAll('[data-show]')) c.onchange = () => {
+    state.show[c.dataset.show] = c.checked;
+    if (['objects', 'creatures', 'below'].includes(c.dataset.show)) rebuild(); else draw();
+  };
+  $('zone-search').oninput = zoneList;
+  $('zoom-in').onclick = () => zoomAt(1.5, view.clientWidth / 2, view.clientHeight / 2);
+  $('zoom-out').onclick = () => zoomAt(1 / 1.5, view.clientWidth / 2, view.clientHeight / 2);
+  view.addEventListener('wheel', e => { e.preventDefault(); const r = view.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY * (e.deltaMode ? 0.05 : 0.0015)), e.clientX - r.left, e.clientY - r.top); }, { passive: false });
+  const pointers = new Map(); let pinch = 0;
+  view.addEventListener('pointerdown', e => { view.setPointerCapture(e.pointerId); pointers.set(e.pointerId, [e.clientX, e.clientY]); view.classList.add('dragging'); if (pointers.size === 2) { const [a, b] = [...pointers.values()]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); } });
+  view.addEventListener('pointermove', e => {
+    const r = view.getBoundingClientRect();
+    if (!pointers.has(e.pointerId)) { hover(e.clientX - r.left, e.clientY - r.top); return; }
+    const [px, py] = pointers.get(e.pointerId); pointers.set(e.pointerId, [e.clientX, e.clientY]);
+    if (pointers.size === 2) { const [a, b] = [...pointers.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pinch) zoomAt(d / pinch, (a[0] + b[0]) / 2 - r.left, (a[1] + b[1]) / 2 - r.top); pinch = d; return; }
+    state.cx -= (e.clientX - px) / state.zoom; state.cy -= (e.clientY - py) / state.zoom; draw();
+  });
+  const up = e => { pointers.delete(e.pointerId); pinch = 0; if (!pointers.size) view.classList.remove('dragging'); };
+  view.addEventListener('pointerup', up); view.addEventListener('pointercancel', up);
+  view.addEventListener('pointerleave', () => { $('hover-zone').hidden = true; });
+  view.addEventListener('keydown', e => {
+    const step = 120 / state.zoom, keys = { ArrowLeft: [-step, 0], ArrowRight: [step, 0], ArrowUp: [0, -step], ArrowDown: [0, step] };
+    if (keys[e.key]) { e.preventDefault(); state.cx += keys[e.key][0]; state.cy += keys[e.key][1]; draw(); }
+    else if (e.key === '+' || e.key === '=') zoomAt(1.25, view.clientWidth / 2, view.clientHeight / 2);
+    else if (e.key === '-') zoomAt(0.8, view.clientWidth / 2, view.clientHeight / 2);
+  });
+  function hover(sx, sy) {
+    if (!current) return;
+    const x = Math.floor((state.cx + (sx - view.clientWidth / 2) / state.zoom) / TILE), row = Math.floor((state.cy + (sy - view.clientHeight / 2) / state.zoom) / TILE);
+    const { W, H, lv, m } = current, y = H - 1 - row, i = y * W + x, el = $('hover-zone');
+    if (x < 0 || row < 0 || x >= W || row >= H || lv.flags[i] & 8 || !lv.areas[i]) { el.hidden = true; return; }
+    el.textContent = m.areas[lv.areas[i] - 1].name; el.hidden = false;
+  }
+  window.addEventListener('resize', draw);
+
+  // ---------- address ----------
+  function readHash() {
+    const [map, z, x, y, zoom] = location.hash.slice(1).split('/');
+    if (index.maps[map]) { state.map = map; state.z = Math.max(0, Math.min(index.maps[map].levels.length - 1, (+z || index.maps[map].ground) - 1)); }
+    else state.z = index.maps[state.map].ground - 1;
+    if (isFinite(+x) && isFinite(+y) && +zoom > 0) { state.cx = +x * TILE; state.cy = +y * TILE; state.zoom = +zoom; state.fromHash = true; }
+  }
+  let hashTimer = 0;
+  function writeHash() {
+    clearTimeout(hashTimer);
+    hashTimer = setTimeout(() => history.replaceState(null, '', `#${state.map}/${state.z + 1}/${(state.cx / TILE).toFixed(1)}/${(state.cy / TILE).toFixed(1)}/${state.zoom.toFixed(2)}`), 250);
+  }
+
+  if (!state.fromHash) fit();
+  await rebuild();
+  indexZones();
+})();

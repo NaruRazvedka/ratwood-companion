@@ -1,0 +1,542 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+"""Build the interactive map's data from a Ratwood-2.0 checkout.
+
+Reads the compiled code (roguetown.dme), the station maps (.dmm) and the sprite sheets (.dmi), and writes
+map/data/: atlas pages holding every sprite the maps use, one compressed file per level with the tiles,
+zones, lights and sky, and an index. The game works some appearances out while it runs; this copies the
+parts that matter for a still picture: wall and floor-edge joining, random floor facings and variants,
+lights (range, power, colour, falloff) and which tiles see the sky.
+
+    python tools/map/build-map.py --fetch            # latest upstream main, kept in .cache/ratwood-map
+    python tools/map/build-map.py --checkout path/to/Ratwood-2.0 [--prune]
+
+The atlas keeps each sprite where it was last time and adds new ones at the end, so a small map change
+only touches the last atlas page. --prune repacks from scratch."""
+import argparse
+import gzip
+import hashlib
+import json
+import math
+import re
+import runpy
+import struct
+import subprocess
+from pathlib import Path
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[2]
+OUT = ROOT / 'map' / 'data'
+HELP = runpy.run_path(str(ROOT / 'guide/tools/import-preparation-routes.py'))
+MAPS = {'rockhill': 'Rockhill', 'dun_world': 'Dun World'}
+PAGE = 4096
+# artwork not cleared for redistribution (same rule as guide/tools/refresh-current-sprites.py), and adult content
+RESTRICTED = ('licensed-infraredbaron', 'modular_deserttown/icons/clothing/', 'sexcon')
+UPSTREAM = 'https://github.com/Rotwood-Vale/Ratwood-2.0.git'
+CACHE = ROOT / '.cache' / 'ratwood-map'
+# only what the build reads: compiled code, the two maps, sprite sheets
+SPARSE = ['/roguetown.dme', '/code/', '/modular*/', '/icons/', '/strings/'] + [f'/_maps/map_files/{n}/' for n in ('rockhill', 'dun_world')]
+DIR_INDEX = {2: 0, 1: 1, 4: 2, 8: 3, 6: 4, 10: 5, 5: 6, 9: 7}
+FOUR_DIR = {6: 4, 5: 4, 10: 8, 9: 8}  # a 4-direction sheet shows diagonals as east or west
+CARDINALS = [1, 2, 4, 8]
+STEP = {1: (0, 1), 2: (0, -1), 4: (1, 0), 8: (-1, 0), 5: (1, 1), 9: (-1, 1), 6: (1, -1), 10: (-1, -1)}
+# things that are not drawn: editor markers, spawners and helpers that delete themselves on load
+HIDDEN = re.compile(r'^/obj/effect/(landmark|spawner|mapping_helpers|baseturf_helper|turf_decal/weather)|^/obj/effect/step_trigger|^/obj/structure/fluff/traveltile/?$')
+VOID = re.compile(r'^/turf/(closed/basic|template_noop|open/space)')  # filler never shown in the game
+ROCK = re.compile(r'^/turf/closed/(mineral|wall/mineral/rogue/bedrock)')
+
+
+# ---------- code ----------
+
+def load_code(checkout):
+    dme = (checkout / 'roguetown.dme').read_text(encoding='utf-8', errors='replace')
+    files = [p.replace('\\', '/') for p in re.findall(r'^#include "([^"]+\.dm)"', dme, re.M) if 'sexcon' not in p.lower()]
+    definitions, defines, procs = {}, {'TRUE': '1', 'FALSE': '0', 'null': 'null', 'AREA_LAYER': '1', 'TURF_LAYER': '2', 'OBJ_LAYER': '3', 'MOB_LAYER': '4', 'FLY_LAYER': '5',
+                                       'NORTH': '1', 'SOUTH': '2', 'EAST': '4', 'WEST': '8', 'NORTHEAST': '5', 'NORTHWEST': '9', 'SOUTHEAST': '6', 'SOUTHWEST': '10'}, {}
+    for rel in files:
+        path = checkout / rel
+        if not path.exists():
+            continue
+        text = path.read_text(encoding='utf-8', errors='replace')
+        for name, value in re.findall(r'^#define\s+(\w+)\s+(.+?)\s*(?://.*)?$', text, re.M):
+            defines[name] = value
+        for key, row in HELP['parse_definitions'](text, rel).items():
+            if key in definitions:
+                definitions[key]['own'].update(row['own'])
+            else:
+                definitions[key] = row
+        # proc bodies the map needs: Initialize (random facing or variant) and cardinal_smooth (edge style)
+        lines = text.splitlines()
+        for i, line in enumerate(lines):
+            m = re.match(r'^(/[\w/]+?)/(?:proc/)?(Initialize|cardinal_smooth)\(', line)
+            if not m:
+                continue
+            body = []
+            for nxt in lines[i + 1:]:
+                if nxt and not nxt[0].isspace():
+                    break
+                body.append(nxt)
+            procs[(m[1], m[2])] = '\n'.join(body)
+    return HELP['resolve_all'](definitions), definitions, defines, procs
+
+
+class Values:
+    def __init__(self, defines):
+        self.defines = defines
+
+    def number(self, value, depth=0):
+        text = str(value).split('//')[0].strip()
+        if depth < 8 and text in self.defines:
+            return self.number(self.defines[text], depth + 1)
+        text = re.sub(r'\b[A-Z_][A-Z0-9_]*\b', lambda m: str(self.number(m[0], depth + 1)) if depth < 8 and m[0] in self.defines else m[0], text)
+        if not re.fullmatch(r'[\d.\s*+/()\-<>|&~]+', text or 'x'):
+            return None
+        try:
+            return float(eval(text, {'__builtins__': {}}))  # digits and arithmetic only
+        except Exception:
+            return None
+
+    def string(self, value, depth=0):
+        text = str(value).split('//')[0].strip() if value is not None else ''
+        if depth < 8 and text in self.defines:
+            return self.string(self.defines[text], depth + 1)
+        m = re.fullmatch(r'"(.*)"', text) or re.fullmatch(r"'(.*)'", text)
+        return m[1] if m else None
+
+    def color(self, value):
+        text = self.string(value)
+        if text and re.fullmatch(r'#[0-9a-fA-F]{6}([0-9a-fA-F]{2})?', text):
+            return text[1:7].lower() + (text[7:9].lower() if len(text) > 7 else 'ff')
+        m = re.fullmatch(r'rgb\(\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*\)', str(value or '').strip())
+        return ''.join(f'{int(x):02x}' for x in m.groups()) + 'ff' if m else None
+
+    def paths(self, value):
+        return re.findall(r'(/[\w/]+)', str(value or '')) if str(value or '').strip() not in ('', 'null') else []
+
+
+def parse_dmm(path):
+    text = path.read_text(encoding='utf-8', errors='replace')
+    keys = {}
+    for key, body in re.findall(r'^"(\w+)" = \((.*?)\)\n', text, re.M | re.S):
+        atoms = []
+        for part in split_top(body):
+            m = re.match(r'^\s*(/[\w/]+)\s*(?:\{(.*)\})?\s*$', part, re.S)
+            if m:
+                atoms.append((m[1], parse_overrides(m[2] or '')))
+        keys[key] = atoms
+    grid = {}
+    for x, y, z, col in re.findall(r'^\((\d+),(\d+),(\d+)\) = \{"\n(.*?)\n"\}', text, re.M | re.S):
+        rows = col.split('\n')
+        height = len(rows)
+        for i, key in enumerate(rows):
+            grid[(int(x), height - i + int(y) - 1, int(z))] = key  # rows run north to south
+    return keys, grid
+
+
+def split_top(text, sep=','):
+    out, depth, quote, cur = [], 0, None, ''
+    for ch in text:
+        if quote:
+            cur += ch
+            if ch == quote:
+                quote = None
+            continue
+        if ch in '"\'':
+            quote = ch
+        elif ch in '({[':
+            depth += 1
+        elif ch in ')}]':
+            depth -= 1
+        elif ch == sep and depth == 0:
+            out.append(cur)
+            cur = ''
+            continue
+        cur += ch
+    if cur.strip():
+        out.append(cur)
+    return out
+
+
+def parse_overrides(text):
+    out = {}
+    for part in split_top(text, ';'):
+        if '=' in part:
+            k, v = part.split('=', 1)
+            out[k.strip()] = v.strip()
+    return out
+
+
+# ---------- sprites ----------
+
+class Sheets:
+    def __init__(self, checkout):
+        self.checkout, self.cache = checkout, {}
+
+    def sheet(self, icon):
+        if icon not in self.cache:
+            self.cache[icon] = None
+            path = self.checkout / icon
+            if path.exists() and path.suffix == '.dmi':
+                try:
+                    im = Image.open(path)
+                    desc = im.info.get('Description', '')
+                    im = im.convert('RGBA')
+                    w = int(re.search(r'width = (\d+)', desc)[1]); h = int(re.search(r'height = (\d+)', desc)[1])
+                    states, index = {}, 0
+                    for m in re.finditer(r'state = "(.*?)"\n((?:\t.*\n?)*)', desc):
+                        dirs = int(re.search(r'dirs = (\d+)', m[2])[1]); frames = int(re.search(r'frames = (\d+)', m[2])[1])
+                        if 'movement = 1' not in m[2]:
+                            states.setdefault(m[1], (index, dirs))
+                        index += dirs * frames
+                    self.cache[icon] = (im, w, h, states)
+                except Exception:
+                    pass
+        return self.cache[icon]
+
+    def frame(self, icon, state, direction):
+        if any(r in icon.lower() for r in RESTRICTED):
+            return None
+        s = self.sheet(icon)
+        if not s:
+            return None
+        im, w, h, states = s
+        if state not in states:
+            return None
+        start, dirs = states[state]
+        d = 0 if dirs == 1 else DIR_INDEX.get(FOUR_DIR.get(direction, direction) if dirs == 4 else direction, 0)
+        if d >= dirs:
+            d = 0
+        n = start + d
+        cols = im.width // w
+        crop = im.crop((n % cols * w, n // cols * h, n % cols * w + w, n // cols * h + h))
+        return crop if crop.getchannel('A').getbbox() else None
+
+
+class Atlas:
+    """Shelf-packed pages; earlier placements are kept so updates only append."""
+    def __init__(self, previous):
+        self.entries = {e['key']: e for e in previous.get('sprites', [])}
+        self.order = [e['key'] for e in previous.get('sprites', [])]
+        self.position = {k: i for i, k in enumerate(self.order)}
+        self.state = previous.get('packer', {'page': 0, 'x': 0, 'y': 0, 'shelf': 0})
+        self.used, self.images = set(), {}
+
+    def add(self, key, image):
+        if key in self.images:
+            return self.position[key]
+        self.used.add(key)
+        self.images[key] = image
+        e = self.entries.get(key)
+        if not (e and e['w'] == image.width and e['h'] == image.height):
+            s = self.state
+            if s['x'] + image.width > PAGE:
+                s['x'], s['y'], s['shelf'] = 0, s['y'] + s['shelf'], 0
+            if s['y'] + image.height > PAGE:
+                s['page'], s['x'], s['y'], s['shelf'] = s['page'] + 1, 0, 0, 0
+            self.entries[key] = {'key': key, 'page': s['page'], 'x': s['x'], 'y': s['y'], 'w': image.width, 'h': image.height}
+            s['x'] += image.width
+            s['shelf'] = max(s['shelf'], image.height)
+            if key not in self.position:
+                self.position[key] = len(self.order)
+                self.order.append(key)
+        return self.position[key]
+
+    def write(self):
+        pages = {}
+        for key in self.order:
+            e = self.entries[key]
+            if key not in self.images:
+                continue  # kept for a stable layout; not drawn by the current maps
+            page = pages.setdefault(e['page'], Image.new('RGBA', (PAGE, PAGE)))
+            page.paste(self.images[key], (e['x'], e['y']))
+        names = []
+        for n in sorted(pages):
+            used = max(self.entries[k]['y'] + self.entries[k]['h'] for k in self.order if self.entries[k]['page'] == n)
+            img = pages[n].crop((0, 0, PAGE, used))
+            name = f'atlas-{n}.png'
+            img.save(OUT / name, optimize=True)
+            names.append({'file': name, 'width': PAGE, 'height': used})
+        return names
+
+
+# ---------- a map ----------
+
+def build_map(name, checkout, resolved, values, procs, sheets, atlas):
+    keys, grid = parse_dmm(checkout / f'_maps/map_files/{name}/{name}.dmm')
+    width = max(x for x, _, _ in grid); height = max(y for _, y, _ in grid); depth = max(z for _, _, z in grid)
+
+    def var(atom, key):
+        path, over = atom
+        return over.get(key, resolved.get(path, {}).get(key))
+
+    def ancestors(path):
+        while path:
+            yield path
+            path = path.rsplit('/', 1)[0] if path.count('/') > 1 else ''
+
+    def nearest_proc(path, proc):
+        for p in ancestors(path):
+            if (p, proc) in procs:
+                return procs[(p, proc)]
+        return ''
+
+    def istype(path, base):
+        return path == base or path.startswith(base + '/')
+
+    tiles = {}
+    for (x, y, z), key in grid.items():
+        atoms = keys.get(key, [])
+        area = next((a for a in atoms if a[0].startswith('/area')), ('/area', {}))
+        turf = next((a for a in atoms if a[0].startswith('/turf')), ('/turf', {}))
+        objs = [a for a in atoms if a[0].startswith(('/obj', '/mob'))]
+        tiles[(x, y, z)] = (area, turf, objs)
+
+    def neighbour_matches(atom, is_turf, x, y, z, d):
+        dx, dy = STEP[d]
+        t = tiles.get((x + dx, y + dy, z))
+        if not t:
+            return 'border'
+        with_types = values.paths(var(atom, 'canSmoothWith'))
+        smooth = int(values.number(var(atom, 'smooth')) or 0)
+        _, nturf, nobjs = t
+        anchored = [o for o in nobjs if (values.number(var(o, 'anchored')) or 0) or o[0].startswith('/obj/structure') or o[0].startswith('/obj/machinery')]
+        if not with_types:
+            return nturf[0] == atom[0] if is_turf else any(o[0] == atom[0] for o in anchored)
+        for base in with_types:
+            if smooth & 2:  # SMOOTH_MORE: subtypes count
+                if istype(nturf[0], base) or any(istype(o[0], base) for o in anchored):
+                    return True
+            elif nturf[0] == base or any(o[0] == base for o in anchored):
+                return True
+        return False
+
+    def adjacencies(atom, is_turf, x, y, z):
+        smooth = int(values.number(var(atom, 'smooth')) or 0)
+        adj = 0
+        for d in CARDINALS:
+            m = neighbour_matches(atom, is_turf, x, y, z, d)
+            if m is True or (m == 'border' and smooth & 8):
+                adj |= 1 << d
+        if (values.number(var(atom, 'smooth_diag')) if var(atom, 'smooth_diag') is not None else 1):
+            for d, need in ((9, (1, 8)), (5, (1, 4)), (10, (2, 8)), (6, (2, 4))):
+                if adj & (1 << need[0]) and adj & (1 << need[1]):
+                    m = neighbour_matches(atom, is_turf, x, y, z, d)
+                    if m is True or (m == 'border' and smooth & 8):
+                        adj |= 1 << d
+        return adj
+
+    def seeded(x, y, z, salt, n):
+        return int(hashlib.md5(f'{name}{x},{y},{z}{salt}'.encode()).hexdigest()[:8], 16) % n
+
+    def settle(atom, x, y, z):
+        """Random spawners ("random herb") pick a real type in Initialize and delete themselves: pick one too."""
+        init = nearest_proc(atom[0], 'Initialize')
+        m = 'INITIALIZE_HINT_QDEL' in init and re.search(r'pick\(\s*list\(([^()]*)\)\s*\)', init)
+        choices = values.paths(m[1]) if m else []
+        return (choices[seeded(x, y, z, 'pick', len(choices))], {}) if choices else atom
+
+    def appearance(atom, x, y, z, is_turf):
+        """[(icon, state, dir, dx, dy, layer, plane, color)] for one atom, with joining overlays."""
+        path = atom[0]
+        icon = values.string(var(atom, 'smooth_icon')) or values.string(var(atom, 'icon'))
+        state = values.string(var(atom, 'icon_state')) or ''
+        direction = int(values.number(var(atom, 'dir')) or 2)
+        init = nearest_proc(path, 'Initialize')
+        if 'dir' not in atom[1] and re.search(r'\bdir = pick\(GLOB\.cardinals\)', init):
+            direction = CARDINALS[seeded(x, y, z, 'dir', 4)]
+        m = 'icon_state' not in atom[1] and re.search(r'\bicon_state = "([^"\[]*)\[rand\((\d+),\s*(\d+)\)\]([^"]*)"', init)
+        if m:
+            lo, hi = int(m[2]), int(m[3])
+            state = f'{m[1]}{lo + seeded(x, y, z, "state", hi - lo + 1)}{m[4]}'
+        if not icon:
+            return []
+        dx = int((values.number(var(atom, 'pixel_x')) or 0) + (values.number(var(atom, 'pixel_w')) or 0))
+        dy = int((values.number(var(atom, 'pixel_y')) or 0) + (values.number(var(atom, 'pixel_z')) or 0))
+        layer = values.number(var(atom, 'layer')) or (2 if is_turf else 3)
+        plane = values.number(var(atom, 'plane')) or 0
+        color = values.color(var(atom, 'color')) or 'ffffffff'
+        alpha = values.number(var(atom, 'alpha'))
+        if alpha is not None:
+            color = color[:6] + f'{int(max(0, min(255, alpha))):02x}'
+        out = [(icon, state, direction, dx, dy, layer, plane, color)]
+        smooth = int(values.number(var(atom, 'smooth')) or 0)
+        if smooth & 3:
+            adj = adjacencies(atom, is_turf, x, y, z)
+            if 'roguesmooth' in nearest_proc(path, 'cardinal_smooth'):
+                for d, suffix in ((1, 'n'), (2, 's'), (8, 'w'), (4, 'e')):
+                    if adj & (1 << d):
+                        dxx, dyy = STEP[d]
+                        n = tiles.get((x + dxx, y + dyy, z))
+                        lay = values.string(var(atom, 'neighborlay_override')) or (values.string(var(n[1], 'neighborlay')) if n else None)
+                        if lay:
+                            out.append((icon, f'{lay}-{suffix}', 2, dx, dy, layer + 0.001, plane, color))
+            else:
+                def corner(n, a, b, diag, nb, ab):
+                    if adj & (1 << a) and adj & (1 << b):
+                        return f'{n}-f' if adj & (1 << diag) else f'{n}-{ab}'
+                    return f'{n}-{nb[0]}' if adj & (1 << a) else f'{n}-{nb[1]}' if adj & (1 << b) else f'{n}-i'
+                for st in (corner(1, 1, 8, 9, 'nw', 'nw'), corner(2, 1, 4, 5, 'ne', 'ne'), corner(3, 2, 8, 10, 'sw', 'sw'), corner(4, 2, 4, 6, 'se', 'se')):
+                    out.append((icon, st, 2, dx, dy, layer + 0.001, plane, color))
+        return out
+
+    levels = []
+    area_ids, area_rows = {}, []
+    for z in range(1, depth + 1):
+        flags = bytearray(width * height)
+        area_grid = [0] * (width * height)
+        stack_ids, stacks = {(): 0}, [()]
+        cell = [0] * (width * height)
+        lights = []
+        rock = {}
+        for y in range(1, height + 1):
+            for x in range(1, width + 1):
+                t = tiles.get((x, y, z))
+                rock[(x, y)] = bool(t and (VOID.match(t[1][0]) or ROCK.match(t[1][0]) and not t[2]))
+        for y in range(1, height + 1):
+            for x in range(1, width + 1):
+                t = tiles.get((x, y, z))
+                if not t:
+                    continue
+                i = (y - 1) * width + (x - 1)
+                area, turf, objs = t
+                objs = [settle(o, x, y, z) for o in objs]
+                if area[0] not in area_ids:
+                    a = resolved.get(area[0], {})
+                    area_ids[area[0]] = len(area_rows) + 1
+                    area_rows.append({'type': area[0], 'name': values.string(a.get('name')) or area[0].rsplit('/', 1)[-1],
+                                      'outdoors': bool(values.number(a.get('outdoors')) or 0)})
+                area_grid[i] = area_ids[area[0]]
+                # solid rock with only rock around is never seen: left blank
+                if VOID.match(turf[0]) or rock[(x, y)] and all(rock.get((x + dx, y + dy), True) for dx, dy in STEP.values()):
+                    flags[i] |= 8
+                    continue
+                opaque = bool(values.number(var(turf, 'opacity')) or 0) or any(values.number(var(o, 'opacity')) for o in objs)
+                flags[i] |= 1 if opaque else 0
+                if istype(turf[0], '/turf/open/transparent/openspace'):
+                    flags[i] |= 4
+                instances = []
+                for k, atom in enumerate([turf] + objs):
+                    is_turf = k == 0
+                    lr = values.number(var(atom, 'light_outer_range')) or values.number(var(atom, 'light_range')) or 0
+                    lp = values.number(var(atom, 'light_power'))
+                    lp = 1 if lp is None else lp
+                    if lr >= 1 and lp > 0:
+                        lights.append((x, y, lr, values.number(var(atom, 'light_inner_range')) or 0, lp,
+                                       values.color(var(atom, 'light_color')) or 'ffffffff', values.number(var(atom, 'light_falloff_curve')) or 3))
+                    if not is_turf and (HIDDEN.match(atom[0]) or (values.number(var(atom, 'invisibility')) or 0) > 0):
+                        continue
+                    for icon, state, direction, dx, dy, layer, plane, color in appearance(atom, x, y, z, is_turf):
+                        image = sheets.frame(icon, state, direction)
+                        if image is None:
+                            continue
+                        sprite = atlas.add(f'{icon}|{state}|{DIR_INDEX.get(direction, 0) if image else 0}|{image.width}x{image.height}', image)
+                        instances.append((sprite, dx, dy, int(color, 16), round(plane * 100 + layer, 4), 0 if is_turf else 2 if atom[0].startswith('/mob') else 1))
+                key = tuple(instances)
+                if key not in stack_ids:
+                    stack_ids[key] = len(stacks)
+                    stacks.append(key)
+                cell[i] = stack_ids[key]
+        levels.append({'flags': flags, 'areas': area_grid, 'cells': cell, 'stacks': stacks, 'lights': lights})
+    # sky: open turfs whose column up to the top is open space, in an outdoor area at the top
+    for z in range(depth, 0, -1):
+        lv = levels[z - 1]
+        for y in range(1, height + 1):
+            for x in range(1, width + 1):
+                i = (y - 1) * width + (x - 1)
+                t = tiles.get((x, y, z))
+                if not t or t[1][0].startswith('/turf/closed'):
+                    continue
+                if z == depth:
+                    sky = area_rows[lv['areas'][i] - 1]['outdoors'] if lv['areas'][i] else False
+                else:
+                    above = levels[z]
+                    sky = bool(above['flags'][i] & 4) and bool(above['flags'][i] & 2)
+                if sky:
+                    lv['flags'][i] |= 2
+    return {'width': width, 'height': height, 'levels': levels, 'areas': area_rows}
+
+
+def pack_level(lv):
+    """Little-endian sections, 4-byte aligned: cells u32, areas u16, flags u8, stacks, instances, lights."""
+    parts, meta = [], {}
+
+    def add(name, fmt, data):
+        raw = struct.pack('<' + fmt * len(data), *data) if data else b''
+        offset = sum(len(p) for p in parts)
+        parts.append(raw + b'\0' * (-len(raw) % 4))
+        meta[name] = [offset, len(data)]
+    add('cells', 'I', lv['cells'])
+    add('areas', 'H', lv['areas'])
+    add('flags', 'B', list(lv['flags']))
+    starts, sprite, dx, dy, color, order, kind = [0], [], [], [], [], [], []
+    for stack in lv['stacks']:
+        for s, x, y, c, o, k in stack:
+            sprite.append(s); dx.append(x); dy.append(y); color.append(c); order.append(o); kind.append(k)
+        starts.append(len(sprite))
+    add('stackStart', 'I', starts)
+    add('sprite', 'I', sprite)
+    add('dx', 'h', dx)
+    add('dy', 'h', dy)
+    add('color', 'I', color)
+    add('order', 'f', order)
+    add('kind', 'B', kind)  # 0 floor or wall, 1 object, 2 creature
+    lights = lv['lights']
+    add('lightXY', 'H', [v for l in lights for v in l[:2]])
+    add('lightRange', 'f', [v for l in lights for v in (l[2], l[3], l[4], l[6])])
+    add('lightColor', 'I', [int(l[5], 16) for l in lights])
+    return gzip.compress(b''.join(parts), 9, mtime=0), meta
+
+
+def fetch(ref):
+    """Sparse, blob-less clone of upstream at ref; later runs only fetch the new commit."""
+    git = lambda *a: subprocess.run(['git', '-C', str(CACHE), *a], check=True)
+    if not (CACHE / '.git').exists():
+        CACHE.parent.mkdir(parents=True, exist_ok=True)
+        subprocess.run(['git', 'clone', '--filter=blob:none', '--no-checkout', '--depth=1', UPSTREAM, str(CACHE)], check=True)
+        git('sparse-checkout', 'set', '--no-cone', *SPARSE)
+    git('fetch', '--depth=1', '--filter=blob:none', 'origin', ref)
+    git('checkout', '--force', '--detach', 'FETCH_HEAD')
+    return CACHE
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    where = parser.add_mutually_exclusive_group(required=True)
+    where.add_argument('--checkout', type=Path)
+    where.add_argument('--fetch', nargs='?', const='main', metavar='REF', help='build from upstream (default: main)')
+    parser.add_argument('--prune', action='store_true')
+    args = parser.parse_args()
+    if args.fetch and not re.fullmatch(r'[\w./-]+', args.fetch):
+        raise SystemExit('Invalid upstream ref.')
+    checkout = fetch(args.fetch) if args.fetch else args.checkout
+    revision = subprocess.run(['git', '-C', str(checkout), 'rev-parse', 'HEAD'], capture_output=True, text=True, check=True).stdout.strip()
+    OUT.mkdir(parents=True, exist_ok=True)
+    index_path = OUT / 'index.json'
+    if not args.prune and index_path.exists() and json.loads(index_path.read_text()).get('revision') == revision:
+        print(f'The map already matches {revision[:10]}.')
+        return
+    previous = {} if args.prune or not index_path.exists() else json.loads(index_path.read_text())
+    resolved, _, defines, procs = load_code(checkout)
+    values, sheets, atlas = Values(defines), Sheets(checkout), Atlas(previous)
+    index = {'revision': revision, 'maps': {}}
+    for name, title in MAPS.items():
+        built = build_map(name, checkout, resolved, values, procs, sheets, atlas)
+        levels = []
+        for z, lv in enumerate(built['levels'], 1):
+            data, meta = pack_level(lv)
+            file = f'{name}-{z}.bin'
+            (OUT / file).write_bytes(data)
+            levels.append({'file': file, 'sections': meta, 'bytes': len(data)})
+            print(f'{title} level {z}: {len(lv["stacks"])} stacks, {len(lv["lights"])} lights, {len(data) // 1024} KB')
+        # the ground floor: the level with the most open sky that is not open space
+        ground = max(range(len(built['levels'])), key=lambda z: sum(1 for f in built['levels'][z]['flags'] if f & 2 and not f & 4)) + 1
+        index['maps'][name] = {'title': title, 'ground': ground, 'width': built['width'], 'height': built['height'], 'levels': levels, 'areas': built['areas']}
+    index['atlas'] = atlas.write()
+    index['sprites'] = [{**atlas.entries[k]} for k in atlas.order]
+    index['packer'] = atlas.state
+    index_path.write_text(json.dumps(index, separators=(',', ':')) + '\n')
+    print(f'{len(atlas.used)} sprites in {len(index["atlas"])} atlas pages')
+
+
+if __name__ == '__main__':
+    main()

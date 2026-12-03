@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#522b3b">
+  <meta name="description" content="Explore Rockhill and Dun World level by level, with the game's own lighting, zone colours and names.">
+  <title>Ratwood · Map</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="map-shell">
+    <header class="map-bar">
+      <a class="wordmark" href="../index.html"><span class="crest">R<span>✦</span></span><span>RATWOOD<small>THE MAP · WORK IN PROGRESS</small></span></a>
+      <div class="map-switch" role="group" aria-label="Map" id="map-switch"></div>
+      <nav><a href="../guide/">Field guide</a><a href="../index.html">Flavor workshop</a><a href="../credits.html">About &amp; credits</a></nav>
+    </header>
+    <aside class="map-panel" aria-label="Map controls">
+      <section>
+        <h2 class="eyebrow">LEVEL</h2>
+        <div class="level-list" role="group" aria-label="Level" id="levels"></div>
+      </section>
+      <section>
+        <h2 class="eyebrow">LIGHT</h2>
+        <div class="segmented" role="group" aria-label="Lighting" id="lighting">
+          <button data-light="bright">Bright</button><button data-light="day">Day</button><button data-light="night">Night</button>
+        </div>
+      </section>
+      <section>
+        <h2 class="eyebrow">SHOW</h2>
+        <label class="toggle"><input type="checkbox" data-show="objects" checked> Objects</label>
+        <label class="toggle"><input type="checkbox" data-show="creatures" checked> Creatures</label>
+        <label class="toggle"><input type="checkbox" data-show="below" checked> Levels below open space</label>
+        <label class="toggle"><input type="checkbox" data-show="zones"> Zone colours</label>
+        <label class="toggle"><input type="checkbox" data-show="names" checked> Zone names</label>
+      </section>
+      <section class="zone-finder">
+        <h2 class="eyebrow">GO TO A ZONE</h2>
+        <input id="zone-search" type="search" placeholder="Search zones…" aria-label="Search zones" autocomplete="off">
+        <ul id="zone-list"></ul>
+      </section>
+      <p class="map-source" id="map-source"></p>
+    </aside>
+    <main class="map-view" id="view" tabindex="0" aria-label="Map view. Drag to move, scroll or pinch to zoom, arrow keys to move, plus and minus to zoom.">
+      <canvas id="canvas"></canvas>
+      <div class="labels" id="labels" aria-hidden="true"></div>
+      <div class="hover-zone" id="hover-zone" hidden></div>
+      <div class="zoom-buttons"><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button></div>
+      <p class="map-status" id="status" role="status">Loading the map…</p>
+    </main>
+  </div>
+</body>
+</html>

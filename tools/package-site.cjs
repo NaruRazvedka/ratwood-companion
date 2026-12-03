@@ -11,6 +11,7 @@ function permitted(name,repository=false){
   if(name.startsWith('guide/')&&runtimeGuide.has(name.slice(6)))return true;
   if(/^guide\/assets\/social\/(?:guide|workshop)\.png$/.test(name))return true;
   if(/^guide\/details\/[\w.-]+\.js$/.test(name))return true;
+  if(/^map\/(?:index\.html|app\.js|styles\.css|data\/[\w.-]+\.(?:json|bin|png))$/.test(name))return true;
   if(/^guide\/assets\/fonts\//.test(name))return /\.(?:woff2|txt)$/i.test(name);
   if(/^guide\/assets\/(?:icons|sprites)\//.test(name))return /\.(?:png|svg|dmi|md|txt|json|dm)$/i.test(name);
   if(name==='guide/sources/current-native-mechanics.json')return true;
