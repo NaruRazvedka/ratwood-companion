@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'map' / 'data'
 HELP = runpy.run_path(str(ROOT / 'guide/tools/import-preparation-routes.py'))
 MAPS = {'rockhill': 'Rockhill', 'dun_world': 'Dun World'}
+START = {'rockhill': 3, 'dun_world': 2}  # where most of each town's streets are
 PAGE = 4096
 # artwork not cleared for redistribution (same rule as guide/tools/refresh-current-sprites.py), and adult content
 RESTRICTED = ('licensed-infraredbaron', 'modular_deserttown/icons/clothing/', 'sexcon')
@@ -677,8 +678,8 @@ def main():
             (OUT / file).write_bytes(data)
             levels.append({'file': file, 'sections': meta, 'bytes': len(data)})
             print(f'{title} level {z}: {len(lv["stacks"])} stacks, {len(lv["lights"])} lights, {len(data) // 1024} KB')
-        # the ground floor: the level with the most open sky that is not open space
-        ground = max(range(len(built['levels'])), key=lambda z: sum(1 for f in built['levels'][z]['flags'] if f & 2 and not f & 4)) + 1
+        # the layer the map opens on: the town's main walking layer; for a new map, the one with the most open sky
+        ground = START.get(name) or max(range(len(built['levels'])), key=lambda z: sum(1 for f in built['levels'][z]['flags'] if f & 2 and not f & 4)) + 1
         index['maps'][name] = {'title': title, 'ground': ground, 'width': built['width'], 'height': built['height'], 'levels': levels, 'areas': built['areas'], 'links': built['links']}
     index['atlas'] = atlas.write()
     index['sprites'] = [{**atlas.entries[k]} for k in atlas.order]
