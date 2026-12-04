@@ -19,7 +19,7 @@ test('creature stats reach the topic and drops add one entry per creature family
   apply(data,[{type:'/a/horse',maxHealth:50,melee_damage_lower:2,melee_damage_upper:4,drops:{'/obj/item/natural/hide':2},source:'x.dm#L1'},
     {type:'/a/horse/black',maxHealth:50,drops:{'/obj/item/natural/hide':2},source:'x.dm#L9'}]);
   assert.deepStrictEqual(data.topics[0].facts.slice(0,2),[{label:'Health',value:'50'},{label:'Damage per hit',value:'2–4'}]);
-  assert.ok(data.topics[0].facts.some(f=>f.value==='Hide ×2'));
+  assert.deepStrictEqual(data.topics[0].sections.find(s=>s.title==='Butchering').yields,{columns:['Usually'],parts:[{name:'Hide',counts:[{n:'2'}]}]});
   assert.deepStrictEqual(data.topics[2].acquisition,[{how:'Butchered from',title:'Horse',topicId:'c1'}]);
 });
 
