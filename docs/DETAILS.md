@@ -76,7 +76,7 @@ Never publish local drafts, chat backups, `.validation/`, cached client artwork,
 
 Run `node tools/refresh-guide.cjs [revision]` to refresh the public content and affected-topic report. Omit the optional revision to check upstream main. The command needs Git, Node, Python and network access; it does not publish.
 
-The daily/manual `source-update.yml` workflow prepares a reviewable update pull request rather than publishing balance updates automatically. `pages.yml` checks and packages accepted updates for GitHub Pages. Accepted content updates deploy from `main`; source revision, review date and [release notes](../CHANGELOG.md) should change together. Maintenance commands and coverage reports are documented in the guide README.
+The hourly/manual `source-update.yml` workflow checks Ratwood-2.0 main, refreshes the guide and the map to the same commit and prepares one reviewable update pull request rather than publishing balance updates automatically. `pages.yml` checks and packages accepted updates for GitHub Pages. Accepted content updates deploy from `main`; source revision, review date and [release notes](../CHANGELOG.md) should change together. Maintenance commands and coverage reports are documented in the guide README.
 
 ## License
 
