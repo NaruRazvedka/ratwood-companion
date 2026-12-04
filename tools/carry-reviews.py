@@ -23,8 +23,9 @@ SCENARIO = ['code/modules/farming/', 'code/datums/brewing_recipes/', 'code/modul
 MODULES = {  # file -> files it depends on (None: the paths it cites)
     'guide/tools/guides-content.cjs': None,
     'guide/tools/handler-content.cjs': None,
-    'guide/scenario-tools.js': SCENARIO,
-    'guide/tools/scenario-data.cjs': SCENARIO,  # re-extracted each build, but must match scenario-tools
+    'guide/tools/characters-content.cjs': ['code/datums/character_flaw/', 'modular_azurepeak/quirks/', 'modular_azurepeak/virtues/',
+                                           'modular_azurepeak/_quirk.dm', 'modular_azurepeak/_virtue.dm', 'code/__DEFINES/traits.dm'],
+    'guide/tools/scenario-data.cjs': SCENARIO,  # re-extracted each build; feeds potion combinations and handler routes
 }
 
 

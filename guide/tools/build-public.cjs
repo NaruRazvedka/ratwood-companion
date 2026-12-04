@@ -32,12 +32,12 @@ function sanitize(data){
 const bucketOf=id=>id.replace(/[^a-z0-9]/gi,'').slice(-1).toLowerCase()||'0';
 function writeBundles(data){
   const hash=require('node:crypto').createHash('sha256').update(JSON.stringify(data));
-  for(const asset of ['app.js','core.js','styles.css','scenario-tools.js','tools-ui.js','tools.css'])if(fs.existsSync(path.join(root,asset)))hash.update(fs.readFileSync(path.join(root,asset)));
+  for(const asset of ['app.js','core.js','styles.css'])if(fs.existsSync(path.join(root,asset)))hash.update(fs.readFileSync(path.join(root,asset)));
   data.contentVersion=hash.digest('hex').slice(0,12);
-  for(const page of ['index.html','tools.html']){
+  for(const page of ['index.html']){
     const file=path.join(root,page);if(!fs.existsSync(file))continue;
     let html=fs.readFileSync(file,'utf8');
-    for(const asset of ['search.js','core.js','app.js','scenario-tools.js','tools-ui.js','styles.css','tools.css'])html=html.replace(new RegExp('((?:src|href)="'+asset.replaceAll('.','\\.')+')(?:\\?v=[^" ]*)?"','g'),'$1?v='+data.contentVersion+'"');
+    for(const asset of ['search.js','core.js','app.js','styles.css'])html=html.replace(new RegExp('((?:src|href)="'+asset.replaceAll('.','\\.')+')(?:\\?v=[^" ]*)?"','g'),'$1?v='+data.contentVersion+'"');
     fs.writeFileSync(file,html);
   }
   const core=require('../core.js'),buckets=new Map(),summary=structuredClone(data);
@@ -48,7 +48,7 @@ function writeBundles(data){
     const filename='details/'+bucketOf(t.id)+'.js';
     if(!buckets.has(filename))buckets.set(filename,{});
     buckets.get(filename)[t.id]=t;
-    const out={};for(const field of ['id','title','kind','section','category','summary','aliases','sprite','status','availability','adult'])if(t[field]!==undefined)out[field]=t[field];
+    const out={};for(const field of ['id','title','kind','section','category','summary','aliases','sprite','status','availability','adult','group','groupHeading','sheet'])if(t[field]!==undefined)out[field]=t[field];
     out.browseTags=core.itemTags(t);
     // search matches each word as a substring, so a word inside another word of the same key adds nothing
     const words=[...new Set(core.indexTopics([t])[0].searchKey.split(' '))];
@@ -144,7 +144,9 @@ function main(){
   const sprites=path.join(root,'sources/current-sprites.json');
   if(fs.existsSync(sprites)){
     const byType=new Map(JSON.parse(fs.readFileSync(sprites)).map(r=>[r.type,r]));
-    for(const t of data.topics){const sprite=byType.get(t.sourceObjectType||t.sourceType);if(sprite){t.sprite=sprite.path;t.spriteEvidence={source:sprite.source,sheet:sprite.sheet,state:sprite.state,note:sprite.note,definition:sprite.definition,revision:sprite.revision,sha:sprite.sha};}}
+    // liquids drawn in their container (liquid-sprites.py), matched by entry since one liquid can have several entries
+    const liquids=path.join(root,'sources/current-liquid-sprites.json'),byTopic=new Map(fs.existsSync(liquids)?JSON.parse(fs.readFileSync(liquids)).flatMap(r=>r.topicIds.map(id=>[id,r])):[]);
+    for(const t of data.topics){const sprite=byTopic.get(t.id)||byType.get(t.sourceObjectType||t.sourceType);if(sprite){t.sprite=sprite.path;t.spriteEvidence={source:sprite.source,sheet:sprite.sheet,state:sprite.state,note:sprite.note,definition:sprite.definition,revision:sprite.revision,sha:sprite.sha};}}
   }
   // each guide card shows the sprite of the first item its sections link to
   const byTitle=new Map(data.topics.filter(t=>t.sprite&&t.section==='items').map(t=>[t.title.toLowerCase(),t]));
@@ -158,6 +160,9 @@ function main(){
   const clean=sanitize(data);
   require('./readability.cjs').apply(clean);
   require('./adult-content.cjs').apply(clean);
+  const statpacks=path.join(root,'sources/current-statpacks.json');
+  require('./characters-content.cjs').apply(clean,fs.existsSync(statpacks)?JSON.parse(fs.readFileSync(statpacks)):null);
+  require('./spell-schools.cjs').apply(clean);
   clean.updated=clean.currentSource?.reviewed||clean.updated;
   const audit=require('./recipe-audit.cjs');
   const declarations=fs.existsSync(path.join(root,'sources/ratwood2-preparation-routes.json'))?load('ratwood2-preparation-routes.json'):[];

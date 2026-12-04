@@ -98,12 +98,12 @@ Weapon force, attack multipliers and projectile damage remain separate. Armor zo
 
 `coverage-report.json` accounts for item property matches and gaps by category, alongside spell casting coverage. Add a fixture to `test_current_item_use.py` when extending the supported fields, then check both generated values and the rendered entry.
 
-## Scenario tools and compact entries
+## Compact entries
 
-Open `tools.html` beside the guide, or choose **Scenario tools** in the header. The six tools cover cauldron potency (normal/folding), furnace batches and insertion quality, constant crop conditions, brewing/aging, base attack comparison, and one armor damage channel. Each tool states its assumptions. The armor tool stops at the source mitigation check; it does not predict final HP, layers, wounds or combat success. Farming is an idealized constant-condition estimate.
+The **Characters** tab shows vices, virtues, quirks and statpacks as sortable sheets. `tools/statpacks.py` reads the statpacks; `characters-content.cjs` holds hand-checked "In play" notes pinned to a game revision, so re-read the game code before moving its `REVIEWED` pin. `spell-schools.cjs` groups spells by mage aspect, god or source.
 
 Item pages show a short summary, expandable full statistics, armor-zone diagrams, carrying grids, and click-to-enlarge artwork. Tools are cross-listed by function. Ingredient branches have a route selector and an explicit alternative selector. The batch planner combines shared intermediates before rounding and reports partial quantities, unknown yields and co-products separately. Equipment chips are reusable tools, not consumed ingredients.
 
 The maintained native fixture is in `../tools/native-mechanics/`. Run `./run.ps1` there on Windows with the installed BYOND compiler/daemon. It extracts pinned source handlers and verifies 75 assertions with surrounding scaffolding; the evidence is `sources/current-native-mechanics.json`. See its README for the exact scope and the daemon’s saved-session authentication caveat. Binaries, raw logs and local run files are excluded from distribution. A revision mismatch invalidates the evidence for the current guide.
 
-`handler-content.cjs` holds reviewed interaction routes, `navigation-content.cjs` resolves equipment and typed connections, `scenario-data.cjs` imports potency/heat records, and `scenario-tools.js` contains the bounded browser calculations. Reviewed handler/tool rules refuse a different source revision until reviewed. Add tests when extending these rules; do not copy source comments into formulas without checking the executable handler.
+`handler-content.cjs` holds reviewed interaction routes, `navigation-content.cjs` resolves equipment and typed connections, and `scenario-data.cjs` imports potency/heat records for the potion combinations. Reviewed handler/tool rules refuse a different source revision until reviewed. Add tests when extending these rules; do not copy source comments into formulas without checking the executable handler.

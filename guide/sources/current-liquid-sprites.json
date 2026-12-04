@@ -1,0 +1,2298 @@
+[
+ {
+  "names": [
+   "Allspice"
+  ],
+  "topicIds": [
+   "r2-food-97e700f614d4"
+  ],
+  "type": "/datum/reagent/allspice",
+  "path": "assets/sprites/liquids/d91f02ed965433d71693.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/reagent_containers/powderspice.dm#L268",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Poison (Berry)"
+  ],
+  "topicIds": [
+   "item-berry-poison"
+  ],
+  "type": "/datum/reagent/berrypoison",
+  "path": "assets/sprites/liquids/10e3d58f89ceca02a9f7.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L268",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Potion of Stone Flesh"
+  ],
+  "topicIds": [
+   "sheet-4-r13"
+  ],
+  "type": "/datum/reagent/buff/constitution",
+  "path": "assets/sprites/liquids/a34e3e8c91759e20ebd8.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L224",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Potion of Enduring Fortitude"
+  ],
+  "topicIds": [
+   "sheet-4-r14"
+  ],
+  "type": "/datum/reagent/buff/endurance",
+  "path": "assets/sprites/liquids/eb1dd4c555a1f9be246f.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L233",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Potion of Seven Clovers"
+  ],
+  "topicIds": [
+   "sheet-4-r17"
+  ],
+  "type": "/datum/reagent/buff/fortune",
+  "path": "assets/sprites/liquids/956624e0725ce7982cf0.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L251",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Potion of Keen Mind"
+  ],
+  "topicIds": [
+   "sheet-4-r15"
+  ],
+  "type": "/datum/reagent/buff/intelligence",
+  "path": "assets/sprites/liquids/794624b680c4ae5b5b52.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L214",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Potion of Keen Eye"
+  ],
+  "topicIds": [
+   "sheet-4-r16"
+  ],
+  "type": "/datum/reagent/buff/perception",
+  "path": "assets/sprites/liquids/4aa1d9daf19a0df2b3b5.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L204",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Potion of Fleet Foot"
+  ],
+  "topicIds": [
+   "sheet-4-r12"
+  ],
+  "type": "/datum/reagent/buff/speed",
+  "path": "assets/sprites/liquids/49725e6f5118579008c0.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L242",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Potion of Mountain Muscles"
+  ],
+  "topicIds": [
+   "sheet-4-r11"
+  ],
+  "type": "/datum/reagent/buff/strength",
+  "path": "assets/sprites/liquids/f411c38a2fd0221b7cb1.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L195",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Potion of Equilibrium"
+  ],
+  "topicIds": [
+   "sheet-4-r24"
+  ],
+  "type": "/datum/reagent/buff/temperature_normalize",
+  "path": "assets/sprites/liquids/f411c38a2fd0221b7cb1.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L186",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Coffee"
+  ],
+  "topicIds": [
+   "sheet-8-r39"
+  ],
+  "type": "/datum/reagent/consumable/caffeine/coffee",
+  "path": "assets/sprites/liquids/c36d7dec7a20476f95eb.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/drinks_reagents.dm#L102",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Spiced Coffee"
+  ],
+  "topicIds": [
+   "r2-food-04b6b81bf8c9"
+  ],
+  "type": "/datum/reagent/consumable/caffeine/coffee_spiced",
+  "path": "assets/sprites/liquids/6c1ed8fc71209daf413a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/drinks_reagents.dm#L112",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Bottle: drink quality good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Tea"
+  ],
+  "topicIds": [
+   "sheet-8-r38"
+  ],
+  "type": "/datum/reagent/consumable/caffeine/tea",
+  "path": "assets/sprites/liquids/85d0a1773616ed5e4aa5.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/drinks_reagents.dm#L136",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Spiced Tea"
+  ],
+  "topicIds": [
+   "r2-food-5bbfb93e4d0d"
+  ],
+  "type": "/datum/reagent/consumable/caffeine/tea_spiced",
+  "path": "assets/sprites/liquids/4298a670aef2ead463e9.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/drinks_reagents.dm#L146",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Bottle: drink quality good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Hot Chocolate"
+  ],
+  "topicIds": [
+   "r2-food-5a762bdce4d5"
+  ],
+  "type": "/datum/reagent/consumable/chocolate",
+  "path": "assets/sprites/liquids/69b9f4c347ad145a05f9.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/drinks_reagents.dm#L215",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Bottle: drink quality good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Ale-Oats"
+  ],
+  "topicIds": [
+   "sheet-8-r12"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/ale",
+  "path": "assets/sprites/liquids/632418c2d2d89baef414.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L119",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Wooden cup: drink quality plain. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Aqua Vitae"
+  ],
+  "topicIds": [
+   "sheet-8-r27"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/aqua_vitae",
+  "path": "assets/sprites/liquids/0573f144dd3d938358c9.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L43",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Beer- Wheat"
+  ],
+  "topicIds": [
+   "sheet-8-r11"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/beer",
+  "path": "assets/sprites/liquids/d44bd8fb8603c09051b9.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L2",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Its own bottle: Bottle of beer. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Wine-Blackberry"
+  ],
+  "topicIds": [
+   "sheet-8-r8"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/blackberry",
+  "path": "assets/sprites/liquids/ffaa8ecb55fc69683b18.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L351",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Apple Brandy"
+  ],
+  "topicIds": [
+   "sheet-8-r22"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/brandy",
+  "path": "assets/sprites/liquids/ab4e1beb835bda0e0941.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L50",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Silver goblet: drink quality very good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Pear Brandy"
+  ],
+  "topicIds": [
+   "sheet-8-r24"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/brandy/pear",
+  "path": "assets/sprites/liquids/d3ee0b39728f3e9d5b17.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L58",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Silver goblet: drink quality very good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Plum Brandy"
+  ],
+  "topicIds": [
+   "sheet-8-r26"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/brandy/plum",
+  "path": "assets/sprites/liquids/b2f6e180da97fe60326a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L79",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Silver goblet: drink quality very good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Strawberry Brandy"
+  ],
+  "topicIds": [
+   "sheet-8-r23"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/brandy/strawberry",
+  "path": "assets/sprites/liquids/1bf558ae08fcc35ee0f3.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L65",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Silver goblet: drink quality very good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Tangerine Brandy"
+  ],
+  "topicIds": [
+   "sheet-8-r25"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/brandy/tangerine",
+  "path": "assets/sprites/liquids/ee37c6a5b233ce3739b1.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L72",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Silver goblet: drink quality very good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Cider-Apple"
+  ],
+  "topicIds": [
+   "sheet-8-r3"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/cider",
+  "path": "assets/sprites/liquids/952fd280f5cdd622f79b.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L19",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Cider-Pear"
+  ],
+  "topicIds": [
+   "sheet-8-r4"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/cider/pear",
+  "path": "assets/sprites/liquids/c3787f2a871e56662e8c.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L27",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Cider- Strawberry"
+  ],
+  "topicIds": [
+   "sheet-8-r2"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/cider/strawberry",
+  "path": "assets/sprites/liquids/03e18f046a7f4c662523.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L35",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fireleaf"
+  ],
+  "topicIds": [
+   "sheet-8-r13"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/fireleaf",
+  "path": "assets/sprites/liquids/265f61f4926e899edca9.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L185",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Its own bottle: Bottle of Fireleaf. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Gin"
+  ],
+  "topicIds": [
+   "sheet-8-r34"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/gin",
+  "path": "assets/sprites/liquids/c72f3b91046ffe2dd648.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L141",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Wine-Jacksberry"
+  ],
+  "topicIds": [
+   "sheet-8-r6"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/jackberrywine",
+  "path": "assets/sprites/liquids/dc0699efe2b4ada7fbf6.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L267",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Limoncello"
+  ],
+  "topicIds": [
+   "sheet-8-r33"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/limoncello",
+  "path": "assets/sprites/liquids/c7b7ee4dd183d346e12f.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L222",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Bottle: drink quality good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Mead"
+  ],
+  "topicIds": [
+   "sheet-8-r14"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/mead",
+  "path": "assets/sprites/liquids/864da35d578975282fcd.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L504",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Spider Honey Mead"
+  ],
+  "topicIds": [
+   "sheet-8-r15"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/mead/spider",
+  "path": "assets/sprites/liquids/95fe08f9dae237bda3ca.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L516",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Onion Cognac"
+  ],
+  "topicIds": [
+   "sheet-8-r17"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/onion",
+  "path": "assets/sprites/liquids/265f61f4926e899edca9.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L169",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Its own bottle: Bottle of Ratkept. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Wine-Umeshu (Plum)"
+  ],
+  "topicIds": [
+   "sheet-8-r9"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/plum_wine",
+  "path": "assets/sprites/liquids/e85dbe0cc53392d19dcd.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L288",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Wine-Raspberry"
+  ],
+  "topicIds": [
+   "sheet-8-r5"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/raspberry",
+  "path": "assets/sprites/liquids/441ba0994abc94fbcdfb.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L330",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Rice Spirits"
+  ],
+  "topicIds": [
+   "sheet-8-r35"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/ricespirit",
+  "path": "assets/sprites/liquids/1e0661180e6716b52e69.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L236",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Wine- Rice"
+  ],
+  "topicIds": [
+   "sheet-8-r10"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/ricewine",
+  "path": "assets/sprites/liquids/ecf66eb0734419947b5a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L230",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Wooden cup: drink quality plain. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Rum"
+  ],
+  "topicIds": [
+   "sheet-8-r32"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/rum",
+  "path": "assets/sprites/liquids/f9cb01fe5acc1d9aa922.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L12",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Wooden cup: drink quality plain. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Wine-Tangerine"
+  ],
+  "topicIds": [
+   "sheet-8-r7"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/tangerine",
+  "path": "assets/sprites/liquids/11b85cde2686be3ccb0e.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L309",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Voddena"
+  ],
+  "topicIds": [
+   "sheet-8-r18"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/voddena",
+  "path": "assets/sprites/liquids/d44bd8fb8603c09051b9.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L208",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Its own bottle: Bottle of beer. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Golden Calendula Tea"
+  ],
+  "topicIds": [
+   "sheet-8-r19"
+  ],
+  "type": "/datum/reagent/consumable/golden_calendula_tea",
+  "path": "assets/sprites/liquids/a65fb43768ba3cebe534.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/drinks_reagents.dm#L192",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Silver goblet: drink quality very good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Milk"
+  ],
+  "topicIds": [
+   "item-milk"
+  ],
+  "type": "/datum/reagent/consumable/milk/salted",
+  "path": "assets/sprites/liquids/a6f341af6fd03f0bb110.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/others/dairy.dm#L9",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Poppy Milk"
+  ],
+  "topicIds": [
+   "r2-food-5e3abf14b761"
+  ],
+  "type": "/datum/reagent/consumable/poppy_milk",
+  "path": "assets/sprites/liquids/5766ece1e4d67e2d9a5a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/drinks_reagents.dm#L170",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Soothing Valerian Tea"
+  ],
+  "topicIds": [
+   "sheet-8-r20"
+  ],
+  "type": "/datum/reagent/consumable/soothing_valerian_tea",
+  "path": "assets/sprites/liquids/48ad62329099586bc9e4.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/drinks_reagents.dm#L261",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Golden goblet: drink quality fantastic. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Juice of Apple"
+  ],
+  "topicIds": [
+   "r2-food-176a471e34ba"
+  ],
+  "type": "/datum/reagent/consumable/soup/apple",
+  "path": "assets/sprites/liquids/7a9c586ae09ee1b81a9f.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L256",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Bone Broth"
+  ],
+  "topicIds": [
+   "r2-food-353e0c4d5b8b"
+  ],
+  "type": "/datum/reagent/consumable/soup/bone_broth",
+  "path": "assets/sprites/liquids/38323b7b65fb6a4454a7.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L274",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Juice of Lemon"
+  ],
+  "topicIds": [
+   "r2-food-70dede39fdc1"
+  ],
+  "type": "/datum/reagent/consumable/soup/lemon",
+  "path": "assets/sprites/liquids/2ff374fc4defbad29a12.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L229",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Juice of Lime"
+  ],
+  "topicIds": [
+   "r2-food-416133260457"
+  ],
+  "type": "/datum/reagent/consumable/soup/lime",
+  "path": "assets/sprites/liquids/bf5af42a86bf562b3d9a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L238",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Juice of Pear"
+  ],
+  "topicIds": [
+   "r2-food-dec3e5862252"
+  ],
+  "type": "/datum/reagent/consumable/soup/pear",
+  "path": "assets/sprites/liquids/3709c1e259b7574c0842.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L247",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Porridge"
+  ],
+  "topicIds": [
+   "sheet-7-r187"
+  ],
+  "type": "/datum/reagent/consumable/soup/porridge",
+  "path": "assets/sprites/liquids/51f6d0323d7aad3adfdb.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L16",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Congee Porridge"
+  ],
+  "topicIds": [
+   "sheet-7-r189"
+  ],
+  "type": "/datum/reagent/consumable/soup/porridge/congee",
+  "path": "assets/sprites/liquids/51f6d0323d7aad3adfdb.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L121",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Frosted Porridge-pudding"
+  ],
+  "topicIds": [
+   "r2-food-6352b1ac0f5b"
+  ],
+  "type": "/datum/reagent/consumable/soup/porridge/frostedpudding",
+  "path": "assets/sprites/liquids/2d8ea0cd6c0f390bcadf.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L61",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fried Congee"
+  ],
+  "topicIds": [
+   "r2-food-82c0f4f2ac90"
+  ],
+  "type": "/datum/reagent/consumable/soup/porridge/frycongee",
+  "path": "assets/sprites/liquids/76ecc67560221069b92b.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L126",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Chocolate Porridge-pudding"
+  ],
+  "topicIds": [
+   "r2-food-59290295a02e"
+  ],
+  "type": "/datum/reagent/consumable/soup/porridge/fudgepudding",
+  "path": "assets/sprites/liquids/3f6b2968115400f95e8a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L101",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Oatmeal Porridge"
+  ],
+  "topicIds": [
+   "sheet-7-r188"
+  ],
+  "type": "/datum/reagent/consumable/soup/porridge/oatmeal",
+  "path": "assets/sprites/liquids/e3429176bdd7f07b0d8a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L27",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Berried Porridge-pudding"
+  ],
+  "topicIds": [
+   "r2-food-a6d737487120"
+  ],
+  "type": "/datum/reagent/consumable/soup/porridge/pudding",
+  "path": "assets/sprites/liquids/3d32d0fe2d1e1529e6e4.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L41",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Thick Porridge"
+  ],
+  "topicIds": [
+   "r2-food-11cd2e5aff7f"
+  ],
+  "type": "/datum/reagent/consumable/soup/porridge/thick",
+  "path": "assets/sprites/liquids/d1c8bbae3e04203dcd2a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L33",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Thick Frosted Porridge-pudding"
+  ],
+  "topicIds": [
+   "r2-food-ef5fe449ad04"
+  ],
+  "type": "/datum/reagent/consumable/soup/porridge/thickfrostedpudding",
+  "path": "assets/sprites/liquids/7679df6b155f01e3883a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L71",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Thick Chocolate Porridge-pudding"
+  ],
+  "topicIds": [
+   "r2-food-3c6fe3222393"
+  ],
+  "type": "/datum/reagent/consumable/soup/porridge/thickfudgepudding",
+  "path": "assets/sprites/liquids/339f5037ed94801db304.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L111",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Thick Berried Porridge-pudding"
+  ],
+  "topicIds": [
+   "r2-food-760b4a7bc6cd"
+  ],
+  "type": "/datum/reagent/consumable/soup/porridge/thickpudding",
+  "path": "assets/sprites/liquids/a2fc24d8345546622325.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L51",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Pure Butter"
+  ],
+  "topicIds": [
+   "r2-food-280918271cd2"
+  ],
+  "type": "/datum/reagent/consumable/soup/purebutter",
+  "path": "assets/sprites/liquids/2ff374fc4defbad29a12.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L220",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Aubergine Stew"
+  ],
+  "topicIds": [
+   "r2-food-7ba0af6429b3"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/aubergine_soup",
+  "path": "assets/sprites/liquids/64b6222031585e7f186c.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L750",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Frybird Stew"
+  ],
+  "topicIds": [
+   "r2-food-a15add7e6691"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/bakedchicken",
+  "path": "assets/sprites/liquids/9c53eaadc1d112ca4c89.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L391",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Thick Frybird Stew"
+  ],
+  "topicIds": [
+   "r2-food-f756c97c6cc6"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/bakedthickchicken",
+  "path": "assets/sprites/liquids/1ca67316939440ca48b8.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L398",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Berry Stew"
+  ],
+  "topicIds": [
+   "sheet-7-r200"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/berry",
+  "path": "assets/sprites/liquids/2eb23e6d557534bd0f86.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L719",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Poisoned Berry Stew"
+  ],
+  "topicIds": [
+   "sheet-7-r201"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/berry_poisoned",
+  "path": "assets/sprites/liquids/2eb23e6d557534bd0f86.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L724",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Bisque Stew"
+  ],
+  "topicIds": [
+   "sheet-7-r198"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/bisque",
+  "path": "assets/sprites/liquids/866281ab4a0afea2782d.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L613",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Carrot Stew"
+  ],
+  "topicIds": [
+   "r2-food-ab3bf73dca7e"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/carrot_stew",
+  "path": "assets/sprites/liquids/766f1058bbadc572a3c1.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L767",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Cheese Stew"
+  ],
+  "topicIds": [
+   "sheet-7-r202"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/cheese",
+  "path": "assets/sprites/liquids/2116a6b9bbc7a080fae3.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L347",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fried Congee with Melted Cheese"
+  ],
+  "topicIds": [
+   "r2-food-ccdfefdd9f88"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/cheeserice",
+  "path": "assets/sprites/liquids/e0f4ca0f9f6de27274f0.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L688",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Chicken Stew"
+  ],
+  "topicIds": [
+   "sheet-7-r197"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/chicken",
+  "path": "assets/sprites/liquids/283e84a412e1b65c4bcc.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L380",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Cucumber Soup"
+  ],
+  "topicIds": [
+   "r2-food-f8ab66b8db4c"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/cucumber_soup",
+  "path": "assets/sprites/liquids/6a975cad840e7427dffd.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L734",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Egg Stew"
+  ],
+  "topicIds": [
+   "sheet-7-r203"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/egg",
+  "path": "assets/sprites/liquids/10e8a73ca2c3ee26e3f0.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L317",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Eggplant Soup"
+  ],
+  "topicIds": [
+   "r2-food-7bd79fd459c4"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/eggplant_soup",
+  "path": "assets/sprites/liquids/91bf3991ad2510c70eab.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L745",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fried Congee with Cackleberries"
+  ],
+  "topicIds": [
+   "r2-food-77a1b2b99e93"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/eggrice",
+  "path": "assets/sprites/liquids/50fb8f61457d42ce47d9.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L670",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Evil Fish Stew"
+  ],
+  "topicIds": [
+   "r2-food-81c17c2c65b7"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/evilfryfish",
+  "path": "assets/sprites/liquids/d71dd2bfae64bd0b8c45.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L553",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fish Stew"
+  ],
+  "topicIds": [
+   "sheet-7-r194"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/fish",
+  "path": "assets/sprites/liquids/5095ebba9ee87078a5ae.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L515",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Roasted Bisque"
+  ],
+  "topicIds": [
+   "r2-food-9bfaa97f4262"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/frybisque",
+  "path": "assets/sprites/liquids/4eae5dafe67885665b0a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L618",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Custardy Egg Drop Soup"
+  ],
+  "topicIds": [
+   "r2-food-c17ab54316d1"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/fryegg",
+  "path": "assets/sprites/liquids/13118150d5a924035b5d.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L322",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Roasted Fish Stew"
+  ],
+  "topicIds": [
+   "r2-food-66c00f11aabe"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/fryfish",
+  "path": "assets/sprites/liquids/dfa3ab1bdad0b5944c43.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L520",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Brisket Stew"
+  ],
+  "topicIds": [
+   "r2-food-d384bef1fd95"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/frymeat",
+  "path": "assets/sprites/liquids/b1caeaa0ef313cd5eec6.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L439",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Crispy and Fatty Meaty Stew"
+  ],
+  "topicIds": [
+   "r2-food-65c4a0a95c76"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/frypork",
+  "path": "assets/sprites/liquids/bea2220f365dfd9f05f1.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L485",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Roasted Cabbit Stew"
+  ],
+  "topicIds": [
+   "r2-food-8d1151068dba"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/fryrabbit",
+  "path": "assets/sprites/liquids/baa84127ba573095db92.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L565",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Roasted Seabroil Chowder"
+  ],
+  "topicIds": [
+   "r2-food-626c20b54c73"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/fryseafoodbroil",
+  "path": "assets/sprites/liquids/4eae5dafe67885665b0a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L643",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Roasted Squash Soup"
+  ],
+  "topicIds": [
+   "r2-food-9609171de25f"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/frysquash_soup",
+  "path": "assets/sprites/liquids/e3740e052304959b79c8.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L802",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Vriskette Stew"
+  ],
+  "topicIds": [
+   "r2-food-e8b0bd5f2c47"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/fryvolf",
+  "path": "assets/sprites/liquids/b1caeaa0ef313cd5eec6.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L587",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Strange Brisket Stew"
+  ],
+  "topicIds": [
+   "r2-food-c64dd08a33a7"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/fryyucky",
+  "path": "assets/sprites/liquids/3d85bb75bede0a255c8c.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L711",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Garlick Soup"
+  ],
+  "topicIds": [
+   "r2-food-719a25cb4277"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/garlick_soup",
+  "path": "assets/sprites/liquids/ce1b47e2570d389b6a96.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L729",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Hardtack Stew"
+  ],
+  "topicIds": [
+   "r2-food-6c3b329c8477"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/hardtack",
+  "path": "assets/sprites/liquids/d1c8bbae3e04203dcd2a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L291",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Balefire Stew"
+  ],
+  "topicIds": [
+   "r2-food-7398dec313cc"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/hardtacksalo",
+  "path": "assets/sprites/liquids/6be3595043a5da57a532.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L299",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "King's Stew"
+  ],
+  "topicIds": [
+   "r2-food-ebbb492ad3cb"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/kingvolf",
+  "path": "assets/sprites/liquids/c6f68f6e35cedd856be3.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L604",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Lavish Aubergine Stew"
+  ],
+  "topicIds": [
+   "r2-food-9a7d770c6304"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/lavishaubergine_soup",
+  "path": "assets/sprites/liquids/8342cad3bf2898ac4776.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L758",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Lavish Frybird Stew"
+  ],
+  "topicIds": [
+   "r2-food-8809aefe464e"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/lavishchicken",
+  "path": "assets/sprites/liquids/4dc7edef614f7a636942.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L425",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Lavish Bisque"
+  ],
+  "topicIds": [
+   "r2-food-2428649e5102"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/lavishfrybisque",
+  "path": "assets/sprites/liquids/5a2e9abcf274036281da.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L627",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Lavish Cacklehash Stew"
+  ],
+  "topicIds": [
+   "r2-food-6b03de740e07"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/lavishfryegg",
+  "path": "assets/sprites/liquids/e3096d8e0e233473937e.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L338",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Lavish Fish Stew"
+  ],
+  "topicIds": [
+   "r2-food-97ceb051544f"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/lavishfryfish",
+  "path": "assets/sprites/liquids/42d72f095b134101a1e3.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L544",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Lavish Brisket-congee"
+  ],
+  "topicIds": [
+   "r2-food-04b3a1f24c54"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/lavishfryrice",
+  "path": "assets/sprites/liquids/e541777606e2e344cc01.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L697",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Lavish Seabroil Chowder"
+  ],
+  "topicIds": [
+   "r2-food-ceccd80e60af"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/lavishfryseafoodbroil",
+  "path": "assets/sprites/liquids/d2805259b2799e5a9cc1.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L652",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Meat Stew"
+  ],
+  "topicIds": [
+   "sheet-7-r199"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/meat",
+  "path": "assets/sprites/liquids/457464eb175061ea0dc8.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L434",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fried Congee with Roasted Meat"
+  ],
+  "topicIds": [
+   "r2-food-7cf3ca113eae"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/meatrice",
+  "path": "assets/sprites/liquids/39c19c00035ee80a730f.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L661",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Nutty Stew"
+  ],
+  "topicIds": [
+   "r2-food-3720c9f82cd0"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/nutty_stew",
+  "path": "assets/sprites/liquids/01abf78a48d152db181d.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L779",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Aged Cheese Soup"
+  ],
+  "topicIds": [
+   "r2-food-15136c3ab765"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/parmesan",
+  "path": "assets/sprites/liquids/84c6949e06c7c1677311.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L363",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Pepper-spiced Frybird Stew"
+  ],
+  "topicIds": [
+   "r2-food-184b2ce018f6"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/pepperchicken",
+  "path": "assets/sprites/liquids/4dc7edef614f7a636942.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L416",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Pepper-spiced Fish Stew"
+  ],
+  "topicIds": [
+   "r2-food-f163b2f2eefb"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/pepperfryfish",
+  "path": "assets/sprites/liquids/35c54ad0b34655740811.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L536",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Pepper-spiced Brisket Stew"
+  ],
+  "topicIds": [
+   "r2-food-b66f386ea0ce"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/pepperfrymeat",
+  "path": "assets/sprites/liquids/c6f68f6e35cedd856be3.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L456",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Plum Soup"
+  ],
+  "topicIds": [
+   "r2-food-62fb48a295b4"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/plum_soup",
+  "path": "assets/sprites/liquids/e3fe3539ac148d5cff22.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L790",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fatty Meat Stew"
+  ],
+  "topicIds": [
+   "r2-food-5fbf4a42d767"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/pork",
+  "path": "assets/sprites/liquids/54094cf3552b6921c292.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L474",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Cabbit Stew"
+  ],
+  "topicIds": [
+   "sheet-7-r195"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/rabbit",
+  "path": "assets/sprites/liquids/b4e0e0826bd189e84a0d.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L560",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Salted Meat Stew"
+  ],
+  "topicIds": [
+   "r2-food-984973715ef8"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/saltmeat_stew",
+  "path": "assets/sprites/liquids/6eba0a3a8819737177cc.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L824",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Seabroil Chowder"
+  ],
+  "topicIds": [
+   "r2-food-dd932cef4dee"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/seafoodbroil",
+  "path": "assets/sprites/liquids/866281ab4a0afea2782d.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L636",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fried Congee with Roasted Shrimp"
+  ],
+  "topicIds": [
+   "r2-food-3dfa0cc3c7b2"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/shrimprice",
+  "path": "assets/sprites/liquids/3fb997d57173bd5c13e2.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L679",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Slop"
+  ],
+  "topicIds": [
+   "r2-food-ce257e2ad822"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/slop",
+  "path": "assets/sprites/liquids/57ffd5106d1feeb7ad4d.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L509",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Squash Soup"
+  ],
+  "topicIds": [
+   "r2-food-03f80e5e2846"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/squash_soup",
+  "path": "assets/sprites/liquids/2f556b8a9acbfdd22c6f.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L795",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Briquebroth"
+  ],
+  "topicIds": [
+   "r2-food-8dbeac64dde7"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/survival_broth",
+  "path": "assets/sprites/liquids/6eba0a3a8819737177cc.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L810",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Roasted Carrot Stew"
+  ],
+  "topicIds": [
+   "r2-food-9df3e915fc77"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/thickcarrot_stew",
+  "path": "assets/sprites/liquids/766f1058bbadc572a3c1.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L772",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fondue"
+  ],
+  "topicIds": [
+   "r2-food-b392cf00ace6"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/thickcheese",
+  "path": "assets/sprites/liquids/2116a6b9bbc7a080fae3.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L353",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Thick Cucumber Soup"
+  ],
+  "topicIds": [
+   "r2-food-f67c7a2e49b0"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/thickcucumber_soup",
+  "path": "assets/sprites/liquids/6a975cad840e7427dffd.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L739",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Scrambled Cacklehash Stew"
+  ],
+  "topicIds": [
+   "r2-food-9ed32bdef7bb"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/thickfryegg",
+  "path": "assets/sprites/liquids/1c01f93f45346eb24fae.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L329",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Crispy and Fatty Brisket Stew"
+  ],
+  "topicIds": [
+   "r2-food-c466e14828d8"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/thickfrypork",
+  "path": "assets/sprites/liquids/c6f68f6e35cedd856be3.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L494",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Thick Balefire Stew"
+  ],
+  "topicIds": [
+   "r2-food-77740cc05cad"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/thickhardtacksalo",
+  "path": "assets/sprites/liquids/ea5d9d486d9db14a3bd5.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L308",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Aged Fondue"
+  ],
+  "topicIds": [
+   "r2-food-dd766332fb29"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/thickparmesan",
+  "path": "assets/sprites/liquids/84c6949e06c7c1677311.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L370",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fatty Brisket Stew"
+  ],
+  "topicIds": [
+   "r2-food-1c2bccb60cfa"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/thickpork",
+  "path": "assets/sprites/liquids/b1caeaa0ef313cd5eec6.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L479",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Thick Briquebroth"
+  ],
+  "topicIds": [
+   "r2-food-862795cb19da"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/thicksurvival_broth",
+  "path": "assets/sprites/liquids/9663d3c2a65489db1157.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L817",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Tomato Soup"
+  ],
+  "topicIds": [
+   "r2-food-5e5ea581dd32"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/tomato_soup",
+  "path": "assets/sprites/liquids/f73feba7f51272e48406.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L784",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Roasted Fish Stew with Vegetables"
+  ],
+  "topicIds": [
+   "r2-food-e7979792975d"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/veggiefryfish",
+  "path": "assets/sprites/liquids/d04c5b533f5993d372a7.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L528",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Brisket Stew with Vegetables"
+  ],
+  "topicIds": [
+   "r2-food-b3212aec2b52"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/veggiefrymeat",
+  "path": "assets/sprites/liquids/bea2220f365dfd9f05f1.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L447",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Roasted Cabbit Stew with Vegetables"
+  ],
+  "topicIds": [
+   "r2-food-f5bf8a687d9f"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/veggiefryrabbit",
+  "path": "assets/sprites/liquids/e87ccfcb27e755b408b1.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L573",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Vriskette Stew with Vegetables"
+  ],
+  "topicIds": [
+   "r2-food-583431bb1887"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/veggiefryvolf",
+  "path": "assets/sprites/liquids/bea2220f365dfd9f05f1.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L595",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Frybird Stew with Vegetables"
+  ],
+  "topicIds": [
+   "r2-food-95ddf23a95c4"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/veggiethickchicken",
+  "path": "assets/sprites/liquids/9105bbb3a8904f7da27a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L407",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Offal Stew"
+  ],
+  "topicIds": [
+   "r2-food-5c9bacc170a4"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/viscera_broth",
+  "path": "assets/sprites/liquids/9d0abaa4c4d5a334abc6.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L503",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Volf Stew"
+  ],
+  "topicIds": [
+   "r2-food-0e02fc1d1405"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/volf",
+  "path": "assets/sprites/liquids/54094cf3552b6921c292.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L582",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Spider Stew"
+  ],
+  "topicIds": [
+   "sheet-7-r196"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/yucky",
+  "path": "assets/sprites/liquids/569195a0cf4fa74325b2.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L706",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Juice of Tangerine"
+  ],
+  "topicIds": [
+   "r2-food-72faeccd897b"
+  ],
+  "type": "/datum/reagent/consumable/soup/tangerine_marmalade",
+  "path": "assets/sprites/liquids/86c1f069ee78cb182f12.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L265",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Cabbage Soup"
+  ],
+  "topicIds": [
+   "sheet-7-r192"
+  ],
+  "type": "/datum/reagent/consumable/soup/veggie/cabbage",
+  "path": "assets/sprites/liquids/9201f08d0f9665d6691a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L185",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Onion Soup"
+  ],
+  "topicIds": [
+   "sheet-7-r191"
+  ],
+  "type": "/datum/reagent/consumable/soup/veggie/onion",
+  "path": "assets/sprites/liquids/27fd7e8c10874c9b3293.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L163",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Potato Soup"
+  ],
+  "topicIds": [
+   "sheet-7-r190"
+  ],
+  "type": "/datum/reagent/consumable/soup/veggie/potato",
+  "path": "assets/sprites/liquids/78a1b89c05b5076c9433.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L141",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Thick Cabbage Soup"
+  ],
+  "topicIds": [
+   "r2-food-ef4e5baea444"
+  ],
+  "type": "/datum/reagent/consumable/soup/veggie/thickcabbage",
+  "path": "assets/sprites/liquids/6489d5761a11110e1434.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L190",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Roasted Onion Soup"
+  ],
+  "topicIds": [
+   "r2-food-61787bff528a"
+  ],
+  "type": "/datum/reagent/consumable/soup/veggie/thickfryonion",
+  "path": "assets/sprites/liquids/0f4656356b98e8304af4.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L176",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Roasted Potato Soup"
+  ],
+  "topicIds": [
+   "r2-food-6a39b2bdb3a1"
+  ],
+  "type": "/datum/reagent/consumable/soup/veggie/thickfrypotato",
+  "path": "assets/sprites/liquids/b334a2bb95cd8fb5cfb3.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L154",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Thick Onion Soup"
+  ],
+  "topicIds": [
+   "r2-food-62789e9d5aa3"
+  ],
+  "type": "/datum/reagent/consumable/soup/veggie/thickonion",
+  "path": "assets/sprites/liquids/f05391c769b222de7a25.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L168",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Thick Potato Soup"
+  ],
+  "topicIds": [
+   "r2-food-57499684a69d"
+  ],
+  "type": "/datum/reagent/consumable/soup/veggie/thickpotato",
+  "path": "assets/sprites/liquids/67538d72ddaed1b42fbf.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L146",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Thick Turnip Soup"
+  ],
+  "topicIds": [
+   "r2-food-de73a6dd1e7d"
+  ],
+  "type": "/datum/reagent/consumable/soup/veggie/thickturnip",
+  "path": "assets/sprites/liquids/fe6d3e4a098c769fa789.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L212",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Turnip Soup"
+  ],
+  "topicIds": [
+   "sheet-7-r193"
+  ],
+  "type": "/datum/reagent/consumable/soup/veggie/turnip",
+  "path": "assets/sprites/liquids/cf7356baec1beb317313.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/stew.dm#L207",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Spiced Chocolate"
+  ],
+  "topicIds": [
+   "r2-food-894018e6711c"
+  ],
+  "type": "/datum/reagent/consumable/spiced_chocolate",
+  "path": "assets/sprites/liquids/05d764dcd24a4c2123ad.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/drinks_reagents.dm#L238",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Silver goblet: drink quality very good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Molasses"
+  ],
+  "topicIds": [
+   "sheet-8-r16"
+  ],
+  "type": "/datum/reagent/consumable/sugar/molasses",
+  "path": "assets/sprites/liquids/93033d8c6e58e7329526.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/food_reagents.dm#L137",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Wooden cup: drink quality plain. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Concentrated Rot"
+  ],
+  "topicIds": [
+   "sheet-4-r25"
+  ],
+  "type": "/datum/reagent/deaditerot",
+  "path": "assets/sprites/liquids/06a08fbdbd0f30da2a06.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L308",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Potion of Fire Warding"
+  ],
+  "topicIds": [
+   "sheet-4-r22"
+  ],
+  "type": "/datum/reagent/fire_resist",
+  "path": "assets/sprites/liquids/06cd36c042acbba20ffd.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L558",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Reanimation Elixir"
+  ],
+  "topicIds": [
+   "sheet-5-r36"
+  ],
+  "type": "/datum/reagent/frankenbrew",
+  "path": "assets/sprites/liquids/87e47ab118af98bb068d.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/surgery/revive_chair.dm#L181",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Antidote"
+  ],
+  "topicIds": [
+   "sheet-4-r9"
+  ],
+  "type": "/datum/reagent/medicine/antidote",
+  "path": "assets/sprites/liquids/fce1bfb61f837b07db05.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L121",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Elixir of Health"
+  ],
+  "topicIds": [
+   "sheet-4-r3"
+  ],
+  "type": "/datum/reagent/medicine/healthpot",
+  "path": "assets/sprites/liquids/9da50dd689a41e2315f6.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L7",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Mana (Blue)"
+  ],
+  "topicIds": [
+   "sheet-4-r5"
+  ],
+  "type": "/datum/reagent/medicine/manapot",
+  "path": "assets/sprites/liquids/040e67c0e7d50720570f.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L59",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Elixir of Mana"
+  ],
+  "topicIds": [
+   "prep-bb7c3b7932be"
+  ],
+  "type": "/datum/reagent/medicine/manapot",
+  "path": "assets/sprites/liquids/040e67c0e7d50720570f.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L59",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Elixir of Stamina"
+  ],
+  "topicIds": [
+   "sheet-4-r7"
+  ],
+  "type": "/datum/reagent/medicine/stampot",
+  "path": "assets/sprites/liquids/bd551e41cc066ebaa171.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L86",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Antidote (Strong)"
+  ],
+  "topicIds": [
+   "sheet-4-r10"
+  ],
+  "type": "/datum/reagent/medicine/strong_antidote",
+  "path": "assets/sprites/liquids/3010d71f3caea938882f.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L140",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Elixir of Health (Strong)"
+  ],
+  "topicIds": [
+   "sheet-4-r4"
+  ],
+  "type": "/datum/reagent/medicine/stronghealth",
+  "path": "assets/sprites/liquids/d460b06cd92d131d4926.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L34",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Elixir of Mana (Strong)"
+  ],
+  "topicIds": [
+   "sheet-4-r6"
+  ],
+  "type": "/datum/reagent/medicine/strongmana",
+  "path": "assets/sprites/liquids/83442da14fc066179596.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L74",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Elixir of Stamina (Strong)"
+  ],
+  "topicIds": [
+   "sheet-4-r8"
+  ],
+  "type": "/datum/reagent/medicine/strongstam",
+  "path": "assets/sprites/liquids/0325916d5f65ba3674ae.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L102",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Stamina Poison"
+  ],
+  "topicIds": [
+   "sheet-4-r20"
+  ],
+  "type": "/datum/reagent/stampoison",
+  "path": "assets/sprites/liquids/10103ef24f83b8775370.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L382",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Poison (Doom)"
+  ],
+  "topicIds": [
+   "sheet-4-r19"
+  ],
+  "type": "/datum/reagent/strongpoison",
+  "path": "assets/sprites/liquids/2dca69c694952994bf0a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L288",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Stamina Poison (Strong)"
+  ],
+  "topicIds": [
+   "sheet-4-r21"
+  ],
+  "type": "/datum/reagent/strongstampoison",
+  "path": "assets/sprites/liquids/b7d007075e34f2e7dc48.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L399",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Water"
+  ],
+  "topicIds": [
+   "item-water"
+  ],
+  "type": "/datum/reagent/water",
+  "path": "assets/sprites/liquids/9b3c45768a5034717026.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/code/modules/reagents/chemistry/reagents/other_reagents.dm#L98",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Rose Tea"
+  ],
+  "topicIds": [
+   "sheet-8-r37"
+  ],
+  "type": "/datum/reagent/water/rosewater",
+  "path": "assets/sprites/liquids/72ffd12612798da5c449.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/drinks_reagents.dm#L1",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Wooden cup: drink quality plain. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Spiced Rosa Tea"
+  ],
+  "topicIds": [
+   "r2-food-bc985456280d"
+  ],
+  "type": "/datum/reagent/water/rosewater_spiced",
+  "path": "assets/sprites/liquids/d48279a04b864acfc77a.png",
+  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/134f67fdd510b905f23042fb21c5d98b783b039c/modular/Neu_Food/code/drinks/drinks_reagents.dm#L26",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Wooden cup: drink quality plain. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ }
+]

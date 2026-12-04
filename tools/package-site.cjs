@@ -3,7 +3,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const root=path.resolve(__dirname,'..');
 const runtimeRoot=new Set(['index.html','app.js','parser.js','gradient.js','palette.js','styles.css','credits.html','LICENSE','NOTICE.md','README.md','CHANGELOG.md']);
-const runtimeGuide=new Set(['index.html','app.js','core.js','recipe-ui.js','styles.css','search.js','search-keys.js','README.md','NOTICE.md','coverage-report.json','tools.html','tools.css','scenario-tools.js','tools-ui.js']);
+const runtimeGuide=new Set(['index.html','app.js','core.js','recipe-ui.js','styles.css','search.js','search-keys.js','README.md','NOTICE.md','coverage-report.json']);
 function permitted(name,repository=false){
   if(name.split('/').some(p=>p.startsWith('.')||p==='node_modules'||p==='__pycache__'))return repository&&(['.gitignore','.gitattributes'].includes(name)||/^\.github\/workflows\/[\w.-]+\.ya?ml$/.test(name));
   if(/(?:^|\/)(?:client-pack|licensed-infraredbaron)(?:\/|$)/i.test(name)||/pterra\.ttf$/i.test(name))return false;
