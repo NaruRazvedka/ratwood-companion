@@ -354,3 +354,4 @@ button.item-tile{width:100%;font:inherit;color:#ead9d3;cursor:pointer}
 .map-button:hover,.map-button:focus-visible{border-color:var(--line-strong);background:var(--surface-2)}
 .map-button svg{width:14px;height:14px}
 .entry-actions .map-button{width:36px;height:36px;margin:0}.entry-actions .map-button svg{width:18px;height:18px}
+.found-in{font-size:13px;color:var(--muted);margin-left:8px}

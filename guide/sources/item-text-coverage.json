@@ -21588,6 +21588,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-9f03052d19b70a",
+    "title": "Canvas",
+    "type": "/obj/item/canvas",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-f64f9046659e48",
     "title": "Parcel Wrapping Paper",
     "type": "/obj/item/parcel",
@@ -21700,6 +21707,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-cadf64a3b582a4",
+    "title": "Lockpick",
+    "type": "/obj/item/lockpick",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-fa2cebcc657bf9",
     "title": "Rontz Ring",
     "type": "/obj/item/mattcoin",
@@ -21766,6 +21780,13 @@
     "id": "item-47742318d4ee69",
     "title": "Queen Bee",
     "type": "/obj/item/queen_bee",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-c626727f31330a",
+    "title": "Scomstone",
+    "type": "/obj/item/scomstone",
     "status": "description",
     "mechanics": 0
   },
@@ -22253,6 +22274,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-b8be246715b8bf",
+    "title": "Needle of Pestra",
+    "type": "/obj/item/needle/pestra",
+    "status": "context-dependent",
+    "mechanics": 0
+  },
+  {
     "id": "item-59ed0fdab634f8",
     "title": "Myrrh Perfume",
     "type": "/obj/item/perfume/myrrh",
@@ -22361,6 +22389,13 @@
     "id": "item-31dd68393597e7",
     "title": "Melancholic Crankbox",
     "type": "/obj/item/psydonmusicbox",
+    "status": "empty",
+    "mechanics": 0
+  },
+  {
+    "id": "item-28cd00310e68a5",
+    "title": "Painting",
+    "type": "/obj/item/rogue/painting",
     "status": "empty",
     "mechanics": 0
   },
@@ -23324,6 +23359,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-5f6af3605c9dc9",
+    "title": "Stole",
+    "type": "/obj/item/clothing/cloak/stole",
+    "status": "empty",
+    "mechanics": 1
+  },
+  {
     "id": "item-3ea46de55743a8",
     "title": "Muzzle",
     "type": "/obj/item/clothing/mask/muzzle",
@@ -23461,6 +23503,13 @@
     "title": "Palantir",
     "type": "/obj/item/rogueweapon/palantir",
     "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-41ac34c30b2520",
+    "title": "Scabbard",
+    "type": "/obj/item/rogueweapon/scabbard",
+    "status": "empty",
     "mechanics": 0
   },
   {
@@ -23611,6 +23660,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-0dcb16055fbdab",
+    "title": "Harp",
+    "type": "/obj/item/rogue/instrument/harp",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-157800ce768781",
     "title": "Lute",
     "type": "/obj/item/rogue/instrument/lute",
@@ -23663,13 +23719,6 @@
     "id": "item-923e300b71fa92",
     "title": "Lexicon of Her Truth",
     "type": "/obj/item/book/rogue/bibble/zizo",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-a109efa3af74c9",
-    "title": "Canvas",
-    "type": "/obj/item/canvas/random_painting",
     "status": "description",
     "mechanics": 0
   },
@@ -23812,6 +23861,13 @@
     "type": "/obj/item/rogue/instrument/viola",
     "status": "description",
     "mechanics": 0
+  },
+  {
+    "id": "item-47c98febbccffd",
+    "title": "Navigator",
+    "type": "/obj/item/roguemachine/navigator",
+    "status": "description",
+    "mechanics": 1
   },
   {
     "id": "handler-5b544140039ea1",
@@ -24080,6 +24136,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-345021e1b6dce2",
+    "title": "MASTER of MAILS",
+    "type": "/obj/item/roguemachine/mastermail",
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
     "id": "item-1b682d25a4fa39",
     "title": "Lightning Spear",
     "type": "/obj/item/rogueweapon/light_spear",
@@ -24111,6 +24174,13 @@
     "id": "handler-4d3a4112f2b443",
     "title": "Banner of Otava",
     "type": "/obj/item/rogueweapon/spear/otava",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-surgery-saw",
+    "title": "Surgical Saw",
+    "type": "/obj/item/rogueweapon/surgery/saw",
     "status": "description",
     "mechanics": 0
   },
@@ -24227,13 +24297,6 @@
     "mechanics": 1
   },
   {
-    "id": "item-21f6df285dc90a",
-    "title": "Stole",
-    "type": "/obj/item/clothing/cloak/stole/red",
-    "status": "empty",
-    "mechanics": 1
-  },
-  {
     "id": "item-bd00cb83f060ee",
     "title": "See Cloak",
     "type": "/obj/item/clothing/cloak/undivided",
@@ -24280,6 +24343,13 @@
     "title": "University Miniature Flagpole",
     "type": "/obj/item/mini_flagpole/university",
     "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-530cfeaf6600ab",
+    "title": "Ebony Puzzle-box",
+    "type": "/obj/item/mundane/puzzlebox/medium",
+    "status": "unmatched",
     "mechanics": 0
   },
   {
@@ -24899,6 +24969,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-surgery-scalpel",
+    "title": "Scalpel",
+    "type": "/obj/item/rogueweapon/surgery/scalpel",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-5f9199cdcd454e",
     "title": "Avantyne Longsword",
     "type": "/obj/item/rogueweapon/sword/long/zizo",
@@ -25057,6 +25134,13 @@
     "title": "Vial of Lyfestruth Base",
     "type": "/obj/item/matthios_canister/lyfestruth",
     "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-b144ef8e1e74fb",
+    "title": "Royal Puzzle-box",
+    "type": "/obj/item/mundane/puzzlebox/impossible",
+    "status": "unmatched",
     "mechanics": 0
   },
   {
@@ -25641,6 +25725,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-ea3205ae6fa19c",
+    "title": "Tights",
+    "type": "/obj/item/clothing/under/roguetown/tights",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-3868d4553383c4",
     "title": "Enchanting Scroll of Storage",
     "type": "/obj/item/enchantmentscroll/basic/holding",
@@ -25903,6 +25994,13 @@
     "id": "item-0496f6d38878f1",
     "title": "Golden Anklets",
     "type": "/obj/item/clothing/shoes/roguetown/anklets",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-ba49fb64f5e70b",
+    "title": "Sandals",
+    "type": "/obj/item/clothing/shoes/roguetown/sandals",
     "status": "description",
     "mechanics": 0
   },
@@ -26782,13 +26880,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-45c25c1b979990",
-    "title": "Tights",
-    "type": "/obj/item/clothing/under/roguetown/tights/lord",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-1c116231e8f04a",
     "title": "Enchanting Scroll of Chaos Storm",
     "type": "/obj/item/enchantmentscroll/mythic/chaos_storm",
@@ -26968,6 +27059,13 @@
     "title": "Trippy Zig",
     "type": "/obj/item/clothing/mask/cigarette/rollie/trippy",
     "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-a40068e8809622",
+    "title": "Golden Spectacles",
+    "type": "/obj/item/clothing/mask/rogue/spectacles/golden",
+    "status": "unmatched",
     "mechanics": 0
   },
   {
@@ -27594,6 +27692,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-7a4ee474e369f6",
+    "title": "Navaja",
+    "type": "/obj/item/rogueweapon/huntingknife/idagger/navaja",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-b77aa287268453",
     "title": "Parrying Dagger",
     "type": "/obj/item/rogueweapon/huntingknife/idagger/virtue",
@@ -27958,6 +28063,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-ad4d235c980c48",
+    "title": "Exotic Silk Belt",
+    "type": "/obj/item/storage/belt/rogue/leather/exoticsilkbelt",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-c7fdd973ea2f21",
     "title": "Stake Bolt",
     "type": "/obj/item/ammo_casing/caseless/rogue/heavy_bolt/holy",
@@ -28182,6 +28294,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-38ff4f76dc786b",
+    "title": "Clay Bottle",
+    "type": "/obj/item/reagent_containers/glass/bottle/claybottle",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-42c95274ecd0fb",
     "title": "Bottle of Beer",
     "type": "/obj/item/reagent_containers/glass/bottle/rogue/beer",
@@ -28304,6 +28423,13 @@
     "id": "item-449a5cbf4765a3",
     "title": "Hand's Chaperon",
     "type": "/obj/item/clothing/head/roguetown/chaperon/noble/hand",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "handler-038ba8c5640250",
+    "title": "Elven Barbute",
+    "type": "/obj/item/clothing/head/roguetown/helmet/elvenbarbute",
     "status": "description",
     "mechanics": 1
   },
@@ -29393,13 +29519,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-b8ed6cb03218f0",
-    "title": "Clay Bottle",
-    "type": "/obj/item/reagent_containers/glass/bottle/claybottle/beer",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-950715dd74a1bc",
     "title": "Bottle of Norwandine Ale",
     "type": "/obj/item/reagent_containers/glass/bottle/rogue/beer/nred",
@@ -29907,13 +30026,6 @@
     "id": "item-fecc145413b4ac",
     "title": "Guildmaster's Chapereon",
     "type": "/obj/item/clothing/head/roguetown/chaperon/noble/guildmaster",
-    "status": "description",
-    "mechanics": 1
-  },
-  {
-    "id": "handler-d8cc1912941446",
-    "title": "Elven Barbute",
-    "type": "/obj/item/clothing/head/roguetown/helmet/elvenbarbute/shadow",
     "status": "description",
     "mechanics": 1
   },
@@ -31650,20 +31762,6 @@
     "id": "handler-58e54a44c9d05e",
     "title": "Fabricated Armor",
     "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/timesoldier/temperance/eb_armor",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-surgery-scalpel",
-    "title": "Scalpel",
-    "type": "/obj/item/rogueweapon/surgery/scalpel",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-surgery-saw",
-    "title": "Surgical Saw",
-    "type": "/obj/item/rogueweapon/surgery/saw",
     "status": "description",
     "mechanics": 0
   },

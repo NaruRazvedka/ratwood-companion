@@ -92,7 +92,18 @@ function main(){
   const current=path.join(root,'sources/current-content.json');
   if(fs.existsSync(current))require('./current-content.cjs').apply(data,JSON.parse(fs.readFileSync(current)));
   // after the recipe catalogue, so its pages keep their ids, and before the modules that attach acquisition by type
-  if(fs.existsSync(path.join(root,'sources/ratwood2-item-text.json')))require('./missing-items-content.cjs').apply(data,load('ratwood2-item-text.json'),fs.existsSync(path.join(root,'sources/current-effects.json'))?load('current-effects.json').filled:{},fs.existsSync(path.join(root,'sources/current-unspawned-items.json'))?load('current-unspawned-items.json').types:[]);
+  const mapItems=path.join(root,'../map/data/items.json');
+  const placed=new Set(fs.existsSync(mapItems)?JSON.parse(fs.readFileSync(mapItems,'utf8')).items.map(i=>i[1]).filter(p=>p.startsWith('/obj/item/')):[]);
+  const definedAt=type=>{ // the line that defines a type in the pinned snapshot
+    const snap=path.join(root,'sources/ratwood-current'),rev=load('ratwood-current/manifest.json').revision;
+    for(const {path:file} of load('ratwood-current/manifest.json').files){
+      if(!file.endsWith('.dm'))continue;
+      const lines=fs.readFileSync(path.join(snap,file),'utf8').split(/\r?\n/),at=lines.findIndex(l=>l===type||l.startsWith(type+' ')||l.startsWith(type+'{'));
+      if(at>=0)return `https://github.com/Rotwood-Vale/Ratwood-2.0/blob/${rev}/${file}#L${at+1}`;
+    }
+    return null;
+  };
+  if(fs.existsSync(path.join(root,'sources/ratwood2-item-text.json')))require('./missing-items-content.cjs').apply(data,load('ratwood2-item-text.json'),fs.existsSync(path.join(root,'sources/current-effects.json'))?load('current-effects.json').filled:{},fs.existsSync(path.join(root,'sources/current-unspawned-items.json'))?load('current-unspawned-items.json').types:[],placed,definedAt);
   const heartbeasts=path.join(root,'sources/current-heartbeasts.json');
   if(fs.existsSync(heartbeasts))require('./heartbeast-content.cjs').apply(data,JSON.parse(fs.readFileSync(heartbeasts)));
   const creatures=path.join(root,'sources/current-creatures.json');
@@ -157,13 +168,43 @@ function main(){
   // "Show on the map": items the map can find and named places it has, read from the map's own data
   const mapDir=path.join(root,'../map/data');
   if(fs.existsSync(path.join(mapDir,'items.json'))){
-    const mapNames=new Map(JSON.parse(fs.readFileSync(path.join(mapDir,'items.json'),'utf8')).items.map(([name,type])=>[type,name]));
-    const areaNames=new Set(Object.values(JSON.parse(fs.readFileSync(path.join(mapDir,'index.json'),'utf8')).maps).flatMap(m=>m.areas.map(a=>a.name)));
+    const finds=JSON.parse(fs.readFileSync(path.join(mapDir,'items.json'),'utf8')),index=JSON.parse(fs.readFileSync(path.join(mapDir,'index.json'),'utf8'));
+    const mapNames=new Map(finds.items.map(([name,type])=>[type,name])),byName=new Map(finds.items.map(([name,type])=>[name.toLowerCase(),name]));
+    const areaNames=new Set(Object.values(index.maps).flatMap(m=>m.areas.map(a=>a.name)));
+    // "Found in": the named places each map item turns up in, most spots first
+    const placesOf=new Map(),generic=/^(indoors|roofs?|caves?|mountains?|keep unbuildable|outdoors.*)$/i;
+    for(const [key,m] of Object.entries(index.maps)){
+      const areas=m.levels.map(level=>{let buf=fs.readFileSync(path.join(mapDir,level.file));if(buf[0]===0x1f&&buf[1]===0x8b)buf=require('node:zlib').gunzipSync(buf);
+        const [offset,length]=level.sections.areas;return new Uint16Array(buf.buffer.slice(buf.byteOffset+offset,buf.byteOffset+offset+length*2));});
+      const flat=finds.maps[key]||[];
+      for(let i=0;i<flat.length;i+=6){
+        const id=areas[flat[i+3]-1][(flat[i+2]-1)*m.width+flat[i+1]-1],place=id&&m.areas[id-1].name;
+        if(!place||generic.test(place.trim()))continue;
+        const name=finds.items[flat[i]][0],counts=placesOf.get(name)||new Map();counts.set(place,(counts.get(place)||0)+1);placesOf.set(name,counts);
+      }
+    }
     for(const t of clean.topics){
-      const name=[t.sourceObjectType,t.sourceType,t.itemInfo?.type].map(p=>mapNames.get(p)).find(Boolean);
-      if(name)t.mapFind=name;
+      // map search finds things by name, so an entry also matches a mapped type that carries its name
+      const name=[t.sourceObjectType,t.sourceType,t.itemInfo?.type].map(p=>mapNames.get(p)).find(Boolean)
+        ||(t.kind==='creature'||t.section==='items'?byName.get(t.title.toLowerCase()):undefined);
+      if(name){
+        t.mapFind=name;
+        const places=[...(placesOf.get(name)||[])].sort((a,b)=>b[1]-a[1]).map(([p])=>p);
+        if(places.length){t.foundIn=places.slice(0,4);if(places.length>4)t.foundInMore=places.length-4;}
+      }
       if(t.id===require('./areas-content.cjs').ID)for(const s of t.sections||[])if(s.paragraphs?.length){s.places=s.paragraphs[0].split(' · ').map(n=>[n,[...areaNames].find(a=>a.toLowerCase()===n.toLowerCase())||'']);delete s.paragraphs;}
     }
+  }
+  // what the map shows that the guide has no entry for, and why, for review after each update
+  if(fs.existsSync(path.join(root,'../map/data/items.json'))){
+    const {SKIP}=require('./missing-items-content.cjs'),shown=new Set(clean.topics.map(t=>t.mapFind?.toLowerCase()).filter(Boolean)),text=new Set(load('ratwood2-item-text.json').map(r=>r.type));
+    const left={};
+    for(const [name,type] of JSON.parse(fs.readFileSync(path.join(root,'../map/data/items.json'),'utf8')).items){
+      if(shown.has(name.toLowerCase()))continue;
+      const why=type.startsWith('/mob/')?'creature or NPC without an entry':SKIP.test(type)?'kind the guide leaves out (keys, body parts, bundles)':/\/random\b/.test(type)?'placeholder that becomes another item at round start':!text.has(type)?'no name or description in the source export yet':'needs an entry';
+      (left[why]||=[]).push(name+' — '+type);
+    }
+    fs.writeFileSync(path.join(root,'sources/map-coverage.json'),JSON.stringify({revision:clean.currentSource?.revision,entriesWithMapButton:shown.size,withoutEntry:left},null,1)+'\n');
   }
   const bundles=writeBundles(clean);
   fs.writeFileSync(path.join(root,'data.js'),`/* Generated public field guide. */\n(function(root){const data=${JSON.stringify(clean)};if(typeof module!=='undefined'&&module.exports)module.exports=data;root.GUIDE_DATA=data;})(globalThis);\n`);
