@@ -61,6 +61,8 @@ test('item search points at real items and tiles, with a chance for each spot',(
   for(const [name,flat] of Object.entries(items.maps)){
     const m=index.maps[name];
     assert.equal(flat.length%6,0,name);
+    assert.equal(items.from[name].length,flat.length/6,`${name} has a source slot per spot`);
+    assert.ok(items.from[name].every(i=>i>=0&&i<items.sources.length));
     for(let i=0;i<flat.length;i+=6){
       const [item,x,y,z,kind,pct]=flat.slice(i,i+6);
       assert.ok(item<items.items.length&&x>=1&&x<=m.width&&y>=1&&y<=m.height&&z>=1&&z<=m.levels.length&&kind<=2&&pct>=1&&pct<=100,`${name} spot ${i/6}`);

@@ -56,7 +56,7 @@
     in vec2 vWorld; out vec4 o;
     uint at(vec2 w){ ivec2 t = ivec2(floor(w / ${TILE}.0)); if (t.x < 0 || t.y < 0 || t.x >= int(uSize.x) || t.y >= int(uSize.y)) return 0u; return texelFetch(uArea, t, 0).r; }
     void main(){ uint id = at(vWorld); if (id == 0u) discard;
-      vec4 c = texelFetch(uPalette, ivec2(int(id), 0), 0);
+      vec4 c = texelFetch(uPalette, ivec2(int(id), 0), 0); if (c.a == 0.0) discard;
       bool edge = at(vWorld + vec2(uLine, 0.0)) != id || at(vWorld - vec2(uLine, 0.0)) != id || at(vWorld + vec2(0.0, uLine)) != id || at(vWorld - vec2(0.0, uLine)) != id;
       float a = edge ? 0.85 : 0.26; o = vec4(c.rgb * a, a); }`);
 
@@ -121,6 +121,18 @@
   // ---------- drawing state ----------
   let drawCount = 0, lightTex = null, areaTex = null, paletteTex = null, current = null, labels = [];
   const lightCache = new Map();
+  // the place a guide link opened: only its own areas get a colour, so the zone layer outlines just that place
+  let placePal = null, placeKey = '';
+  function placePalette() {
+    const m = index.maps[state.map], key = state.map + '|' + place.name;
+    if (key !== placeKey) {
+      const pal = new Uint8Array((m.areas.length + 1) * 4);
+      m.areas.forEach((a, n) => { if (a.name.toLowerCase() === place.name.toLowerCase()) pal.set([226, 177, 124, 255], (n + 1) * 4); });
+      if (placePal) gl.deleteTexture(placePal);
+      placePal = texture(m.areas.length + 1, 1, gl.RGBA8, gl.RGBA, gl.UNSIGNED_BYTE, pal, gl.NEAREST); placeKey = key;
+    }
+    return placePal;
+  }
 
   async function rebuild() {
     const m = index.maps[state.map], W = m.width, H = m.height;
@@ -295,10 +307,11 @@
     gl.uniform1f(gl.getUniformLocation(spriteProgram, 'uLift'), +$('brightness').value);
     if (lit) { gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, lightTex); gl.uniform1i(gl.getUniformLocation(spriteProgram, 'uLight'), 1); gl.uniform2f(gl.getUniformLocation(spriteProgram, 'uLightSize'), current.W + 1, current.H + 1); }
     gl.bindVertexArray(spriteVAO); gl.drawArraysInstanced(gl.TRIANGLE_STRIP, 0, 4, drawCount);
-    if (state.show.zones) {
+    const onlyPlace = place && !state.show.zones;
+    if (state.show.zones || onlyPlace) {
       set(zoneProgram);
       gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, areaTex); gl.uniform1i(gl.getUniformLocation(zoneProgram, 'uArea'), 0);
-      gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, paletteTex); gl.uniform1i(gl.getUniformLocation(zoneProgram, 'uPalette'), 1);
+      gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, onlyPlace ? placePalette() : paletteTex); gl.uniform1i(gl.getUniformLocation(zoneProgram, 'uPalette'), 1);
       gl.uniform2f(gl.getUniformLocation(zoneProgram, 'uSize'), current.W, current.H);
       gl.uniform1f(gl.getUniformLocation(zoneProgram, 'uLine'), Math.max(1, 2 / (state.zoom * dpr)));
       gl.bindVertexArray(zoneVAO); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
@@ -361,7 +374,7 @@
     renderFind();
     $('map-switch').replaceChildren(...Object.entries(index.maps).map(([key, m]) => {
       const b = document.createElement('button'); b.textContent = m.title; b.setAttribute('aria-pressed', String(key === state.map));
-      b.onclick = () => { if (key === state.map) return; find = null; renderFind(); state.map = key; state.z = index.maps[key].ground - 1; fit(); rebuild().then(indexZones); };
+      b.onclick = () => { if (key === state.map) return; find = null; place = null; renderFind(); state.map = key; state.z = index.maps[key].ground - 1; fit(); rebuild().then(indexZones); };
       return b;
     }));
     const m = index.maps[state.map];
@@ -387,7 +400,7 @@
     list.replaceChildren(...items.map(g => {
       const li = document.createElement('li'), b = document.createElement('button');
       b.innerHTML = '<span></span><small></small>'; b.firstChild.textContent = g.name; b.lastChild.textContent = levelsText(g.parts.map(p => p.z + 1).sort((a, b) => a - b));
-      b.onclick = () => { goTo(g.parts.find(p => p.z === state.z) || g.parts[0]); list.hidden = true; };
+      b.onclick = () => { place = null; goTo(g.parts.find(p => p.z === state.z) || g.parts[0]); list.hidden = true; };
       li.append(b); return li;
     }));
     const squash = t => t.toLowerCase().replace(/[\s'-]+/g, ''), sq = squash(q); // "long sword" finds "longsword"
@@ -411,7 +424,7 @@
   }
 
   // ---------- item search: where an item can turn up, shown as marks until closed ----------
-  let itemData = null, itemLoad = null, find = null, popSpot = null, links = null;
+  let itemData = null, itemLoad = null, find = null, popSpot = null, links = null, place = null;
   const KIND = ['always here', 'may appear', 'in a container'];
   // the guide's adult toggle (same site, same storage) decides whether restricted items are searchable at all
   const adultOn = () => { try { return localStorage.getItem('ratwood-guide-adult') === 'on'; } catch { return false; } };
@@ -428,14 +441,14 @@
         const [name, path, adult] = itemData.items[flat[i]];
         if (adult && !adultOn()) continue;
         let g = by.get(name); if (!g) by.set(name, g = { name, path, mob: path.startsWith('/mob'), spots: [] });
-        g.spots.push({ x: flat[i + 1], y: flat[i + 2], z: flat[i + 3], kind: flat[i + 4], pct: flat[i + 5] });
+        g.spots.push({ x: flat[i + 1], y: flat[i + 2], z: flat[i + 3], kind: flat[i + 4], pct: flat[i + 5], from: itemData.sources?.[itemData.from?.[state.map]?.[i / 6]] || '' });
       }
       m.finds = [...by.values()].sort((a, b) => a.name.localeCompare(b.name));
     }
     return m.finds;
   }
   function showFind(g) {
-    find = g;
+    find = g; place = null;
     const onLayer = z => g.spots.filter(s => s.z === z).length;
     const z = onLayer(state.z + 1) ? state.z + 1 : [...new Set(g.spots.map(s => s.z))].sort((a, b) => onLayer(b) - onLayer(a))[0];
     // a specific item (a handful of fixed spots) is worth framing; a loot pool is only revealed where you are looking
@@ -502,8 +515,14 @@
     }
     if (!best) return false;
     links = links || await fetch('../guide/map-links.json?v=' + index.revision.slice(0, 12)).then(r => r.json()).catch(() => ({}));
-    const entry = links[find.path], pop = $('mark-pop');
-    const odds = best.kind === 2 ? 'In a container' + (best.pct < 100 ? ` · 1 in ${Math.round(100 / best.pct)}` : '') : best.pct >= 100 ? 'Always' : `1 in ${Math.round(100 / best.pct)}`;
+    let path = find.path; // a creature variant ("angry" mire crawler) uses its parent's entry
+    while (!links[path] && path.startsWith('/mob/living/') && path.split('/').length > 4) path = path.slice(0, path.lastIndexOf('/'));
+    const entry = links[path], pop = $('mark-pop');
+    // where it comes from, in plain words: "mid tier general loot spawnerx3" reads "mid tier loot"
+    const label = /horny|lewd/i.test(best.from) && !adultOn() ? '' : best.from.replace(/\s*(spawner|loot drop)(x\d+)?$/i, '').replace(/\bgeneral /i, '');
+    const from = /^object$/i.test(label) ? '' : label; // "object spawner" says nothing
+    const oneIn = best.pct >= 100 ? '' : `1 in ${Math.round(100 / best.pct)}`;
+    const odds = best.kind === 2 ? [from ? 'In a ' + from : 'In a container', oneIn].filter(Boolean).join(' · ') : [oneIn || 'Always', from && 'from ' + from].filter(Boolean).join(' · ');
     pop.replaceChildren();
     if (entry && entry[1]) { const img = document.createElement('img'); img.src = '../guide/assets/sprites/current/' + entry[1]; img.alt = ''; pop.append(img); }
     const text = document.createElement('div'), name = document.createElement('strong'), chance = document.createElement('span');
@@ -651,6 +670,6 @@
     if (g) { if (state.fromHash) { find = g; renderFind(); draw(); } else showFind(g); return; }
     await zonesReady;
     const zone = index.maps[state.map].zones?.find(z => z.name.toLowerCase() === wanted);
-    if (zone && !state.fromHash) goTo(zone.parts[0]);
+    if (zone && !state.fromHash) { place = { name: zone.name }; goTo(zone.parts[0]); }
   });
 })();
