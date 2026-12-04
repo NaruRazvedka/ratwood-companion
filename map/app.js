@@ -145,7 +145,8 @@
       const [tx, ty, tz] = l.to, where = areaAt(tz, tx, ty);
       return { ...l, text: (where || l.name || 'passage') + (tz !== state.z + 1 ? ` (layer ${tz})` : ''), arrow: tz > state.z + 1 ? '↑' : tz < state.z + 1 ? '↓' : '→' };
     });
-    current = { m, lv, W, H, links };
+    const doors = new Map((m.doors || []).filter(d => d[2] === state.z + 1).map(([x, y, , name]) => [x + ',' + y, name]));
+    current = { m, lv, W, H, links, doors };
     // every visible sprite of this level, plus what shows through open space from the levels below
     const list = [];
     const push = (L, i, depth) => {
@@ -634,7 +635,8 @@
     const x = Math.floor((state.cx + (sx - view.clientWidth / 2) / state.zoom) / TILE), row = Math.floor((state.cy + (sy - view.clientHeight / 2) / state.zoom) / TILE);
     const { W, H, lv, m } = current, y = H - 1 - row, i = y * W + x, el = $('hover-zone');
     if (x < 0 || row < 0 || x >= W || row >= H || lv.flags[i] & 8 || !lv.areas[i]) { el.hidden = true; return; }
-    el.textContent = m.areas[lv.areas[i] - 1].name; el.hidden = false;
+    const door = current.doors.get((x + 1) + ',' + (y + 1)); // named doors (Guest Room, Smith...) say what the room is for
+    el.textContent = (door ? door + ' · ' : '') + m.areas[lv.areas[i] - 1].name; el.hidden = false;
   }
   window.addEventListener('resize', draw);
 
