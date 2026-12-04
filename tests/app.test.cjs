@@ -392,6 +392,8 @@ test('gradient presets load both ends; saved gradients and templates persist and
   assert.equal(again.editor.value, before + '-=AA0000Tail=-', 'the saved draft is kept and the template is added at the caret');
   await mine.fire('contextmenu');
   assert.deepEqual(JSON.parse(records.get('ratwood-flavor-templates-v1')), []);
+  again.get('save-status').children[1].onclick(); // Undo
+  assert.equal(JSON.parse(records.get('ratwood-flavor-templates-v1'))[0].name, 'Red tail');
 });
 
 test('image palette keeps the most common, clearly different colors and skips transparency', () => {
@@ -445,11 +447,13 @@ test('characters keep their own four drafts and survive reloads and backups', as
   reloaded.context.window.prompt = () => 'Mira Vale';
   await reloaded.get('rename-character').fire('click');
   assert.deepEqual(reloaded.get('character').children.map(o => o.value), ['Mira Vale', 'My character']);
-  reloaded.context.window.confirm = () => true;
   await reloaded.get('delete-character').fire('click');
   assert.equal(reloaded.editor.value, 'first sfw');
   assert.deepEqual(reloaded.get('character').children.map(o => o.value), ['My character']);
   assert.ok(JSON.parse(records.get('ratwood-flavor-workshop-v1-backups')).some(text => text.includes('mira sfw')), 'deleted drafts kept as a snapshot');
+  reloaded.get('save-status').children[1].onclick(); // Undo brings the character back with its drafts
+  assert.equal(reloaded.editor.value, 'mira sfw');
+  assert.deepEqual(reloaded.get('character').children.map(o => o.value).sort(), ['Mira Vale', 'My character']);
 });
 test('an unreadable character list is left alone', async () => {
   const records = new Map([['ratwood-flavor-workshop-v1-characters', '{broken']]);
