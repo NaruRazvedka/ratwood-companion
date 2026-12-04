@@ -63,8 +63,8 @@ test('places group areas by region and name outdoor warden areas once',()=>{
   apply(data,[{name:'tavern',file:'town/town.dm',effects:['town_area','tavern_area'],outdoors:false},{name:'The Vale',file:'woods.dm',effects:['warden_area'],outdoors:true}]);
   const page=data.topics.find(t=>t.id===ID);
   assert.deepStrictEqual(page.sections.map(s=>s.title),['Town','The Vale woods']);
-  assert.deepStrictEqual(page.sections[1].facts,[]);
-  assert.ok(page.sections[0].facts.some(f=>f.label.startsWith('Tavern fighters')&&f.value==='tavern'));
+  assert.deepStrictEqual(page.sections[1].places,[{name:'The Vale',area:'The Vale',tags:[]}]);  // outdoors: the warden buff is in the legend, not tagged
+  assert.deepStrictEqual(page.sections[0].places,[{name:'Tavern',area:'tavern',tags:['Town buff','Tavern buff']}]);
 });
 
 test('seeds add a grown-from note with the harvest range to their produce',()=>{
