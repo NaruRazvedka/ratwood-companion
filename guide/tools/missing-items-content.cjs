@@ -18,7 +18,9 @@ const CATEGORY=[
 const SMALL=new Set(['of','the','and','a','an','in','on','with','for','to','from']);
 const title=name=>name.replace(/\\(improper|proper|the|a|an) ?/g,'').trim().split(/\s+/).map((w,i)=>i&&SMALL.has(w.toLowerCase())?w.toLowerCase():w[0].toUpperCase()+w.slice(1)).join(' ');
 
-function apply(data,text,filled={},unspawned=[]){
+// placed: item types the map shows in the world, so they exist even when they look like a shared base;
+// definedAt(type) finds a source link for those whose text record has none
+function apply(data,text,filled={},unspawned=[],placed=new Set(),definedAt=()=>null){
   const taken=new Set(),types=new Set(),never=new Set(unspawned); // never: leftovers the game never creates (import-item-uses.py)
   for(const t of data.topics){if(t.section==='items')for(const n of [t.title,...(t.aliases||[])])if(n)taken.add(canonical(String(n)));for(const k of [t.sourceObjectType,t.sourceType])if(k)types.add(k);}
   // the shortest type path stands for a family that shares one name, such as colour variants
@@ -28,8 +30,8 @@ function apply(data,text,filled={},unspawned=[]){
   const base=r=>r.name.toLowerCase().replace(/\s+/g,'')===r.type.split('/').pop().replace(/_/g,'')&&all.some(t=>t.startsWith(r.type+'/'));
   let added=0;
   for(const r of rows){
-    const name=title(r.name),source=r.description?.source||r.sources?.[0];
-    if(name.length<3||!source||taken.has(canonical(name))||base(r))continue;
+    const name=title(r.name),source=r.description?.source||r.sources?.[0]||(placed.has(r.type)?definedAt(r.type):null);
+    if(name.length<3||!source||taken.has(canonical(name))||(base(r)&&!placed.has(r.type)))continue;
     taken.add(canonical(name));
     let category=(CATEGORY.find(([re])=>re.test(r.type))||[,'Tools & stations'])[1];
     if(category==='Drinks'&&/\/(medicine|buff|poison|alch)/.test(filled[r.type]||''))category='Potions';

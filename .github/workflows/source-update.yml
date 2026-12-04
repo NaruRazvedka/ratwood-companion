@@ -1,40 +1,71 @@
-name: Propose Ratwood source update
+name: Propose Ratwood update
+# Checks Ratwood-2.0 main every hour. When it has moved, refreshes the guide and the map to that same commit,
+# carries hand-reviewed content forward where nothing it relies on changed, runs the checks and opens (or
+# refreshes) one pull request. Failed checks still open it, marked for review.
 on:
   schedule:
-    - cron: '23 6 * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
 permissions:
   contents: write
   pull-requests: write
 concurrency:
-  group: ratwood-source-update
+  group: ratwood-update
   cancel-in-progress: false
 jobs:
-  refresh:
+  update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      # cheap check first: most hours upstream has not moved
+      - id: upstream
+        run: |
+          revision=$(git ls-remote https://github.com/Rotwood-Vale/Ratwood-2.0.git refs/heads/main | cut -f1)
+          [[ $revision =~ ^[0-9a-f]{40}$ ]] || { echo "Could not read upstream main."; exit 1; }
+          guide=$(python3 -c "import json;print(json.load(open('guide/sources/ratwood-current/manifest.json'))['revision'])")
+          map=$(python3 -c "import json;print(json.load(open('map/data/index.json'))['revision'])")
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+          if [ "$guide" = "$revision" ] && [ "$map" = "$revision" ]; then echo "Guide and map already on ${revision:0:10}."; else echo "stale=true" >> "$GITHUB_OUTPUT"; fi
+          [ "$guide" = "$revision" ] || echo "guide=true" >> "$GITHUB_OUTPUT"
+      - if: steps.upstream.outputs.stale
+        uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - uses: actions/setup-python@v5
+      - if: steps.upstream.outputs.stale
+        uses: actions/setup-python@v5
         with:
           python-version: '3.13'
-      - run: python -m pip install Pillow==12.3.0 PyYAML==6.0.3
-      - run: node tools/refresh-guide.cjs
-        env:
-          GH_TOKEN: ${{ github.token }}
-      # A failing check usually means hand-reviewed content is waiting for review against the new source.
-      # Record it and still open the update, marked for review, instead of failing quietly.
-      - run: |
+      - if: steps.upstream.outputs.stale
+        run: python -m pip install Pillow==12.3.0 PyYAML==6.0.3
+      - if: steps.upstream.outputs.guide
+        run: node tools/refresh-guide.cjs ${{ steps.upstream.outputs.revision }}
+      - if: steps.upstream.outputs.guide
+        run: |
+          python tools/carry-reviews.py > carried.md
+          cat carried.md
+          node guide/tools/build-data.cjs --public
+      # the sparse upstream clone is kept between runs so each run only fetches the newest commit
+      - if: steps.upstream.outputs.stale
+        uses: actions/cache@v4
+        with:
+          path: .cache/ratwood-map
+          key: ratwood-map-${{ github.run_id }}
+          restore-keys: ratwood-map-
+      - if: steps.upstream.outputs.stale
+        run: |
+          python tools/map/build-map.py --fetch ${{ steps.upstream.outputs.revision }}
+          node guide/tools/build-public.cjs > /dev/null  # the guide's map buttons follow the new map data
+      - if: steps.upstream.outputs.stale
+        id: checks
+        run: |
           set +e
           node --test tests/*.test.cjs guide/tests/*.test.cjs > node-tests.log 2>&1; node_status=$?
           python -m unittest discover -s guide/tests -p 'test_current*.py' > python-tests.log 2>&1; python_status=$?
           { grep -E '^not ok' node-tests.log; grep -E '^(FAIL|ERROR):' python-tests.log; } > failed-checks.txt
           tail -n 20 node-tests.log python-tests.log
           if [ $node_status -ne 0 ] || [ $python_status -ne 0 ]; then echo "failed=true" >> "$GITHUB_OUTPUT"; fi
-        id: checks
-      - run: node tools/propose-update.cjs
+      - if: steps.upstream.outputs.stale
+        run: node tools/propose-update.cjs
         env:
           GH_TOKEN: ${{ github.token }}
           CHECKS_FAILED: ${{ steps.checks.outputs.failed }}

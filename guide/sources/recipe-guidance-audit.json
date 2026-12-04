@@ -3382,7 +3382,7 @@
       "title": "Iron Bar",
       "type": "/obj/item/ingot/iron",
       "state": "source-procedure",
-      "procedures": 147,
+      "procedures": 148,
       "note": "Recipe from the game source."
     },
     {
@@ -24674,6 +24674,14 @@
       "note": "No recipe is listed for this item yet."
     },
     {
+      "id": "item-9f03052d19b70a",
+      "title": "Canvas",
+      "type": "/obj/item/canvas",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
       "id": "item-f64f9046659e48",
       "title": "Parcel Wrapping Paper",
       "type": "/obj/item/parcel",
@@ -24802,6 +24810,14 @@
       "note": "No recipe is listed for this item yet."
     },
     {
+      "id": "item-cadf64a3b582a4",
+      "title": "Lockpick",
+      "type": "/obj/item/lockpick",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
       "id": "item-fa2cebcc657bf9",
       "title": "Rontz Ring",
       "type": "/obj/item/mattcoin",
@@ -24877,6 +24893,14 @@
       "id": "item-47742318d4ee69",
       "title": "Queen Bee",
       "type": "/obj/item/queen_bee",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "item-c626727f31330a",
+      "title": "Scomstone",
+      "type": "/obj/item/scomstone",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
@@ -25434,6 +25458,14 @@
       "note": "No recipe is listed for this item yet."
     },
     {
+      "id": "item-b8be246715b8bf",
+      "title": "Needle of Pestra",
+      "type": "/obj/item/needle/pestra",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
       "id": "item-59ed0fdab634f8",
       "title": "Myrrh Perfume",
       "type": "/obj/item/perfume/myrrh",
@@ -25557,6 +25589,14 @@
       "id": "item-31dd68393597e7",
       "title": "Melancholic Crankbox",
       "type": "/obj/item/psydonmusicbox",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "item-28cd00310e68a5",
+      "title": "Painting",
+      "type": "/obj/item/rogue/painting",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
@@ -26658,6 +26698,14 @@
       "note": "No recipe is listed for this item yet."
     },
     {
+      "id": "item-5f6af3605c9dc9",
+      "title": "Stole",
+      "type": "/obj/item/clothing/cloak/stole",
+      "state": "mechanics-only",
+      "procedures": 0,
+      "note": "No recipe is listed yet, only the game’s usage hints."
+    },
+    {
       "id": "item-3ea46de55743a8",
       "title": "Muzzle",
       "type": "/obj/item/clothing/mask/muzzle",
@@ -26813,6 +26861,14 @@
       "id": "item-76981d65561914",
       "title": "Palantir",
       "type": "/obj/item/rogueweapon/palantir",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "item-41ac34c30b2520",
+      "title": "Scabbard",
+      "type": "/obj/item/rogueweapon/scabbard",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
@@ -26986,6 +27042,14 @@
       "note": "No recipe is listed for this item yet."
     },
     {
+      "id": "item-0dcb16055fbdab",
+      "title": "Harp",
+      "type": "/obj/item/rogue/instrument/harp",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
       "id": "item-157800ce768781",
       "title": "Lute",
       "type": "/obj/item/rogue/instrument/lute",
@@ -27045,14 +27109,6 @@
       "id": "item-923e300b71fa92",
       "title": "Lexicon of Her Truth",
       "type": "/obj/item/book/rogue/bibble/zizo",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-a109efa3af74c9",
-      "title": "Canvas",
-      "type": "/obj/item/canvas/random_painting",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
@@ -27216,6 +27272,14 @@
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "item-47c98febbccffd",
+      "title": "Navigator",
+      "type": "/obj/item/roguemachine/navigator",
+      "state": "mechanics-only",
+      "procedures": 0,
+      "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
       "id": "handler-5b544140039ea1",
@@ -27522,6 +27586,14 @@
       "note": "No recipe is listed for this item yet."
     },
     {
+      "id": "item-345021e1b6dce2",
+      "title": "MASTER of MAILS",
+      "type": "/obj/item/roguemachine/mastermail",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
       "id": "item-1b682d25a4fa39",
       "title": "Lightning Spear",
       "type": "/obj/item/rogueweapon/light_spear",
@@ -27557,6 +27629,14 @@
       "id": "handler-4d3a4112f2b443",
       "title": "Banner of Otava",
       "type": "/obj/item/rogueweapon/spear/otava",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "item-surgery-saw",
+      "title": "Surgical Saw",
+      "type": "/obj/item/rogueweapon/surgery/saw",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
@@ -27690,14 +27770,6 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-21f6df285dc90a",
-      "title": "Stole",
-      "type": "/obj/item/clothing/cloak/stole/red",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "item-bd00cb83f060ee",
       "title": "See Cloak",
       "type": "/obj/item/clothing/cloak/undivided",
@@ -27749,6 +27821,14 @@
       "id": "item-5f1f1fc1e09dc5",
       "title": "University Miniature Flagpole",
       "type": "/obj/item/mini_flagpole/university",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "item-530cfeaf6600ab",
+      "title": "Ebony Puzzle-box",
+      "type": "/obj/item/mundane/puzzlebox/medium",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
@@ -28458,6 +28538,14 @@
       "note": "No recipe is listed for this item yet."
     },
     {
+      "id": "item-surgery-scalpel",
+      "title": "Scalpel",
+      "type": "/obj/item/rogueweapon/surgery/scalpel",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
       "id": "handler-5f9199cdcd454e",
       "title": "Avantyne Longsword",
       "type": "/obj/item/rogueweapon/sword/long/zizo",
@@ -28637,6 +28725,14 @@
       "id": "item-8ef6971844b470",
       "title": "Vial of Lyfestruth Base",
       "type": "/obj/item/matthios_canister/lyfestruth",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "item-b144ef8e1e74fb",
+      "title": "Royal Puzzle-box",
+      "type": "/obj/item/mundane/puzzlebox/impossible",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
@@ -29306,6 +29402,14 @@
       "note": "No recipe is listed for this item yet."
     },
     {
+      "id": "item-ea3205ae6fa19c",
+      "title": "Tights",
+      "type": "/obj/item/clothing/under/roguetown/tights",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
       "id": "item-3868d4553383c4",
       "title": "Enchanting Scroll of Storage",
       "type": "/obj/item/enchantmentscroll/basic/holding",
@@ -29605,6 +29709,14 @@
       "id": "item-0496f6d38878f1",
       "title": "Golden Anklets",
       "type": "/obj/item/clothing/shoes/roguetown/anklets",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "item-ba49fb64f5e70b",
+      "title": "Sandals",
+      "type": "/obj/item/clothing/shoes/roguetown/sandals",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
@@ -30610,14 +30722,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-45c25c1b979990",
-      "title": "Tights",
-      "type": "/obj/item/clothing/under/roguetown/tights/lord",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-1c116231e8f04a",
       "title": "Enchanting Scroll of Chaos Storm",
       "type": "/obj/item/enchantmentscroll/mythic/chaos_storm",
@@ -30821,6 +30925,14 @@
       "id": "item-3acc72f35291e2",
       "title": "Trippy Zig",
       "type": "/obj/item/clothing/mask/cigarette/rollie/trippy",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "item-a40068e8809622",
+      "title": "Golden Spectacles",
+      "type": "/obj/item/clothing/mask/rogue/spectacles/golden",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
@@ -31538,6 +31650,14 @@
       "note": "No recipe is listed for this item yet."
     },
     {
+      "id": "handler-7a4ee474e369f6",
+      "title": "Navaja",
+      "type": "/obj/item/rogueweapon/huntingknife/idagger/navaja",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
       "id": "handler-b77aa287268453",
       "title": "Parrying Dagger",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/virtue",
@@ -31954,6 +32074,14 @@
       "note": "No recipe is listed for this item yet."
     },
     {
+      "id": "item-ad4d235c980c48",
+      "title": "Exotic Silk Belt",
+      "type": "/obj/item/storage/belt/rogue/leather/exoticsilkbelt",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
       "id": "item-c7fdd973ea2f21",
       "title": "Stake Bolt",
       "type": "/obj/item/ammo_casing/caseless/rogue/heavy_bolt/holy",
@@ -32210,6 +32338,14 @@
       "note": "No recipe is listed for this item yet."
     },
     {
+      "id": "item-38ff4f76dc786b",
+      "title": "Clay Bottle",
+      "type": "/obj/item/reagent_containers/glass/bottle/claybottle",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
       "id": "item-42c95274ecd0fb",
       "title": "Bottle of Beer",
       "type": "/obj/item/reagent_containers/glass/bottle/rogue/beer",
@@ -32349,6 +32485,14 @@
       "id": "item-449a5cbf4765a3",
       "title": "Hand's Chaperon",
       "type": "/obj/item/clothing/head/roguetown/chaperon/noble/hand",
+      "state": "mechanics-only",
+      "procedures": 0,
+      "note": "No recipe is listed yet, only the game’s usage hints."
+    },
+    {
+      "id": "handler-038ba8c5640250",
+      "title": "Elven Barbute",
+      "type": "/obj/item/clothing/head/roguetown/helmet/elvenbarbute",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -33594,14 +33738,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-b8ed6cb03218f0",
-      "title": "Clay Bottle",
-      "type": "/obj/item/reagent_containers/glass/bottle/claybottle/beer",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-950715dd74a1bc",
       "title": "Bottle of Norwandine Ale",
       "type": "/obj/item/reagent_containers/glass/bottle/rogue/beer/nred",
@@ -34181,14 +34317,6 @@
       "id": "item-fecc145413b4ac",
       "title": "Guildmaster's Chapereon",
       "type": "/obj/item/clothing/head/roguetown/chaperon/noble/guildmaster",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-d8cc1912941446",
-      "title": "Elven Barbute",
-      "type": "/obj/item/clothing/head/roguetown/helmet/elvenbarbute/shadow",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -36173,22 +36301,6 @@
       "id": "handler-58e54a44c9d05e",
       "title": "Fabricated Armor",
       "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/timesoldier/temperance/eb_armor",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-surgery-scalpel",
-      "title": "Scalpel",
-      "type": "/obj/item/rogueweapon/surgery/scalpel",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-surgery-saw",
-      "title": "Surgical Saw",
-      "type": "/obj/item/rogueweapon/surgery/saw",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."

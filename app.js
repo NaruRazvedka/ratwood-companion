@@ -282,8 +282,9 @@
     else if (decoGroup === 'Layouts') {
       items = [...Object.entries(layouts).map(([name, text]) => button(name, text.replaceAll('\n', ' ⏎ '), () => insertText(text))),
         ...mine.map(t => button('★ ' + t.name, t.text.replaceAll('\n', ' ⏎ ') + '\nRight-click to delete.', () => insertText(t.text), () => {
-          if (window.confirm?.(`Delete the template "${t.name}"?`) === false) return;
+          const before = mine;
           mine = mine.filter(x => x.name !== t.name); keep(mineKey, mine); renderDecor();
+          offerUndo(`Deleted the template "${t.name}".`, () => { mine = before; keep(mineKey, mine); renderDecor(); });
         }))];
       const save = button('＋ Save selection as template', 'Save the selected text as your own layout', () => {
         const [start, end] = selection, text = editor.value.slice(start, end);
@@ -323,7 +324,11 @@
       el.className = 'gradient-preset'; el.style.background = `linear-gradient(to right,#${a},#${b})`;
       el.title = `#${a} → #${b}` + (own ? ' · right-click to delete' : ''); el.setAttribute('aria-label', `Use gradient from ${colorName(a)} to ${colorName(b)} (#${a} to #${b})` + (own ? ', right-click to delete' : ''));
       el.addEventListener('click', () => { setColor(a, 'start'); setColor(b, 'end'); });
-      if (own) el.addEventListener('contextmenu', event => { event.preventDefault(); myGradients = myGradients.filter(g => g.join() !== [a, b].join()); keep(gradientKey, myGradients); renderGradients(); });
+      if (own) el.addEventListener('contextmenu', event => {
+        event.preventDefault(); const before = myGradients;
+        myGradients = myGradients.filter(g => g.join() !== [a, b].join()); keep(gradientKey, myGradients); renderGradients();
+        offerUndo('Deleted the gradient.', () => { myGradients = before; keep(gradientKey, myGradients); renderGradients(); });
+      });
       return el;
     };
     const save = document.createElement('button');
@@ -691,6 +696,15 @@
     sessionSnapshots.push(text);
     try { const backups = JSON.parse(localStorage.getItem(backupKey) || '[]'); if (Array.isArray(backups) && backups.at(-1) !== text) { backups.push(text); localStorage.setItem(backupKey, JSON.stringify(backups.slice(-10))); } } catch {}
   }
+  // deleting asks nothing up front; an Undo button stays in the status line for a few seconds instead
+  let undoTimer = 0;
+  function offerUndo(message, restore) {
+    const status = $('save-status'), undo = document.createElement('button');
+    undo.type = 'button'; undo.className = 'undo'; undo.textContent = 'Undo';
+    undo.onclick = () => { window.clearTimeout?.(undoTimer); restore(); if (undo.isConnected) status.textContent = 'Restored.'; };
+    status.replaceChildren(message + ' ', undo);
+    window.clearTimeout?.(undoTimer); undoTimer = window.setTimeout?.(() => { if (undo.isConnected) status.textContent = 'All drafts saved'; }, 8000);
+  }
   function openCharacter(name, saved, keepCurrent = true) {
     const current = currentDrafts(); delete current.activeTab;
     const others = { ...characters.others };
@@ -729,8 +743,10 @@
   });
   $('delete-character').addEventListener('click', () => {
     const [other] = Object.keys(characters.others).sort((a, b) => a.localeCompare(b));
-    if (!other || !window.confirm(`Delete ${characters.active}? Its drafts stay in Earlier snapshots under Backups.`)) return;
+    if (!other) return;
+    const name = characters.active, saved = currentDrafts();
     openCharacter(other, characters.others[other], false);
+    offerUndo(`Deleted ${name}.`, () => openCharacter(name, saved));
   });
   renderCharacters();
   refreshSnapshots();

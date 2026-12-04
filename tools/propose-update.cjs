@@ -13,7 +13,9 @@ async function propose(){
   if(!/^[\w.-]+\/[\w.-]+$/.test(repository||''))throw Error('Invalid repository.');
   const manifest=JSON.parse(fs.readFileSync('guide/sources/ratwood-current/manifest.json','utf8'));
   const git=(...args)=>execFileSync('git',args,{encoding:'utf8'}).trim();
-  if(!git('status','--porcelain','--','guide')){console.log('No source or content changes.');return;}
+  const paths=['guide','map','tools/native-mechanics'];
+  if(!git('status','--porcelain','--',...paths)){console.log('No source or content changes.');return;}
+  const mapRevision=JSON.parse(fs.readFileSync('map/data/index.json','utf8')).revision,revision=mapRevision||manifest.revision;
   const token=process.env.GH_TOKEN;if(!token)throw Error('GitHub Actions token unavailable.');
   async function api(endpoint,method='GET',body){
     const response=await fetch('https://api.github.com/repos/'+repository+endpoint,{method,headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},body:body?JSON.stringify(body):undefined});
@@ -24,8 +26,8 @@ async function propose(){
   git('switch','-c',branch);
   git('config','user.name','github-actions[bot]');
   git('config','user.email','41898282+github-actions[bot]@users.noreply.github.com');
-  git('add','--','guide');
-  git('commit','-m','Refresh Ratwood source '+manifest.revision.slice(0,10));
+  git('add','--',...paths);
+  git('commit','-m','Update guide and map to Ratwood '+revision.slice(0,10));
   git('push',lease?'--force-with-lease=refs/heads/'+branch+':'+lease:'--force-with-lease=refs/heads/'+branch+':','origin','HEAD:refs/heads/'+branch);
   const owner=repository.split('/')[0];
   const pending=await api('/pulls?state=open&head='+encodeURIComponent(owner+':'+branch));
@@ -34,7 +36,9 @@ async function propose(){
   const summary=Object.entries(topicChanges).map(([kind,rows])=>`${kind}: ${rows.length}`).join(' · ');
   const upstreamPath='guide/sources/public-upstream-changes.json';
   const outside=fs.existsSync(upstreamPath)?JSON.parse(fs.readFileSync(upstreamPath,'utf8')).outsideSnapshot.length:0;
-  const body=report(manifest)+'\nTopic changes: '+summary+'\n\nSee `guide/sources/public-change-report.json` for affected topic IDs and names.\n\nUpstream paths outside the supported snapshot: '+outside+'. Review `guide/sources/public-upstream-changes.json` before merging.\n',title='Review Ratwood update '+manifest.revision.slice(0,10);
+  const carried=fs.existsSync('carried.md')?fs.readFileSync('carried.md','utf8').trim()+'\n\n':'';
+  const mapNote=git('status','--porcelain','--','map/data')?`The map was rebuilt at \`${mapRevision.slice(0,10)}\`; check the map page before merging.\n\n`:'The map did not change.\n\n';
+  const body=carried+mapNote+report(manifest)+'\nTopic changes: '+summary+'\n\nSee `guide/sources/public-change-report.json` for affected topic IDs and names.\n\nUpstream paths outside the supported snapshot: '+outside+'. Review `guide/sources/public-upstream-changes.json` before merging.\n',title='Update guide and map to Ratwood '+revision.slice(0,10);
   // Failed checks still produce a pull request, marked so it is reviewed rather than merged blindly.
   const failed=process.env.CHECKS_FAILED==='true';
   const failedChecks=failed&&fs.existsSync('failed-checks.txt')?fs.readFileSync('failed-checks.txt','utf8').trim().split('\n').filter(Boolean):[];

@@ -648,20 +648,21 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
                     out += [(q, share * t) for q, t in pool((p, {}), depth + 1)]
             return out
         hits = {}
-        def add(item, x, y, z, kind, share):
+        def add(item, x, y, z, kind, share, source=None):
             k = (item, x, y, z, kind)
-            hits[k] = max(hits.get(k, 0), share)
+            if share >= hits.get(k, (0,))[0]:
+                hits[k] = (share, source)  # source: the spawner or container it comes from
         for (x, y, z), (_, _, objs) in tiles.items():
             for o in objs:
                 rolled = pool(o)
                 if rolled:
                     for item, share in rolled:
-                        add(item, x, y, z, 1, share)
+                        add(item, x, y, z, 1, share, o[0])
                 elif istype(o[0], '/obj/item') or istype(o[0], '/mob/living'):
                     add(o[0], x, y, z, 0, 1)
                 for item in re.findall(r'\bnew (/obj/item[\w/]*)', nearest_proc(o[0], 'PopulateContents')):
                     if item in resolved:
-                        add(item, x, y, z, 2, 1)
+                        add(item, x, y, z, 2, 1, o[0])
         return hits
 
     return {'width': width, 'height': height, 'levels': levels, 'areas': area_rows, 'links': links() + climbs(), 'finds': finds()}
@@ -744,7 +745,7 @@ def main():
         ground = START.get(name) or max(range(len(built['levels'])), key=lambda z: sum(1 for f in built['levels'][z]['flags'] if f & 2 and not f & 4)) + 1
         index['maps'][name] = {'title': title, 'ground': ground, 'width': built['width'], 'height': built['height'], 'levels': levels, 'areas': built['areas'], 'links': built['links']}
     # item search: loaded by the viewer only when someone searches for an item
-    names, ids, finds = [], {}, {}
+    names, ids, finds, froms, source_names = [], {}, {}, {}, ['']
     def item_id(path):
         if path not in ids:
             name = re.sub(r'\\(?:improper|proper) ?', '', values.string(var_of(path, 'name')) or path.rsplit('/', 1)[-1])
@@ -761,10 +762,23 @@ def main():
         source = next((definitions[p]['source'] for p in [path] + [path.rsplit('/', k)[0] for k in range(1, path.count('/'))] if p in definitions), '')
         return bool(re.search(r'/lewd/|/lewd\.dm', source)) or any(r in (values.string(var_of(path, 'icon')) or '').lower() for r in RESTRICTED)
     for name, built in built_maps.items():
-        flat = finds[name] = []
-        for (item, x, y, z, kind), share in sorted(built['finds'].items()):
+        flat, src = finds[name], froms[name] = [], []
+        for (item, x, y, z, kind), (share, source) in sorted(built['finds'].items()):
             flat += [item_id(item), x, y, z, kind, max(1, round(share * 100))]
-    (OUT / 'items.json').write_text(json.dumps({'items': names, 'maps': finds}, separators=(',', ':')) + '\n')
+            label = source and re.sub(r'\\(?:improper|proper) ?', '', values.string(var_of(source, 'name')) or '')
+            if label and label not in source_names:
+                source_names.append(label)
+            src.append(source_names.index(label) if label else 0)
+    # creatures of different species sharing one name ("knight") would merge in search, so those get the species
+    species = lambda p: (re.search(r'/species/(\w+)', p) or [None, None])[1]
+    kin = {}
+    for name, path, *_ in names:
+        if path.startswith('/mob/'):
+            kin.setdefault(name, set()).add(species(path))
+    for row in names:
+        if row[1].startswith('/mob/') and len(kin[row[0]]) > 1 and species(row[1]):
+            row[0] += f' ({species(row[1]).replace("_", " ")})'
+    (OUT / 'items.json').write_text(json.dumps({'items': names, 'maps': finds, 'from': froms, 'sources': source_names}, separators=(',', ':')) + '\n')
     print(f'{len(names)} items in {sum(len(f) // 6 for f in finds.values())} spots')
     index['atlas'] = atlas.write()
     index['sprites'] = [{**atlas.entries[k]} for k in atlas.order]
