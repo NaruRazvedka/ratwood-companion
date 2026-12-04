@@ -192,7 +192,7 @@ function main(){
         const places=[...(placesOf.get(name)||[])].sort((a,b)=>b[1]-a[1]).map(([p])=>p);
         if(places.length){t.foundIn=places.slice(0,4);if(places.length>4)t.foundInMore=places.length-4;}
       }
-      if(t.id===require('./areas-content.cjs').ID)for(const s of t.sections||[])if(s.paragraphs?.length){s.places=s.paragraphs[0].split(' · ').map(n=>[n,[...areaNames].find(a=>a.toLowerCase()===n.toLowerCase())||'']);delete s.paragraphs;}
+      if(t.id===require('./areas-content.cjs').ID)for(const s of t.sections||[])for(const p of s.places||[])p.map=[...areaNames].find(a=>a.toLowerCase()===p.area.toLowerCase())||'';
     }
   }
   // what the map shows that the guide has no entry for, and why, for review after each update

@@ -205,7 +205,7 @@
   const guideLinks=names=>{const ids=(names||[]).map(n=>byTitle.get(n.toLowerCase())).filter(Boolean);return ids.length?`<div class="chips guide-links">${ids.map(id=>chipHTML(byId.get(id))).join('')}</div>`:'';};
   // one small button per thing the map can show; the map opens on it
   const mapButton=name=>`<a class="map-button" href="../map/#find/${encodeURIComponent(name)}" title="Show on the map" aria-label="Show on the map"><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" fill-rule="evenodd" d="M1 2h5v11h-5zm1 1v9h3v-9zM6 4h5v11h-5zm1 1v9h3v-9zM11 2h4v11h-4zm1 1v9h2v-9z"/><path fill="currentColor" opacity=".45" d="M7 5h3v9h-3z"/></svg></a>`;
-  function sectionsHTML(sections,anchors=false){return (sections||[]).map((s,i)=>s.collapsed?`<details class="guide-section reference-notes"><summary>${esc(s.title)} (${(s.facts||[]).length})</summary>${factsHTML(s.facts)}</details>`:`<section class="guide-section"${anchors?` id="part-${i}"`:''}><h2>${esc(s.title)}</h2>${s.text&&s.steps?.length?'':s.text?`<p>${esc(s.text)}</p>`:''}${(s.paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${s.places?`<p class="places">${s.places.map(([n,m])=>esc(n)+(m?mapButton(m):'')).join(' · ')}</p>`:''}${writtenSteps(s.steps)}${s.text&&s.steps?.length?`<p>${esc(s.text)}</p>`:''}${factsHTML(s.facts)}${guideLinks(s.links)}</section>`).join('');}
+  function sectionsHTML(sections,anchors=false){return (sections||[]).map((s,i)=>s.collapsed?`<details class="guide-section reference-notes"><summary>${esc(s.title)} (${(s.facts||[]).length})</summary>${factsHTML(s.facts)}</details>`:`<section class="guide-section"${anchors?` id="part-${i}"`:''}><h2>${esc(s.title)}</h2>${s.text&&s.steps?.length?'':s.text?`<p>${esc(s.text)}</p>`:''}${(s.paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${s.places?`<ul class="place-grid">${s.places.map(p=>`<li><span class="place-name">${esc(p.name)}</span>${p.map?mapButton(p.map):''}${p.tags.length?`<span class="place-tags">${p.tags.map(t=>`<span class="place-tag${t.startsWith('No ')?' place-tag-off':''}">${esc(t)}</span>`).join('')}</span>`:''}</li>`).join('')}</ul>`:''}${writtenSteps(s.steps)}${s.text&&s.steps?.length?`<p>${esc(s.text)}</p>`:''}${factsHTML(s.facts)}${guideLinks(s.links)}</section>`).join('');}
   function articleHTML(t,compact){
     const titled=new Map((t.related||[]).filter(id=>visible(byId.get(id))).map(id=>[byId.get(id).title.toLowerCase(),id]));
     const named=new Set((t.facts||[]).map(f=>String(f.value).toLowerCase()).filter(v=>titled.has(v)));
@@ -269,12 +269,68 @@
     const welcomeKey='ratwood-guide-welcome';
     let welcomeChoice=null;// session fallback when storage is blocked
     const welcomeHidden=()=>{if(welcomeChoice!==null)return welcomeChoice;try{return storage.getItem(welcomeKey)==='hidden';}catch{return false;}};
+    // a one-time tour on the first visit: a spotlight moves over the real controls; "Take the tour" replays it
+    let tourOffered=false;
+    const tourSteps=[
+      ['.menu-search input','Search for anything: an item, a skill, or a question like “how do I get sinew?”. Press / to jump here from anywhere.'],
+      ['.doors','Or browse by what you are making. Each card’s Guide link explains the basics.'],
+      ['.start-changes','The game’s newest changes appear here, straight from its changelog.'],
+      ['.mode-nav','Switch between items, guides and reference pages.'],
+      ['.saved-nav','Star an entry to keep it under Bookmarks.'],
+      ['.float-button','Float guide opens a small copy to keep beside the game window.'],
+      [null,'New to Ratwood? Start with Controls & essentials before your first round.']
+    ];
+    function startTour(){
+      doc.querySelector('.tour')?.remove();
+      const shown=el=>el&&el.getClientRects().length&&win.getComputedStyle(el).visibility!=='hidden';
+      const steps=tourSteps.filter(([sel])=>!sel||shown(host.querySelector(sel)));
+      const layer=doc.createElement('div');layer.className='tour';
+      layer.innerHTML='<div class="tour-spot"></div><div class="tour-card" role="dialog" aria-modal="true" aria-labelledby="tour-text"><p id="tour-text"></p><div class="tour-actions"><span class="tour-count"></span><button data-tour-skip>Skip</button><button data-tour-back>Back</button><button class="tour-next" data-tour-next>Next</button></div></div>';
+      host.ownerDocument.body.append(layer);
+      const spot=layer.querySelector('.tour-spot'),card=layer.querySelector('.tour-card');
+      let at=0;
+      const end=()=>{layer.remove();win.removeEventListener('resize',place);welcomeChoice=true;try{storage.setItem(welcomeKey,'hidden');}catch{}host.querySelector('.menu-search input')?.focus({preventScroll:true});};
+      function place(){
+        const [sel]=steps[at],el=sel&&host.querySelector(sel),pad=6;
+        if(el){
+          const r=el.getBoundingClientRect();
+          Object.assign(spot.style,{left:r.left-pad+'px',top:r.top-pad+'px',width:r.width+pad*2+'px',height:r.height+pad*2+'px',opacity:1});
+          const below=r.bottom+pad+12+card.offsetHeight<win.innerHeight;
+          card.style.top=(below?r.bottom+pad+12:Math.max(12,r.top-pad-12-card.offsetHeight))+'px';
+          card.style.left=Math.max(12,Math.min(win.innerWidth-card.offsetWidth-12,r.left))+'px';
+        }else{
+          Object.assign(spot.style,{left:win.innerWidth/2+'px',top:win.innerHeight/2+'px',width:'0px',height:'0px',opacity:1});
+          card.style.top=Math.max(12,(win.innerHeight-card.offsetHeight)/2)+'px';card.style.left=Math.max(12,(win.innerWidth-card.offsetWidth)/2)+'px';
+        }
+      }
+      function show(n){
+        at=n;const [sel,text]=steps[at],last=at===steps.length-1;
+        sel&&host.querySelector(sel).scrollIntoView({block:'nearest'});
+        card.querySelector('#tour-text').innerHTML=esc(text)+(last&&byId.has('guide-controls')?` <a href="${route('guide-controls')}" data-topic="guide-controls">Open Controls &amp; essentials</a>`:'');
+        card.querySelector('.tour-count').textContent=`${at+1} of ${steps.length}`;
+        card.querySelector('[data-tour-back]').hidden=at===0;
+        card.querySelector('[data-tour-next]').textContent=last?'Done':'Next';
+        card.querySelector('[data-tour-skip]').hidden=last;
+        place();card.querySelector('[data-tour-next]').focus({preventScroll:true});
+      }
+      layer.addEventListener('click',e=>{
+        if(e.target.closest('[data-tour-next]'))at===steps.length-1?end():show(at+1);
+        else if(e.target.closest('[data-tour-back]'))show(at-1);
+        else if(e.target.closest('[data-tour-skip]'))end();
+        else if(e.target.closest('a[data-topic]')){e.preventDefault();end();navigate(e.target.closest("a").dataset.topic);}
+      });
+      layer.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();end();}});
+      win.addEventListener('resize',place);
+      show(0);
+    }
     function startHTML(){
       // pages players look up mid-round
       const quick=['reference-price-list','reference-recent-changes','reference-places','reference-craftsmanship-prices','surgery-fix-bone'].map(id=>byId.get(id)).filter(visible);
       const saved=[...bookmarks].map(id=>byId.get(id)).filter(visible).slice(0,12);
-      const welcome=welcomeHidden()?'<p class="welcome-reopen"><button data-welcome="show">New to Ratwood? Show the first steps</button></p>':`<section class="welcome" aria-labelledby="welcome-title"><div class="welcome-head"><h2 id="welcome-title">First time in Rockhill?</h2><button data-welcome="hide" aria-label="Hide first steps">Hide</button></div><ol><li>Read ${link('guide-controls','Controls & essentials')} before your first round.</li><li>Search for anything: an item, a skill, or a question like <em>how do I get sinew?</em> Press <kbd>/</kbd> to jump to the box.</li><li>Open a recipe and expand each ingredient to trace it back to raw materials.</li><li>Use <strong>Float guide</strong> to keep a small copy beside the game window.</li></ol></section>`;
-      return `<div class="start" id="guide-content" tabindex="-1"><p class="wip-note"><strong>Work in progress.</strong> This is a quick reference built from the game's code, not a replacement for the community's own guides. For the full picture, see the <a href="https://wiki.ratwood.rip/" target="_blank" rel="noopener noreferrer">Ratwood wiki ↗</a> and the people who write it.</p><h1 class="start-title">What are you making?</h1><div class="doors">${doors.map(d=>`<div class="door"><button data-door="${esc(d.section)}|${esc(d.category)}">${d.icon?image(d.icon):''}<span><strong>${esc(d.title)}</strong><small>${esc(d.text)}</small></span></button>${byId.has(d.guide)?`<a class="door-guide" href="${route(d.guide)}" data-topic="${esc(d.guide)}">Guide</a>`:''}</div>`).join('')}</div>${quick.length?`<section class="start-saved"><h2>Quick reference</h2><div class="chips">${quick.map(chipHTML).join('')}</div></section>`:''}${recent.some(id=>visible(byId.get(id)))?`<section class="start-saved"><h2>Recently viewed</h2><div class="chips">${recent.map(id=>byId.get(id)).filter(visible).map(chipHTML).join('')}</div></section>`:''}${saved.length?`<section class="start-saved"><h2>Bookmarks</h2>${listHTML(saved,'items')}</section>`:''}${welcome}</div>`;
+      const latest=data.latestChanges,shown=latest?.changes.slice(0,6)||[];
+      const changes=shown.length?`<section class="start-changes" aria-labelledby="changes-title"><div class="start-changes-head"><h2 id="changes-title">Latest changes</h2><span>${esc(latest.label)}</span></div><ul>${shown.map(c=>`<li><span class="change-kind" data-kind="${esc(c.kind.toLowerCase())}">${esc(c.kind)}</span><span>${esc(c.text)}</span></li>`).join('')}</ul><p class="start-changes-more">${link('reference-recent-changes',latest.changes.length>shown.length?`All ${latest.changes.length} changes from that day, and earlier days →`:'Earlier changes →')}</p></section>`:'';
+      const tour='<p class="welcome-reopen"><button data-tour>New here? Take the tour</button></p>';
+      return `<div class="start" id="guide-content" tabindex="-1"><p class="wip-note"><strong>Work in progress.</strong> This is a quick reference built from the game's code, not a replacement for the community's own guides. For the full picture, see the <a href="https://wiki.ratwood.rip/" target="_blank" rel="noopener noreferrer">Ratwood wiki ↗</a> and the people who write it.</p><h1 class="start-title">What are you making?</h1><div class="doors">${doors.map(d=>`<div class="door"><button data-door="${esc(d.section)}|${esc(d.category)}">${d.icon?image(d.icon):''}<span><strong>${esc(d.title)}</strong><small>${esc(d.text)}</small></span></button>${byId.has(d.guide)?`<a class="door-guide" href="${route(d.guide)}" data-topic="${esc(d.guide)}">Guide</a>`:''}</div>`).join('')}</div>${changes}${quick.length?`<section class="start-saved"><h2>Quick reference</h2><div class="chips">${quick.map(chipHTML).join('')}</div></section>`:''}${recent.some(id=>visible(byId.get(id)))?`<section class="start-saved"><h2>Recently viewed</h2><div class="chips">${recent.map(id=>byId.get(id)).filter(visible).map(chipHTML).join('')}</div></section>`:''}${saved.length?`<section class="start-saved"><h2>Bookmarks</h2>${listHTML(saved,'items')}</section>`:''}${tour}</div>`;
     }
     function render(){
       const section=state.query||state.bookmarksOnly?'':state.section;
@@ -314,7 +370,7 @@
       q('input').placeholder='Search items, recipes, skills, spells…';q('input').value=state.query;
       if(!storageAvailable)q('.app-notice').textContent='Bookmarks will last for this session; browser storage is unavailable.';
       if(state.id){const t=byId.get(resolve(state.id));view.innerHTML=t&&!visible(t)?'<p class="empty adult-hidden">This entry is adult content and is hidden. <button data-adult-on>Show adult content</button></p>':t?articleHTML(t,compact||Boolean(doc.body?.classList?.contains('compact-inline'))):'<p class="empty">Entry not found. Use search or choose a category.</p>';return;}
-      if(onStart){view.innerHTML=startHTML();q('.search-status').textContent='';return;}
+      if(onStart){view.innerHTML=startHTML();q('.search-status').textContent='';if(!compact&&!welcomeHidden()&&!tourOffered){tourOffered=true;win.setTimeout?.(startTour,500);}return;}
       const found=lastResult=core.search(pool,{...state,section,bookmarks});
       // browsing folds variants into one tile; any search lists every entry on its own
       const browsing=!state.query&&!state.bookmarksOnly&&section==='items';
@@ -400,7 +456,7 @@
       else if(target.hasAttribute('data-family')){fade(()=>{const from=state.family;state.family=target.dataset.family;state.limit=96;clearRoute();saveHistory(true);render();win.scrollTo({top:0});(from?view.querySelector(`[data-family="${CSS.escape(from)}"]`):view.querySelector('.family-back'))?.focus({preventScroll:true});});}
       else if(target.hasAttribute('data-toggle-filters')){filtersOpen=filterBar.hidden;render();if(filtersOpen)filterBar.querySelector('select:not([hidden])')?.focus();else view.querySelector('[data-toggle-filters]')?.focus();}
       else if(target.dataset.door){fade(()=>{const [section,category]=target.dataset.door.split('|');Object.assign(state,{start:false,section,category,scope:section,id:'',query:'',limit:96,family:''});clearRoute();render();win.scrollTo({top:0});view.querySelector('#guide-content')?.focus({preventScroll:true});});}
-      else if(target.dataset.welcome){welcomeChoice=target.dataset.welcome==='hide';try{if(target.dataset.welcome==='hide')storage.setItem(welcomeKey,'hidden');else storage.removeItem?.(welcomeKey);}catch{}render();host.querySelector(target.dataset.welcome==='hide'?'[data-welcome="show"]':'[data-welcome="hide"]')?.focus();}
+      else if(target.hasAttribute('data-tour'))startTour();
       else if(target.hasAttribute('data-saved')){fade(()=>{state.start=false;state.bookmarksOnly=!state.bookmarksOnly;state.id='';state.category='';clearRoute();render();});}
       else if(target.dataset.bookmark){const id=target.dataset.bookmark;bookmarks.has(id)?bookmarks.delete(id):bookmarks.add(id);if(storageAvailable&&!core.writeBookmarks(storage,bookmarks))storageAvailable=false;panels.forEach(p=>p.refresh());host.querySelector('[data-bookmark]')?.focus({preventScroll:true});}
       else if(target.hasAttribute('data-more')){const previous=state.limit;state.limit+=96;render();const links=[...view.querySelectorAll('[data-topic]')];links[previous]?.focus({preventScroll:true});}
