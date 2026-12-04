@@ -381,3 +381,51 @@ button.item-tile{width:100%;font:inherit;color:#ead9d3;cursor:pointer}
 .tour-count{margin-right:auto;color:var(--muted);font-size:12px}
 .tour-actions button{font:inherit;font-size:13px;padding:5px 10px;border-radius:6px;border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);cursor:pointer}
 .tour-actions .tour-next{border-color:var(--gold);color:var(--gold)}
+/* entry header: the sprite on a framed plate, the name, and the entry's actions under it */
+.entry .entry-title{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:18px;row-gap:8px}
+.entry .entry-title:not(:has(.inspect-sprite)){grid-template-columns:minmax(0,1fr) auto}
+.entry-title .inspect-sprite{grid-row:1/3;padding:10px;border:1px solid var(--line-strong);border-radius:4px;background:radial-gradient(circle at 50% 42%,#33242d,#1a1217 72%);box-shadow:inset 0 0 0 3px #1a1217,inset 0 0 0 4px #4a3440}
+.entry .entry-title .inspect-sprite .item-sprite{width:96px;height:96px;background:none;border-radius:0}
+.entry .entry-title .inspect-sprite .liquid-icon{width:72px;height:72px;margin:12px}
+.entry-title .entry-name{align-self:end}.entry-title .bookmark{align-self:end;margin:0}
+.entry-title .entry-actions{grid-column:-3/-1;align-self:start;margin:0;gap:6px}
+.entry .entry-title:not(:has(.inspect-sprite)) .entry-actions{grid-column:1/-1}
+.entry-title .entry-actions button{font-size:12px;padding:5px 10px;min-height:0}
+.entry-foot{margin:28px 0 0;text-align:right}
+/* the game's own words */
+.entry .game-text{margin:14px 0 18px;padding:2px 0 2px 16px;border-left:2px solid #6d4c5a;max-width:68ch}
+.entry .game-text p{margin:0;font-style:italic;font-size:17px;line-height:1.6;color:#d7c3c8}
+.game-text.folded p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.read-more{margin:-10px 0 18px 18px;padding:0;border:0;background:none;color:var(--gold);font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.read-more:hover{background:none}
+/* where to get or find it */
+.where{margin:0 0 22px;padding:14px 16px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.where-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.where-head h2{margin:0;font-size:19px}
+.where-facts{margin:10px 0 0;display:grid;gap:8px}
+.where-facts>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;font-size:15px;line-height:1.5}
+.where-facts dt{color:var(--muted)}.where-facts dd{margin:0}.where-facts small{color:var(--muted)}
+.where-facts details summary{cursor:pointer;color:var(--gold);font-size:14px;margin-top:4px}
+.map-button-labelled{width:auto!important;padding:0 12px;gap:8px;display:inline-flex;align-items:center;text-decoration:none;font-size:14px}
+@media(max-width:620px){.where-facts>div{grid-template-columns:1fr;gap:2px}}
+/* protection on one scale */
+.protection{display:grid;gap:3px;justify-items:end}
+.protection-row{display:grid;grid-template-columns:auto auto 1.6em;align-items:center;gap:8px}
+.protection-row b{font-weight:normal;text-align:right}
+.pips{display:inline-flex;gap:2px}.pips i{width:7px;height:9px;background:#3a2a33;border:1px solid #57404c}.pips i.on{background:var(--gold);border-color:var(--gold)}
+/* butchering parts */
+.yields{width:100%;border-collapse:collapse;margin:12px 0 4px;font-size:15px}
+.yields th,.yields td{padding:6px 10px;border-bottom:1px solid var(--line);text-align:right}
+.yields thead th{color:var(--muted);font-weight:normal;font-size:13px}
+.yields th[scope=row],.yields thead th:first-child{text-align:left}
+.yields th[scope=row] a,.yields th[scope=row]>span{display:inline-flex;align-items:center;gap:8px}
+.yields .item-sprite{width:28px;height:28px}
+.yields td{font-variant-numeric:tabular-nums}
+/* a branch opened inside a recipe reads as an earlier step of the same process, not a new card */
+.prerequisite-content{padding:4px 0 6px 18px;margin-left:14px;border-left:2px solid #57404c}
+.prerequisite-content .recipe-panel{border:0;background:none;padding:6px 0 0;border-radius:0}
+.prerequisite-content .recipe-panel h2{font-size:16px;color:var(--muted)}
+.prerequisite-content .ingredient-card{border-color:transparent;background:#2a1d25}
+.ingredient-card[open]{border-color:transparent;background:transparent}
+.ingredient-card[open]>summary{border:1px solid #684653;border-radius:4px;background:#30212a}
+@media(max-width:620px){.entry .entry-title .inspect-sprite .item-sprite{width:64px;height:64px}.entry-title .inspect-sprite{padding:6px}}

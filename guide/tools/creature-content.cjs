@@ -16,11 +16,14 @@ function facts(row,itemTitle){
   if(row.defprob)add('Chance to dodge or parry',`${row.defprob}%`);
   if(row.retreat_health)add('Runs away at',`${Math.round(row.retreat_health*100)}% health`);
   if(row.aggro_vision_range)add('Notices you from',`${row.aggro_vision_range} tiles`);
-  const list=drops=>Object.entries(drops||{}).map(([type,count])=>`${shortName(itemTitle(type)||type.split('/').pop().replace(/_/g,' '))} ×${count}`).join(', ');
-  add('Butchering yields',list(row.drops));
-  add('Perfect butchering',list(row.perfectDrops));
-  add('Botched butchering',list(row.botchedDrops));
   return out;
+}
+// one row per part: the usual, perfect and botched amounts side by side (each count in an object: the text cleaner dedupes bare strings in arrays)
+function yields(row,itemTitle){
+  const sets=[row.drops,row.perfectDrops,row.botchedDrops].map(d=>d||{}),types=[...new Set(sets.flatMap(Object.keys))];
+  const columns=['Usually','Perfect cut','Botched'].filter((_,i)=>i===0||Object.keys(sets[i]).length);
+  const pick=sets.filter((_,i)=>i===0||Object.keys(sets[i]).length);
+  return types.length?{columns,parts:types.map(type=>({name:shortName(itemTitle(type)||type.split('/').pop().replace(/_/g,' ')),counts:pick.map(d=>({n:d[type]?String(d[type]):''}))}))}:null;
 }
 
 function apply(data,rows){
@@ -32,10 +35,9 @@ function apply(data,rows){
     const row=byType.get(t.sourceObjectType);
     if(!row)continue;
     t.facts=facts(row,itemTitle);
-    // the drops again as linked chips with their sprites
-    const drops=[...new Set(Object.keys(row.drops||{}).map(type=>items.get(type)?.title).filter(Boolean))];
+    const parts=yields(row,itemTitle);
     t.sections=(t.sections||[]).filter(s=>s.title!=='Butchering');
-    if(drops.length)t.sections.push({title:'Butchering',text:BUTCHERY,links:drops});
+    if(parts)t.sections.push({title:'Butchering',text:BUTCHERY,yields:parts});
     t.summary=row.desc||''; // the seed's placeholder summary says details are unconfirmed, which no longer holds
     t.sources=[{title:'Ratwood 2.0 source',url:link(row.source)}];
     t.status='source';t.sourceRevision=revision;t.publicContent=true;
@@ -51,4 +53,4 @@ function apply(data,rows){
   }
   return data;
 }
-module.exports={apply,facts};
+module.exports={apply,facts,yields};
