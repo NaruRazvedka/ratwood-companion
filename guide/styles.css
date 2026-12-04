@@ -92,7 +92,7 @@ a{transition:color var(--fast) var(--ease)}a:hover{color:#f6d2a8}
 .menu-shell{min-height:calc(100vh - 110px)}
 .menu-sidebar{padding:18px 14px;position:sticky;top:0;align-self:start;max-height:100vh;overflow-y:auto;scrollbar-width:thin}
 .eyebrow{font:600 11px var(--body);letter-spacing:1.8px}
-.mode-nav{grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:16px}.mode-nav button{padding:8px 4px;font-size:14px;min-height:36px}
+.mode-nav{grid-template-columns:repeat(2,1fr);gap:4px;margin-bottom:16px}.mode-nav button{padding:8px 4px;font-size:14px;min-height:36px}
 .category-list{gap:1px}.category-list button{font-size:15px;min-height:34px;padding:6px 10px;border-radius:4px;border:0;position:relative}
 .category-list button:hover{background:var(--surface);color:var(--ink)}
 .category-list button span{font-size:12px;font-variant-numeric:tabular-nums;color:#9d7f8c}
@@ -429,3 +429,23 @@ button.item-tile{width:100%;font:inherit;color:#ead9d3;cursor:pointer}
 .ingredient-card[open]{border-color:transparent;background:transparent}
 .ingredient-card[open]>summary{border:1px solid #684653;border-radius:4px;background:#30212a}
 @media(max-width:620px){.entry .entry-title .inspect-sprite .item-sprite{width:64px;height:64px}.entry-title .inspect-sprite{padding:6px}}
+/* recipe route picker: main routes as buttons, salvage folded behind a filter */
+.route-picker{margin:10px 0 4px;display:grid;gap:8px}.route-buttons{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.route-buttons button{font:inherit;font-size:13px;padding:6px 10px;min-height:32px;background:var(--surface);color:inherit;border:1px solid var(--line);border-radius:4px;cursor:pointer;text-align:left}
+.route-buttons button[aria-pressed=true]{border-color:var(--gold);background:#3a2830;box-shadow:inset 0 0 0 1px var(--gold)}
+.route-fold summary{cursor:pointer;font-size:13px;color:var(--muted)}.route-fold summary b{color:var(--text,#eadfda);font-weight:600}
+.route-fold[open] .route-buttons{max-height:260px;overflow:auto;padding:2px}.route-fold input{display:block;width:100%;max-width:340px;margin:8px 0;font:inherit;font-size:14px;padding:7px 9px;background:var(--surface);color:inherit;border:1px solid var(--line);border-radius:4px}
+.route-fold[open] summary{margin-bottom:6px}
+/* character sheets */
+.sheet-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:5px}.sheet{width:100%;border-collapse:collapse;font-size:14px}
+.sheet th,.sheet td{text-align:left;vertical-align:top;padding:9px 12px;border-top:1px solid var(--line);line-height:1.5}.sheet thead th{border-top:0;background:var(--surface-2);position:sticky;top:0}
+.sheet thead button{border:0;background:none;padding:0;font-size:12px;letter-spacing:.5px;color:var(--gold);white-space:nowrap}.sheet thead th[aria-sort=ascending] button::after{content:' ▴'}.sheet thead th[aria-sort=descending] button::after{content:' ▾'}
+.sheet tbody th{font-weight:600;min-width:150px}.sheet tbody th small{display:block;font-weight:400;font-size:12px;color:var(--muted);margin-top:3px}.sheet td.points{white-space:nowrap;color:var(--gold);text-align:center}.sheet td.does{color:#d0bfc4;min-width:260px}
+.sheet tbody tr:nth-child(even){background:#ffffff06}.sheet td.stat{text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}.sheet td.up{color:#9fcf8f}.sheet td.down{color:#e39a8f}.statpacks tbody th{min-width:220px}
+/* spells by school */
+.school-kind{margin:0 0 22px}.school-kind h2{font:20px var(--display);color:#e9c5ac;margin:0 0 10px}.school{border:1px solid var(--line);border-radius:5px;background:#241a21;margin:6px 0}
+.school>summary{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:baseline;padding:11px 14px;cursor:pointer;list-style:none}.school>summary::-webkit-details-marker{display:none}
+.school>summary strong{font:17px var(--display);color:#ecd6c6}.school>summary small{color:var(--gold);font-size:12px}.school>summary span{grid-column:1/-1;font-size:13px;color:var(--muted);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.school[open]>summary span{display:block}
+.school ul{list-style:none;margin:0;padding:0 14px 12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px 18px}.school li{font-size:14px;line-height:1.4}.school li small{display:block;font-size:12px;color:var(--muted);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.school-about{margin:0;padding:0 14px 8px;font-size:13px}
+@media(max-width:620px){.sheet:not(.statpacks) thead{display:none}.sheet:not(.statpacks) tr{display:grid;grid-template-columns:1fr auto;border-top:1px solid var(--line)}.sheet:not(.statpacks) tr>*{border-top:0}.sheet:not(.statpacks) td.does{grid-column:1/-1;min-width:0;padding-top:0}.sheet tbody th{min-width:0}}

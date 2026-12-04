@@ -1,0 +1,427 @@
+{
+ "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
+ "statpacks": [
+  {
+   "type": "/datum/statpack/physical/trained",
+   "group": "Physical",
+   "name": "Trained",
+   "desc": "Years honing your physique has left you with a physical edge, but your faculties have been somewhat neglected.",
+   "stats": {
+    "STR": 1,
+    "CON": 1,
+    "WIL": 1,
+    "PER": -1,
+    "INT": -1
+   },
+   "source": "modular_azurepeak/statpacks/physical.dm",
+   "line": 3
+  },
+  {
+   "type": "/datum/statpack/physical/muscular",
+   "group": "Physical",
+   "name": "Muscular",
+   "desc": "Hard labor has honed you into a mass of sinew - a valuable trait in a world where might makes right.",
+   "stats": {
+    "STR": 2,
+    "CON": 1,
+    "PER": -1,
+    "SPD": -2
+   },
+   "source": "modular_azurepeak/statpacks/physical.dm",
+   "line": 8
+  },
+  {
+   "type": "/datum/statpack/physical/tactician",
+   "group": "Physical",
+   "name": "Alert",
+   "desc": "You sharpened both your body and your mind as best you were able, and vigilance has been your reward.",
+   "stats": {
+    "STR": 1,
+    "PER": 1,
+    "INT": 1,
+    "CON": -1,
+    "WIL": -1
+   },
+   "source": "modular_azurepeak/statpacks/physical.dm",
+   "line": 13
+  },
+  {
+   "type": "/datum/statpack/physical/taut",
+   "group": "Physical",
+   "name": "Taut",
+   "desc": "Wound tight like the limbs of a time-teller, your physicality is poised to strike - or flee - at a moment's notice.",
+   "stats": {
+    "STR": 1,
+    "WIL": 1,
+    "SPD": 1,
+    "PER": -2,
+    "CON": -1
+   },
+   "source": "modular_azurepeak/statpacks/physical.dm",
+   "line": 18
+  },
+  {
+   "type": "/datum/statpack/physical/toil",
+   "group": "Physical",
+   "name": "Toil-hardened",
+   "desc": "Your lyfe, hard-lyved, has imparted one solitary adage: carry on above all else. And so you endure.",
+   "stats": {
+    "WIL": 2,
+    "CON": 1,
+    "PER": -1,
+    "INT": -1
+   },
+   "source": "modular_azurepeak/statpacks/physical.dm",
+   "line": 23
+  },
+  {
+   "type": "/datum/statpack/physical/struggler",
+   "group": "Physical",
+   "name": "Struggler",
+   "desc": "Lyfe's dealt you a poor hand, so you've opted to simply flip the table instead.",
+   "stats": {
+    "STR": 2,
+    "CON": 2,
+    "WIL": 2,
+    "INT": -3,
+    "PER": -3,
+    "LCK": -2
+   },
+   "source": "modular_azurepeak/statpacks/physical.dm",
+   "line": 28
+  },
+  {
+   "type": "/datum/statpack/physical/enduring",
+   "group": "Physical",
+   "name": "Enduring",
+   "desc": "You've spent yils willingly submitting your body through a most perilous journey. Stalwart in your faith, you've sworn to never flee again.",
+   "stats": {
+    "CON": 3,
+    "WIL": 3,
+    "SPD": -4
+   },
+   "source": "modular_azurepeak/statpacks/physical.dm",
+   "line": 33
+  },
+  {
+   "type": "/datum/statpack/agile/swift",
+   "group": "Agile",
+   "name": "Swift",
+   "desc": "With the wind in your hair and trouble at your back, your speed has oft been your salvation.",
+   "stats": {
+    "SPD": 2,
+    "WIL": 1,
+    "INT": -1,
+    "CON": -2
+   },
+   "source": "modular_azurepeak/statpacks/agile.dm",
+   "line": 2
+  },
+  {
+   "type": "/datum/statpack/agile/hardy",
+   "group": "Agile",
+   "name": "Hardy",
+   "desc": "Uniquely Pestran fortitude affords you the means to shrug off illnesses and poisons that others might not.",
+   "stats": {
+    "CON": 3,
+    "WIL": 3,
+    "STR": -2,
+    "SPD": -2
+   },
+   "source": "modular_azurepeak/statpacks/agile.dm",
+   "line": 7
+  },
+  {
+   "type": "/datum/statpack/agile/tricky",
+   "group": "Agile",
+   "name": "Tricky",
+   "desc": "Swift feet with a mind to match and a tiny sliver of the Ten's own luck.",
+   "stats": {
+    "PER": 1,
+    "INT": 1,
+    "SPD": 1,
+    "LCK": 1,
+    "WIL": -1,
+    "STR": -1
+   },
+   "source": "modular_azurepeak/statpacks/agile.dm",
+   "line": 12
+  },
+  {
+   "type": "/datum/statpack/agile/thug",
+   "group": "Agile",
+   "name": "Thuggish",
+   "desc": "Your robust physique and keen eyes oft been your most valuable friends in such trying times.",
+   "stats": {
+    "STR": 2,
+    "PER": 1,
+    "LCK": 1,
+    "CON": -1,
+    "WIL": -1,
+    "SPD": -1
+   },
+   "source": "modular_azurepeak/statpacks/agile.dm",
+   "line": 17
+  },
+  {
+   "type": "/datum/statpack/agile/wary",
+   "group": "Agile",
+   "name": "Wary",
+   "desc": "Eyes forward, ever and always. A careful course has always seen you through... so far.",
+   "stats": {
+    "PER": 3,
+    "INT": 3,
+    "STR": -2,
+    "CON": -2
+   },
+   "source": "modular_azurepeak/statpacks/agile.dm",
+   "line": 22
+  },
+  {
+   "type": "/datum/statpack/agile/dextrous",
+   "group": "Agile",
+   "name": "Dextrous",
+   "desc": "You see. You dash. You spring. You dodge. Can you keep it up?",
+   "stats": {
+    "SPD": 2,
+    "PER": 1,
+    "CON": -2,
+    "INT": -1
+   },
+   "source": "modular_azurepeak/statpacks/agile.dm",
+   "line": 27
+  },
+  {
+   "type": "/datum/statpack/agile/deft",
+   "group": "Agile",
+   "name": "Deft",
+   "desc": "Being quick on the draw has left you weaker when they live past your first strike.",
+   "stats": {
+    "PER": 1,
+    "SPD": 1,
+    "WIL": 1,
+    "STR": -1
+   },
+   "source": "modular_azurepeak/statpacks/agile.dm",
+   "line": 32
+  },
+  {
+   "type": "/datum/statpack/mental/scholarly",
+   "group": "Mental",
+   "name": "Studious",
+   "desc": "Your understanding of the world avails you, more often than not.",
+   "stats": {
+    "INT": 2,
+    "PER": 1,
+    "STR": -1,
+    "WIL": -1
+   },
+   "source": "modular_azurepeak/statpacks/mental.dm",
+   "line": 2
+  },
+  {
+   "type": "/datum/statpack/mental/faithdriven",
+   "group": "Mental",
+   "name": "Resolute",
+   "desc": "Look ever to the Gods for guidance in these trying times - and so you have, to the exclusion of the world around you.",
+   "stats": {
+    "INT": 1,
+    "CON": 1,
+    "WIL": 1,
+    "PER": -1,
+    "LCK": -1
+   },
+   "source": "modular_azurepeak/statpacks/mental.dm",
+   "line": 7
+  },
+  {
+   "type": "/datum/statpack/mental/zealous",
+   "group": "Mental",
+   "name": "Zealous",
+   "desc": "Faith in something drives your body and mind to match what neither can see.",
+   "stats": {
+    "STR": 1,
+    "INT": 1,
+    "WIL": 1,
+    "PER": -1,
+    "SPD": -1
+   },
+   "source": "modular_azurepeak/statpacks/mental.dm",
+   "line": 12
+  },
+  {
+   "type": "/datum/statpack/mental/augury",
+   "group": "Mental",
+   "name": "Foresighted",
+   "desc": "You see what is and what will sometimes be.",
+   "stats": {
+    "PER": 2,
+    "INT": 1,
+    "STR": -1,
+    "WIL": -1
+   },
+   "source": "modular_azurepeak/statpacks/mental.dm",
+   "line": 17
+  },
+  {
+   "type": "/datum/statpack/mental/adept",
+   "group": "Mental",
+   "name": "Adept",
+   "desc": "Your will leads the way.",
+   "stats": {
+    "PER": 1,
+    "INT": 1,
+    "SPD": 1,
+    "STR": -1,
+    "CON": -1
+   },
+   "source": "modular_azurepeak/statpacks/mental.dm",
+   "line": 22
+  },
+  {
+   "type": "/datum/statpack/mental/aware",
+   "group": "Mental",
+   "name": "Aware",
+   "desc": "Your keen senses have not led you astray.",
+   "stats": {
+    "PER": 2,
+    "SPD": 1,
+    "WIL": -1,
+    "CON": -1
+   },
+   "source": "modular_azurepeak/statpacks/mental.dm",
+   "line": 27
+  },
+  {
+   "type": "/datum/statpack/mental/precise",
+   "group": "Mental",
+   "name": "Precise",
+   "desc": "You've seen it all. You've heard it all. An eye to the horizon, and an ear to the ground, and the right place to strike.",
+   "stats": {
+    "PER": 2,
+    "STR": 1,
+    "WIL": -1,
+    "CON": -1
+   },
+   "source": "modular_azurepeak/statpacks/mental.dm",
+   "line": 32
+  },
+  {
+   "type": "/datum/statpack/mental/diligent",
+   "group": "Mental",
+   "name": "Diligent",
+   "desc": "You take your time, but you have a lot of it to spare.",
+   "stats": {
+    "INT": 2,
+    "WIL": 1,
+    "SPD": -1
+   },
+   "source": "modular_azurepeak/statpacks/mental.dm",
+   "line": 37
+  },
+  {
+   "type": "/datum/statpack/mental/industrious",
+   "group": "Mental",
+   "name": "Industrious",
+   "desc": "You waste no time. You know enough to get by, and strive towards it.",
+   "stats": {
+    "INT": 2,
+    "SPD": 1,
+    "CON": -1,
+    "PER": -1
+   },
+   "source": "modular_azurepeak/statpacks/mental.dm",
+   "line": 42
+  },
+  {
+   "type": "/datum/statpack/wildcard/wretched",
+   "group": "Wildcard",
+   "name": "Wretched",
+   "desc": "The cruelty of Enigma leaves many in its wake - you among them. But with her terrible eye turned elsewhere, perhaps it is time for your fortune to be made...",
+   "stats": {
+    "STR": -2,
+    "PER": -2,
+    "INT": -2,
+    "CON": -2,
+    "WIL": -2,
+    "SPD": -2,
+    "LCK": 3
+   },
+   "source": "modular_azurepeak/statpacks/wildcard.dm",
+   "line": 3
+  },
+  {
+   "type": "/datum/statpack/wildcard/fated",
+   "group": "Wildcard",
+   "name": "Fated",
+   "desc": "The first or the last - let destiny's fickle loom decree what your fate shall be.",
+   "stats": {
+    "STR": [
+     -2,
+     2
+    ],
+    "PER": [
+     -2,
+     2
+    ],
+    "INT": [
+     -2,
+     2
+    ],
+    "CON": [
+     -2,
+     2
+    ],
+    "WIL": [
+     -2,
+     2
+    ],
+    "SPD": [
+     -2,
+     2
+    ],
+    "LCK": [
+     -2,
+     2
+    ]
+   },
+   "source": "modular_azurepeak/statpacks/wildcard.dm",
+   "line": 8
+  },
+  {
+   "type": "/datum/statpack/wildcard/frail",
+   "group": "Wildcard",
+   "name": "Frail",
+   "desc": "The growing dark lines your vision more with every passing day: your flesh and mind are failing you, and destiny has turned her gaze from you. How will your tale endure such hardship?",
+   "stats": {
+    "STR": -4,
+    "PER": -4,
+    "INT": -4,
+    "CON": -4,
+    "WIL": -4,
+    "SPD": -4,
+    "LCK": -4
+   },
+   "source": "modular_azurepeak/statpacks/wildcard.dm",
+   "line": 13
+  },
+  {
+   "type": "/datum/statpack/wildcard/austere",
+   "group": "Wildcard",
+   "name": "Austere",
+   "desc": "You've kept your humors balanced, your body honed and mind sharp enough. Fate has left you mostly unchanged, in every way.",
+   "stats": {},
+   "source": "modular_azurepeak/statpacks/wildcard.dm",
+   "line": 18
+  },
+  {
+   "type": "/datum/statpack/wildcard/virtuous",
+   "group": "Wildcard",
+   "name": "Virtuous",
+   "desc": "The breadth of my being is one of many, distinguished talents.   (Allows access to 'virtues', special traits/quirks that replace the bonus normally given by a statpack.)",
+   "stats": {},
+   "source": "modular_azurepeak/statpacks/wildcard.dm",
+   "line": 22
+  }
+ ]
+}

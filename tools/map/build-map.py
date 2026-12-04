@@ -665,7 +665,24 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
                         add(item, x, y, z, 2, 1, o[0])
         return hits
 
-    return {'width': width, 'height': height, 'levels': levels, 'areas': area_rows, 'links': links() + climbs(), 'finds': finds()}
+    def doors():
+        """Doors the mapper named (Guest Room, Heir's Room...) and town houses a citizen can claim, which the game names
+        only once someone claims them: [x, y, z, label], shown when the pointer is over that door."""
+        out = []
+        for (x, y, z), (_, _, objs) in sorted(tiles.items()):
+            for o in objs:
+                if not (istype(o[0], '/obj/structure/mineral_door') or istype(o[0], '/obj/structure/floordoor')):
+                    continue
+                label = values.string(o[1].get('name')) if 'name' in o[1] else None
+                in_town = any('/town' in tiles[q][0][0] for dx in range(-3, 4) for dy in range(-3, 4) if (q := (x + dx, y + dy, z)) in tiles)
+                if not label and values.number(var(o, 'grant_resident_key')) and in_town:  # the town's houses, not homesteads in the wilds
+                    trade = o[0].rsplit('/', 1)[1] if '/towner/' in o[0] and '/generic' not in o[0] else 'mercenary' if '/mercenary' in o[0] else ''
+                    label = 'Claimable house' + (f' ({trade})' if trade else '')
+                if label and label != values.string(resolved.get(o[0], {}).get('name')):
+                    out.append([x, y, z, label[0].upper() + label[1:]])
+        return out
+
+    return {'width': width, 'height': height, 'levels': levels, 'areas': area_rows, 'links': links() + climbs(), 'finds': finds(), 'doors': doors()}
 
 
 def pack_level(lv):
@@ -724,13 +741,14 @@ def main():
     revision = subprocess.run(['git', '-C', str(checkout), 'rev-parse', 'HEAD'], capture_output=True, text=True, check=True).stdout.strip()
     OUT.mkdir(parents=True, exist_ok=True)
     index_path = OUT / 'index.json'
-    if not args.prune and index_path.exists() and json.loads(index_path.read_text()).get('revision') == revision:
+    script = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()[:16]  # a changed builder rebuilds the same revision
+    if not args.prune and index_path.exists() and json.loads(index_path.read_text()).get('revision') == revision and json.loads(index_path.read_text()).get('builder') == script:
         print(f'The map already matches {revision[:10]}.')
         return
     previous = {} if args.prune or not index_path.exists() else json.loads(index_path.read_text())
     resolved, definitions, defines, procs = load_code(checkout)
     values, sheets, atlas = Values(defines), Sheets(checkout), Atlas(previous)
-    index = {'revision': revision, 'maps': {}}
+    index = {'revision': revision, 'builder': script, 'maps': {}}
     built_maps = {}
     for name, title in MAPS.items():
         built = built_maps[name] = build_map(name, checkout, resolved, values, procs, sheets, atlas)
@@ -743,7 +761,7 @@ def main():
             print(f'{title} level {z}: {len(lv["stacks"])} stacks, {len(lv["lights"])} lights, {len(data) // 1024} KB')
         # the layer the map opens on: the town's main walking layer; for a new map, the one with the most open sky
         ground = START.get(name) or max(range(len(built['levels'])), key=lambda z: sum(1 for f in built['levels'][z]['flags'] if f & 2 and not f & 4)) + 1
-        index['maps'][name] = {'title': title, 'ground': ground, 'width': built['width'], 'height': built['height'], 'levels': levels, 'areas': built['areas'], 'links': built['links']}
+        index['maps'][name] = {'title': title, 'ground': ground, 'width': built['width'], 'height': built['height'], 'levels': levels, 'areas': built['areas'], 'links': built['links'], 'doors': built['doors']}
     # item search: loaded by the viewer only when someone searches for an item
     names, ids, finds, froms, source_names = [], {}, {}, {}, ['']
     def item_id(path):

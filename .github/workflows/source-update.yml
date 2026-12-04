@@ -54,6 +54,8 @@ jobs:
       - if: steps.upstream.outputs.stale
         run: |
           python tools/map/build-map.py --fetch ${{ steps.upstream.outputs.revision }}
+          python guide/tools/liquid-sprites.py  # potions and drinks drawn in their containers, from the same checkout
+          python guide/tools/statpacks.py  # character-creation statpacks for the Characters tab
           node guide/tools/build-public.cjs > /dev/null  # the guide's map buttons follow the new map data
       - if: steps.upstream.outputs.stale
         id: checks

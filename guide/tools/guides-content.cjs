@@ -106,7 +106,7 @@ const guides={
         'Each ingredient adds points to its scents: strong 3, medium 2, weak 1. The potion with the most points wins if it reaches 5.',
         'The last person to add an ingredient needs the recipe\'s Alchemy skill. Otherwise the batch is lost and the water turns to yuck.'],
         links:['Cauldron']},
-      {title:'Plan with the calculator',text:'The Cauldron potency tool on the Scenario tools page checks a combination before you spend ingredients. Each potion entry lists the combinations that make it.'}
+      {title:'Plan before you brew',text:'Each potion entry lists the combinations that make it, so check there before you spend ingredients.'}
     ],
     sources:['code/modules/roguetown/roguecrafting/alchemy/cauldron.dm','code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipes.dm']
   },
