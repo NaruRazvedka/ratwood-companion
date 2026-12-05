@@ -19,14 +19,30 @@ def git_blob(data):
     return hashlib.sha1(b'blob ' + str(len(data)).encode() + b'\0' + data).hexdigest()
 
 
+GENERIC_SPELL_STATES = {'spell0', 'spell_default', 'spell'}
+
+
+def spell_icon(item):
+    # a spell's action button: older spells draw overlay_state (else action_icon_state) from action_icon, newer ones button_icon_state
+    if item['type'].startswith('/datum/action/'):
+        icon, state = item.get('button_icon'), item.get('button_icon_state')
+    else:
+        icon, state = item.get('action_icon'), item.get('overlay_state') or item.get('action_icon_state')
+    if state in GENERIC_SPELL_STATES:
+        state = None  # the shared blank button would make every spell look the same
+    return {**item, 'icon': icon, 'icon_state': state}
+
+
 def typed_candidates(topics, definitions):
     by_type = {item['type']: item for item in definitions}
     candidates, missing = [], []
     for topic in topics:
-        if topic.get('section') != 'items' and topic.get('kind') != 'creature':
+        if topic.get('section') != 'items' and topic.get('kind') not in ('creature', 'spell'):
             continue
         path = topic.get('sourceObjectType') or topic.get('sourceType')
         item = by_type.get(path)
+        if item and topic.get('kind') == 'spell':
+            item = spell_icon(item)
         # engineering parts look like the structure they place, unless they name their own item sprite
         if item and item.get('item_icon') and item.get('item_icon_state'):
             item = {**item, 'icon': item['item_icon'], 'icon_state': item['item_icon_state']}
@@ -71,7 +87,7 @@ def main():
     manifest = json.loads((base / 'manifest.json').read_text())
     revision = manifest['revision']
     # Floors and walls sold as construction entries are turfs, not objects.
-    definitions = HELP['definitions'](base / 'definition-index.json', base) + HELP['definitions'](base / 'definition-index.json', base, root_type='/turf') + HELP['definitions'](base / 'definition-index.json', base, root_type='/mob/living/simple_animal')
+    definitions = HELP['definitions'](base / 'definition-index.json', base) + HELP['definitions'](base / 'definition-index.json', base, root_type='/turf') + HELP['definitions'](base / 'definition-index.json', base, root_type='/mob/living/simple_animal') + HELP['definitions'](base / 'definition-index.json', base, root_type='/obj/effect/proc_holder') + HELP['definitions'](base / 'definition-index.json', base, root_type='/datum/action')
     topics = HELP['topics']()
     candidates, gaps = typed_candidates(topics, definitions)
     tree_text = subprocess.check_output(['git', '-C', str(args.checkout), 'ls-tree', '-r', revision], text=True)

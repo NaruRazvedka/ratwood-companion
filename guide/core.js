@@ -220,8 +220,10 @@
   // Fold rows into families of three or more, keeping the position of each family's first member.
   function groupVariants(rows){
     const counts=new Map();for(const t of rows){const k=variantFamily(t.title);if(k)counts.set(k,(counts.get(k)||0)+1);}
+    // the plain "Horse" belongs with "Horse (white)" and the rest of its family
+    const key=t=>variantFamily(t.title)||(counts.has(t.title)?t.title:'');for(const t of rows)if(!variantFamily(t.title)&&counts.has(t.title))counts.set(t.title,counts.get(t.title)+1);
     const families=new Map(),out=[];
-    for(const t of rows){const k=variantFamily(t.title);if(!k||counts.get(k)<3){out.push(t);continue;}if(!families.has(k)){const f={family:k,title:k,members:[]};families.set(k,f);out.push(f);}families.get(k).members.push(t);}
+    for(const t of rows){const k=key(t);if(!k||counts.get(k)<3){out.push(t);continue;}if(!families.has(k)){const f={family:k,title:k,members:[]};families.set(k,f);out.push(f);}families.get(k).members.push(t);}
     return out;
   }
   const api={variantFamily,groupVariants,normalize,escapeHTML,safeURL,indexTopics,search,suggestions,recipeRoutes,materialTotals,routeSummary,parseBookmarkBackup,readBookmarks,writeBookmarks,floatingController,preparationTree,liquidIcon,placeholderIcon,recipeProfile,recipeSummary,filterOptions,itemTags,inCategory,itemSummary,recipeText};

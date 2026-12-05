@@ -63,7 +63,7 @@ def definitions(index_path=None, source_root=ASSETS, root_type='/obj'):
                 if current:
                     types.setdefault(current, {'type': current, 'source': source['path'], 'line': number})
             elif current:
-                match = re.match(r'^(?:\t| {4})(name|desc|description|bottle_name|bottle_desc|icon|icon_state|item_icon|item_icon_state|placed_type|parent_type|color|smeltresult|cooked_type|fried_type|slice_path)\s*=\s*(.*)$', line)
+                match = re.match(r'^(?:\t| {4})(name|desc|description|bottle_name|bottle_desc|icon|icon_state|item_icon|item_icon_state|action_icon|action_icon_state|overlay_state|button_icon|button_icon_state|placed_type|parent_type|color|smeltresult|cooked_type|fried_type|slice_path)\s*=\s*(.*)$', line)
                 if match:
                     key, value = match.groups()
                     quoted = re.fullmatch(r'("(?:\\.|[^"\\])*"|\x27[^\x27]*\x27)\s*(?://.*)?',value)
