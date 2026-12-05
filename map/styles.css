@@ -86,3 +86,4 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .mark-pop a{color:var(--gold);text-decoration:none;margin-top:2px}
 .mark-pop a:hover{text-decoration:underline}
 @media(max-width:1100px){.find-bar{top:64px;max-width:calc(100% - 24px)}}
+#zone-list .find-icon{width:24px;height:24px;object-fit:contain;image-rendering:pixelated;flex:none}#zone-list button:has(.find-icon) span{margin-right:auto}

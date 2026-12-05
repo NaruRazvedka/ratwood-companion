@@ -306,15 +306,15 @@
     const soleEntry=c=>{const list=c?topics.filter(t=>visible(t)&&t.section===state.section&&core.inCategory(t,c)):[];return list.length===1?list[0].id:'';};
     function listHTML(rows,section){return section==='items'||state.category==='Creatures'&&!state.query?`<div class="item-menu">${rows.map(t=>t.members?familyHTML(t):tileHTML(t,state.family&&!state.query?variantLabel(t):'')).join('')}</div>`:`<div class="guide-menu">${rows.map(t=>`<a href="${route(t.id)}" data-topic="${esc(t.id)}">${t.sprite?image(t):''}<span><strong>${esc(t.title)}</strong>${t.summary?`<small>${esc(t.summary)}</small>`:''}</span><span aria-hidden="true">↗</span></a>`).join('')}</div>`;}
     // character creation as sheets: one row per choice, sortable, with what it does in play
-    const SHEETS={Vices:['Vice','Quirk points'],Quirks:['Quirk','Point cost'],Virtues:['Virtue','Triumph cost'],Statpacks:['Statpack','Group'],Skills:['Skill','Group']},STATS=['STR','PER','INT','CON','WIL','SPD','LCK'];
+    const SHEETS={Vices:['Vice','Quirk points'],Quirks:['Quirk','Point cost'],Virtues:['Virtue','Triumph cost'],Statpacks:['Statpack','Group'],Skills:['Skill','Group'],Creatures:['Creature','Group']},STATS=['STR','PER','INT','CON','WIL','SPD','LCK'];
     let sheetSort={key:'',down:false};
     function sheetHTML(rows,category){
-      const [name,second]=SHEETS[category],packs=category==='Statpacks',cols=packs?['title','group',...STATS]:category==='Skills'?['title','group','does','limit','best']:['title','points','does'];
+      const [name,second]=SHEETS[category],packs=category==='Statpacks',cols=packs?['title','group',...STATS]:category==='Skills'?['title','group','does','limit','best']:category==='Creatures'?['title','group','health','damage','speed','dodge','notices','drops']:['title','points','does'];
       const value=(t,c)=>c==='title'?t.title:packs?(c==='group'?t.sheet?.group:t.sheet?.stats?.[c]):t.sheet?.[c]||'';
       const num=v=>v===''&&packs?0:parseFloat(String(v).replace('−','-').replace('…',' ')); // a stat a pack leaves alone counts as 0
       const sorted=sheetSort.key&&cols.includes(sheetSort.key)?[...rows].sort((a,b)=>{const x=value(a,sheetSort.key),y=value(b,sheetSort.key),d=!isNaN(num(x))&&!isNaN(num(y))?num(x)-num(y):String(x).localeCompare(String(y));return sheetSort.down?-d:d;}):rows;
-      const head=c=>`<th scope="col" aria-sort="${sheetSort.key===c?(sheetSort.down?'descending':'ascending'):'none'}"><button data-sheet-sort="${c}">${esc(c==='title'?name:c==='points'||c==='group'?second:c==='does'?'What it does':c==='limit'?'Training limit':c==='best'?'Starts best':c)}</button></th>`;
-      const cell=(t,c)=>c==='title'?`<th scope="row">${link(t.id)}${packs&&t.summary?`<small>${esc(t.summary)}</small>`:''}</th>`:`<td class="${STATS.includes(c)?'stat '+(String(value(t,c)).startsWith('+')?'up':String(value(t,c)).startsWith('−')?'down':''):c}">${esc(value(t,c))}</td>`;
+      const head=c=>`<th scope="col" aria-sort="${sheetSort.key===c?(sheetSort.down?'descending':'ascending'):'none'}"><button data-sheet-sort="${c}">${esc(c==='title'?name:c==='points'||c==='group'?second:c==='does'?'What it does':c==='limit'?'Training limit':c==='best'?'Starts best':{health:'Health',damage:'Damage per hit',speed:'Speed',dodge:'Dodge or parry',notices:'Notices you from',drops:'Butchering'}[c]||c)}</button></th>`;
+      const cell=(t,c)=>c==='title'?`<th scope="row"${t.kind==='creature'?' class="with-sprite"':''}>${t.kind==='creature'&&t.sprite?image(t):''}${link(t.id)}${packs&&t.summary?`<small>${esc(t.summary)}</small>`:''}</th>`:`<td class="${STATS.includes(c)?'stat '+(String(value(t,c)).startsWith('+')?'up':String(value(t,c)).startsWith('−')?'down':''):c}">${esc(value(t,c))}</td>`;
       return `<div class="sheet-wrap"><table class="sheet ${packs?'statpacks':''}"><thead><tr>${cols.map(head).join('')}</tr></thead><tbody>${sorted.map(t=>`<tr>${cols.map(c=>cell(t,c)).join('')}</tr>`).join('')}</tbody></table></div>${packs?'<p class="section-description">Virtuous gives no stats; it lets you pick a virtue instead. Fated rolls each stat between −2 and +2.</p>':''}`;
     }
     // spells as the game offers them: a mage's aspects, a god's miracles, then role and creature abilities
@@ -326,12 +326,15 @@
     }
     // long lists grouped by what they are (data.groupOrders); creatures as picture tiles with their variants folded together
     const GROUPED={Traits:'trait','Effect traits':'trait','Status effects':'effect',Heartbeasts:'entry',Creatures:'creature'};
+    let creatureTable=false;
+    const creatureSwitch=()=>`<div class="place-switch" role="group" aria-label="Show creatures as"><button data-creature-view="" aria-pressed="${!creatureTable}">Pictures</button><button data-creature-view="table" aria-pressed="${creatureTable}">Table</button></div>`;
     function groupedHTML(rows,category){
+      if(category==='Creatures'&&creatureTable)return creatureSwitch()+sheetHTML(rows,category);
       const members=new Map();for(const t of rows)members.set(t.group||'Other',[...(members.get(t.group||'Other')||[]),t]);
       const order=[...(data.groupOrders?.[category]||[]),...members.keys()].filter((g,i,a)=>members.has(g)&&a.indexOf(g)===i),noun=GROUPED[category];
-      const item=t=>`<li>${t.sprite?image(t):''}<span>${link(t.id)}${(t.traitFrom||[]).map(f=>`<span class="place-tag">${esc(f)}</span>`).join('')}${t.summary?`<small>${esc(t.summary)}</small>`:''}</span></li>`;
+      const item=t=>`<li>${t.sprite?image(t):''}<span>${link(t.id)}${[...(t.traitFrom||[]),...(t.tags||[])].map(f=>`<span class="place-tag${/ −\d/.test(f)?' place-tag-off':''}">${esc(f)}</span>`).join('')}${t.summary?`<small>${esc(t.summary)}</small>`:''}</span></li>`;
       const body=list=>category==='Creatures'?`<div class="item-menu">${(state.query?list:core.groupVariants(list)).map(t=>t.members?familyHTML(t):tileHTML(t)).join('')}</div>`:`<ul>${list.map(item).join('')}</ul>`;
-      return order.map(g=>{const list=members.get(g);return `<details class="school${category==='Creatures'?' creature-group':''}" ${openGroups.has(category+':'+g)||state.query||order.length===1?'open':''} data-group="${esc(category+':'+g)}"><summary><strong>${esc(g)}</strong><small>${list.length} ${list.length===1?noun:noun.replace(/y$/,'ie')+'s'}</small></summary>${body(list)}</details>`;}).join('');
+      return (category==='Creatures'?creatureSwitch():'')+order.map(g=>{const list=members.get(g);return `<details class="school${category==='Creatures'?' creature-group':''}" ${openGroups.has(category+':'+g)||state.query||order.length===1?'open':''} data-group="${esc(category+':'+g)}"><summary><strong>${esc(g)}</strong><small>${list.length} ${list.length===1?noun:noun.replace(/y$/,'ie')+'s'}</small></summary>${body(list)}</details>`;}).join('');
     }
     // the game's class-select screen: groups in its order, each role's specialties in a dropdown
     function rolesHTML(rows){
@@ -525,6 +528,7 @@
     });
     host.addEventListener('click',event=>{
       const target=event.target.closest('button,a');if(!target)return;
+      if(target.hasAttribute("data-creature-view")){creatureTable=Boolean(target.dataset.creatureView);render();view.querySelector("[data-creature-view][aria-pressed=\"true\"]")?.focus();return;}
       if(target.hasAttribute("data-place-map")){placeMap=target.dataset.placeMap;render();view.querySelector(`[data-place-map="${placeMap}"]`)?.focus();return;}
       if(target.dataset.topic){if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();navigate(target.dataset.topic,{sprite:target.querySelector('.item-sprite')});}
       else if(target.dataset.sheetSort){const key=target.dataset.sheetSort;sheetSort={key,down:sheetSort.key===key&&!sheetSort.down};render();host.querySelector(`[data-sheet-sort="${key}"]`)?.focus();}

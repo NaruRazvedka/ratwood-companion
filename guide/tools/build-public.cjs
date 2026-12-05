@@ -48,7 +48,7 @@ function writeBundles(data){
     const filename='details/'+bucketOf(t.id)+'.js';
     if(!buckets.has(filename))buckets.set(filename,{});
     buckets.get(filename)[t.id]=t;
-    const out={};for(const field of ['id','title','kind','section','category','summary','aliases','sprite','status','availability','adult','group','groupHeading','sheet','traitFrom'])if(t[field]!==undefined)out[field]=t[field];
+    const out={};for(const field of ['id','title','kind','section','category','summary','aliases','sprite','status','availability','adult','group','groupHeading','sheet','traitFrom','tags'])if(t[field]!==undefined)out[field]=t[field];
     out.browseTags=core.itemTags(t);
     // search matches each word as a substring, so a word inside another word of the same key adds nothing
     const words=[...new Set(core.indexTopics([t])[0].searchKey.split(' '))];
@@ -179,6 +179,7 @@ function main(){
     const finds=JSON.parse(fs.readFileSync(path.join(mapDir,'items.json'),'utf8')),index=JSON.parse(fs.readFileSync(path.join(mapDir,'index.json'),'utf8'));
     const mapNames=new Map(finds.items.map(([name,type])=>[type,name])),byName=new Map(finds.items.map(([name,type])=>[name.toLowerCase(),name]));
     const areaNames=new Set(Object.values(index.maps).flatMap(m=>m.areas.map(a=>a.name)));
+    const ambush=require('./ambush-content.cjs');ambush.apply(clean,ambush.areaFiles(path.join(root,'sources/ratwood-current')),index);
     // "Found in": the named places each map item turns up in, most spots first
     const placesOf=new Map(),generic=/^(indoors|roofs?|caves?|mountains?|keep unbuildable|outdoors.*)$/i;
     for(const [key,m] of Object.entries(index.maps)){
