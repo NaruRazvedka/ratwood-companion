@@ -835,7 +835,7 @@
    "seller": "Bandit hideout",
    "cost": 80,
    "contains": {
-    "/obj/item/rogueweapon/greataxe/silver": 1
+    "/obj/item/rogueweapon/greataxe/poleaxe/silver": 1
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/bandit/classes/Brigand.dm#L346"
@@ -3151,7 +3151,7 @@
    "seller": "Bandit hideout",
    "cost": 60,
    "contains": {
-    "/obj/item/rogueweapon/greataxe/silver": 1
+    "/obj/item/rogueweapon/greataxe/poleaxe/silver": 1
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/bandit/classes/Knight.dm#L316"
@@ -7735,13 +7735,13 @@
    "source": "code/modules/cargo/packsrogue/merchant/alcohols.dm#L26"
   },
   {
-   "type": "/datum/supply_pack/rogue/alcohol/gronnmead",
+   "type": "/datum/supply_pack/rogue/alcohol/hammerholdmead",
    "name": "Ragnars Mead",
    "group": "Alcohols",
    "seller": "Merchant",
    "cost": 20,
    "contains": {
-    "/obj/item/reagent_containers/glass/bottle/rogue/beer/gronnmead": 1
+    "/obj/item/reagent_containers/glass/bottle/rogue/beer/hammerholdmead": 1
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/merchant/alcohols.dm#L112"
@@ -8444,16 +8444,16 @@
   },
   {
    "type": "/datum/supply_pack/rogue/armor_exotic/hammerhold_pack_heavy",
-   "name": "Kheshig Plate Set (Heavy)",
+   "name": "Norsii Plate Set (Heavy)",
    "group": "Armor (Exotic)",
    "seller": "Merchant",
    "cost": 400,
    "contains": {
-    "/obj/item/clothing/head/roguetown/helmet/heavy/bucket/gronn": 1,
-    "/obj/item/clothing/suit/roguetown/armor/plate/iron/gronn": 1,
-    "/obj/item/clothing/gloves/roguetown/plate/iron/gronn": 1,
-    "/obj/item/clothing/under/roguetown/platelegs/iron/gronn": 1,
-    "/obj/item/clothing/shoes/roguetown/boots/armor/iron/gronn": 1
+    "/obj/item/clothing/head/roguetown/helmet/heavy/bucket/hammerhold": 1,
+    "/obj/item/clothing/suit/roguetown/armor/plate/iron/hammerhold": 1,
+    "/obj/item/clothing/gloves/roguetown/plate/iron/hammerhold": 1,
+    "/obj/item/clothing/under/roguetown/platelegs/iron/hammerhold": 1,
+    "/obj/item/clothing/shoes/roguetown/boots/armor/iron/hammerhold": 1
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_exotic.dm#L31"
@@ -8465,10 +8465,10 @@
    "seller": "Merchant",
    "cost": 125,
    "contains": {
-    "/obj/item/clothing/head/roguetown/helmet/bascinet/atgervi/gronn": 1,
-    "/obj/item/clothing/suit/roguetown/armor/leather/heavy/gronn": 1,
-    "/obj/item/clothing/under/roguetown/trou/leather/gronn": 1,
-    "/obj/item/clothing/gloves/roguetown/angle/gronn": 1
+    "/obj/item/clothing/head/roguetown/helmet/bascinet/atgervi/hammerhold": 1,
+    "/obj/item/clothing/suit/roguetown/armor/leather/heavy/hammerhold": 1,
+    "/obj/item/clothing/under/roguetown/trou/leather/hammerhold": 1,
+    "/obj/item/clothing/gloves/roguetown/angle/hammerhold": 1
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_exotic.dm#L11"
@@ -8480,10 +8480,10 @@
    "seller": "Merchant",
    "cost": 225,
    "contains": {
-    "/obj/item/clothing/head/roguetown/helmet/bascinet/atgervi/gronn/ownel": 1,
-    "/obj/item/clothing/suit/roguetown/armor/brigandine/gronn": 1,
-    "/obj/item/clothing/gloves/roguetown/chain/gronn": 1,
-    "/obj/item/clothing/under/roguetown/splintlegs/iron/gronn": 1
+    "/obj/item/clothing/head/roguetown/helmet/bascinet/atgervi/hammerhold/ownel": 1,
+    "/obj/item/clothing/suit/roguetown/armor/brigandine/hammerhold": 1,
+    "/obj/item/clothing/gloves/roguetown/chain/hammerhold": 1,
+    "/obj/item/clothing/under/roguetown/chainlegs/hammerhold": 1
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_exotic.dm#L21"
@@ -12720,60 +12720,6 @@
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L7"
   },
   {
-   "type": "/datum/supply_pack/rogue/gronn/atgervi_kit",
-   "name": "Ba'atur Nöküd Harness",
-   "group": "Cultural Stock",
-   "seller": "Merchant",
-   "cost": 540,
-   "contains": {
-    "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/atgervi": 1,
-    "/obj/item/clothing/suit/roguetown/armor/brigandine/gronn": 1,
-    "/obj/item/clothing/head/roguetown/helmet/bascinet/atgervi": 1,
-    "/obj/item/clothing/gloves/roguetown/angle/atgervi": 1,
-    "/obj/item/clothing/under/roguetown/trou/leather/atgervi": 1,
-    "/obj/item/clothing/shoes/roguetown/boots/leather/atgervi": 1,
-    "/obj/item/rogueweapon/shield/atgervi": 1
-   },
-   "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L104"
-  },
-  {
-   "type": "/datum/supply_pack/rogue/gronn/battleaxe",
-   "name": "Zayran Battleaxe",
-   "group": "Cultural Stock",
-   "seller": "Merchant",
-   "cost": 130,
-   "contains": {
-    "/obj/item/rogueweapon/stoneaxe/woodcut/steel/atgervi": 1
-   },
-   "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L7"
-  },
-  {
-   "type": "/datum/supply_pack/rogue/gronn/beast_claws",
-   "name": "Beast Claws Gauntlets",
-   "group": "Cultural Stock",
-   "seller": "Merchant",
-   "cost": 140,
-   "contains": {
-    "/obj/item/clothing/gloves/roguetown/plate/atgervi": 1
-   },
-   "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L83"
-  },
-  {
-   "type": "/datum/supply_pack/rogue/gronn/bone_gloves",
-   "name": "Fur-Lined Bone Gloves",
-   "group": "Cultural Stock",
-   "seller": "Merchant",
-   "cost": 50,
-   "contains": {
-    "/obj/item/clothing/gloves/roguetown/angle/gronnfur": 1
-   },
-   "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L76"
-  },
-  {
    "type": "/datum/supply_pack/rogue/gronn/cured_megafauna",
    "name": "Cured Dusk Horn Meat",
    "group": "Cultural Stock",
@@ -12783,31 +12729,19 @@
     "/obj/item/reagent_containers/food/snacks/rogue/meat/coppiette": 3
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L145"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L79"
   },
   {
-   "type": "/datum/supply_pack/rogue/gronn/fur_gloves",
-   "name": "Fur-Lined Leather Gloves",
+   "type": "/datum/supply_pack/rogue/gronn/farhat",
+   "name": "Authentic Bearfurred Hat",
    "group": "Cultural Stock",
    "seller": "Merchant",
-   "cost": 40,
+   "cost": 150,
    "contains": {
-    "/obj/item/clothing/gloves/roguetown/angle/atgervi": 1
+    "/obj/item/clothing/head/roguetown/hatfur": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L69"
-  },
-  {
-   "type": "/datum/supply_pack/rogue/gronn/fur_pants",
-   "name": "Gronnic Fur Pants",
-   "group": "Cultural Stock",
-   "seller": "Merchant",
-   "cost": 50,
-   "contains": {
-    "/obj/item/clothing/under/roguetown/trou/leather/atgervi": 1
-   },
-   "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L90"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L17"
   },
   {
    "type": "/datum/supply_pack/rogue/gronn/gronnarmor",
@@ -12816,58 +12750,34 @@
    "seller": "Merchant",
    "cost": 60,
    "contains": {
-    "/obj/item/clothing/suit/roguetown/armor/leather/heavy/gronn": 1
+    "/obj/item/clothing/suit/roguetown/armor/leather/Huus_quyaq": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L14"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L7"
   },
   {
-   "type": "/datum/supply_pack/rogue/gronn/gronnglovesleather",
-   "name": "Gronnic Fur-lined Heavy Leather Gloves",
-   "group": "Cultural Stock",
-   "seller": "Merchant",
-   "cost": 40,
-   "contains": {
-    "/obj/item/clothing/gloves/roguetown/angle/gronn": 1
-   },
-   "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L29"
-  },
-  {
-   "type": "/datum/supply_pack/rogue/gronn/gronnic_brigandine",
-   "name": "Gronnic Brigandine",
-   "group": "Cultural Stock",
-   "seller": "Merchant",
-   "cost": 200,
-   "contains": {
-    "/obj/item/clothing/suit/roguetown/armor/brigandine/gronn": 1
-   },
-   "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L170"
-  },
-  {
-   "type": "/datum/supply_pack/rogue/gronn/gronnic_norsii_helm",
-   "name": "Gronn Kheshig Horned Helm",
+   "type": "/datum/supply_pack/rogue/gronn/gronnic_heavy_helm",
+   "name": "Gronn Kheshig Bucket Helm",
    "group": "Cultural Stock",
    "seller": "Merchant",
    "cost": 90,
    "contains": {
-    "/obj/item/clothing/head/roguetown/helmet/heavy/bucket/gronn": 1
+    "/obj/item/clothing/head/roguetown/helmet/heavy/bucket/iron": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L163"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L97"
   },
   {
-   "type": "/datum/supply_pack/rogue/gronn/gronnic_norsii_plate",
+   "type": "/datum/supply_pack/rogue/gronn/gronnic_heavy_plate",
    "name": "Gronn Kheshig Iron Plate",
    "group": "Cultural Stock",
    "seller": "Merchant",
    "cost": 360,
    "contains": {
-    "/obj/item/clothing/suit/roguetown/armor/plate/iron/gronn": 1
+    "/obj/item/clothing/suit/roguetown/armor/plate/full/iron": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L156"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L90"
   },
   {
    "type": "/datum/supply_pack/rogue/gronn/gronnpants",
@@ -12879,99 +12789,74 @@
     "/obj/item/clothing/under/roguetown/heavy_leather_pants/nomadpants": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L19"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L12"
   },
   {
-   "type": "/datum/supply_pack/rogue/gronn/gronnpantsalt",
-   "name": "Gronnic Leather Pants",
-   "group": "Cultural Stock",
-   "seller": "Merchant",
-   "cost": 40,
-   "contains": {
-    "/obj/item/clothing/under/roguetown/trou/leather/gronn": 1
-   },
-   "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L24"
-  },
-  {
-   "type": "/datum/supply_pack/rogue/gronn/iskarn_kit",
-   "name": "Zayran Shaman Kit",
-   "group": "Cultural Stock",
-   "seller": "Merchant",
-   "cost": 380,
-   "contains": {
-    "/obj/item/clothing/suit/roguetown/armor/leather/heavy/atgervi": 1,
-    "/obj/item/clothing/head/roguetown/helmet/leather/shaman_hood": 1,
-    "/obj/item/clothing/gloves/roguetown/angle/gronnfur": 1,
-    "/obj/item/clothing/under/roguetown/trou/leather/atgervi": 1,
-    "/obj/item/clothing/shoes/roguetown/boots/leather/atgervi": 1
-   },
-   "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L120"
-  },
-  {
-   "type": "/datum/supply_pack/rogue/gronn/kite_shield",
-   "name": "Gronnic Kite Shield",
-   "group": "Cultural Stock",
-   "seller": "Merchant",
-   "cost": 90,
-   "contains": {
-    "/obj/item/rogueweapon/shield/atgervi": 1
-   },
-   "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L62"
-  },
-  {
-   "type": "/datum/supply_pack/rogue/gronn/leather_boots",
-   "name": "Ba'atur Leather Boots",
-   "group": "Cultural Stock",
-   "seller": "Merchant",
-   "cost": 45,
-   "contains": {
-    "/obj/item/clothing/shoes/roguetown/boots/leather/atgervi": 1
-   },
-   "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L97"
-  },
-  {
-   "type": "/datum/supply_pack/rogue/gronn/moose_hood",
-   "name": "Moose Hood",
-   "group": "Cultural Stock",
-   "seller": "Merchant",
-   "cost": 90,
-   "contains": {
-    "/obj/item/clothing/head/roguetown/helmet/leather/shaman_hood": 1
-   },
-   "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L41"
-  },
-  {
-   "type": "/datum/supply_pack/rogue/gronn/norsii_kit",
+   "type": "/datum/supply_pack/rogue/gronn/heavy_kit",
    "name": "Kheshig Heavy Harness",
    "group": "Cultural Stock",
    "seller": "Merchant",
    "cost": 620,
    "contains": {
-    "/obj/item/clothing/suit/roguetown/armor/plate/iron/gronn": 1,
-    "/obj/item/clothing/head/roguetown/helmet/heavy/bucket/gronn": 1,
-    "/obj/item/clothing/gloves/roguetown/plate/iron/gronn": 1,
-    "/obj/item/clothing/under/roguetown/platelegs/iron/gronn": 1,
-    "/obj/item/clothing/shoes/roguetown/boots/armor/iron/gronn": 1
+    "/obj/item/clothing/suit/roguetown/armor/gambeson": 1,
+    "/obj/item/clothing/suit/roguetown/armor/plate/full/iron": 1,
+    "/obj/item/clothing/head/roguetown/helmet/heavy/bucket/iron": 1,
+    "/obj/item/clothing/neck/roguetown/chaincoif/iron": 1,
+    "/obj/item/clothing/gloves/roguetown/plate/iron": 1,
+    "/obj/item/clothing/wrists/roguetown/splintarms/iron": 1,
+    "/obj/item/clothing/under/roguetown/platelegs/iron": 1,
+    "/obj/item/clothing/shoes/roguetown/boots/armor/iron": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L177"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L104"
   },
   {
-   "type": "/datum/supply_pack/rogue/gronn/owl_helmet",
-   "name": "Owl Helmet",
+   "type": "/datum/supply_pack/rogue/gronn/kite_shield",
+   "name": "Nöküd Roundshield",
    "group": "Cultural Stock",
    "seller": "Merchant",
-   "cost": 150,
+   "cost": 90,
    "contains": {
-    "/obj/item/clothing/head/roguetown/helmet/bascinet/atgervi": 1
+    "/obj/item/rogueweapon/shield/iron/nomad": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L34"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L45"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/gronn/kurche",
+   "name": "Nöküd Kurche",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 180,
+   "contains": {
+    "/obj/item/clothing/suit/roguetown/armor/kurche": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L38"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/gronn/nomadhelmet",
+   "name": "Nöküd Helmet",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 90,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/nomadhelmet": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L24"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/gronn/nomadscalemail",
+   "name": "Nöküd Scalemail",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 180,
+   "contains": {
+    "/obj/item/clothing/suit/roguetown/armor/plate/scale/steppe": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L31"
   },
   {
    "type": "/datum/supply_pack/rogue/gronn/ring_courage",
@@ -12983,19 +12868,7 @@
     "/obj/item/clothing/ring/statrontz": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L191"
-  },
-  {
-   "type": "/datum/supply_pack/rogue/gronn/shamanic_coat",
-   "name": "Shamanic Coat",
-   "group": "Cultural Stock",
-   "seller": "Merchant",
-   "cost": 110,
-   "contains": {
-    "/obj/item/clothing/suit/roguetown/armor/leather/heavy/atgervi": 1
-   },
-   "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L55"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L121"
   },
   {
    "type": "/datum/supply_pack/rogue/gronn/spider_honey",
@@ -13007,19 +12880,43 @@
     "/obj/item/reagent_containers/food/snacks/rogue/honey/spider": 3
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L134"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L68"
   },
   {
-   "type": "/datum/supply_pack/rogue/gronn/varangian_hauberk",
-   "name": "Nöküd Hauberk",
+   "type": "/datum/supply_pack/rogue/gronn/warrior_kit",
+   "name": "Ba'atur Nöküd Harness",
    "group": "Cultural Stock",
    "seller": "Merchant",
-   "cost": 180,
+   "cost": 540,
    "contains": {
-    "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/atgervi": 1
+    "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/chargah": 1,
+    "/obj/item/clothing/suit/roguetown/armor/kurche": 1,
+    "/obj/item/clothing/head/roguetown/helmet/nomadhelmet": 1,
+    "/obj/item/clothing/gloves/roguetown/angle": 1,
+    "/obj/item/clothing/under/roguetown/heavy_leather_pants/nomadpants": 1,
+    "/obj/item/clothing/shoes/roguetown/boots/armor/iron": 1,
+    "/obj/item/rogueweapon/stoneaxe/woodcut/pick": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L48"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L52"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/hammerhold/atgervi_kit",
+   "name": "Atgervi Varangian Harness",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 540,
+   "contains": {
+    "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/atgervi": 1,
+    "/obj/item/clothing/suit/roguetown/armor/brigandine/hammerhold": 1,
+    "/obj/item/clothing/head/roguetown/helmet/bascinet/atgervi": 1,
+    "/obj/item/clothing/gloves/roguetown/angle/atgervi": 1,
+    "/obj/item/clothing/under/roguetown/trou/leather/atgervi": 1,
+    "/obj/item/clothing/shoes/roguetown/boots/leather/reinforced/atgervi": 1,
+    "/obj/item/rogueweapon/shield/atgervi": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L118"
   },
   {
    "type": "/datum/supply_pack/rogue/hammerhold/bacon",
@@ -13031,7 +12928,43 @@
     "/obj/item/reagent_containers/food/snacks/rogue/meat/bacon": 3
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L70"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L159"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/hammerhold/battleaxe",
+   "name": "Varangian Battleaxe",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 130,
+   "contains": {
+    "/obj/item/rogueweapon/stoneaxe/woodcut/steel/atgervi": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L21"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/hammerhold/beast_claws",
+   "name": "Beast Claws Gauntlets",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 140,
+   "contains": {
+    "/obj/item/clothing/gloves/roguetown/plate/atgervi": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L97"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/hammerhold/bone_gloves",
+   "name": "Fur-Lined Bone Gloves",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 50,
+   "contains": {
+    "/obj/item/clothing/gloves/roguetown/angle/hammerholdfur": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L90"
   },
   {
    "type": "/datum/supply_pack/rogue/hammerhold/dwarven_maul",
@@ -13046,16 +12979,28 @@
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L7"
   },
   {
-   "type": "/datum/supply_pack/rogue/hammerhold/dwarven_warpick",
-   "name": "Dwarven Warpick",
+   "type": "/datum/supply_pack/rogue/hammerhold/fur_gloves",
+   "name": "Fur-Lined Leather Gloves",
    "group": "Cultural Stock",
    "seller": "Merchant",
-   "cost": 120,
+   "cost": 40,
    "contains": {
-    "/obj/item/rogueweapon/pick/militia/steel": 1
+    "/obj/item/clothing/gloves/roguetown/angle/atgervi": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L102"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L83"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/hammerhold/fur_pants",
+   "name": "Hammerholdian Fur Pants",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 50,
+   "contains": {
+    "/obj/item/clothing/under/roguetown/trou/leather/atgervi": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L104"
   },
   {
    "type": "/datum/supply_pack/rogue/hammerhold/grudgebearer_smith_kit",
@@ -13070,7 +13015,7 @@
     "/obj/item/clothing/shoes/roguetown/boots/armor/dwarven": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L109"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L170"
   },
   {
    "type": "/datum/supply_pack/rogue/hammerhold/grudgebearer_soldier_kit",
@@ -13086,86 +13031,183 @@
     "/obj/item/rogueweapon/shield/tower/metal": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L122"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L183"
   },
   {
-   "type": "/datum/supply_pack/rogue/hammerhold/iron_fullplate",
-   "name": "Hammerhold Iron Plate",
+   "type": "/datum/supply_pack/rogue/hammerhold/hammerholdarmor",
+   "name": "Hammerholdian Hardened Leather Armor",
    "group": "Cultural Stock",
    "seller": "Merchant",
-   "cost": 380,
+   "cost": 60,
    "contains": {
-    "/obj/item/clothing/suit/roguetown/armor/plate/full/iron": 1
+    "/obj/item/clothing/suit/roguetown/armor/leather/heavy/hammerhold": 1
    },
    "hidden": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L28"
   },
   {
-   "type": "/datum/supply_pack/rogue/hammerhold/ironclad_kit",
-   "name": "Hammerhold Ironclad Harness",
+   "type": "/datum/supply_pack/rogue/hammerhold/hammerholdglovesleather",
+   "name": "Hammerholdian Fur-lined Heavy Leather Gloves",
    "group": "Cultural Stock",
    "seller": "Merchant",
-   "cost": 410,
+   "cost": 40,
    "contains": {
-    "/obj/item/clothing/suit/roguetown/armor/gambeson": 1,
-    "/obj/item/clothing/suit/roguetown/armor/plate/full/iron": 1,
-    "/obj/item/clothing/head/roguetown/helmet/heavy/knight/iron": 1,
-    "/obj/item/clothing/neck/roguetown/chaincoif/iron": 1,
-    "/obj/item/clothing/gloves/roguetown/plate/iron": 1,
-    "/obj/item/clothing/wrists/roguetown/bracers/iron": 1,
-    "/obj/item/clothing/under/roguetown/platelegs/iron": 1,
-    "/obj/item/clothing/shoes/roguetown/boots/armor/iron": 1
+    "/obj/item/clothing/gloves/roguetown/angle/hammerhold": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L42"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L43"
   },
   {
-   "type": "/datum/supply_pack/rogue/hammerhold/longbow",
-   "name": "Yew Longbow",
+   "type": "/datum/supply_pack/rogue/hammerhold/hammerholdian_brigandine",
+   "name": "Hammerholdian Brigandine",
    "group": "Cultural Stock",
    "seller": "Merchant",
-   "cost": 80,
+   "cost": 200,
    "contains": {
-    "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/longbow": 1
+    "/obj/item/clothing/suit/roguetown/armor/brigandine/hammerhold": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L21"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L211"
   },
   {
-   "type": "/datum/supply_pack/rogue/hammerhold/slayer_axe",
-   "name": "Slayer Axe",
+   "type": "/datum/supply_pack/rogue/hammerhold/hammerholdian_norsii_helm",
+   "name": "Norsii Horned Helm",
    "group": "Cultural Stock",
    "seller": "Merchant",
-   "cost": 600,
+   "cost": 90,
    "contains": {
-    "/obj/item/rogueweapon/stoneaxe/woodcut/steel": 1
+    "/obj/item/clothing/head/roguetown/helmet/heavy/bucket/hammerhold": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L81"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L204"
   },
   {
-   "type": "/datum/supply_pack/rogue/hammerhold/slayer_belt",
-   "name": "Rugged Dwarven Belt",
+   "type": "/datum/supply_pack/rogue/hammerhold/hammerholdian_norsii_plate",
+   "name": "Norsii Iron Plate",
    "group": "Cultural Stock",
    "seller": "Merchant",
-   "cost": 80,
+   "cost": 360,
    "contains": {
-    "/obj/item/storage/belt/rogue/leather": 1
+    "/obj/item/clothing/suit/roguetown/armor/plate/iron/hammerhold": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L95"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L197"
   },
   {
-   "type": "/datum/supply_pack/rogue/hammerhold/slayer_greataxe",
-   "name": "Slayer Greataxe",
+   "type": "/datum/supply_pack/rogue/hammerhold/hammerholdpants",
+   "name": "Nomad Hardened Leather Pants",
    "group": "Cultural Stock",
    "seller": "Merchant",
-   "cost": 750,
+   "cost": 50,
    "contains": {
-    "/obj/item/rogueweapon/stoneaxe/battle": 1
+    "/obj/item/clothing/under/roguetown/heavy_leather_pants/nomadpants": 1
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L88"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L33"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/hammerhold/hammerholdpantsalt",
+   "name": "Hammerholdian Leather Pants",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 40,
+   "contains": {
+    "/obj/item/clothing/under/roguetown/trou/leather/hammerhold": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L38"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/hammerhold/iskarn_kit",
+   "name": "Iskarn Shaman Kit",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 380,
+   "contains": {
+    "/obj/item/clothing/suit/roguetown/armor/leather/heavy/coat/atgervi": 1,
+    "/obj/item/clothing/head/roguetown/helmet/leather/saiga/atgervi": 1,
+    "/obj/item/clothing/gloves/roguetown/angle/hammerholdfur": 1,
+    "/obj/item/clothing/under/roguetown/trou/leather/atgervi": 1,
+    "/obj/item/clothing/shoes/roguetown/boots/leather/reinforced/atgervi": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L134"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/hammerhold/kite_shield",
+   "name": "Varangian Kite Shield",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 90,
+   "contains": {
+    "/obj/item/rogueweapon/shield/atgervi": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L76"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/hammerhold/leather_boots",
+   "name": "Atgervi Leather Boots",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 45,
+   "contains": {
+    "/obj/item/clothing/shoes/roguetown/boots/leather/reinforced/atgervi": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L111"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/hammerhold/moose_hood",
+   "name": "Moose Hood",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 90,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/leather/saiga/atgervi": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L55"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/hammerhold/norsii_kit",
+   "name": "Norsii Heavy Harness",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 620,
+   "contains": {
+    "/obj/item/clothing/suit/roguetown/armor/plate/iron/hammerhold": 1,
+    "/obj/item/clothing/head/roguetown/helmet/heavy/bucket/hammerhold": 1,
+    "/obj/item/clothing/gloves/roguetown/plate/iron/hammerhold": 1,
+    "/obj/item/clothing/under/roguetown/platelegs/iron/hammerhold": 1,
+    "/obj/item/clothing/shoes/roguetown/boots/armor/iron/hammerhold": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L218"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/hammerhold/owl_helmet",
+   "name": "Owl Helmet",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 150,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/bascinet/atgervi": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L48"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/hammerhold/shamanic_coat",
+   "name": "Shamanic Coat",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 110,
+   "contains": {
+    "/obj/item/clothing/suit/roguetown/armor/leather/heavy/coat/atgervi": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L69"
   },
   {
    "type": "/datum/supply_pack/rogue/hammerhold/smoked_sausage",
@@ -13177,19 +13219,7 @@
     "/obj/item/reagent_containers/food/snacks/rogue/meat/sausage/cooked": 3
    },
    "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L59"
-  },
-  {
-   "type": "/datum/supply_pack/rogue/hammerhold/snow_cloak",
-   "name": "Norwardine Forester Cloak",
-   "group": "Cultural Stock",
-   "seller": "Merchant",
-   "cost": 60,
-   "contains": {
-    "/obj/item/clothing/cloak/forrestercloak/snow": 1
-   },
-   "hidden": true,
-   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L35"
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L148"
   },
   {
    "type": "/datum/supply_pack/rogue/hammerhold/spiked_maul",
@@ -13202,6 +13232,18 @@
    },
    "hidden": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L14"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/hammerhold/varangian_hauberk",
+   "name": "Varangian Hauberk",
+   "group": "Cultural Stock",
+   "seller": "Merchant",
+   "cost": 180,
+   "contains": {
+    "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/atgervi": 1
+   },
+   "hidden": true,
+   "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L62"
   },
   {
    "type": "/datum/supply_pack/rogue/instruments/accord",
@@ -14727,7 +14769,7 @@
   },
   {
    "type": "/datum/supply_pack/rogue/merc_weapons/handclaw_iron",
-   "name": "Gronnic Iron Claw",
+   "name": "Hammerholdian Iron Claw",
    "group": "Weapons (Foreign)",
    "seller": "Merchant",
    "cost": 150,
@@ -14739,7 +14781,7 @@
   },
   {
    "type": "/datum/supply_pack/rogue/merc_weapons/handclaw_steel",
-   "name": "Gronnic Steel Claw",
+   "name": "Hammerholdian Steel Claw",
    "group": "Weapons (Foreign)",
    "seller": "Merchant",
    "cost": 200,

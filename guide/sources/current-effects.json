@@ -4230,7 +4230,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/roguebuff.dm#L2370"
+    "source": "code/datums/status_effects/rogue/roguebuff.dm#L2382"
    }
   },
   "/datum/status_effect/buff/alch/fire_resist": {
@@ -4452,7 +4452,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/roguebuff.dm#L2848"
+    "source": "code/datums/status_effects/rogue/roguebuff.dm#L2860"
    }
   },
   "/datum/status_effect/buff/darkvision": {
@@ -4468,7 +4468,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/spell_types/wizard/augmentation/augmentation_status_effects.dm#L236"
+    "source": "code/datums/status_effects/rogue/roguebuff.dm#L428"
    }
   },
   "/datum/status_effect/buff/dendor_vigil": {
@@ -4568,7 +4568,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/spell_types/wizard/augmentation/augmentation_status_effects.dm#L213"
+    "source": "code/datums/status_effects/rogue/roguebuff.dm#L408"
    }
   },
   "/datum/status_effect/buff/fortitude": {
@@ -4632,7 +4632,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/roguebuff.dm#L2342"
+    "source": "code/datums/status_effects/rogue/roguebuff.dm#L2354"
    }
   },
   "/datum/status_effect/buff/herozium": {
@@ -4653,6 +4653,46 @@
     "stamina": [],
     "stats": [],
     "source": "code/datums/status_effects/rogue/roguebuff.dm#L228"
+   }
+  },
+  "/datum/status_effect/buff/journey_end": {
+   "on_apply": {
+    "status": [],
+    "traits": [
+     {
+      "trait": "TRAIT_FORTITUDE",
+      "cond": false
+     }
+    ],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/datums/status_effects/rogue/roguebuff.dm#L1706"
+   }
+  },
+  "/datum/status_effect/buff/journey_end_final": {
+   "on_apply": {
+    "status": [],
+    "traits": [
+     {
+      "trait": "TRAIT_FORTITUDE",
+      "cond": false
+     },
+     {
+      "trait": "TRAIT_GUIDANCE",
+      "cond": false
+     },
+     {
+      "trait": "TRAIT_HARDDISMEMBER",
+      "cond": false
+     }
+    ],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/datums/status_effects/rogue/roguebuff.dm#L1690"
    }
   },
   "/datum/status_effect/buff/lesserwolf": {
@@ -4728,7 +4768,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L807"
+    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L817"
    }
   },
   "/datum/status_effect/buff/moonlightdance": {
@@ -4808,7 +4848,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L428"
+    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L443"
    }
   },
   "/datum/status_effect/buff/order/onfeet": {
@@ -4856,7 +4896,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/roguebuff.dm#L1748"
+    "source": "code/datums/status_effects/rogue/roguebuff.dm#L1760"
    }
   },
   "/datum/status_effect/buff/peacecake": {
@@ -4872,7 +4912,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/roguebuff.dm#L1771"
+    "source": "code/datums/status_effects/rogue/roguebuff.dm#L1783"
    }
   },
   "/datum/status_effect/buff/phase": {
@@ -4888,7 +4928,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/roguebuff.dm#L2682"
+    "source": "code/datums/status_effects/rogue/roguebuff.dm#L2694"
    }
   },
   "/datum/status_effect/buff/playing_melody/of_her_embrace": {
@@ -4998,7 +5038,7 @@
       "cond": true
      }
     ],
-    "source": "code/datums/status_effects/rogue/roguebuff.dm#L1719"
+    "source": "code/datums/status_effects/rogue/roguebuff.dm#L1731"
    }
   },
   "/datum/status_effect/buff/standard_steady": {
@@ -5154,7 +5194,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/debuff.dm#L1284"
+    "source": "code/datums/status_effects/rogue/debuff.dm#L1295"
    }
   },
   "/datum/status_effect/debuff/conjure_backlash": {
@@ -5190,7 +5230,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/debuff.dm#L743"
+    "source": "code/datums/status_effects/rogue/debuff.dm#L754"
    }
   },
   "/datum/status_effect/debuff/decel": {
@@ -5232,7 +5272,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/debuff.dm#L946"
+    "source": "code/datums/status_effects/rogue/debuff.dm#L957"
    }
   },
   "/datum/status_effect/debuff/mishap_arcane_high": {
@@ -5328,7 +5368,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/debuff.dm#L712"
+    "source": "code/datums/status_effects/rogue/debuff.dm#L723"
    }
   },
   "/datum/status_effect/debuff/order/heartfelt/focustarget": {
@@ -5344,7 +5384,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L506"
+    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L521"
    }
   },
   "/datum/status_effect/debuff/pestilent_plague": {
@@ -5377,7 +5417,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/debuff.dm#L1211"
+    "source": "code/datums/status_effects/rogue/debuff.dm#L1222"
    }
   },
   "/datum/status_effect/debuff/weapon_binded": {
@@ -5393,7 +5433,7 @@
      }
     ],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/debuff.dm#L1366"
+    "source": "code/datums/status_effects/rogue/debuff.dm#L1377"
    }
   },
   "/datum/status_effect/dendor_favor": {
@@ -5461,7 +5501,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/roguebuff.dm#L2239"
+    "source": "code/datums/status_effects/rogue/roguebuff.dm#L2251"
    }
   },
   "/datum/status_effect/gonbolaPacify": {
@@ -5651,7 +5691,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/roguetown/roguejobs/mages/ritualrunes.dm#L371"
+    "source": "code/modules/roguetown/roguejobs/mages/ritualrunes.dm#L374"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/abyssheal": {
@@ -6500,7 +6540,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L471"
+    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L486"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/hold": {
@@ -7206,7 +7246,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/spell.dm#L1000"
+    "source": "code/modules/spells/spell.dm#L1004"
    }
   },
   "/obj/effect/proc_holder/spell/self/bloodlet": {
@@ -7223,7 +7263,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/mistwalker.dm#L144"
+    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/mistwalker.dm#L171"
    }
   },
   "/obj/effect/proc_holder/spell/self/call_to_arms": {
@@ -7496,7 +7536,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular_azurepeak/virtues/saddleborn.dm#L246"
+    "source": "modular_azurepeak/virtues/saddleborn.dm#L247"
    }
   },
   "/obj/effect/proc_holder/spell/self/skulduggery": {
@@ -7593,7 +7633,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L751"
+    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L761"
    }
   },
   "/obj/item/clothing/head/inqarticles/blackbag": {
@@ -7905,7 +7945,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L786"
+    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L796"
    }
   },
   "/obj/item/clothing/neck/roguetown/collar/prisoner": {
@@ -7998,7 +8038,7 @@
       "cond": true
      }
     ],
-    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L858"
+    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L868"
    }
   },
   "/obj/item/clothing/neck/roguetown/psicross/malum/secret": {
@@ -8321,7 +8361,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L768"
+    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L778"
    }
   },
   "/obj/item/clothing/suit/roguetown/armor/manual": {
@@ -9111,7 +9151,7 @@
   "/obj/item/reagent_containers/glass/bottle/alchemical/strongmanapot": "/datum/reagent/medicine/strongmana",
   "/obj/item/reagent_containers/glass/bottle/alchemical/strpot": "/datum/reagent/buff/strength",
   "/obj/item/reagent_containers/glass/bottle/claybottle/beer": "/datum/reagent/consumable/ethanol",
-  "/obj/item/reagent_containers/glass/bottle/claybottle/gronnmead": "/datum/reagent/consumable/ethanol/gronnmead",
+  "/obj/item/reagent_containers/glass/bottle/claybottle/hammerholdmead": "/datum/reagent/consumable/ethanol/hammerholdmead",
   "/obj/item/reagent_containers/glass/bottle/claybottle/nred": "/datum/reagent/consumable/ethanol/nred",
   "/obj/item/reagent_containers/glass/bottle/claybottle/water": "/datum/reagent/water",
   "/obj/item/reagent_containers/glass/bottle/claybottle/whitewine": "/datum/reagent/consumable/ethanol/whitewine",
@@ -9129,8 +9169,8 @@
   "/obj/item/reagent_containers/glass/bottle/rogue/beer/blackgoat": "/datum/reagent/consumable/ethanol/blackgoat",
   "/obj/item/reagent_containers/glass/bottle/rogue/beer/butterhairs": "/datum/reagent/consumable/ethanol/butterhairs",
   "/obj/item/reagent_containers/glass/bottle/rogue/beer/fireleaf": "/datum/reagent/consumable/ethanol/fireleaf",
-  "/obj/item/reagent_containers/glass/bottle/rogue/beer/gronnmead": "/datum/reagent/consumable/ethanol/gronnmead",
   "/obj/item/reagent_containers/glass/bottle/rogue/beer/hagwoodbitter": "/datum/reagent/consumable/ethanol/hagwoodbitter",
+  "/obj/item/reagent_containers/glass/bottle/rogue/beer/hammerholdmead": "/datum/reagent/consumable/ethanol/hammerholdmead",
   "/obj/item/reagent_containers/glass/bottle/rogue/beer/huangjiu": "/datum/reagent/consumable/ethanol/huangjiu",
   "/obj/item/reagent_containers/glass/bottle/rogue/beer/jagdtrunk": "/datum/reagent/consumable/ethanol/jagdtrunk",
   "/obj/item/reagent_containers/glass/bottle/rogue/beer/kgunlager": "/datum/reagent/consumable/ethanol/kgunlager",
@@ -9246,7 +9286,7 @@
     "WIL": 1
    },
    "duration": "18 SECONDS",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2362"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2374"
   },
   "/datum/status_effect/buff/adrenaline_rush/augury": {
    "stats": {
@@ -9260,7 +9300,7 @@
     "SPD": 2
    },
    "duration": "18 SECONDS",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2700"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2712"
   },
   "/datum/status_effect/buff/alch/constitutionpot": {
    "stats": {
@@ -9414,7 +9454,7 @@
   "/datum/status_effect/buff/battle_cry": {
    "stats": {},
    "duration": "1 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2800"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2812"
   },
   "/datum/status_effect/buff/berserk_rush": {
    "stats": {
@@ -9447,7 +9487,7 @@
     "CON": 1
    },
    "duration": "2.5 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1783"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1795"
   },
   "/datum/status_effect/buff/call_to_slaughter": {
    "stats": {
@@ -9456,7 +9496,7 @@
     "CON": 1
    },
    "duration": "2.5 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1794"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1806"
   },
   "/datum/status_effect/buff/campfire": {
    "stats": {},
@@ -9478,7 +9518,7 @@
     "SPD": 1
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2589"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2601"
   },
   "/datum/status_effect/buff/censerbuff": {
    "stats": {
@@ -9521,12 +9561,12 @@
   "/datum/status_effect/buff/clash": {
    "stats": {},
    "duration": "4 SECONDS",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1851"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1863"
   },
   "/datum/status_effect/buff/clash/limbguard": {
    "stats": {},
    "duration": "-1",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1994"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2006"
   },
   "/datum/status_effect/buff/convergence": {
    "stats": {},
@@ -9548,19 +9588,19 @@
     "SPD": 1
    },
    "duration": "30 SECONDS",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2858"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2870"
   },
   "/datum/status_effect/buff/dagger_dash": {
    "stats": {
     "SPD": 1
    },
    "duration": "3 SECONDS",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2816"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2828"
   },
   "/datum/status_effect/buff/darkvision": {
    "stats": {},
-   "duration": "UTILITY_AOE_BUFF_DURATION",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L423"
+   "duration": "15 MINUTES",
+   "source": "code/modules/spells/spell_types/wizard/augmentation/augmentation_status_effects.dm#L231"
   },
   "/datum/status_effect/buff/dendor_vigil": {
    "stats": {},
@@ -9625,7 +9665,7 @@
   "/datum/status_effect/buff/emberward": {
    "stats": {},
    "duration": "1 SECONDS",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2753"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2765"
   },
   "/datum/status_effect/buff/empowered_strike": {
    "stats": {},
@@ -9673,8 +9713,8 @@
   },
   "/datum/status_effect/buff/featherfall": {
    "stats": {},
-   "duration": "UTILITY_AOE_BUFF_DURATION",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L403"
+   "duration": "1 MINUTES",
+   "source": "code/modules/spells/spell_types/wizard/augmentation/augmentation_status_effects.dm#L208"
   },
   "/datum/status_effect/buff/fermented_crab": {
    "stats": {
@@ -9718,7 +9758,7 @@
     "CON": 1
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2640"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2652"
   },
   "/datum/status_effect/buff/frost": {
    "stats": {
@@ -9745,7 +9785,7 @@
   "/datum/status_effect/buff/goodloving": {
    "stats": {},
    "duration": "60 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2517"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2529"
   },
   "/datum/status_effect/buff/goodmassage": {
    "stats": {
@@ -9754,7 +9794,7 @@
     "STR": 1
    },
    "duration": "30 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2539"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2551"
   },
   "/datum/status_effect/buff/graggar_regenerate": {
    "stats": {
@@ -9772,7 +9812,7 @@
     "LCK": 1
    },
    "duration": "30 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2550"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2562"
   },
   "/datum/status_effect/buff/greatmealbuff": {
    "stats": {
@@ -9796,7 +9836,7 @@
     "WIL": 1
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2337"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2349"
   },
   "/datum/status_effect/buff/guardbuffone": {
    "stats": {
@@ -9904,7 +9944,7 @@
   "/datum/status_effect/buff/healing/saddleborn": {
    "stats": {},
    "duration": "5 MINUTES",
-   "source": "modular_azurepeak/virtues/saddleborn.dm#L232"
+   "source": "modular_azurepeak/virtues/saddleborn.dm#L233"
   },
   "/datum/status_effect/buff/healing/spider_cocoon": {
    "stats": {},
@@ -9916,7 +9956,7 @@
     "LCK": 1
    },
    "duration": "5 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2788"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2800"
   },
   "/datum/status_effect/buff/herald_progress_harmony": {
    "stats": {},
@@ -9943,7 +9983,7 @@
   "/datum/status_effect/buff/invigoration": {
    "stats": {},
    "duration": "10 SECONDS",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2258"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2270"
   },
   "/datum/status_effect/buff/inviolability": {
    "stats": {
@@ -9964,28 +10004,25 @@
   },
   "/datum/status_effect/buff/journey_end": {
    "stats": {
-    "STR": 2,
-    "SPD": 3,
-    "WIL": 2,
-    "CON": 2
+    "STR": 1,
+    "SPD": 1,
+    "CON": 3
    },
    "duration": "-1",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1679"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1678"
   },
   "/datum/status_effect/buff/journey_end_final": {
    "stats": {
-    "STR": 3,
-    "SPD": 4,
-    "WIL": 4,
-    "CON": 4
+    "STR": 2,
+    "SPD": 2,
+    "CON": 3
    },
    "duration": "-1",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1686"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1684"
   },
   "/datum/status_effect/buff/journey_ending": {
    "stats": {
-    "SPD": 2,
-    "WIL": 2
+    "CON": 3
    },
    "duration": "-1",
    "source": "code/datums/status_effects/rogue/roguebuff.dm#L1672"
@@ -10027,74 +10064,74 @@
   "/datum/status_effect/buff/magicconstitution": {
    "stats": {},
    "duration": "20 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2463"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2475"
   },
   "/datum/status_effect/buff/magicconstitution/lesser": {
    "stats": {},
    "duration": "20 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2474"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2486"
   },
   "/datum/status_effect/buff/magicknowledge": {
    "stats": {},
    "duration": "10 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2384"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2396"
   },
   "/datum/status_effect/buff/magicperception": {
    "stats": {},
    "duration": "20 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2485"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2497"
   },
   "/datum/status_effect/buff/magicperception/lesser": {
    "stats": {},
    "duration": "20 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2496"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2508"
   },
   "/datum/status_effect/buff/magicspeed": {
    "stats": {},
    "duration": "20 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2418"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2430"
   },
   "/datum/status_effect/buff/magicspeed/lesser": {
    "stats": {},
    "duration": "20 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2429"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2441"
   },
   "/datum/status_effect/buff/magicstrength": {
    "stats": {},
    "duration": "20 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2395"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2407"
   },
   "/datum/status_effect/buff/magicstrength/lesser": {
    "stats": {},
    "duration": "20 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2406"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2418"
   },
   "/datum/status_effect/buff/magicwillpower": {
    "stats": {},
    "duration": "20 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2440"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2452"
   },
   "/datum/status_effect/buff/magicwillpower/lesser": {
    "stats": {},
    "duration": "20 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2451"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2463"
   },
   "/datum/status_effect/buff/massage": {
    "stats": {
     "CON": 1
    },
    "duration": "30 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2528"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2540"
   },
   "/datum/status_effect/buff/matthios_restful_sleep": {
    "stats": {},
    "duration": "60 SECONDS",
-   "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L321"
+   "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L331"
   },
   "/datum/status_effect/buff/matthios_vision": {
    "stats": {},
    "duration": "-1",
-   "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L801"
+   "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L811"
   },
   "/datum/status_effect/buff/mealbuff": {
    "stats": {
@@ -10155,7 +10192,7 @@
   "/datum/status_effect/buff/nocblessing": {
    "stats": {},
    "duration": "30 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2507"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2519"
   },
   "/datum/status_effect/buff/nocshine": {
    "stats": {
@@ -10171,7 +10208,7 @@
     "WIL": 1
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2646"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2658"
   },
   "/datum/status_effect/buff/order/bolster": {
    "stats": {
@@ -10200,7 +10237,7 @@
     "CON": 3
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L390"
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L405"
   },
   "/datum/status_effect/buff/order/heartfelt/charge": {
    "stats": {
@@ -10208,19 +10245,19 @@
     "LCK": 2
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L450"
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L465"
   },
   "/datum/status_effect/buff/order/heartfelt/forheartfelt": {
    "stats": {},
    "duration": "30 SECONDS",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L423"
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L438"
   },
   "/datum/status_effect/buff/order/heartfelt/retreat": {
    "stats": {
     "SPD": 3
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L366"
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L381"
   },
   "/datum/status_effect/buff/order/hold": {
    "stats": {
@@ -10272,7 +10309,7 @@
   "/datum/status_effect/buff/pacify": {
    "stats": {},
    "duration": "30 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1743"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1755"
   },
   "/datum/status_effect/buff/parish_boon": {
    "stats": {},
@@ -10282,12 +10319,12 @@
   "/datum/status_effect/buff/parry_buffer": {
    "stats": {},
    "duration": "1 SECONDS",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2760"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2772"
   },
   "/datum/status_effect/buff/peacecake": {
    "stats": {},
    "duration": "5 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1766"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1778"
   },
   "/datum/status_effect/buff/peaceflower": {
    "stats": {
@@ -10305,14 +10342,14 @@
   "/datum/status_effect/buff/phalanx_ready": {
    "stats": {},
    "duration": "10 SECONDS",
-   "source": "code/modules/spells/spell_types/classunique/spellblade/azurean_phalanx.dm#L158"
+   "source": "code/modules/spells/spell_types/classunique/spellblade/azurean_phalanx.dm#L157"
   },
   "/datum/status_effect/buff/phase": {
    "stats": {
     "SPD": 4
    },
    "duration": "5 SECONDS",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2655"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2667"
   },
   "/datum/status_effect/buff/playing_dirge": {
    "stats": {},
@@ -10384,7 +10421,7 @@
     "STR": 1
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2599"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2611"
   },
   "/datum/status_effect/buff/psydonic_endurance": {
    "stats": {
@@ -10392,7 +10429,7 @@
     "WIL": 1
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2197"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2209"
   },
   "/datum/status_effect/buff/psydonic_inspire": {
    "stats": {
@@ -10429,17 +10466,17 @@
     "WIL": 1
    },
    "duration": "30 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2561"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2573"
   },
   "/datum/status_effect/buff/recuperation": {
    "stats": {},
    "duration": "5 SECONDS",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2295"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2307"
   },
   "/datum/status_effect/buff/recuperation/eoran": {
    "stats": {},
    "duration": "1 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2302"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2314"
   },
   "/datum/status_effect/buff/refocus": {
    "stats": {
@@ -10447,7 +10484,7 @@
     "WIL": -1
    },
    "duration": "15 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2577"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2589"
   },
   "/datum/status_effect/buff/residual_focus": {
    "stats": {},
@@ -10476,7 +10513,7 @@
     "SPD": -3
    },
    "duration": "20 SECONDS",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1844"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1856"
   },
   "/datum/status_effect/buff/sermon": {
    "stats": {
@@ -10486,7 +10523,7 @@
     "INT": 2
    },
    "duration": "20 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2326"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2338"
   },
   "/datum/status_effect/buff/skulduggery": {
    "stats": {},
@@ -10606,7 +10643,7 @@
   "/datum/status_effect/buff/stagehands_silence": {
    "stats": {},
    "duration": "20 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1709"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1721"
   },
   "/datum/status_effect/buff/standard_steady": {
    "stats": {
@@ -10702,7 +10739,7 @@
     "INT": 1
    },
    "duration": "10 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1825"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1837"
   },
   "/datum/status_effect/buff/vitae": {
    "stats": {
@@ -10761,7 +10798,7 @@
     "LCK": 1
    },
    "duration": "5 MINUTES",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1810"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L1822"
   },
   "/datum/status_effect/buff/xylix_pratfall": {
    "stats": {},
@@ -10896,7 +10933,7 @@
     "CON": -2
    },
    "duration": "-1",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L632"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L643"
   },
   "/datum/status_effect/debuff/arbalest_hunt": {
    "stats": {
@@ -10997,7 +11034,7 @@
   "/datum/status_effect/debuff/brittle": {
    "stats": {},
    "duration": "10 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1279"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1290"
   },
   "/datum/status_effect/debuff/burnedfood": {
    "stats": {},
@@ -11100,6 +11137,14 @@
    "duration": "16 SECONDS",
    "source": "code/datums/status_effects/rogue/debuff.dm#L561"
   },
+  "/datum/status_effect/debuff/dazed/saigasplitter": {
+   "stats": {
+    "LCK": -3,
+    "INT": -3
+   },
+   "duration": "15 SECONDS",
+   "source": "code/datums/status_effects/rogue/debuff.dm#L597"
+  },
   "/datum/status_effect/debuff/dazed/shield": {
    "stats": {
     "PER": -3,
@@ -11137,7 +11182,7 @@
     "WIL": -8
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L737"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L748"
   },
   "/datum/status_effect/debuff/debt_indicator": {
    "stats": {},
@@ -11186,12 +11231,12 @@
   "/datum/status_effect/debuff/emberwine": {
    "stats": {},
    "duration": "1 MINUTES",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L771"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L782"
   },
   "/datum/status_effect/debuff/enchantmenttriggered": {
    "stats": {},
    "duration": "-1",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1333"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1344"
   },
   "/datum/status_effect/debuff/eoran_wilting": {
    "stats": {},
@@ -11216,7 +11261,7 @@
     "CON": -1
    },
    "duration": "-1",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L620"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L631"
   },
   "/datum/status_effect/debuff/exposed": {
    "stats": {},
@@ -11243,7 +11288,7 @@
     "CON": -1
    },
    "duration": "100",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1268"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1279"
   },
   "/datum/status_effect/debuff/frosted1": {
    "stats": {
@@ -11285,14 +11330,14 @@
     "LCK": -2
    },
    "duration": "20 MINUTES",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L694"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L705"
   },
   "/datum/status_effect/debuff/hobbled": {
    "stats": {
     "SPD": -2
    },
    "duration": "8 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1246"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1257"
   },
   "/datum/status_effect/debuff/hungryt1": {
    "stats": {
@@ -11325,12 +11370,12 @@
     "WIL": -2
    },
    "duration": "30 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1322"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1333"
   },
   "/datum/status_effect/debuff/knockout": {
    "stats": {},
    "duration": "12 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L778"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L789"
   },
   "/datum/status_effect/debuff/leech_schizophrenia": {
    "stats": {
@@ -11349,7 +11394,7 @@
     "LCK": -3
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L819"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L830"
   },
   "/datum/status_effect/debuff/lost_oath_ring": {
    "stats": {
@@ -11357,7 +11402,7 @@
     "INT": -2
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L838"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L849"
   },
   "/datum/status_effect/debuff/lost_shaman_hood": {
    "stats": {
@@ -11365,7 +11410,7 @@
     "LCK": -3
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L829"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L840"
   },
   "/datum/status_effect/debuff/magical_blindness": {
    "stats": {},
@@ -11385,7 +11430,7 @@
     "SPD": -2
    },
    "duration": "30 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L914"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L925"
   },
   "/datum/status_effect/debuff/metabolic_acceleration": {
    "stats": {},
@@ -11455,7 +11500,7 @@
     "WIL": -4
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L706"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L717"
   },
   "/datum/status_effect/debuff/netted": {
    "stats": {
@@ -11499,7 +11544,7 @@
     "LCK": -2
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L494"
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm#L509"
   },
   "/datum/status_effect/debuff/overheat": {
    "stats": {
@@ -11507,14 +11552,14 @@
     "WIL": -4
    },
    "duration": "10 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1301"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1312"
   },
   "/datum/status_effect/debuff/parasitized": {
    "stats": {
     "SPD": 0
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1398"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1409"
   },
   "/datum/status_effect/debuff/parish_scorn": {
    "stats": {},
@@ -11686,7 +11731,7 @@
   "/datum/status_effect/debuff/slip_recovery": {
    "stats": {},
    "duration": "30 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1348"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1359"
   },
   "/datum/status_effect/debuff/song/dirge_misfortune": {
    "stats": {
@@ -11757,7 +11802,7 @@
     "CON": -2
    },
    "duration": "10 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L598"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L609"
   },
   "/datum/status_effect/debuff/strikecd": {
    "stats": {},
@@ -11774,7 +11819,7 @@
     "PER": -5
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1371"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1382"
   },
   "/datum/status_effect/debuff/sunder_stacks": {
    "stats": {
@@ -11824,7 +11869,7 @@
   "/datum/status_effect/debuff/vampbite": {
    "stats": {},
    "duration": "30 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1206"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1217"
   },
   "/datum/status_effect/debuff/viciousmockery": {
    "stats": {
@@ -11844,7 +11889,7 @@
   "/datum/status_effect/debuff/weapon_binded": {
    "stats": {},
    "duration": "5 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1360"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1371"
   },
   "/datum/status_effect/debuff/yeetcd": {
    "stats": {},
@@ -11894,7 +11939,7 @@
   "/datum/status_effect/eoranaura": {
    "stats": {},
    "duration": "-1",
-   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2209"
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2221"
   },
   "/datum/status_effect/exercised": {
    "stats": {},
@@ -12062,12 +12107,12 @@
   "/datum/status_effect/redolent": {
    "stats": {},
    "duration": "999 MINUTES",
-   "source": "modular_azurepeak/quirks/quirks.dm#L285"
+   "source": "modular_azurepeak/quirks/quirks.dm#L284"
   },
   "/datum/status_effect/redolent/stinky_contact": {
    "stats": {},
    "duration": "15 MINUTES",
-   "source": "modular_azurepeak/quirks/quirks.dm#L386"
+   "source": "modular_azurepeak/quirks/quirks.dm#L385"
   },
   "/datum/status_effect/regen/soothing_bloom": {
    "stats": {},
@@ -12097,7 +12142,7 @@
   "/datum/status_effect/stacking": {
    "stats": {},
    "duration": "-1",
-   "source": "code/datums/status_effects/status_effect.dm#L315"
+   "source": "code/datums/status_effects/status_effect.dm#L314"
   },
   "/datum/status_effect/stacking/saw_bleed": {
    "stats": {},
