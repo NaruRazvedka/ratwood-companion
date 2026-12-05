@@ -666,18 +666,22 @@ def build_map(name, checkout, resolved, values, procs, sheets, atlas):
         return hits
 
     def doors():
-        """Doors the mapper named (Guest Room, Heir's Room...) and town houses a citizen can claim, which the game names
-        only once someone claims them: [x, y, z, label], shown when the pointer is over that door."""
+        """Doors the mapper named (Guest Room, Heir's Room...) and houses a player can claim, which the game names only once
+        someone claims them: [x, y, z, label], shown when the pointer is over that door. The door type says who may claim it."""
         out = []
         for (x, y, z), (_, _, objs) in sorted(tiles.items()):
             for o in objs:
                 if not (istype(o[0], '/obj/structure/mineral_door') or istype(o[0], '/obj/structure/floordoor')):
                     continue
                 label = values.string(o[1].get('name')) if 'name' in o[1] else None
-                in_town = any('/town' in tiles[q][0][0] for dx in range(-3, 4) for dy in range(-3, 4) if (q := (x + dx, y + dy, z)) in tiles)
-                if not label and values.number(var(o, 'grant_resident_key')) and in_town:  # the town's houses, not homesteads in the wilds
-                    trade = o[0].rsplit('/', 1)[1] if '/towner/' in o[0] and '/generic' not in o[0] else 'mercenary' if '/mercenary' in o[0] else ''
-                    label = 'Claimable house' + (f' ({trade})' if trade else '')
+                if not label and values.number(var(o, 'grant_resident_key')):
+                    in_town = any('/town' in tiles[q][0][0] for dx in range(-3, 4) for dy in range(-3, 4) if (q := (x + dx, y + dy, z)) in tiles)
+                    kind = o[0].split('/obj/structure/mineral_door/wood/', 1)[-1].split('/')
+                    label = ('Claimable house (' + kind[1] + ')' if kind[0] == 'towner' and kind[1:2] not in ([], ['generic'])
+                             else 'Claimable house (mercenary)' if kind[0] == 'mercenary'
+                             else 'Claimable hideout (wretch)' if kind[0] == 'wretched'
+                             else 'Claimable room (bathhouse)' if kind[0] == 'bath'
+                             else 'Claimable house' if in_town else 'Claimable homestead')
                 if label and label != values.string(resolved.get(o[0], {}).get('name')):
                     out.append([x, y, z, label[0].upper() + label[1:]])
         return out
