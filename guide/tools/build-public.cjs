@@ -163,6 +163,7 @@ function main(){
   const statpacks=path.join(root,'sources/current-statpacks.json');
   require('./characters-content.cjs').apply(clean,fs.existsSync(statpacks)?JSON.parse(fs.readFileSync(statpacks)):null);
   require('./spell-schools.cjs').apply(clean);
+  require('./special-items-content.cjs').apply(clean);
   clean.updated=clean.currentSource?.reviewed||clean.updated;
   const audit=require('./recipe-audit.cjs');
   const declarations=fs.existsSync(path.join(root,'sources/ratwood2-preparation-routes.json'))?load('ratwood2-preparation-routes.json'):[];
