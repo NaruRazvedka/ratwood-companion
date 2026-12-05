@@ -165,6 +165,7 @@ function main(){
   require('./spell-schools.cjs').apply(clean);
   require('./special-items-content.cjs').apply(clean);
   require('./traits-content.cjs').apply(clean);
+  require('./organize-content.cjs').apply(clean);
   clean.updated=clean.currentSource?.reviewed||clean.updated;
   const audit=require('./recipe-audit.cjs');
   const declarations=fs.existsSync(path.join(root,'sources/ratwood2-preparation-routes.json'))?load('ratwood2-preparation-routes.json'):[];

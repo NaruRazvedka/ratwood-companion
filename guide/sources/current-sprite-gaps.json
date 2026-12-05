@@ -1,10 +1,10 @@
 {
   "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
-  "items": 4524,
-  "typedCandidates": 4347,
-  "matched": 4270,
-  "newlyMatched": 47,
-  "downloadedSheets": 17,
+  "items": 4572,
+  "typedCandidates": 4844,
+  "matched": 4715,
+  "newlyMatched": 450,
+  "downloadedSheets": 36,
   "downloadErrors": [],
   "gaps": [
     {
@@ -1118,6 +1118,206 @@
       "reason": "No exact object definition in the current snapshot."
     },
     {
+      "id": "current-693ca520c952c5",
+      "type": "/obj/effect/proc_holder/spell/invoked/order/heartfelt",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-c59da0ba312a5b",
+      "type": "/obj/effect/proc_holder/spell/self/the_division_bell",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-ce225fd3a546bf",
+      "type": "/obj/effect/proc_holder/spell/invoked",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-ecc3d5b167c4b9",
+      "type": "/obj/effect/proc_holder/spell/self/saddleborn/sendaway/spiderborn",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-0bc748f806315d",
+      "type": "/obj/effect/proc_holder/spell/self/saddleborn/whistle/spiderborn",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-a6e8ee9883e9ca",
+      "type": "/obj/effect/proc_holder/spell/self/basic_heal",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-83f545d7877a52",
+      "type": "/obj/effect/proc_holder/spell/aimed",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-337acea87b47f6",
+      "type": "/obj/effect/proc_holder/spell/targeted/area_teleport",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-252296de581f86",
+      "type": "/obj/effect/proc_holder/spell/aoe_turf/conjure",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-bf1cc8d60eb96e",
+      "type": "/obj/effect/proc_holder/spell/targeted/conjure_item",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-c64722fd5087a3",
+      "type": "/obj/effect/proc_holder/spell/self/message_summoner",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-3c9ad7bb38bf89",
+      "type": "/obj/effect/proc_holder/spell/self/stillness_of_stone",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-2fee4d1dfab993",
+      "type": "/obj/effect/proc_holder/spell/self/scent_of_the_grave",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-25df56f68b406d",
+      "type": "/obj/effect/proc_holder/spell/self/inscription_cache",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-a262f50525fd0e",
+      "type": "/obj/effect/proc_holder/spell/self/recall_cache",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-3d057052fa0d73",
+      "type": "/obj/effect/proc_holder/spell/self/smolder_shroud",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-5d4611848be028",
+      "type": "/obj/effect/proc_holder/spell/self/soothing_bloom",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-42b4cf45608c2b",
+      "type": "/obj/effect/proc_holder/spell/self/starseers_cry",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-9badfaf1067e6d",
+      "type": "/obj/effect/proc_holder/spell/invoked/pyroclastic_puff",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-b9aedc6b3e8c76",
+      "type": "/obj/effect/proc_holder/spell/self/verdant_sprout",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-8fbf938e000f85",
+      "type": "/obj/effect/proc_holder/spell/self/phantasm_fade",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-7ed00578c093ab",
+      "type": "/obj/effect/proc_holder/spell/self/phantom_flicker",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-2173e37e838518",
+      "type": "/obj/effect/proc_holder/spell/self/lurking_step",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-3d6f5db4cb769d",
+      "type": "/obj/effect/proc_holder/spell/invoked/veilbound_shift",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-020b7f448a26db",
+      "type": "/obj/effect/proc_holder/spell/self/verdant_veil",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-94beca4346ee59",
+      "type": "/obj/effect/proc_holder/spell/targeted/inflict_handler",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-6f28fbd232dc38",
+      "type": "/obj/effect/proc_holder/spell/invoked/acceleration",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-a5ddeb6b720ed7",
+      "type": "/obj/effect/proc_holder/spell/invoked/divergence",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-6c6de0b9052c78",
+      "type": "/obj/effect/proc_holder/spell/targeted/projectile",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-b374461b7941c4",
+      "type": "/obj/effect/proc_holder/spell/targeted/projectile/dumbfire",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-dc2b01b4b532d0",
+      "type": "/obj/effect/proc_holder/spell/aoe_turf/conjure/presents",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-5b8f74e269556d",
+      "type": "/obj/effect/proc_holder/spell/invoked/fittedclothing",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-114bbbf094b2c7",
+      "type": "/obj/effect/proc_holder/spell/targeted/trigger",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-d9c2d961deb22e",
+      "type": "/obj/effect/proc_holder/spell/targeted/turf_teleport",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-fcc96b0206495a",
+      "type": "/obj/effect/proc_holder/spell/invoked/knock",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-733a0f86ca414a",
+      "type": "/obj/effect/proc_holder/spell/self/heir_spell_bundle",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-2b96dfd794c53e",
+      "type": "/obj/effect/proc_holder/spell/invoked/summon_rift",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-e36f064426ca8d",
+      "type": "/obj/effect/proc_holder/spell/self/saddleborn/sendaway",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-b513d11f9363ca",
+      "type": "/obj/effect/proc_holder/spell/self/saddleborn/whistle",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "current-5ebfcf184832b7",
+      "type": "/obj/effect/proc_holder/spell/self/architect_plan",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
       "id": "current-cfa81926de7132",
       "type": "/mob/living/simple_animal/hostile/retaliate/rogue/wolf_undead",
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
@@ -1141,6 +1341,11 @@
       "id": "cookbook-8b8466046483",
       "type": null,
       "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "current-6d269438b4c3e3",
+      "type": "/obj/effect/proc_holder/spell/self/bloodlet",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
       "id": "item-44d9ec9da44740",
@@ -1228,7 +1433,7 @@
       "reason": "Excluded artwork license directory."
     },
     {
-      "id": "item-4aef8c92d8bca2",
+      "id": "handler-4aef8c92d8bca2",
       "type": "/obj/item/reagent_containers/food/snacks",
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
@@ -1308,7 +1513,7 @@
       "reason": "Excluded artwork license directory."
     },
     {
-      "id": "item-088ed6051dd084",
+      "id": "handler-088ed6051dd084",
       "type": "/obj/item/reagent_containers/food/snacks/clothing",
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
@@ -1318,7 +1523,7 @@
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
-      "id": "item-a6022071ad02cc",
+      "id": "handler-a6022071ad02cc",
       "type": "/obj/item/clothing/head/roguetown/helmet/janissaryhelm",
       "reason": "Excluded artwork license directory."
     },
@@ -1333,7 +1538,7 @@
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
-      "id": "item-a32b69debf2e42",
+      "id": "handler-a32b69debf2e42",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/cataphract",
       "reason": "Excluded artwork license directory."
     },
@@ -1348,7 +1553,7 @@
       "reason": "Excluded artwork license directory."
     },
     {
-      "id": "item-6e306a1791c09c",
+      "id": "handler-6e306a1791c09c",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/cataphract",
       "reason": "Excluded artwork license directory."
     },
@@ -1383,12 +1588,12 @@
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
-      "id": "item-373a23c5f5b1ae",
+      "id": "handler-373a23c5f5b1ae",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/cataphract/sultan",
       "reason": "Excluded artwork license directory."
     },
     {
-      "id": "item-bd244583d363ca",
+      "id": "handler-bd244583d363ca",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/cataphract/sultan",
       "reason": "Excluded artwork license directory."
     },
@@ -1413,7 +1618,7 @@
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
-      "id": "item-543401be0f3d15",
+      "id": "handler-543401be0f3d15",
       "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/janissary",
       "reason": "Excluded artwork license directory."
     },
@@ -1682,10 +1887,374 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
+      "id": "current-2f2a65362747c9",
+      "type": "/obj/effect/proc_holder/spell/self/convertrole/heartfelt",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "recruit_brother",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-8bd0ffb9b54fa2",
+      "type": "/obj/effect/proc_holder/spell/invoked/order/heartfelt/retreat",
+      "sheet": "icons/mob/actions/orders.dmi",
+      "state": "movemovemove",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-742f054bd37810",
+      "type": "/obj/effect/proc_holder/spell/invoked/order/heartfelt/bolster",
+      "sheet": "icons/mob/actions/orders.dmi",
+      "state": "bolster",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-5fc505694419cc",
+      "type": "/obj/effect/proc_holder/spell/invoked/order/heartfelt/charge",
+      "sheet": "icons/mob/actions/orders.dmi",
+      "state": "charge",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-ee175cc0bfd7a5",
+      "type": "/obj/effect/proc_holder/spell/invoked/order/heartfelt/focustarget",
+      "sheet": "icons/mob/actions/orders.dmi",
+      "state": "focustarget",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-d45d993500a5ad",
+      "type": "/obj/effect/proc_holder/spell/targeted/shapeshift/witch/lesser_vernard",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "vernard_transform",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-f85d6f08e733e3",
+      "type": "/obj/effect/proc_holder/spell/targeted/shapeshift/witch/rous",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "rous_transform",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-1810f1f8c26bf3",
+      "type": "/obj/effect/proc_holder/spell/targeted/shapeshift/witch/cabbit",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "cabbit_transform",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-c1a6416126232c",
+      "type": "/obj/effect/proc_holder/spell/self/convertrole/brotherhood",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "recruit_brotherhood",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-68b496112d35e7",
+      "type": "/obj/effect/proc_holder/spell/invoked/convert_heretic",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "convert_heretic",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-8df686115615c6",
+      "type": "/obj/effect/proc_holder/spell/invoked/convert_heretic_priest",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "convert_heretic",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-f00563bff92eee",
+      "type": "/obj/effect/proc_holder/spell/invoked/order/focustarget",
+      "sheet": "icons/mob/actions/orders.dmi",
+      "state": "focustarget",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-d9cfb261ddc6e8",
+      "type": "/obj/effect/proc_holder/spell/invoked/diagnose/secular/zizo",
+      "sheet": "icons/mob/actions/zizomiracles.dmi",
+      "state": "diagnose",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-0eb924835708e2",
+      "type": "/obj/effect/proc_holder/spell/invoked/engineeranalyze/zizo",
+      "sheet": "icons/mob/actions/zizomiracles.dmi",
+      "state": "analyze",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-1b002d8b43e7dd",
+      "type": "/obj/effect/proc_holder/spell/targeted/summon_lesser_dryad",
+      "sheet": "icons/mob/actions/genericmiracles.dmi",
+      "state": "blesscrop",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-6696a2001401b0",
+      "type": "/obj/effect/proc_holder/spell/targeted/lesser_dryad_special",
+      "sheet": "icons/mob/actions/genericmiracles.dmi",
+      "state": "blesscrop",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-66ca4e5bfb6c84",
+      "type": "/obj/effect/proc_holder/spell/self/conjure_floral_seed",
+      "sheet": "icons/mob/actions/genericmiracles.dmi",
+      "state": "blesscrop",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-cc2e5d95567f26",
+      "type": "/obj/effect/proc_holder/spell/invoked/silence/miracle",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "silencenoc",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-e6f724b80fa374",
+      "type": "/obj/effect/proc_holder/spell/invoked/resurrect/abyssor",
+      "sheet": "icons/mob/actions/abyssormiracles.dmi",
+      "state": "resurrect",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-46d49eb672fd24",
+      "type": "/obj/effect/proc_holder/spell/invoked/summon_dreamfiend_curse",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "terrors",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-b399a77dcb0bbb",
+      "type": "/obj/effect/proc_holder/spell/invoked/resurrect/eora",
+      "sheet": "icons/mob/actions/eoramiracles.dmi",
+      "state": "eora_revive",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-bf96e38ec45d1c",
+      "type": "/obj/effect/proc_holder/spell/invoked/transform_tree",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "entangle",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-f54d8a4ce6b94c",
+      "type": "/obj/effect/proc_holder/spell/targeted/spiderconjur",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "null",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-fb419374ecce5a",
+      "type": "/obj/effect/proc_holder/spell/targeted/shapeshift/vampire/bat",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "shapeshift",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-44a6ac05bfdfa7",
+      "type": "/obj/effect/proc_holder/spell/targeted/shapeshift/gaseousform",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "shapeshift",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-f07a8fa900850d",
+      "type": "/obj/effect/proc_holder/spell/targeted/shapeshift/rat",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "shapeshift",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-7746e8e308c05a",
+      "type": "/obj/effect/proc_holder/spell/targeted/shapeshift/cabbit",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "shapeshift",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-dcfdeb839bc775",
+      "type": "/obj/effect/proc_holder/spell/aimed/fireball",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "fireball0",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-56847061250a13",
+      "type": "/obj/effect/proc_holder/spell/bloodcrawl",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "bloodcrawl",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-517d6007e455c4",
+      "type": "/obj/effect/proc_holder/spell/targeted/emplosion",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "emp",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-95c7c77a917c03",
+      "type": "/obj/effect/proc_holder/spell/targeted/ethereal_jaunt",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "jaunt",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-b1e7597d305c6b",
+      "type": "/obj/effect/proc_holder/spell/targeted/forcewall",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "shield",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-169215aafda469",
+      "type": "/obj/effect/proc_holder/spell/aoe_turf/knock",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "knock",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-f161c03205a0a5",
+      "type": "/obj/effect/proc_holder/spell/targeted/mime/speak",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "mime_speech",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-e7ec0863ac963a",
+      "type": "/obj/effect/proc_holder/spell/targeted/forcewall/mime",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "invisible_blockade",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-0b0020b2fcb3d2",
+      "type": "/obj/effect/proc_holder/spell/targeted/personality_commune",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "telepathy",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-0dabf5927033de",
+      "type": "/obj/effect/proc_holder/spell/targeted/shapeshift",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "shapeshift",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-73e7d1b2c28ba5",
+      "type": "/obj/effect/proc_holder/spell/invoked/mineroresight",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "analyze",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-c6f03ab140603a",
+      "type": "/obj/effect/proc_holder/spell/invoked/digclay",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "dig",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-9848ce83b26605",
+      "type": "/obj/effect/proc_holder/spell/invoked/engineeranalyze",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "analyze",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-c5ac45df3235be",
+      "type": "/obj/effect/proc_holder/spell/invoked/massage",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "massage",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-de1713588ed348",
+      "type": "/obj/effect/proc_holder/spell/invoked/refocusstudies",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "book3",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-6c30d7f43b33a5",
+      "type": "/obj/effect/proc_holder/spell/invoked/teach",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "book3",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-77c060affa0b6c",
+      "type": "/obj/effect/proc_holder/spell/targeted/summonitem",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "summons",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-3c29453345b436",
+      "type": "/obj/effect/proc_holder/spell/aoe_turf/conjure/the_traps",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "the_traps",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-50b27d200effef",
+      "type": "/obj/effect/proc_holder/spell/invoked/frostbite",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "null",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-de31e5174bccec",
+      "type": "/obj/effect/proc_holder/spell/targeted/summonweapon",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "summons",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-e1800e919a69ae",
+      "type": "/obj/effect/proc_holder/spell/self/learnmiracle",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "startmiracle",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-f73fc4526d011d",
+      "type": "/obj/effect/proc_holder/spell/targeted/architect_conjure",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "shieldsparkles",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
       "id": "current-16882efc59a135",
       "type": "/mob/living/simple_animal/hostile/retaliate/rogue/foal",
       "sheet": "modular_helmsguard/icons/mob/horse.dmi",
       "state": "foal",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-3329f01eef9f9c",
+      "type": "/datum/action/cooldown/spell/featherfall",
+      "sheet": "icons/mob/actions/mage_augmentation.dmi",
+      "state": "featherfall",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-658163f569a9e3",
+      "type": "/datum/action/cooldown/spell/leap",
+      "sheet": "icons/mob/actions/mage_augmentation.dmi",
+      "state": "rune1",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "current-68ac7071647868",
+      "type": "/datum/action/cooldown/spell/lesser_knock",
+      "sheet": "icons/mob/actions/roguespells.dmi",
+      "state": "knock",
       "reason": "The referenced state is absent from its sheet."
     },
     {
@@ -1766,7 +2335,7 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "equipment-b520a9c70a2cb6",
+      "id": "handler-b520a9c70a2cb6",
       "type": "/obj/item/rogueweapon/hammer",
       "sheet": "icons/roguetown/weapons/tools.dmi",
       "state": "hammer",
@@ -1885,7 +2454,7 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "item-e542547e3a66b5",
+      "id": "handler-e542547e3a66b5",
       "type": "/obj/item/rogueweapon/sword/falx/stalker",
       "sheet": "icons/roguetown/weapons/swords32.dmi",
       "state": "spiderfalx",
@@ -1899,7 +2468,7 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "item-c01e6302f90747",
+      "id": "handler-c01e6302f90747",
       "type": "/obj/item/rogueweapon/mace/maul/grand/malum",
       "sheet": "icons/roguetown/weapons/blunt64.dmi",
       "state": "malumhammer",
@@ -1920,14 +2489,14 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "item-2dafefd6d5cbdc",
+      "id": "handler-2dafefd6d5cbdc",
       "type": "/obj/item/rogueweapon/flail/peasantwarflail/stalker",
       "sheet": "icons/roguetown/weapons/blunt64.dmi",
       "state": "drowgreatflail",
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "item-62efba363c0ad8",
+      "id": "handler-62efba363c0ad8",
       "type": "/obj/item/rogueweapon/flail/peasantwarflail/stalker/alt",
       "sheet": "icons/roguetown/weapons/blunt64.dmi",
       "state": "drowgreatflailb",
@@ -1955,7 +2524,7 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "item-2afcd525b2693a",
+      "id": "handler-2afcd525b2693a",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/cookie_unused",
       "sheet": "modular/Neu_Food/icons/cooked/cooked_pastry.dmi",
       "state": "cookie",
