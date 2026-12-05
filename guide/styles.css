@@ -482,3 +482,5 @@ button.item-tile{width:100%;font:inherit;color:#ead9d3;cursor:pointer}
 /* icons beside spells and other grouped entries; creature groups hold picture tiles */
 .school li{display:flex;gap:8px;align-items:flex-start}.school li>span{min-width:0}.school li>.item-sprite{width:32px;height:32px;flex:none;object-fit:contain;image-rendering:pixelated;margin:0}
 .creature-group .item-menu{padding:0 14px 14px}
+.school li .place-tag{margin-left:4px}
+.sheet th.with-sprite{white-space:nowrap}.sheet th.with-sprite .item-sprite{width:32px;height:32px;vertical-align:middle;margin-right:10px}.sheet th.with-sprite a{white-space:normal}

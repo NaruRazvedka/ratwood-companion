@@ -45,6 +45,22 @@ function apply(data){
   for(const t of beasts){const plain=t.title.replace(/ \(heartbeast (?:concept|archetype|trait|quirk)\)$/,'');counts.set(plain,(counts.get(plain)||0)+1);}
   // "Pain (heartbeast concept)" reads as "Pain" under Concepts; a name used twice (Curious) keeps its kind
   for(const t of beasts){const plain=t.title.replace(/ \(heartbeast (?:concept|archetype|trait|quirk)\)$/,'');if(plain!==t.title&&counts.get(plain)===1&&!data.topics.some(o=>o!==t&&o.title===plain)){t.aliases=[...new Set([...(t.aliases||[]),t.title])];t.title=plain;}}
+  // list tags and table rows, read from the facts the entry pages already show
+  const fact=(t,label)=>(t.facts||[]).filter(f=>f.label===label).map(f=>String(f.value));
+  const STAT={Strength:'STR',Perception:'PER',Intelligence:'INT',Constitution:'CON',Willpower:'WIL',Speed:'SPD',Fortune:'LCK'};
+  for(const t of data.topics){
+    if(t.category==='Status effects'){
+      const time=(fact(t,'Duration')[0]||'').replace(/^(\d+(?:\.\d+)?) seconds?$/,'$1 s').replace(/^(\d+(?:\.\d+)?) minutes?$/,'$1 min').replace(/^(\d+(?:\.\d+)?) hours?$/,'$1 h');
+      const stats=fact(t,'Stat adjustment').map(v=>v.replace(/^(\w+) ([+-]?)(\d+)$/,(m,n,sign,x)=>`${STAT[n]||n} ${sign==='-'?'−':'+'}${x}`));
+      t.tags=[time,...stats,...(fact(t,'If applied again')[0]||'').startsWith('Stacks')?['Stacks']:[]].filter(Boolean);
+    }
+    if(t.kind==='creature'&&t.category==='Creatures'){
+      const butcher=(t.sections||[]).find(s=>s.yields)?.yields;
+      t.sheet={group:t.group,health:fact(t,'Health')[0]||'',damage:fact(t,'Damage per hit')[0]||'',speed:(fact(t,'Stats')[0]||'').match(/Speed (\d+)/)?.[1]||'',
+        dodge:fact(t,'Chance to dodge or parry')[0]||'',notices:fact(t,'Notices you from')[0]||'',
+        drops:(butcher?.parts||[]).filter(p=>p.counts[0]?.n).map(p=>`${p.counts[0].n} ${p.name.toLowerCase()}`).join(', ')};
+    }
+  }
   data.groupOrders={...(data.groupOrders||{}),...orders,Traits:data.traitGroups};
   return data;
 }

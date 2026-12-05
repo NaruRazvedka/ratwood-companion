@@ -406,6 +406,7 @@
     }));
     const squash = t => t.toLowerCase().replace(/[\s'-]+/g, ''), sq = squash(q); // "long sword" finds "longsword"
     const finds = q.length > 1 ? itemGroups().filter(g => squash(g.name).includes(sq)).slice(0, 40) : [];
+    if (finds.length && !links) loadLinks().then(zoneList); // icons arrive with the guide's links, fetched on the first search
     if (finds.length && items.length) { const places = document.createElement('li'); places.className = 'group'; places.textContent = 'Places'; list.prepend(places); }
     for (const [label, mob] of [['Items', false], ['Creatures', true]]) {
       const some = finds.filter(g => g.mob === mob); if (!some.length) continue;
@@ -414,6 +415,7 @@
         const li = document.createElement('li'), b = document.createElement('button');
         b.innerHTML = '<span></span><small></small>'; b.firstChild.textContent = g.name; b.lastChild.textContent = g.spots.length + (g.spots.length === 1 ? ' spot' : ' spots');
         b.onclick = () => { showFind(g); list.hidden = true; search.blur(); };
+        const e = linkFor(g.path); if (e && e[1]) { const img = document.createElement('img'); img.src = '../guide/assets/sprites/current/' + e[1]; img.alt = ''; img.className = 'find-icon'; b.prepend(img); }
         li.append(b); return li;
       }));
     }
@@ -426,6 +428,15 @@
 
   // ---------- item search: where an item can turn up, shown as marks until closed ----------
   let itemData = null, itemLoad = null, find = null, popSpot = null, links = null, place = null;
+  // the guide's entry and sprite for each game type; a creature variant ("angry" mire crawler) uses its parent's
+  const loadLinks = () => links ? Promise.resolve(links) : fetch('../guide/map-links.json?v=' + index.revision.slice(0, 12)).then(r => r.json()).catch(() => ({})).then(l => (links = l));
+  const linkFor = p => { if (!links || !p) return null; while (!links[p] && p.startsWith('/mob/living/') && p.split('/').length > 4) p = p.slice(0, p.lastIndexOf('/')); return links[p] || null; };
+  const icons = new Map();
+  const iconFor = p => {
+    const e = linkFor(p); if (!e || !e[1]) return null;
+    let img = icons.get(e[1]); if (!img) { img = new Image(); img.onload = () => renderMarks(); img.src = '../guide/assets/sprites/current/' + e[1]; icons.set(e[1], img); }
+    return img.complete && img.naturalWidth ? img : null;
+  };
   const KIND = ['always here', 'may appear', 'in a container'];
   // the guide's adult toggle (same site, same storage) decides whether restricted items are searchable at all
   const adultOn = () => { try { return localStorage.getItem('ratwood-guide-adult') === 'on'; } catch { return false; } };
@@ -450,6 +461,7 @@
   }
   function showFind(g) {
     find = g; place = null;
+    if (!links) loadLinks().then(renderMarks);
     const onLayer = z => g.spots.filter(s => s.z === z).length;
     const z = onLayer(state.z + 1) ? state.z + 1 : [...new Set(g.spots.map(s => s.z))].sort((a, b) => onLayer(b) - onLayer(a))[0];
     // a specific item (a handful of fixed spots) is worth framing; a loot pool is only revealed where you are looking
@@ -496,6 +508,8 @@
       const [sx, sy] = toScreen(s);
       if (sx < -r || sy < -r || sx > w + r || sy > h + r) continue;
       g.fillStyle = '#e2b17c33'; g.beginPath(); g.arc(sx, sy, r + 5, 0, Math.PI * 2); g.fill(); // soft halo so marks read at any zoom
+      const icon = find.mob && iconFor(find.path); // a creature shows as itself, so a volf and a saiga are told apart at a glance
+      if (icon) { const size = Math.max(24, Math.min(48, TILE * state.zoom)); g.imageSmoothingEnabled = false; g.drawImage(icon, sx - size / 2, sy - size / 2, size, size); continue; }
       g.lineWidth = 2; g.strokeStyle = '#1a0f14'; g.fillStyle = '#e2b17c';
       g.beginPath();
       if (s.kind === 2) g.rect(sx - r * 0.8, sy - r * 0.8, r * 1.6, r * 1.6); else g.arc(sx, sy, r, 0, Math.PI * 2);
@@ -515,10 +529,8 @@
       if (d <= bd) { best = s; bd = d; }
     }
     if (!best) return false;
-    links = links || await fetch('../guide/map-links.json?v=' + index.revision.slice(0, 12)).then(r => r.json()).catch(() => ({}));
-    let path = find.path; // a creature variant ("angry" mire crawler) uses its parent's entry
-    while (!links[path] && path.startsWith('/mob/living/') && path.split('/').length > 4) path = path.slice(0, path.lastIndexOf('/'));
-    const entry = links[path], pop = $('mark-pop');
+    await loadLinks();
+    const entry = linkFor(find.path), pop = $('mark-pop');
     // where it comes from, in plain words: "mid tier general loot spawnerx3" reads "mid tier loot"
     const label = /horny|lewd/i.test(best.from) && !adultOn() ? '' : best.from.replace(/\s*(spawner|loot drop)(x\d+)?$/i, '').replace(/\bgeneral /i, '');
     const from = /^object$/i.test(label) ? '' : label; // "object spawner" says nothing
