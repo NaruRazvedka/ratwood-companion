@@ -3394,7 +3394,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/absolver",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 40.2,
+      "roleSlots": 1
     },
     {
       "id": "current-72fe3bfa211384",
@@ -4188,7 +4190,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/orthodoxist",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 40.1,
+      "roleSlots": 3
     },
     {
       "id": "current-172b4fb3dbf843",
@@ -4218,7 +4222,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/puritan",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 40.0,
+      "roleSlots": 1
     },
     {
       "id": "current-a942f58d56959c",
@@ -4731,7 +4737,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/adventurer",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 30.1,
+      "roleSlots": 20
     },
     {
       "id": "current-6271d8f19c2e36",
@@ -4787,7 +4795,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/assassin",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 30.6,
+      "roleSlots": 0
     },
     {
       "id": "current-f6933d834c25a5",
@@ -4838,7 +4848,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/bandit",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 31.3,
+      "roleSlots": 0
     },
     {
       "id": "current-d03b81378223d8",
@@ -4853,7 +4865,33 @@
       "requirements": [],
       "steps": [],
       "facts": [],
-      "related": [],
+      "related": [
+        "current-1f2c0f968c13cc",
+        "current-212855da88371d",
+        "current-8fa351e93352de",
+        "current-b029999a40e712",
+        "current-38a2989406a88c",
+        "current-97dae3bf49c96e",
+        "current-660e6002a1b204",
+        "current-23efce9799e944",
+        "current-9ac12e97046462",
+        "current-f143443e4efc9f",
+        "current-b02b3493d0f44a",
+        "current-705abb61a5d346",
+        "current-4b197bdba70685",
+        "current-9c971eba00b9f5",
+        "current-12f99ecf5c3003",
+        "current-dcf2cbe86b87b8",
+        "current-5d6b4e1c97f471",
+        "current-0961839d087cd1",
+        "current-1fc2c33e7e4a0b",
+        "current-833eda65427294",
+        "current-9da0e577d77f9e",
+        "current-7c7a92ee591aa0",
+        "current-6bf9677d0bd3ce",
+        "current-f0f7ac6a44211f",
+        "current-c17010d290d016"
+      ],
       "sources": [
         {
           "title": "Ratwood 2.0 source",
@@ -4864,7 +4902,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/pilgrim",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 30.2,
+      "roleSlots": 40
     },
     {
       "id": "current-768874a1901cf5",
@@ -5520,7 +5560,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/gnoll",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 30.5,
+      "roleSlots": 0
     },
     {
       "id": "current-d358f326da91d2",
@@ -20863,7 +20905,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/adventurer/courtagent",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 30.3,
+      "roleSlots": 2
     },
     {
       "id": "current-a10d0108c378f2",
@@ -24475,7 +24519,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/villager",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 30.0,
+      "roleSlots": 75
     },
     {
       "id": "current-4aa33b8224695e",
@@ -24551,7 +24597,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/wretch",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 30.4,
+      "roleSlots": 9
     },
     {
       "id": "current-0a92d7c1f6c86c",
@@ -24580,7 +24628,13 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/tribalchieftain",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 36.0,
+      "roleSlots": 1,
+      "roleOffMaps": [
+        "Rotwood Vale",
+        "Rockhill"
+      ]
     },
     {
       "id": "current-28cce14d95ace3",
@@ -24748,7 +24802,13 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/tribalguard",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 37.0,
+      "roleSlots": 4,
+      "roleOffMaps": [
+        "Rotwood Vale",
+        "Rockhill"
+      ]
     },
     {
       "id": "current-76f7d5f9a310f3",
@@ -25233,7 +25293,13 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/tribalrabble",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 39.0,
+      "roleSlots": 5,
+      "roleOffMaps": [
+        "Rotwood Vale",
+        "Rockhill"
+      ]
     },
     {
       "id": "current-dd76a97eb0b355",
@@ -25420,7 +25486,13 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/tribalshaman",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 36.5,
+      "roleSlots": 1,
+      "roleOffMaps": [
+        "Rotwood Vale",
+        "Rockhill"
+      ]
     },
     {
       "id": "current-505248bb8f1731",
@@ -25582,7 +25654,13 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/tribalvillager",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 38.0,
+      "roleSlots": 6,
+      "roleOffMaps": [
+        "Rotwood Vale",
+        "Rockhill"
+      ]
     },
     {
       "id": "current-03812436461a12",
@@ -25646,7 +25724,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/druid",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 13.1,
+      "roleSlots": 4
     },
     {
       "id": "current-5354ecdb9198fc",
@@ -25867,7 +25947,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/keeper",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 14.1,
+      "roleSlots": 2
     },
     {
       "id": "current-7ca9c307b5f5b1",
@@ -26053,7 +26135,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/martyr",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 11.0,
+      "roleSlots": 1
     },
     {
       "id": "current-cc6988c9d43268",
@@ -26282,7 +26366,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/monk",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 13.0,
+      "roleSlots": 6
     },
     {
       "id": "current-26104f9acba993",
@@ -26439,7 +26525,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/priest",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 10.0,
+      "roleSlots": 1
     },
     {
       "id": "current-fba879f72ae123",
@@ -26713,7 +26801,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/templar",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 12.0,
+      "roleSlots": 4
     },
     {
       "id": "current-3cf28579ffdfd4",
@@ -26974,7 +27064,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/apothecary",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 6.1,
+      "roleSlots": 2
     },
     {
       "id": "current-04e216d01bac5f",
@@ -27082,7 +27174,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/butler",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 7.1,
+      "roleSlots": 1
     },
     {
       "id": "current-28bd63fdf06894",
@@ -27467,7 +27561,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/chaplain",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 7.3,
+      "roleSlots": 1
     },
     {
       "id": "current-78b99061a67b04",
@@ -27574,7 +27670,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/councillor",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 4.2,
+      "roleSlots": 3
     },
     {
       "id": "current-4123581147c400",
@@ -27820,7 +27918,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/jester",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 7.0,
+      "roleSlots": 1
     },
     {
       "id": "current-55560ac484eca7",
@@ -27860,7 +27960,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/wapprentice",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 5.1,
+      "roleSlots": 4
     },
     {
       "id": "current-6129e4608d8697",
@@ -28160,7 +28262,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/magician",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 5.0,
+      "roleSlots": 1
     },
     {
       "id": "current-26c5ad4b1f6f97",
@@ -28358,7 +28462,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/physician",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 6.0,
+      "roleSlots": 1
     },
     {
       "id": "current-a3bac4283055d0",
@@ -28481,7 +28587,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/servant",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 7.2,
+      "roleSlots": 6
     },
     {
       "id": "current-01bbef0b4049f9",
@@ -28846,7 +28954,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/dungeoneer",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.8,
+      "roleSlots": 1
     },
     {
       "id": "current-85574189b7141b",
@@ -28990,7 +29100,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/knight",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.1,
+      "roleSlots": 2
     },
     {
       "id": "current-9f32cc9c2dada7",
@@ -29788,7 +29900,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/manorguard",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.4,
+      "roleSlots": 8
     },
     {
       "id": "current-3f55b2e626d67f",
@@ -30166,7 +30280,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/baron_retainer",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.35,
+      "roleSlots": 1
     },
     {
       "id": "current-1fb45a78fe0c1b",
@@ -30537,7 +30653,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/rookie",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.2,
+      "roleSlots": 1
     },
     {
       "id": "current-b9a4edfc7143ca",
@@ -30810,7 +30928,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/sergeant",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.3,
+      "roleSlots": 1
     },
     {
       "id": "current-ea4ae7244349cb",
@@ -31233,7 +31353,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/squire",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.2,
+      "roleSlots": 4
     },
     {
       "id": "current-69d899ea896ee9",
@@ -31629,6 +31751,7 @@
         }
       ],
       "related": [
+        "current-ff01f234dc1588",
         "current-da4c942c26de57",
         "current-62ff1640de500f"
       ],
@@ -31642,7 +31765,12 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/guardsman",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.7,
+      "roleSlots": 4,
+      "roleOffMaps": [
+        "Rotwood Vale"
+      ]
     },
     {
       "id": "current-ff01f234dc1588",
@@ -31809,7 +31937,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/vanguard",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.7,
+      "roleSlots": 4
     },
     {
       "id": "current-460e737cdd112a",
@@ -32123,7 +32253,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/veteran",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.9,
+      "roleSlots": 1
     },
     {
       "id": "current-18d528168960a5",
@@ -32965,7 +33097,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/warden",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.7,
+      "roleSlots": 6
     },
     {
       "id": "current-14c2414db85293",
@@ -33328,7 +33462,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/wardenmaster",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 9.0,
+      "roleSlots": 1
     },
     {
       "id": "current-058b3a15cb6295",
@@ -33565,7 +33701,12 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/watchcaptain",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.6,
+      "roleSlots": 1,
+      "roleOffMaps": [
+        "Rotwood Vale"
+      ]
     },
     {
       "id": "current-71329187a46c6c",
@@ -38107,7 +38248,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/mercenary",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 31.0,
+      "roleSlots": 8
     },
     {
       "id": "current-7017d59ecd6403",
@@ -38153,7 +38296,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/marshal",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 4.0,
+      "roleSlots": 1
     },
     {
       "id": "current-be265ea02420fc",
@@ -38362,7 +38507,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/baron",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 4.1,
+      "roleSlots": 1
     },
     {
       "id": "current-1e951360b8d6b7",
@@ -38576,7 +38723,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/captain",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.0,
+      "roleSlots": 1
     },
     {
       "id": "current-8f55ba9ac20ddd",
@@ -38822,7 +38971,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/clerk",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 3.1,
+      "roleSlots": 1
     },
     {
       "id": "current-081ea3995b10e2",
@@ -38935,7 +39086,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/lady",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 1.1,
+      "roleSlots": 0
     },
     {
       "id": "current-2fa476481cb948",
@@ -39267,7 +39420,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/exlady",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 1.1,
+      "roleSlots": 0
     },
     {
       "id": "current-f5ec2f6110c368",
@@ -39369,7 +39524,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/hand",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 2.0,
+      "roleSlots": 1
     },
     {
       "id": "current-5148c1797f96ff",
@@ -39838,7 +39995,10 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/lord",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 1.0,
+      "roleSlots": 1,
+      "roleTitle": "Duke"
     },
     {
       "id": "current-1c78ea7db49787",
@@ -40481,7 +40641,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/prince",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 1.2,
+      "roleSlots": 2
     },
     {
       "id": "current-1df8eac2d1c766",
@@ -40998,7 +41160,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/steward",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 3.0,
+      "roleSlots": 1
     },
     {
       "id": "current-37fc2542434426",
@@ -41111,6 +41275,9 @@
         }
       ],
       "related": [
+        "current-155bde8667daaa",
+        "current-61b994444ad149",
+        "current-e6c685bf11e37a",
         "current-82895a97d1b7bf"
       ],
       "sources": [
@@ -41123,7 +41290,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/suitor",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 1.3,
+      "roleSlots": 0
     },
     {
       "id": "current-155bde8667daaa",
@@ -41427,7 +41596,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/goblin",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 2.0,
+      "roleSlots": 0
     },
     {
       "id": "current-62a22eaac4b457",
@@ -41442,7 +41613,9 @@
       "requirements": [],
       "steps": [],
       "facts": [],
-      "related": [],
+      "related": [
+        "current-1a238ddbb9c71b"
+      ],
       "sources": [
         {
           "title": "Ratwood 2.0 source",
@@ -41453,7 +41626,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/greater_skeleton",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 2.0,
+      "roleSlots": 0
     },
     {
       "id": "current-1a238ddbb9c71b",
@@ -41566,7 +41741,13 @@
       "requirements": [],
       "steps": [],
       "facts": [],
-      "related": [],
+      "related": [
+        "current-a45b8d156ce151",
+        "current-54e51ec98790f6",
+        "current-3f12570db22859",
+        "current-80c2c0928733ca",
+        "current-fd3ac1a7bd5aff"
+      ],
       "sources": [
         {
           "title": "Ratwood 2.0 source",
@@ -41577,7 +41758,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/greater_skeleton/lich",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 2.0,
+      "roleSlots": 0
     },
     {
       "id": "current-a45b8d156ce151",
@@ -41733,7 +41916,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/tester",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 31.0,
+      "roleSlots": 0
     },
     {
       "id": "current-5cf8ddf7039d25",
@@ -41759,7 +41944,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/vampire_guard",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 2.0,
+      "roleSlots": 0
     },
     {
       "id": "current-6303669b3c5b54",
@@ -41785,7 +41972,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/vampire_servant",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 2.0,
+      "roleSlots": 0
     },
     {
       "id": "current-0aa1e27626f3f2",
@@ -41800,7 +41989,9 @@
       "requirements": [],
       "steps": [],
       "facts": [],
-      "related": [],
+      "related": [
+        "current-401c0ba18bc9e3"
+      ],
       "sources": [
         {
           "title": "Ratwood 2.0 source",
@@ -41811,7 +42002,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/vampire_spawn",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 2.0,
+      "roleSlots": 0
     },
     {
       "id": "current-401c0ba18bc9e3",
@@ -41964,7 +42157,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/nightmaiden",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 27.3,
+      "roleSlots": 5
     },
     {
       "id": "current-1313357fef8776",
@@ -42425,7 +42620,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/beggar",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 33.0,
+      "roleSlots": 0
     },
     {
       "id": "current-811b77505a10ac",
@@ -42465,7 +42662,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/cook",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 27.0,
+      "roleSlots": 1
     },
     {
       "id": "current-fefeb39e067206",
@@ -42582,7 +42781,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/knavewench",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 27.2,
+      "roleSlots": 4
     },
     {
       "id": "current-6558e82589cc0c",
@@ -42728,7 +42929,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/lunatic",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 35.3,
+      "roleSlots": 1
     },
     {
       "id": "current-6dc5eb6c2ba76f",
@@ -42825,7 +43028,23 @@
       "requirements": [],
       "steps": [],
       "facts": [],
-      "related": [],
+      "related": [
+        "current-4e24d8517b1d12",
+        "current-18778f91d8a3ce",
+        "current-bdf472791b9eed",
+        "current-b7ea6b54108937",
+        "current-1a4350aaca85b8",
+        "current-9ba7616c2b6c09",
+        "current-7d2c2b53c148ed",
+        "current-91301f523eb925",
+        "current-90823dab3f086d",
+        "current-c494592e9937ff",
+        "current-090d103cb5eca8",
+        "current-380db704a91f63",
+        "current-23379d578db25f",
+        "current-b8f86b718ab2d5",
+        "current-faabb65a26b72e"
+      ],
       "sources": [
         {
           "title": "Ratwood 2.0 source",
@@ -42836,7 +43055,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/prisonerr",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 35.0,
+      "roleSlots": 4
     },
     {
       "id": "current-4e24d8517b1d12",
@@ -43262,7 +43483,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/rockhillslave",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 29.1,
+      "roleSlots": 4
     },
     {
       "id": "current-94fcaa9395bc40",
@@ -43558,7 +43781,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/farmer",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 24.0,
+      "roleSlots": 5
     },
     {
       "id": "current-fd0ef0b896e3d9",
@@ -44439,7 +44664,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/archivist",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 18.0,
+      "roleSlots": 1
     },
     {
       "id": "current-4e2d82a81b5800",
@@ -44612,7 +44839,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/barkeep",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 26.0,
+      "roleSlots": 1
     },
     {
       "id": "current-9de2140b951cad",
@@ -44754,7 +44983,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/crier",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 18.1,
+      "roleSlots": 1
     },
     {
       "id": "current-6ea0fce51821ca",
@@ -44886,7 +45117,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/guildmaster",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 19.1,
+      "roleSlots": 1
     },
     {
       "id": "current-83fe6c87582b3a",
@@ -45043,7 +45276,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/guildsman",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 19.2,
+      "roleSlots": 4
     },
     {
       "id": "current-2d83968cde75d2",
@@ -45388,7 +45623,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/merchant",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 17.0,
+      "roleSlots": 1
     },
     {
       "id": "current-1e050be9a1af86",
@@ -45539,7 +45776,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/niteman",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 27.1,
+      "roleSlots": 1
     },
     {
       "id": "current-3d1faa6f17c543",
@@ -45680,7 +45919,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/slaver",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 29.0,
+      "roleSlots": 1
     },
     {
       "id": "current-cc61ace3eed8b1",
@@ -45811,7 +46052,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/tailor",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 19.3,
+      "roleSlots": 1
     },
     {
       "id": "current-723072add00c56",
@@ -45912,7 +46155,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/churchling",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 14.0,
+      "roleSlots": 4
     },
     {
       "id": "current-5cc43bd7b96bc0",
@@ -46110,7 +46355,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/orphan",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 34.0,
+      "roleSlots": 12
     },
     {
       "id": "current-ba0988bb12a9b5",
@@ -46138,7 +46385,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/shophand",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 17.1,
+      "roleSlots": 1
     },
     {
       "id": "current-2357ea802bb700",
@@ -46259,7 +46508,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/gapprentice",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 19.4,
+      "roleSlots": 2
     },
     {
       "id": "current-326ea8c0456496",
@@ -60177,7 +60428,9 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/adventurer/courtslave",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 30.3,
+      "roleSlots": 3
     },
     {
       "id": "current-ac8718b40164dc",
@@ -60303,7 +60556,13 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/dtchaplain",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 7.3,
+      "roleSlots": 1,
+      "roleOffMaps": [
+        "Rotwood Vale",
+        "Rockhill"
+      ]
     },
     {
       "id": "current-2e1383ef0f98f0",
@@ -60410,7 +60669,12 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/slave",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 7.2,
+      "roleSlots": 0,
+      "roleOffMaps": [
+        "Rockhill"
+      ]
     },
     {
       "id": "current-4b664af7063d4d",
@@ -60669,7 +60933,13 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/azeb",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.7,
+      "roleSlots": 8,
+      "roleOffMaps": [
+        "Rotwood Vale",
+        "Rockhill"
+      ]
     },
     {
       "id": "current-3b6196db63fe6c",
@@ -61027,7 +61297,13 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/azebagha",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.3,
+      "roleSlots": 1,
+      "roleOffMaps": [
+        "Rotwood Vale",
+        "Rockhill"
+      ]
     },
     {
       "id": "current-411621d6487357",
@@ -61195,7 +61471,13 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/cataphract",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.1,
+      "roleSlots": 3,
+      "roleOffMaps": [
+        "Rotwood Vale",
+        "Rockhill"
+      ]
     },
     {
       "id": "current-1ea2500211a075",
@@ -61752,7 +62034,13 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/janissary",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.4,
+      "roleSlots": 7,
+      "roleOffMaps": [
+        "Rotwood Vale",
+        "Rockhill"
+      ]
     },
     {
       "id": "current-a2fcd955277242",
@@ -62030,7 +62318,13 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/janissarysergeant",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.3,
+      "roleSlots": 1,
+      "roleOffMaps": [
+        "Rotwood Vale",
+        "Rockhill"
+      ]
     },
     {
       "id": "current-c2121a045b8b78",
@@ -62206,7 +62500,13 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/slavemaster",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 8.8,
+      "roleSlots": 1,
+      "roleOffMaps": [
+        "Rotwood Vale",
+        "Rockhill"
+      ]
     },
     {
       "id": "current-5ca18ca7e69676",
@@ -62332,7 +62632,13 @@
       "sourceRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
       "sourceType": "/datum/job/roguetown/headslave",
       "gaps": [],
-      "publicContent": true
+      "publicContent": true,
+      "roleOrder": 7.1,
+      "roleSlots": 1,
+      "roleOffMaps": [
+        "Rotwood Vale",
+        "Rockhill"
+      ]
     },
     {
       "id": "current-223ae584761d38",
@@ -182165,6 +182471,14 @@
     }
   ],
   "excludedFiles": [
+    {
+      "path": "_maps/map_files/dun_world/map_adjustment_dunworld.dm",
+      "reason": "Not included by the pinned roguetown.dme."
+    },
+    {
+      "path": "_maps/map_files/rockhill/map_adjustment_rockhill.dm",
+      "reason": "Not included by the pinned roguetown.dme."
+    },
     {
       "path": "modular/Neu_Food/code/recipes/cooking_recipes_base.dm",
       "reason": "Not included by the pinned roguetown.dme."

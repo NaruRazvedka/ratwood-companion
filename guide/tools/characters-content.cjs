@@ -98,6 +98,21 @@ const NOTES={
   'quirk/deadnose':'You do not smell rot or the sewers, so they do not bother you.',
   'quirk/disgracednoble':'You were once noble; people who look closely can tell your family is disgraced.'
 };
+// The game's class-select screen: roles in display order, split before these titles (SetChoices in preferences.dm).
+const ROLE_GROUPS=[['Royalty',''],['Manor workers','Court Magician'],['Garrison','Knight Captain'],['Church','Bishop'],['Merchants','Merchant'],['Citizens','Archivist'],['Foreigners','Towner']];
+const VILLAINS=['Bandit','Wretch','Gnoll','Assassin','Cultist']; // GLOB.villain_positions: picked as antagonists, not on that screen
+function roleGroups(topics){
+  const byId=new Map(topics.map(t=>[t.id,t])),maps=Math.max(0,...topics.map(t=>t.roleOffMaps?.length||0));
+  const jobs=topics.filter(t=>t.roleOrder!==undefined&&t.roleSlots>0&&!(maps&&t.roleOffMaps?.length===maps)).sort((a,b)=>a.roleOrder-b.roleOrder||a.title.localeCompare(b.title));
+  const groups=[...ROLE_GROUPS.map(([name])=>({name,roles:[]})),{name:'Antagonists',roles:[]}];let at=0;
+  for(const t of jobs){
+    const name=t.aliases?.[0]||t.title.replace(/ \(role\)$/,'');
+    const split=ROLE_GROUPS.findIndex(([,first],i)=>i>at&&first===name);if(split>0)at=split; // a missing split role must not merge the groups after it
+    const specialties=(t.related||[]).map(id=>byId.get(id)).filter(s=>s&&/^\/datum\/advclass\//.test(s.sourceType||'')).map(s=>({id:s.id,title:s.title.replace(/ \(specialty\)$/,'')}));
+    (VILLAINS.includes(name)?groups.at(-1):groups[at]).roles.push({id:t.id,title:t.roleTitle||name,specialties,...(t.roleOffMaps?{notOn:t.roleOffMaps}:{})});
+  }
+  return groups.filter(g=>g.roles.length);
+}
 function apply(data,statpacks){
   const titles=new Set(data.topics.map(t=>t.title));
   for(const t of data.topics){
@@ -122,7 +137,8 @@ function apply(data,statpacks){
       sheet:{group:p.group,stats:Object.fromEntries(STATS.map(s=>[s,p.stats[s]===undefined?'':Array.isArray(p.stats[s])?`${p.stats[s][0]}…+${p.stats[s][1]}`:(p.stats[s]>0?'+':'−')+Math.abs(p.stats[s])]))},
       sources:[{title:'Ratwood 2.0 source',url:`https://github.com/Rotwood-Vale/Ratwood-2.0/blob/${statpacks.revision}/${p.source}#L${p.line}`}]});
   }
+  data.roleGroups=roleGroups(data.topics);
   for(const c of ['Vices','Virtues','Quirks','Statpacks'])if(!data.categories.includes(c))data.categories.push(c);
   return data;
 }
-module.exports={apply,NOTES,REVIEWED};
+module.exports={apply,NOTES,REVIEWED,roleGroups};
