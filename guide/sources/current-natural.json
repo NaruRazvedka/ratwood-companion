@@ -1,4 +1,4001 @@
 {
+ "/obj/item/azure_lipstick": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2337"
+  }
+ ],
+ "/obj/item/azure_lipstick/black": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2352"
+  }
+ ],
+ "/obj/item/azure_lipstick/jade": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2342"
+  }
+ ],
+ "/obj/item/azure_lipstick/purple": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2347"
+  }
+ ],
+ "/obj/item/bedroll": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L199"
+  }
+ ],
+ "/obj/item/book/granter/trait/kazengunite_smith": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2527"
+  }
+ ],
+ "/obj/item/book/rogue/bibble": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2263"
+  }
+ ],
+ "/obj/item/book/rogue/bibble/psy": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2267"
+  }
+ ],
+ "/obj/item/book/rogue/bibble/zizo": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2271"
+  }
+ ],
+ "/obj/item/book/rogue/swatchbook": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2399"
+  }
+ ],
+ "/obj/item/broom": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L139"
+  }
+ ],
+ "/obj/item/candle/yellow": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L149"
+  }
+ ],
+ "/obj/item/caparison": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2535"
+  }
+ ],
+ "/obj/item/caparison/astrata": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2543"
+  }
+ ],
+ "/obj/item/caparison/azure": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2551"
+  }
+ ],
+ "/obj/item/caparison/eora": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2547"
+  }
+ ],
+ "/obj/item/caparison/fogbeast": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2555"
+  }
+ ],
+ "/obj/item/caparison/fogbeast/azure": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2559"
+  }
+ ],
+ "/obj/item/caparison/psy": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2539"
+  }
+ ],
+ "/obj/item/catbell": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2203"
+  }
+ ],
+ "/obj/item/catbell/cow": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2207"
+  }
+ ],
+ "/obj/item/ccg_deck/starter/azuria": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L88"
+  }
+ ],
+ "/obj/item/ccg_deck/starter/enigma": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L92"
+  }
+ ],
+ "/obj/item/ccg_deck/starter/grenzelhoft": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L100"
+  }
+ ],
+ "/obj/item/ccg_deck/starter/gronn": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L108"
+  }
+ ],
+ "/obj/item/ccg_deck/starter/kazengun": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L112"
+  }
+ ],
+ "/obj/item/ccg_deck/starter/naledi": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L96"
+  }
+ ],
+ "/obj/item/ccg_deck/starter/raneshi": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L104"
+  }
+ ],
+ "/obj/item/chastity": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1007"
+  }
+ ],
+ "/obj/item/chastity/chastity_belt": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1043"
+  }
+ ],
+ "/obj/item/chastity/chastity_belt/anal": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1047"
+  }
+ ],
+ "/obj/item/chastity/chastity_belt/spiked": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1051"
+  }
+ ],
+ "/obj/item/chastity/chastity_belt/spiked_anal": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1055"
+  }
+ ],
+ "/obj/item/chastity/chastity_cage": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1011"
+  }
+ ],
+ "/obj/item/chastity/chastity_cage/anal": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1015"
+  }
+ ],
+ "/obj/item/chastity/chastity_cage/flat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1027"
+  }
+ ],
+ "/obj/item/chastity/chastity_cage/flat/anal": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1031"
+  }
+ ],
+ "/obj/item/chastity/chastity_cage/flat/spiked": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1035"
+  }
+ ],
+ "/obj/item/chastity/chastity_cage/flat/spiked_anal": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1039"
+  }
+ ],
+ "/obj/item/chastity/chastity_cage/spiked": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1019"
+  }
+ ],
+ "/obj/item/chastity/chastity_cage/spiked_anal": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1023"
+  }
+ ],
+ "/obj/item/chastity/cursed": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1067"
+  }
+ ],
+ "/obj/item/chastity/intersex": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1059"
+  }
+ ],
+ "/obj/item/chastity/intersex/spiked": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1063"
+  }
+ ],
+ "/obj/item/chessboard_folded": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L84"
+  }
+ ],
+ "/obj/item/clothing/armor/gambeson/tailcoat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L837"
+  }
+ ],
+ "/obj/item/clothing/armor/leather/jacket/leathercoat/duelcoat": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1767"
+  }
+ ],
+ "/obj/item/clothing/cloak/absolutionistrobe/black": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2563"
+  }
+ ],
+ "/obj/item/clothing/cloak/abyssortabard": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1669"
+  }
+ ],
+ "/obj/item/clothing/cloak/apron": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1323"
+  }
+ ],
+ "/obj/item/clothing/cloak/apron/blacksmith": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1327"
+  }
+ ],
+ "/obj/item/clothing/cloak/apron/cook": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1335"
+  }
+ ],
+ "/obj/item/clothing/cloak/apron/maid": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1347"
+  }
+ ],
+ "/obj/item/clothing/cloak/apron/waist": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1331"
+  }
+ ],
+ "/obj/item/clothing/cloak/apron/waist/maid": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2567"
+  }
+ ],
+ "/obj/item/clothing/cloak/bandolier": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2571"
+  }
+ ],
+ "/obj/item/clothing/cloak/bandolier/inq": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2575"
+  }
+ ],
+ "/obj/item/clothing/cloak/battlenun": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1351"
+  }
+ ],
+ "/obj/item/clothing/cloak/bishop": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2579"
+  }
+ ],
+ "/obj/item/clothing/cloak/black_cloak": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1339"
+  }
+ ],
+ "/obj/item/clothing/cloak/cape": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L517"
+  }
+ ],
+ "/obj/item/clothing/cloak/cape/inquisitorgold": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2583"
+  }
+ ],
+ "/obj/item/clothing/cloak/cape/inquisitorsilver": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2587"
+  }
+ ],
+ "/obj/item/clothing/cloak/cleric/ravox": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L493"
+  }
+ ],
+ "/obj/item/clothing/cloak/cotehardie": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1272"
+  }
+ ],
+ "/obj/item/clothing/cloak/darkcloak": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1319"
+  }
+ ],
+ "/obj/item/clothing/cloak/darkcloak/bear": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L541"
+  }
+ ],
+ "/obj/item/clothing/cloak/darkcloak/bear/light": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L545"
+  }
+ ],
+ "/obj/item/clothing/cloak/desert": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2739"
+  }
+ ],
+ "/obj/item/clothing/cloak/duelistcape": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L525"
+  }
+ ],
+ "/obj/item/clothing/cloak/eastcloak1": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2070"
+  }
+ ],
+ "/obj/item/clothing/cloak/eastcloak2": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L553"
+  }
+ ],
+ "/obj/item/clothing/cloak/elven": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2743"
+  }
+ ],
+ "/obj/item/clothing/cloak/elven/short": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2747"
+  }
+ ],
+ "/obj/item/clothing/cloak/etrcape": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2591"
+  }
+ ],
+ "/obj/item/clothing/cloak/forrestercloak/snow": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1359"
+  }
+ ],
+ "/obj/item/clothing/cloak/half": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L521"
+  }
+ ],
+ "/obj/item/clothing/cloak/half/duelcape": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2595"
+  }
+ ],
+ "/obj/item/clothing/cloak/half/rider": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L529"
+  }
+ ],
+ "/obj/item/clothing/cloak/half/shadowcloak/spymaster": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2599"
+  }
+ ],
+ "/obj/item/clothing/cloak/hierophant": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2075"
+  }
+ ],
+ "/obj/item/clothing/cloak/kazengun": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2079"
+  }
+ ],
+ "/obj/item/clothing/cloak/lordcloak": [
+  {
+   "from": "loadout (10 triumphs), nobles only",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2134"
+  }
+ ],
+ "/obj/item/clothing/cloak/lordcloak/ladycloak": [
+  {
+   "from": "loadout (3 triumphs), nobles only",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1718"
+  }
+ ],
+ "/obj/item/clothing/cloak/poncho": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L588"
+  }
+ ],
+ "/obj/item/clothing/cloak/poncho/fancycoat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2603"
+  }
+ ],
+ "/obj/item/clothing/cloak/poncho/fancycoat/trimmed": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2607"
+  }
+ ],
+ "/obj/item/clothing/cloak/psydontabard": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1661"
+  }
+ ],
+ "/obj/item/clothing/cloak/raincloak": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L533"
+  }
+ ],
+ "/obj/item/clothing/cloak/raincloak/furcloak": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L537"
+  }
+ ],
+ "/obj/item/clothing/cloak/rangercloak": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2611"
+  }
+ ],
+ "/obj/item/clothing/cloak/reformtabard": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1665"
+  }
+ ],
+ "/obj/item/clothing/cloak/rosa": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2615"
+  }
+ ],
+ "/obj/item/clothing/cloak/rosa/two": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2619"
+  }
+ ],
+ "/obj/item/clothing/cloak/sash": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2623"
+  }
+ ],
+ "/obj/item/clothing/cloak/sash/dupatta": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2627"
+  }
+ ],
+ "/obj/item/clothing/cloak/scaledcloak": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2631"
+  }
+ ],
+ "/obj/item/clothing/cloak/scarf": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2751"
+  }
+ ],
+ "/obj/item/clothing/cloak/scout": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2635"
+  }
+ ],
+ "/obj/item/clothing/cloak/sheriff": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2639"
+  }
+ ],
+ "/obj/item/clothing/cloak/sleevedtabard": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2643"
+  }
+ ],
+ "/obj/item/clothing/cloak/stabard": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L509"
+  }
+ ],
+ "/obj/item/clothing/cloak/stabard/guardhood": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L592"
+  }
+ ],
+ "/obj/item/clothing/cloak/stabard/surcoat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L513"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L465"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/psydontabard/black": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2647"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/psydontabard/white": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2651"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/psydontabard/white/alt": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2655"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/stabard/crusader": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2659"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/stabard/crusader/astrata": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2663"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/stabard/crusader/bsteel": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2667"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/stabard/crusader/heavy": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2671"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/stabard/crusader/see": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2687"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/stabard/crusader/t": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2675"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/stabard/crusader/t/astrata": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2679"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/stabard/crusader/t/see": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2683"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/stabard/surcoat/short": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2691"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/toga": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2695"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/toga/alt": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2699"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/toga/dress": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2703"
+  }
+ ],
+ "/obj/item/clothing/cloak/tabard/toga/dress/alt": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2707"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/abyssor": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L497"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/astrata": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L469"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/astratan": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1636"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/astratancleric": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2711"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/astratancleric/grey": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2715"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/dendor": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L477"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/eora": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L485"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/eoran": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1653"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/eoran/alt": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2719"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/malum": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L481"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/malumite": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1641"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/necra": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L501"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/necran": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1645"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/necrancleric": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2723"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/noc": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L473"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/pestra": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L489"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/pestran": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1649"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/psydon": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L505"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/ravox": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1683"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/ravoxcleric": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2727"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/see_alt": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2731"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/seecleric": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2735"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/undivided": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1673"
+  }
+ ],
+ "/obj/item/clothing/cloak/templar/xylixian": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1657"
+  }
+ ],
+ "/obj/item/clothing/cloak/thief_cloak": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L557"
+  }
+ ],
+ "/obj/item/clothing/cloak/tribal": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1343"
+  }
+ ],
+ "/obj/item/clothing/cloak/undivided": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1678"
+  }
+ ],
+ "/obj/item/clothing/cloak/volfmantle": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L549"
+  }
+ ],
+ "/obj/item/clothing/cloak/volfmantle/shoulderpad": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1371"
+  }
+ ],
+ "/obj/item/clothing/cloak/volfmantle/shoulderpad/leather": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1375"
+  }
+ ],
+ "/obj/item/clothing/cloak/volfmantle/shoulderpad/lightleather": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1379"
+  }
+ ],
+ "/obj/item/clothing/cloak/wickercloak": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L561"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/angle/atgervi": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1960"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/angle/grenzelgloves": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1970"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/angle/gronnfur": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1832"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/bandages": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L939"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/bandages/pontifex": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1985"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/chain/gronn": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1817"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/eastgloves2": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1965"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/fingerless": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L935"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/fingerless/shadowgloves/spymaster": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2755"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/fingerless_leather": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L919"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/leather": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L931"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/otavan": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1980"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/plate/kote": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1975"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/rosa": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2759"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/rosa/eight": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2763"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/rosa/five": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2767"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/rosa/four": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2771"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/rosa/nine": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2775"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/rosa/seven": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2779"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/rosa/six": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2783"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/rosa/ten": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2787"
+  }
+ ],
+ "/obj/item/clothing/gloves/roguetown/rosa/three": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2791"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/antlerhood": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1441"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/antlers": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2795"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/archercap": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L336"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/articap": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L340"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/bardhat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L356"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/bucklehat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L388"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/caplessgrenzelhofthat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L456"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/chaperon": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1244"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/chaperon/greyscale": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1248"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/chaperon/noble": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1252"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/circlet": [
+  {
+   "from": "loadout (3 triumphs), nobles only",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1729"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/circlet/carvedgem/porcelain": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2799"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/courtphysician": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2803"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/courtphysician/female": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2807"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/dendormask": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1423"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/deserthood": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2811"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/doublehennin": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2815"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/duelhat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L392"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/duelhat/etrhat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2819"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/duelhat/etrusca": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2823"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/duelisthat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L360"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/durag": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2827"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/eaststrawhat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2831"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/elven_hat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2927"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/eoramask": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1437"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/explorerhat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2835"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/fancyhat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L364"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/flamboyant": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2839"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/flotsam": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2843"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/gasa": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2847"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/grenzelhofthat": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1933"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/hammerhold_hat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2931"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/hammerhold_hat/peasant": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2935"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/hatblu": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L372"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/hatfur": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L368"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/headband": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L380"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/headband/fur": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2851"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/helmet/leather/armorhood/advanced": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1943"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/helmet/leather/saiga": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1740"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/helmet/leather/shaman_hood": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1871"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/helmet/leather/volfhelm": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1735"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/helmet/tricorn": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L324"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/hscarf": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2855"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/jester": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1256"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/loadoutpapakha": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L460"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/longveil": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2859"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/maidband": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L328"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/maidhead": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2863"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/menacing/executioner": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2867"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/mentorhat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1449"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/mentorhat/decorative": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1453"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/necrahood": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1427"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/nightcap": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2871"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/nochood": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1419"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/nun": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L420"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/nun_hood": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2875"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/onhelm/tw_d_basic": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2879"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/onhelm/tw_d_horns": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2883"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/padded/briarthorns": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1445"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/papakha": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L424"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/puritan": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L384"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L396"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/abyssor": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1481"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/astrata": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1462"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/bishop": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2887"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/burgerhood": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2891"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/eorahood": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2895"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/hierophant": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1938"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/phys": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1431"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/pontifex": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1948"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/ravox": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2899"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/ravoxgorget": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1491"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/see": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2903"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/shalal": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L320"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/shalal/heavyhood": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L416"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/shalal/hijab": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L412"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/shalal/hijab/zyb": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1953"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/shroudblack": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L576"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/shroudscarlet": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L568"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/shroudwhite": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L584"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roningasa": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2907"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/sandogasa": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2911"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/scarf": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1293"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/smokingcap": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L376"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/spellcasterhat": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1922"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/stewardtophat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2915"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/strawhat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L344"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/tiyon": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2919"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/torioigasa": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2923"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/turban": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L404"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/turban/fancypurple": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L408"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/veiled": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L332"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/veiledhat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2939"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/witchhat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L348"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/witchhat/old": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L352"
+  }
+ ],
+ "/obj/item/clothing/mask/cigarette/pipe": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L991"
+  }
+ ],
+ "/obj/item/clothing/mask/cigarette/pipe/westman": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L995"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/blindfold": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1083"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/blindfold/fake": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1087"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/blindfold/psydon": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2943"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/duelmask": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L987"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/exoticsilkmask": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L975"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/exoticsilkmask/green": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L979"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/exoticsilkmask/red": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L983"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/eyepatch/fake": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2947"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/eyepatch/left/fake": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2951"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/facemask/ancient": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1602"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/facemask/xylixmask": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2955"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/facemask/yoruku_kitsune": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1306"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/facemask/yoruku_oni": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1310"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/faceveil": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2959"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/lordmask": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L971"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/lordmask/naledi": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1314"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/physician": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1302"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/physician/feld": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2963"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/physician/phys": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2967"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/ragmask": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L963"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/shepherd": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L967"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/shepherd/shadowmask/spymaster": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2971"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/skullmask": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1298"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/spectacles": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L927"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/spectacles/duelist/bronze": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L911"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/spectacles/golden": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L915"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/spectacles/sglasses": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2975"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/spectacles/thin": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2979"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/xylixmask": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1268"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/xylixmask/ceramic": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2983"
+  }
+ ],
+ "/obj/item/clothing/mask/rogue/xylixmask/weathered": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2987"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/collar/catbell": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2199"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/collar/cowbell": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2195"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/collar/feldcollar": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1285"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/collar/fur": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2991"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/collar/leather": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2191"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/collar/surgcollar": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1289"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/collar/woolen": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2096"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/cravat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2995"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/cursed_collar": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1003"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/fencerguard": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2087"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/gorget/forlorncollar": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1389"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/ornateamulet/noble": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1746"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1144"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/abyssor": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1160"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/abyssor/gronn": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1228"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/astrata": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1152"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/dendor": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1168"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/dendor/gronn": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1232"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/eora": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1188"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/inhumen": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1276"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/inhumen/ancient": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1192"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/inhumen/baotha": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1204"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/inhumen/baotha/gronn": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1224"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/inhumen/graggar": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1200"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/inhumen/graggar/gronn": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1212"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/inhumen/gronn": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1220"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/inhumen/matthios": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1196"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/inhumen/matthios/gronn": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1216"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/malum": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1184"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/naledi": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2092"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/necra": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1172"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/noc": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1156"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/pestra": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1176"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/ravox": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1180"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/reform": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1148"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/shell": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1756"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/shell/bracelet": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1751"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/ten": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1208"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/psicross/xylix": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1164"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/ruffle": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2999"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/skullamulet": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1281"
+  }
+ ],
+ "/obj/item/clothing/ring/band": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1236"
+  }
+ ],
+ "/obj/item/clothing/ring/band/bronze": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1240"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/anklets": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L637"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/armor/rumaclan": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2012"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/boots": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L597"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/boots/clothlinedanklets": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L629"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/boots/footwraps/hleather": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L654"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/boots/footwraps/padded": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L649"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/boots/furlinedanklets": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L633"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/boots/grenzelhoft": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1996"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/boots/hammerhold_boots": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3003"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/boots/leather/atgervi": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1991"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/boots/leather/reinforced/kazengun": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2001"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/boots/nobleboot": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L605"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/boots/otavan": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2006"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/courtphysician": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3007"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/courtphysician/female": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3011"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/gladiator": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L621"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/hammerhold_shoes": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3015"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/jester": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1264"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/ridingboots": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L625"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/rosa": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3019"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/rosa/eight": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3023"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/rosa/five": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3027"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/rosa/four": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3031"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/rosa/nine": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3035"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/rosa/seven": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3039"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/rosa/ten": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3043"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/rosa/three": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3047"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/sandals": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1384"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/sandals/toga_sandals": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L613"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/shalal": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2017"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/shortboots": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L617"
+  }
+ ],
+ "/obj/item/clothing/shoes/roguetown/simpleshoes": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L645"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/basiceast": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1414"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/basiceast/captainrobe": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1394"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/basiceast/captainrobe/decorative": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1398"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/basiceast/crafteast": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1410"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/basiceast/mentorsuit": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1402"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/basiceast/mentorsuit/decorative": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1406"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/brigandine/gronn": [
+  {
+   "from": "loadout (6 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1822"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/corset": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1867"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/gambeson": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1792"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1802"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/bikini": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1892"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/chargah": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1887"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/grenzelhoft": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1807"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/hierophant": [
+  {
+   "from": "loadout (6 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1837"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/otavan": [
+  {
+   "from": "loadout (6 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1882"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/pontifex": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1897"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/zyb": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1912"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/gambeson/light": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1797"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/kurche": [
+  {
+   "from": "loadout (6 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1852"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/leather/Huus_quyaq": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1847"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/leather/bikini": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1862"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/leather/cuirass": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1857"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/leather/heavy/atgervi": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1917"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/leather/heavy/coat/steppe": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1927"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/leather/heavy/coat/zyb": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1907"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/leather/heavy/gronn": [
+  {
+   "from": "loadout (6 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1842"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/leather/heavy/shepherd": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1787"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/leather/jacket/artijacket": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L708"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/leather/studded/psyaltrist": [
+  {
+   "from": "loadout (6 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1902"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/leather/vest": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L841"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/leather/vest/sailor": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L704"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/longcoat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L660"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/armor/workervest": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L757"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/coat/steward": [
+  {
+   "from": "loadout (3 triumphs), nobles only",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1876"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/courtphysician": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3051"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/courtphysician/female": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3055"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/desertbra": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3059"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L777"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/blue": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3063"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/etrdress": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3067"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/etrdress2": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3071"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/etrdress3": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3075"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/gen": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L773"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/gen/sexy": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L785"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/gen/strapless": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L789"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/gen/strapless/alt": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L793"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/gown": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L813"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/gown/fallgown": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L821"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/gown/summergown": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L817"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/gown/wintergown": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L825"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/green": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3079"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/maid": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L769"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/maid/servant": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L765"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/maidfancy": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3083"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/nightgown": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3087"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/noble": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L801"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/royal": [
+  {
+   "from": "loadout (3 triumphs), nobles only",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1706"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/royal/princess": [
+  {
+   "from": "loadout (3 triumphs), nobles only",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1700"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/saree": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3091"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/silkdress": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L781"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/silkdress/bishop": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3095"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/silkdress/steward": [
+  {
+   "from": "loadout (3 triumphs), nobles only",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1688"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/silkdress/weddingdress": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1724"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/silkydress": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L829"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/slit": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2113"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/tavern": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3099"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/thawb": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L736"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/thawb/gold": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L740"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/velvet": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L805"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/dress/winterdress_light": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L809"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/elven": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3223"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/elven/coat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3227"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/elven/coat/alt": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3231"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/exoticsilkbra": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L716"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/exoticsilkbra/green": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L720"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/exoticsilkbra/red": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L724"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/explorer": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3103"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/fancyjacket": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3107"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/fancyjacket/triumph_padded": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3111"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/freifechter": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1777"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/freifechter/shepherd": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1782"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/hammerhold": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3235"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/hammerhold/coat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3239"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/haori": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3115"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/jester": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1260"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/kamishimo": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3119"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/kazengun_jacket": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3123"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/kimono": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3127"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/kimono2": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3131"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L664"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/abyssor": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1477"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/abyssor_leader": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3135"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/abyssor_painter": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3139"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/abyssor_painter_sea": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3143"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/astrata": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1458"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/bared": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3147"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/bisht": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L728"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/bisht/purple": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L732"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/dendor": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1472"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/eora": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1496"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/eora/resprite": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3151"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/eora/resprite/pink": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3155"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/feld": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L680"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/hag": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3159"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/hierophant": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2103"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/leopard": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3163"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/leopard/alt": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3167"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/merchant": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L672"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/necra": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1486"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/noc": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1467"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/nun": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L845"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/nun_dress": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3171"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/phys": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L676"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/pointfex": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2108"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/ravox": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3175"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/see": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3179"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/seecleric": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3183"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/spellcasterrobe": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2117"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/tabardblack": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L572"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/tabardscarlet": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L564"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/robe/tabardwhite": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L580"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/shortshirt": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L692"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/silkbra": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3187"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/tribalrag": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L749"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/tunic": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L753"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/tunic/noblecoat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L833"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/tunic/rosa": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3191"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/tunic/rosa/five": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3195"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/tunic/rosa/four": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3199"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/tunic/rosa/six": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3203"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/tunic/rosa/three": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3207"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/tunic/rosacoat": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3211"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/tunic/rosacoat/four": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3215"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/tunic/rosacoat/two": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3219"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/tunic/silktunic": [
+  {
+   "from": "loadout (3 triumphs), nobles only",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1694"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/undershirt/black": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L688"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/undershirt/eastshirt1": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L849"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/undershirt/eastshirt2": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L853"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/undershirt/etrdoublet": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3243"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/undershirt/formal": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L761"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/undershirt/lowcut": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L745"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/undershirt/priest": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L712"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/undershirt/puritan": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L684"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/undershirt/sailor": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L696"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/undershirt/sailor/colored": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L700"
+  }
+ ],
+ "/obj/item/clothing/suit/roguetown/shirt/yoroihitatare": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3247"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/chainlegs/kilt/ancient": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1607"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/heavy_leather_pants/eastpants1": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2028"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/heavy_leather_pants/eastpants2": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2033"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/heavy_leather_pants/grenzelpants": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2038"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/heavy_leather_pants/kazengun": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2053"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/heavy_leather_pants/otavan": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2043"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/heavy_leather_pants/otavan/generic": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2048"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/heavy_leather_pants/shorts": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L885"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/loincloth": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L857"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/loincloth/deprived": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3251"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/sirwal": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L897"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/skirt": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L893"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/skirt/courtphysician": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3255"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/skirt/desert": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3259"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/skirt/formal": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3263"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/skirt/short": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3267"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/splintlegs/iron/gronn": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1812"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/thong": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L901"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/tights/black": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L861"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/tights/dhoti": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3271"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/tights/hose": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3275"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/tights/sailor": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L889"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/trou": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L877"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/trou/formal": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L873"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/trou/formal/shorts": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L869"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/trou/leather": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L881"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/trou/leather/atgervi": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2023"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/trou/leather/gronn": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1827"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/trou/leather/pontifex": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2058"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/trou/leather/pontifex/zyb": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2063"
+  }
+ ],
+ "/obj/item/clothing/under/roguetown/trou/leathertights": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L865"
+  }
+ ],
+ "/obj/item/clothing/wrists/roguetown/allwrappings": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L923"
+  }
+ ],
+ "/obj/item/clothing/wrists/roguetown/royalsleeves": [
+  {
+   "from": "loadout (3 triumphs), nobles only",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1712"
+  }
+ ],
+ "/obj/item/clothing/wrists/roguetown/wrappings": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L906"
+  }
+ ],
+ "/obj/item/cooking/pan/decrepit": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L257"
+  }
+ ],
+ "/obj/item/cooking/platter/decrepit": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L267"
+  }
+ ],
+ "/obj/item/dildo/copper": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1079"
+  }
+ ],
+ "/obj/item/dildo/iron": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1075"
+  }
+ ],
+ "/obj/item/dildo/wood": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1071"
+  }
+ ],
+ "/obj/item/flint": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L179"
+  }
+ ],
+ "/obj/item/flowercrown/calendula": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L448"
+  }
+ ],
+ "/obj/item/flowercrown/manabloom": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L452"
+  }
+ ],
+ "/obj/item/flowercrown/matricaria": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L444"
+  }
+ ],
+ "/obj/item/flowercrown/rosa": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L428"
+  }
+ ],
+ "/obj/item/flowercrown/rosa/dyecrown": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L436"
+  }
+ ],
+ "/obj/item/flowercrown/rosa/thorns": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L432"
+  }
+ ],
+ "/obj/item/flowercrown/salvia": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L440"
+  }
+ ],
  "/obj/item/grown/log/tree": [
   {
    "from": "ancient log",
@@ -195,11 +4192,74 @@
    "source": "code/game/objects/structures/roguetown/rogueflora.dm#L724"
   }
  ],
+ "/obj/item/hair_dye_cream": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2357"
+  }
+ ],
+ "/obj/item/handmirror": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L128"
+  }
+ ],
+ "/obj/item/kitchen/fork/decrepit": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L292"
+  }
+ ],
+ "/obj/item/kitchen/spoon/decrepit": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L287"
+  }
+ ],
+ "/obj/item/leash": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2211"
+  }
+ ],
+ "/obj/item/leash/chain": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2219"
+  }
+ ],
+ "/obj/item/leash/leather": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2215"
+  }
+ ],
  "/obj/item/magic/elemental/mote": [
   {
    "from": "elementalmote vein",
    "how": "Mined from",
    "source": "modular_deserttown/desertwalls.dm#L149"
+  }
+ ],
+ "/obj/item/natural/bundle/cloth/bandage/full": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L189"
+  }
+ ],
+ "/obj/item/natural/feather": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L999"
   }
  ],
  "/obj/item/natural/fibers": [
@@ -379,6 +4439,13 @@
    "source": "code/game/objects/structures/roguetown/rogueflora.dm#L724"
   }
  ],
+ "/obj/item/natural/saddle": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2389"
+  }
+ ],
  "/obj/item/natural/stone": [
   {
    "from": "any rock wall",
@@ -428,6 +4495,304 @@
    "source": "code/game/objects/structures/roguetown/rogueflora.dm#L724"
   }
  ],
+ "/obj/item/natural/worms/leech": [
+  {
+   "from": "mud",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L97"
+  }
+ ],
+ "/obj/item/needle/thorn": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L184"
+  }
+ ],
+ "/obj/item/paper/scroll/custom": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L124"
+  }
+ ],
+ "/obj/item/perfume/cherry": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2282"
+  }
+ ],
+ "/obj/item/perfume/cinnamon": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2317"
+  }
+ ],
+ "/obj/item/perfume/frankincense": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2322"
+  }
+ ],
+ "/obj/item/perfume/jasmine": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2292"
+  }
+ ],
+ "/obj/item/perfume/lavender": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2277"
+  }
+ ],
+ "/obj/item/perfume/mint": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2297"
+  }
+ ],
+ "/obj/item/perfume/myrrh": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2332"
+  }
+ ],
+ "/obj/item/perfume/pear": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2307"
+  }
+ ],
+ "/obj/item/perfume/rose": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2287"
+  }
+ ],
+ "/obj/item/perfume/sandalwood": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2327"
+  }
+ ],
+ "/obj/item/perfume/strawberry": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2312"
+  }
+ ],
+ "/obj/item/perfume/vanilla": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2302"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/angler": [
+  {
+   "from": "the coast",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L38"
+  },
+  {
+   "from": "the deep sea",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L67"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/bass": [
+  {
+   "from": "the coast",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L38"
+  },
+  {
+   "from": "the deep sea",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L67"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/carp": [
+  {
+   "from": "fresh water",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L16"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/clam": [
+  {
+   "from": "the coast",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L38"
+  },
+  {
+   "from": "the deep sea",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L67"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/clownfish": [
+  {
+   "from": "the coast",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L38"
+  },
+  {
+   "from": "the deep sea",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L67"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/cod": [
+  {
+   "from": "the coast",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L38"
+  },
+  {
+   "from": "the deep sea",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L67"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/crab": [
+  {
+   "from": "a baited fishing cage",
+   "how": "Caught in",
+   "source": "code/__HELPERS/fishing_hunting.dm#L110"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/creepy_eel": [
+  {
+   "from": "the coast",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L38"
+  },
+  {
+   "from": "the deep sea",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L67"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/creepy_shark": [
+  {
+   "from": "the coast",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L38"
+  },
+  {
+   "from": "the deep sea",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L67"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/creepy_squid": [
+  {
+   "from": "the coast",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L38"
+  },
+  {
+   "from": "the deep sea",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L67"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/eel": [
+  {
+   "from": "fresh water",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L16"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/lobster": [
+  {
+   "from": "a baited fishing cage",
+   "how": "Caught in",
+   "source": "code/__HELPERS/fishing_hunting.dm#L110"
+  },
+  {
+   "from": "the coast",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L38"
+  },
+  {
+   "from": "the deep sea",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L67"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/mudskipper": [
+  {
+   "from": "mud",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L97"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/oyster": [
+  {
+   "from": "a baited fishing cage",
+   "how": "Caught in",
+   "source": "code/__HELPERS/fishing_hunting.dm#L110"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/plaice": [
+  {
+   "from": "the coast",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L38"
+  },
+  {
+   "from": "the deep sea",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L67"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/salmon": [
+  {
+   "from": "fresh water",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L16"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/shrimp": [
+  {
+   "from": "a baited fishing cage",
+   "how": "Caught in",
+   "source": "code/__HELPERS/fishing_hunting.dm#L110"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/sole": [
+  {
+   "from": "the coast",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L38"
+  },
+  {
+   "from": "the deep sea",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L67"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/sunny": [
+  {
+   "from": "fresh water",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L16"
+  }
+ ],
  "/obj/item/reagent_containers/food/snacks/rogue/meat_rotten": [
   {
    "from": "corpse fungus",
@@ -435,11 +4800,256 @@
    "source": "code/game/objects/structures/roguetown/rogueflora.dm#L1233"
   }
  ],
+ "/obj/item/reagent_containers/glass/bottle/rogue": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L169"
+  }
+ ],
+ "/obj/item/reagent_containers/glass/bottle/waterskin": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L174"
+  }
+ ],
+ "/obj/item/reagent_containers/glass/bowl": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L159"
+  }
+ ],
+ "/obj/item/reagent_containers/glass/bowl/decrepit": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L272"
+  }
+ ],
+ "/obj/item/reagent_containers/glass/bucket/pot/decrepit": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L262"
+  }
+ ],
+ "/obj/item/reagent_containers/glass/cup/decrepitgob": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L282"
+  }
+ ],
+ "/obj/item/reagent_containers/glass/cup/decrepitmug": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L277"
+  }
+ ],
+ "/obj/item/reagent_containers/glass/cup/wooden": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L164"
+  }
+ ],
  "/obj/item/reagent_containers/powder/salt": [
   {
    "from": "salt vein",
    "how": "Mined from",
    "source": "modular_deserttown/desertwalls.dm#L114"
+  }
+ ],
+ "/obj/item/recipe_book/alchemy": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2227"
+  }
+ ],
+ "/obj/item/recipe_book/blacksmithing": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2239"
+  }
+ ],
+ "/obj/item/recipe_book/builder": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2247"
+  }
+ ],
+ "/obj/item/recipe_book/ceramics": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2251"
+  }
+ ],
+ "/obj/item/recipe_book/cooking": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2259"
+  }
+ ],
+ "/obj/item/recipe_book/engineering": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2243"
+  }
+ ],
+ "/obj/item/recipe_book/leatherworking": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2231"
+  }
+ ],
+ "/obj/item/recipe_book/magic": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2223"
+  }
+ ],
+ "/obj/item/recipe_book/sewing": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2235"
+  }
+ ],
+ "/obj/item/recipe_book/survival": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2255"
+  }
+ ],
+ "/obj/item/rogue/instrument/accord": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2445"
+  }
+ ],
+ "/obj/item/rogue/instrument/bagpipe": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2450"
+  }
+ ],
+ "/obj/item/rogue/instrument/banjo": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2455"
+  }
+ ],
+ "/obj/item/rogue/instrument/drum": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2460"
+  }
+ ],
+ "/obj/item/rogue/instrument/flute": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2465"
+  }
+ ],
+ "/obj/item/rogue/instrument/guitar": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2470"
+  }
+ ],
+ "/obj/item/rogue/instrument/harmonica": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2475"
+  }
+ ],
+ "/obj/item/rogue/instrument/harp": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2480"
+  }
+ ],
+ "/obj/item/rogue/instrument/hurdygurdy": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2485"
+  }
+ ],
+ "/obj/item/rogue/instrument/jawharp": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2490"
+  }
+ ],
+ "/obj/item/rogue/instrument/lute": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2495"
+  }
+ ],
+ "/obj/item/rogue/instrument/psyaltery": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2500"
+  }
+ ],
+ "/obj/item/rogue/instrument/shamisen": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2505"
+  }
+ ],
+ "/obj/item/rogue/instrument/trumpet": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2510"
+  }
+ ],
+ "/obj/item/rogue/instrument/viola": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2515"
+  }
+ ],
+ "/obj/item/rogue/instrument/vocals": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2520"
+  }
+ ],
+ "/obj/item/roguegem/oyster": [
+  {
+   "from": "the deep sea",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L67"
   }
  ],
  "/obj/item/roguegem/random": [
@@ -513,6 +5123,559 @@
    "from": "tin vein",
    "how": "Mined from",
    "source": "modular_deserttown/desertwalls.dm#L135"
+  }
+ ],
+ "/obj/item/rogueweapon/hammer/ancient/decrepit": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L216"
+  }
+ ],
+ "/obj/item/rogueweapon/hammer/wood": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L209"
+  }
+ ],
+ "/obj/item/rogueweapon/hoe/decrepit": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L236"
+  }
+ ],
+ "/obj/item/rogueweapon/huntingknife/stoneknife": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1571"
+  }
+ ],
+ "/obj/item/rogueweapon/huntingknife/throwingknife/bauernwehr": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L134"
+  }
+ ],
+ "/obj/item/rogueweapon/mace/goden/steel/ancient": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1578"
+  }
+ ],
+ "/obj/item/rogueweapon/mace/parasol": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2404"
+  }
+ ],
+ "/obj/item/rogueweapon/mace/woodclub": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1535"
+  }
+ ],
+ "/obj/item/rogueweapon/pick/decrepit": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L226"
+  }
+ ],
+ "/obj/item/rogueweapon/pitchfork/decrepit": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L251"
+  }
+ ],
+ "/obj/item/rogueweapon/scabbard/gwstrap": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2438"
+  }
+ ],
+ "/obj/item/rogueweapon/scabbard/sheath/noble": [
+  {
+   "from": "loadout (1 triumph), nobles only",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2426"
+  }
+ ],
+ "/obj/item/rogueweapon/scabbard/sheath/royal": [
+  {
+   "from": "loadout (1 triumph), nobles only",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2432"
+  }
+ ],
+ "/obj/item/rogueweapon/scabbard/sword": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2409"
+  }
+ ],
+ "/obj/item/rogueweapon/scabbard/sword/kazengun/noparry/loadout": [
+  {
+   "from": "loadout (3 triumphs), nobles only",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1107"
+  }
+ ],
+ "/obj/item/rogueweapon/scabbard/sword/noble": [
+  {
+   "from": "loadout (2 triumphs), nobles only",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2414"
+  }
+ ],
+ "/obj/item/rogueweapon/scabbard/sword/royal": [
+  {
+   "from": "loadout (3 triumphs), nobles only",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2420"
+  }
+ ],
+ "/obj/item/rogueweapon/scythe": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1629"
+  }
+ ],
+ "/obj/item/rogueweapon/shovel": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1524"
+  }
+ ],
+ "/obj/item/rogueweapon/shovel/decrepit": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L231"
+  }
+ ],
+ "/obj/item/rogueweapon/sickle": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1529"
+  }
+ ],
+ "/obj/item/rogueweapon/sickle/decrepit": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L241"
+  }
+ ],
+ "/obj/item/rogueweapon/spear/ancient/decrepit": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1596"
+  }
+ ],
+ "/obj/item/rogueweapon/spear/bonespear": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1590"
+  }
+ ],
+ "/obj/item/rogueweapon/spear/stone": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1584"
+  }
+ ],
+ "/obj/item/rogueweapon/stoneaxe/boneaxe": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1542"
+  }
+ ],
+ "/obj/item/rogueweapon/stoneaxe/woodcut/steel/ancient": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1548"
+  }
+ ],
+ "/obj/item/rogueweapon/surgery/cautery/branding/crude": [
+  {
+   "from": "loadout (1 triumph)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2362"
+  }
+ ],
+ "/obj/item/rogueweapon/sword/sabre/ancient": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1565"
+  }
+ ],
+ "/obj/item/rogueweapon/sword/short/gladius/ancient": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1560"
+  }
+ ],
+ "/obj/item/rogueweapon/sword/stone": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1554"
+  }
+ ],
+ "/obj/item/rogueweapon/thresher/decrepit": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L246"
+  }
+ ],
+ "/obj/item/rogueweapon/tongs/ancient": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L221"
+  }
+ ],
+ "/obj/item/rogueweapon/woodstaff": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1623"
+  }
+ ],
+ "/obj/item/rogueweapon/woodstaff/decorative": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2123"
+  }
+ ],
+ "/obj/item/rogueweapon/woodstaff/quarterstaff": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1617"
+  }
+ ],
+ "/obj/item/soap": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L144"
+  }
+ ],
+ "/obj/item/storage/backpack/rogue/backpack": [
+  {
+   "from": "loadout (6 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2369"
+  }
+ ],
+ "/obj/item/storage/backpack/rogue/backpack/trader": [
+  {
+   "from": "loadout (6 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3279"
+  }
+ ],
+ "/obj/item/storage/backpack/rogue/satchel": [
+  {
+   "from": "loadout (5 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2374"
+  }
+ ],
+ "/obj/item/storage/backpack/rogue/satchel/otavan": [
+  {
+   "from": "loadout (5 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2379"
+  }
+ ],
+ "/obj/item/storage/backpack/rogue/satchel/short": [
+  {
+   "from": "loadout (4 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2384"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1118"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/battleskirt": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1091"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/battleskirt/breechcloth": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1099"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/battleskirt/faulds": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1095"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/battleskirt/loincloth": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3284"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/belthooks": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3288"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/beltshawl": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3292"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/black": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1122"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/cloth": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1103"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/double": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1126"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/exoticsilkbelt": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L943"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/exoticsilkbelt/skirtgreen": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L947"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/exoticsilkbelt/skirtred": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L951"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/hammerhold_sash": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3296"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/iron": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3300"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/jafar": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1134"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/rope": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1138"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/sash": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1130"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/sash/maid": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L3304"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/shalal": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1113"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/suspenders/butler": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L955"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/leather/suspenders/butler/colored": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L959"
+  }
+ ],
+ "/obj/item/storage/belt/rogue/pouch": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2394"
+  }
+ ],
+ "/obj/item/storage/keyring": [
+  {
+   "from": "loadout (3 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L154"
+  }
+ ],
+ "/obj/item/storage/pill_bottle/dice": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L56"
+  }
+ ],
+ "/obj/item/storage/pill_bottle/dice/bakers_dozen": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L64"
+  }
+ ],
+ "/obj/item/storage/pill_bottle/dice/dice_poker": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L80"
+  }
+ ],
+ "/obj/item/storage/pill_bottle/dice/dice_war": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L72"
+  }
+ ],
+ "/obj/item/storage/pill_bottle/dice/dwarven": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L60"
+  }
+ ],
+ "/obj/item/storage/pill_bottle/dice/farkle": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L52"
+  }
+ ],
+ "/obj/item/storage/pill_bottle/dice/liars_dice": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L76"
+  }
+ ],
+ "/obj/item/storage/pill_bottle/dice/threes_away": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L68"
+  }
+ ],
+ "/obj/item/storage/roguebag": [
+  {
+   "from": "loadout (2 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L194"
+  }
+ ],
+ "/obj/item/tent_kit": [
+  {
+   "from": "loadout (5 triumphs)",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L204"
+  }
+ ],
+ "/obj/item/toy/cards/deck": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L48"
+  }
+ ],
+ "/obj/item/toy/cards/deck/tarot": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L116"
+  }
+ ],
+ "/obj/item/toy/cards/deck/tarot/majorarcana": [
+  {
+   "from": "loadout",
+   "how": "Chosen at character setup",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L120"
   }
  ]
 }

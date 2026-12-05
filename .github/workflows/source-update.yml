@@ -1,10 +1,10 @@
 name: Propose Ratwood update
-# Checks Ratwood-2.0 main every hour. When it has moved, refreshes the guide and the map to that same commit,
+# Checks Ratwood-2.0 main every 3 hours (about one round). When it has moved, refreshes the guide and the map to that same commit,
 # carries hand-reviewed content forward where nothing it relies on changed, runs the checks and opens (or
 # refreshes) one pull request. Failed checks still open it, marked for review.
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '17 */3 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      # cheap check first: most hours upstream has not moved
+      # cheap check first: most of the time upstream has not moved
       - id: upstream
         run: |
           revision=$(git ls-remote https://github.com/Rotwood-Vale/Ratwood-2.0.git refs/heads/main | cut -f1)

@@ -25,6 +25,11 @@ MODULES = {  # file -> files it depends on (None: the paths it cites)
     'guide/tools/handler-content.cjs': None,
     'guide/tools/characters-content.cjs': ['code/datums/character_flaw/', 'modular_azurepeak/quirks/', 'modular_azurepeak/virtues/',
                                            'modular_azurepeak/_quirk.dm', 'modular_azurepeak/_virtue.dm', 'code/__DEFINES/traits.dm'],
+    'guide/tools/special-items-content.cjs': ['modular/Neu_Food/code/raw/raw_fish.dm', 'code/game/objects/effects/gods/unassuming_fluff.dm',
+                                              'modular_azurepeak/code/game/objects/items/ritualcircles.dm', 'code/modules/antagonists/roguetown/villain/dreamwalker.dm',
+                                              'modular_azurepeak/code/game/objects/weapons/axes.dm', 'code/modules/clothing/rogueclothes/mask.dm',
+                                              'code/datums/components/armour_filtering.dm', 'code/game/objects/items/rogueitems/fishing_cage.dm',
+                                              'code/modules/mob/living/carbon/life.dm'],
     'guide/tools/scenario-data.cjs': SCENARIO,  # re-extracted each build; feeds potion combinations and handler routes
 }
 
