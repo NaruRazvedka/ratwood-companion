@@ -7,7 +7,7 @@
   const modes={items:'Items',guides:'Guides',reference:'Reference',characters:'Characters',...(!data.publicEdition?{sources:'Sources'}:{})};
   const categoryGroups={
     items:[['Food & drink',['Dishes','Soups & stews','Drinks','Liquids','Prepared ingredients','Ingredients']],['Plants & alchemy',['Plants & crops','Alchemy ingredients','Alchemy products','Potions']],['Gear',['Weapons','Clothing & armor','Carrying storage']],['Crafting & building',['Materials','Tools & stations','Construction']]],
-    characters:[['Character creation',['Statpacks','Virtues','Vices','Quirks']],['Roles & skills',['Roles','Role traits','Traits','Skills']]],
+    characters:[['Character creation',['Statpacks','Virtues','Vices','Quirks']],['Roles & skills',['Roles','Traits','Skills']]],
     reference:[['Magic & effects',['Spells & abilities','Status effects','Effect traits']],['Creatures',['Creatures','Heartbeasts']],['Crafting & medicine',['Surgery','Alchemy','Crafting & materials','Equipment requirements']]]
   };
   const openGroups=new Set();
@@ -229,18 +229,31 @@
   const byTitle=new Map(topics.map(t=>[t.title.toLowerCase(),t.id]));
   // renamed entries keep their old name as an alias, so links written with it still resolve
   for(const t of topics)for(const a of t.aliases||[])if(!byTitle.has(String(a).toLowerCase()))byTitle.set(String(a).toLowerCase(),t.id);
-  const guideLinks=names=>{const ids=(names||[]).map(n=>byTitle.get(n.toLowerCase())).filter(Boolean);return ids.length?`<div class="chips guide-links">${ids.map(id=>chipHTML(byId.get(id))).join('')}</div>`:'';};
+  const linkIds=names=>[...new Set((names||[]).map(n=>byTitle.get(String(n).toLowerCase())).filter(id=>id&&visible(byId.get(id))))];
+  const guideLinks=names=>{const ids=linkIds(names);return ids.length?`<div class="chips guide-links">${ids.map(id=>chipHTML(byId.get(id))).join('')}</div>`:'';};
   // one small button per thing the map can show; the map opens on it
-  const mapButton=(name,label)=>`<a class="map-button${label?' map-button-labelled':''}" href="../map/#find/${encodeURIComponent(name)}" ${label?'':'title="Show on the map" aria-label="Show on the map"'}><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" fill-rule="evenodd" d="M1 2h5v11h-5zm1 1v9h3v-9zM6 4h5v11h-5zm1 1v9h3v-9zM11 2h4v11h-4zm1 1v9h2v-9z"/><path fill="currentColor" opacity=".45" d="M7 5h3v9h-3z"/></svg>${label?`<span>${esc(label)}</span>`:''}</a>`;
+  const mapButton=(name,label,onMap)=>`<a class="map-button${label?' map-button-labelled':''}" href="../map/#find/${encodeURIComponent(name)}${onMap?'/'+onMap:''}" ${label?'':'title="Show on the map" aria-label="Show on the map"'}><svg viewBox="0 0 16 16" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" fill-rule="evenodd" d="M1 2h5v11h-5zm1 1v9h3v-9zM6 4h5v11h-5zm1 1v9h3v-9zM11 2h4v11h-4zm1 1v9h2v-9z"/><path fill="currentColor" opacity=".45" d="M7 5h3v9h-3z"/></svg>${label?`<span>${esc(label)}</span>`:''}</a>`;
   function yieldsHTML(y){
     const part=name=>{const id=byTitle.get(name.toLowerCase()),t=id&&byId.get(id);return t&&visible(t)?`<a href="${route(t.id)}" data-topic="${esc(t.id)}">${image(t)}<span>${esc(t.title)}</span></a>`:`<span>${esc(name)}</span>`;};
     return `<table class="yields"><thead><tr><th scope="col">Part</th>${y.columns.map(c=>`<th scope="col">${esc(c)}</th>`).join('')}</tr></thead><tbody>${y.parts.map(r=>`<tr><th scope="row">${part(r.name)}</th>${r.counts.map(c=>`<td>${c.n?'×'+esc(c.n):'—'}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   }
-  function sectionsHTML(sections,anchors=false){return (sections||[]).map((s,i)=>s.collapsed?`<details class="guide-section reference-notes"><summary>${esc(s.title)} (${(s.facts||[]).length})</summary>${factsHTML(s.facts)}</details>`:`<section class="guide-section"${anchors?` id="part-${i}"`:''}><h2>${esc(s.title)}</h2>${s.text&&s.steps?.length?'':s.text?`<p>${esc(s.text)}</p>`:''}${(s.paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${s.places?`<ul class="place-grid">${s.places.map(p=>`<li><span class="place-name">${esc(p.name)}</span>${p.map?mapButton(p.map):''}${p.tags.length?`<span class="place-tags">${p.tags.map(t=>`<span class="place-tag${t.startsWith('No ')?' place-tag-off':''}">${esc(t)}</span>`).join('')}</span>`:''}</li>`).join('')}</ul>`:''}${s.yields?yieldsHTML(s.yields):''}${writtenSteps(s.steps)}${s.text&&s.steps?.length?`<p>${esc(s.text)}</p>`:''}${factsHTML(s.facts)}${guideLinks(s.links)}</section>`).join('');}
+  // Places: one map at a time, since Rockhill and Dun World share region names
+  let placeMap='dun_world';
+  const MAP_NAMES={dun_world:'Dun World',rockhill:'Rockhill','':'Other places'};
+  const onPlaceMap=p=>placeMap==='all'||(placeMap?(p.maps||[]).includes(placeMap):!(p.maps||[]).length);
+  function placeSwitchHTML(sections){
+    const maps=[...new Set(sections.flatMap(s=>(s.places||[]).flatMap(p=>p.maps?.length?p.maps:[''])))].sort((a,b)=>(a==='')-(b==='')||(a==='dun_world'?-1:1));
+    return maps.length>1?`<div class="place-switch" role="group" aria-label="Which map">${[...maps,'all'].map(m=>`<button type="button" data-place-map="${m}" aria-pressed="${placeMap===m}">${esc(MAP_NAMES[m]||'All')}</button>`).join('')}</div>`:'';
+  }
+  function sectionsHTML(sections,anchors=false){
+    const switcher=(sections||[]).some(s=>s.places?.some(p=>p.maps))?placeSwitchHTML(sections):'';
+    if(switcher)sections=sections.map(s=>s.places?{...s,places:s.places.filter(onPlaceMap)}:s).filter(s=>!s.places||s.places.length);
+    return switcher+(sections||[]).map((s,i)=>s.collapsed?`<details class="guide-section reference-notes"><summary>${esc(s.title)} (${(s.facts||[]).length})</summary>${factsHTML(s.facts)}</details>`:`<section class="guide-section"${anchors?` id="part-${i}"`:''}><h2>${esc(s.title)}</h2>${s.text&&s.steps?.length?'':s.text?`<p>${esc(s.text)}</p>`:''}${(s.paragraphs||[]).map(p=>`<p>${esc(p)}</p>`).join('')}${s.places?`<ul class="place-grid">${s.places.map(p=>`<li><span class="place-name">${esc(p.name)}</span>${p.map?mapButton(p.map,'',p.maps?.includes(placeMap)?placeMap:p.maps?.length===1?p.maps[0]:''):''}${p.tags.length?`<span class="place-tags">${p.tags.map(t=>`<span class="place-tag${t.startsWith('No ')?' place-tag-off':''}">${esc(t)}</span>`).join('')}</span>`:''}</li>`).join('')}</ul>`:''}${s.yields?yieldsHTML(s.yields):''}${writtenSteps(s.steps)}${s.text&&s.steps?.length?`<p>${esc(s.text)}</p>`:''}${(s.groups||[]).map(g=>{const n=linkIds(g.links).length;return n?`<details class="role"><summary><span>${esc(g.name)}</span><small>${n}</small></summary>${guideLinks(g.links)}</details>`:'';}).join('')}${factsHTML(s.facts)}${guideLinks(s.links)}</section>`).join('');
+  }
   function articleHTML(t,compact){
     const titled=new Map((t.related||[]).filter(id=>visible(byId.get(id))).map(id=>[byId.get(id).title.toLowerCase(),id]));
     const named=new Set((t.facts||[]).map(f=>String(f.value).toLowerCase()).filter(v=>titled.has(v)));
-    const linked=new Set((t.sections||[]).flatMap(s=>[...(s.links||[]),...(s.yields?.parts||[]).map(p=>p.name)]).map(n=>String(n).toLowerCase()));
+    const linked=new Set((t.sections||[]).flatMap(s=>[...(s.links||[]),...(s.groups||[]).flatMap(g=>g.links),...(s.yields?.parts||[]).map(p=>p.name)]).map(n=>String(n).toLowerCase()));
     const related=(t.related||[]).filter(id=>visible(byId.get(id))&&byId.get(id).section!=='sources'&&!named.has(byId.get(id).title.toLowerCase())&&!linked.has(byId.get(id).title.toLowerCase()));
     const specLabels=new Set((t.itemProperties?.useCases||[]).flatMap(g=>(g.facts||[]).map(f=>f.label.toLowerCase())));
     const reference=(t.facts||[]).filter(f=>!/^Process$|^Ingredient(?: \d+)?$/.test(f.label)&&!specLabels.has(f.label.toLowerCase()));
@@ -289,16 +302,18 @@
     // inside a family the shared name is the heading, so each tile shows only what differs
     const variantLabel=t=>(t.title.match(/\(([^()]+)\)$/)||t.title.match(/ with (.+)$/))?.[1]||t.title;
     function familyHTML(f){const poison=f.members.filter(t=>/poison/i.test(t.title)).length;return `<button class="item-tile family-tile" data-family="${esc(f.family)}" aria-label="${esc(f.title)}, ${f.members.length} kinds">${image(f.members[0])}<span>${esc(f.title)}</span><small class="family-count">${f.members.length} kinds${poison?' · '+poison+' poisoned':''}</small></button>`;}
+    // a category holding a single entry (Game updates, Places, most guides) opens that entry instead of a lone card
+    const soleEntry=c=>{const list=c?topics.filter(t=>visible(t)&&t.section===state.section&&core.inCategory(t,c)):[];return list.length===1?list[0].id:'';};
     function listHTML(rows,section){return section==='items'?`<div class="item-menu">${rows.map(t=>t.members?familyHTML(t):tileHTML(t,state.family&&!state.query?variantLabel(t):'')).join('')}</div>`:`<div class="guide-menu">${rows.map(t=>`<a href="${route(t.id)}" data-topic="${esc(t.id)}">${t.section==='guides'&&t.sprite?image(t):''}<span><strong>${esc(t.title)}</strong>${t.summary?`<small>${esc(t.summary)}</small>`:''}</span><span aria-hidden="true">↗</span></a>`).join('')}</div>`;}
     // character creation as sheets: one row per choice, sortable, with what it does in play
-    const SHEETS={Vices:['Vice','Quirk points'],Quirks:['Quirk','Point cost'],Virtues:['Virtue','Triumph cost'],Statpacks:['Statpack','Group']},STATS=['STR','PER','INT','CON','WIL','SPD','LCK'];
+    const SHEETS={Vices:['Vice','Quirk points'],Quirks:['Quirk','Point cost'],Virtues:['Virtue','Triumph cost'],Statpacks:['Statpack','Group'],Skills:['Skill','Group']},STATS=['STR','PER','INT','CON','WIL','SPD','LCK'];
     let sheetSort={key:'',down:false};
     function sheetHTML(rows,category){
-      const [name,second]=SHEETS[category],packs=category==='Statpacks',cols=packs?['title','group',...STATS]:['title','points','does'];
+      const [name,second]=SHEETS[category],packs=category==='Statpacks',cols=packs?['title','group',...STATS]:category==='Skills'?['title','group','does','limit','best']:['title','points','does'];
       const value=(t,c)=>c==='title'?t.title:packs?(c==='group'?t.sheet?.group:t.sheet?.stats?.[c]):t.sheet?.[c]||'';
       const num=v=>v===''&&packs?0:parseFloat(String(v).replace('−','-').replace('…',' ')); // a stat a pack leaves alone counts as 0
       const sorted=sheetSort.key&&cols.includes(sheetSort.key)?[...rows].sort((a,b)=>{const x=value(a,sheetSort.key),y=value(b,sheetSort.key),d=!isNaN(num(x))&&!isNaN(num(y))?num(x)-num(y):String(x).localeCompare(String(y));return sheetSort.down?-d:d;}):rows;
-      const head=c=>`<th scope="col" aria-sort="${sheetSort.key===c?(sheetSort.down?'descending':'ascending'):'none'}"><button data-sheet-sort="${c}">${esc(c==='title'?name:c==='points'||c==='group'?second:c==='does'?'What it does':c)}</button></th>`;
+      const head=c=>`<th scope="col" aria-sort="${sheetSort.key===c?(sheetSort.down?'descending':'ascending'):'none'}"><button data-sheet-sort="${c}">${esc(c==='title'?name:c==='points'||c==='group'?second:c==='does'?'What it does':c==='limit'?'Training limit':c==='best'?'Starts best':c)}</button></th>`;
       const cell=(t,c)=>c==='title'?`<th scope="row">${link(t.id)}${packs&&t.summary?`<small>${esc(t.summary)}</small>`:''}</th>`:`<td class="${STATS.includes(c)?'stat '+(String(value(t,c)).startsWith('+')?'up':String(value(t,c)).startsWith('−')?'down':''):c}">${esc(value(t,c))}</td>`;
       return `<div class="sheet-wrap"><table class="sheet ${packs?'statpacks':''}"><thead><tr>${cols.map(head).join('')}</tr></thead><tbody>${sorted.map(t=>`<tr>${cols.map(c=>cell(t,c)).join('')}</tr>`).join('')}</tbody></table></div>${packs?'<p class="section-description">Virtuous gives no stats; it lets you pick a virtue instead. Fated rolls each stat between −2 and +2.</p>':''}`;
     }
@@ -308,6 +323,11 @@
       const members=new Map();for(const t of rows)if(!t.groupHeading)members.set(t.group,[...(members.get(t.group)||[]),t]);
       return Object.entries(kinds).map(([kind,label])=>{const groups=(data.spellGroups||[]).filter(g=>g.kind===kind&&(members.has(g.name)||rows.some(t=>t.id===g.id)));if(!groups.length)return '';
         return `<section class="school-kind"><h2>${esc(label)}</h2>${groups.map(g=>{const list=members.get(g.name)||[];return `<details class="school" ${openGroups.has('school:'+g.name)?'open':''} data-group="school:${esc(g.name)}"><summary><strong>${esc(g.name)}</strong><small>${list.length?list.length+' '+(list.length===1?'spell':'spells'):'see its entry'}</small>${g.summary&&!/^An aspect with/.test(g.summary)?`<span>${esc(g.summary)}</span>`:''}</summary>${g.id?`<p class="school-about">${link(g.id,'About '+g.name)}</p>`:''}<ul>${list.map(t=>`<li>${link(t.id)}${t.summary?`<small>${esc(t.summary)}</small>`:''}</li>`).join('')}</ul></details>`;}).join('')}</section>`;}).join('');
+    }
+    // traits grouped by what they do, each tagged with where it comes from
+    function traitsHTML(rows){
+      const members=new Map();for(const t of rows)members.set(t.group||'Other',[...(members.get(t.group||'Other')||[]),t]);
+      return (data.traitGroups||[...members.keys()]).filter(g=>members.has(g)).map(g=>{const list=members.get(g);return `<details class="school" ${openGroups.has('trait:'+g)||state.query?'open':''} data-group="trait:${esc(g)}"><summary><strong>${esc(g)}</strong><small>${list.length} ${list.length===1?'trait':'traits'}</small></summary><ul>${list.map(t=>`<li>${link(t.id)}${(t.traitFrom||[]).map(f=>`<span class="place-tag">${esc(f)}</span>`).join('')}${t.summary?`<small>${esc(t.summary)}</small>`:''}</li>`).join('')}</ul></details>`;}).join('');
     }
     // the game's class-select screen: groups in its order, each role's specialties in a dropdown
     function rolesHTML(rows){
@@ -438,9 +458,9 @@
       const rows=browsing&&!state.family?core.groupVariants(result):result,shown=rows.slice(0,state.limit);
       q('.search-status').textContent=result.length+' '+(result.length===1?'result':'results')+(state.query?' for '+state.query:'');
       const grouped=Boolean(state.query)||state.bookmarksOnly;
-      const groups=grouped?Object.entries(modes).filter(([id])=>shown.some(t=>t.section===id)).map(([id,name])=>`<section class="search-group"><h2>${esc(name)} <small>${result.filter(t=>t.section===id).length}</small></h2>${listHTML(shown.filter(t=>t.section===id),id)}</section>`).join(''):SHEETS[state.category]&&state.section==='characters'?sheetHTML(result,state.category):state.category==='Spells & abilities'?schoolsHTML(result):state.category==='Roles'&&state.section==='characters'?rolesHTML(result):listHTML(shown,state.section);
+      const groups=grouped?Object.entries(modes).filter(([id])=>shown.some(t=>t.section===id)).map(([id,name])=>`<section class="search-group"><h2>${esc(name)} <small>${result.filter(t=>t.section===id).length}</small></h2>${listHTML(shown.filter(t=>t.section===id),id)}</section>`).join(''):SHEETS[state.category]&&state.section==='characters'?sheetHTML(result,state.category):state.category==='Spells & abilities'?schoolsHTML(result):state.category==='Roles'&&state.section==='characters'?rolesHTML(result):state.category==='Traits'&&state.section==='characters'?traitsHTML(result):listHTML(shown,state.section);
       const hints=!result.length&&state.query?core.suggestions(pool,state.query):[];
-      view.innerHTML=`<header class="catalogue-heading"><div><p class="eyebrow">${esc(grouped?'FIELD GUIDE':modes[state.section])}</p>${browsing&&state.family?`<button class="family-back" data-family="">← ${esc(state.category||modes[state.section])}</button>`:''}<h1>${esc(state.bookmarksOnly?'Bookmarks':state.query?'Search results':browsing&&state.family?state.family:state.category||modes[state.section])}</h1></div><span>${result.length} entries${filterable?`<button class="filter-toggle" data-toggle-filters aria-expanded="${!filterBar.hidden}">Filters${activeFilters?` · ${activeFilters}`:''}</button>`:''}</span></header><div id="guide-content" tabindex="-1">${groups}${!result.length?'<p class="empty">No matching entries. Try fewer words or clear the filters.</p>':''}${hints.length?`<p class="search-suggestions">Did you mean ${hints.map(t=>`<button data-suggestion="${esc(t.title)}">${esc(t.title)}</button>`).join(' ')}?</p>`:''}</div>${rows.length>state.limit&&(grouped||!(SHEETS[state.category]||state.category==='Spells & abilities'||state.category==='Roles'&&state.section==='characters'))?'<button class="load-more" data-more>Show more</button>':''}`;
+      view.innerHTML=`<header class="catalogue-heading"><div><p class="eyebrow">${esc(grouped?'FIELD GUIDE':modes[state.section])}</p>${browsing&&state.family?`<button class="family-back" data-family="">← ${esc(state.category||modes[state.section])}</button>`:''}<h1>${esc(state.bookmarksOnly?'Bookmarks':state.query?'Search results':browsing&&state.family?state.family:state.category||modes[state.section])}</h1></div><span>${result.length} entries${filterable?`<button class="filter-toggle" data-toggle-filters aria-expanded="${!filterBar.hidden}">Filters${activeFilters?` · ${activeFilters}`:''}</button>`:''}</span></header><div id="guide-content" tabindex="-1">${groups}${!result.length?'<p class="empty">No matching entries. Try fewer words or clear the filters.</p>':''}${hints.length?`<p class="search-suggestions">Did you mean ${hints.map(t=>`<button data-suggestion="${esc(t.title)}">${esc(t.title)}</button>`).join(' ')}?</p>`:''}</div>${rows.length>state.limit&&(grouped||!(SHEETS[state.category]||state.category==='Spells & abilities'||(state.category==='Roles'||state.category==='Traits')&&state.section==='characters'))?'<button class="load-more" data-more>Show more</button>':''}`;
     }
     function morph(update,from,toSelector){
       if(!from||!doc.startViewTransition||win.matchMedia?.('(prefers-reduced-motion: reduce)').matches)return update();
@@ -497,10 +517,11 @@
       if(event.target.matches('[data-ingredient-choice]')){selectedChoices.set(event.target.dataset.ingredientChoice,event.target.value);const old=event.target.closest('.recipe-panel'),id=old.dataset.recipePanel,compact=Boolean(old.dataset.compactPrerequisite);const key=event.target.dataset.ingredientChoice;old.outerHTML=recipePanelHTML(byId.get(id),compact);host.querySelector(`[data-ingredient-choice="${key}"]`)?.focus();panels.forEach(p=>{if(p!==panel)p.refresh();});}
       else if(event.target.matches('[data-coverage-state]')){selectedCoverage.set(event.target.dataset.coverageState,event.target.value);render();host.querySelector('[data-coverage-state]')?.focus();}
       else if(event.target.matches('[data-filter]')){state.start=false;state[event.target.dataset.filter]=event.target.value;state.id='';state.limit=96;clearRoute();render();}
-      else if(event.target.matches('[data-category-select]')){state.start=false;state.family='';state.category=event.target.value;state.scope=state.section;state.id='';state.limit=96;clearRoute();render();q('[data-category-select]')?.focus();}
+      else if(event.target.matches('[data-category-select]')){const only=soleEntry(event.target.value);if(only){navigate(only);return;}state.start=false;state.family='';state.category=event.target.value;state.scope=state.section;state.id='';state.limit=96;clearRoute();render();q('[data-category-select]')?.focus();}
     });
     host.addEventListener('click',event=>{
       const target=event.target.closest('button,a');if(!target)return;
+      if(target.hasAttribute("data-place-map")){placeMap=target.dataset.placeMap;render();view.querySelector(`[data-place-map="${placeMap}"]`)?.focus();return;}
       if(target.dataset.topic){if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();navigate(target.dataset.topic,{sprite:target.querySelector('.item-sprite')});}
       else if(target.dataset.sheetSort){const key=target.dataset.sheetSort;sheetSort={key,down:sheetSort.key===key&&!sheetSort.down};render();host.querySelector(`[data-sheet-sort="${key}"]`)?.focus();}
       else if(target.dataset.routePick){const id=target.dataset.routePick;selectedRoutes.set(id,target.dataset.route);const old=target.closest('.recipe-panel'),parent=old.parentElement,compactPanel=Boolean(old.dataset.compactPrerequisite);fade(()=>{parent.querySelector(`[data-recipe-panel="${CSS.escape(id)}"]`).outerHTML=recipePanelHTML(byId.get(id),compactPanel);parent.querySelector(`[data-route-pick="${CSS.escape(id)}"][aria-pressed="true"]`)?.focus({preventScroll:true});});panels.forEach(p=>{if(p!==panel)p.refresh();});}
@@ -511,7 +532,7 @@
         if(dialog.showModal)dialog.showModal();else{dialog.setAttribute('open','');}
       }
       else if(target.dataset.mode){fade(()=>{state.section=target.dataset.mode;state.scope='';home();});}
-      else if(target.hasAttribute('data-category')){fade(()=>{state.start=false;state.family='';state.category=target.dataset.category;state.scope=state.section;state.id='';state.limit=96;clearRoute();render();[...host.querySelectorAll('[data-category]')].find(b=>b.dataset.category===state.category)?.focus();});}
+      else if(target.hasAttribute('data-category')){const only=soleEntry(target.dataset.category);if(only){navigate(only);return;}fade(()=>{state.start=false;state.family='';state.category=target.dataset.category;state.scope=state.section;state.id='';state.limit=96;clearRoute();render();[...host.querySelectorAll('[data-category]')].find(b=>b.dataset.category===state.category)?.focus();});}
       else if(target.hasAttribute('data-back'))back();
       else if(target.hasAttribute('data-adult-on'))setAdult(true);
       else if(target.hasAttribute('data-adult-toggle'))setAdult(!showAdult);

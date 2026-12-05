@@ -48,7 +48,7 @@ function writeBundles(data){
     const filename='details/'+bucketOf(t.id)+'.js';
     if(!buckets.has(filename))buckets.set(filename,{});
     buckets.get(filename)[t.id]=t;
-    const out={};for(const field of ['id','title','kind','section','category','summary','aliases','sprite','status','availability','adult','group','groupHeading','sheet'])if(t[field]!==undefined)out[field]=t[field];
+    const out={};for(const field of ['id','title','kind','section','category','summary','aliases','sprite','status','availability','adult','group','groupHeading','sheet','traitFrom'])if(t[field]!==undefined)out[field]=t[field];
     out.browseTags=core.itemTags(t);
     // search matches each word as a substring, so a word inside another word of the same key adds nothing
     const words=[...new Set(core.indexTopics([t])[0].searchKey.split(' '))];
@@ -164,6 +164,7 @@ function main(){
   require('./characters-content.cjs').apply(clean,fs.existsSync(statpacks)?JSON.parse(fs.readFileSync(statpacks)):null);
   require('./spell-schools.cjs').apply(clean);
   require('./special-items-content.cjs').apply(clean);
+  require('./traits-content.cjs').apply(clean);
   clean.updated=clean.currentSource?.reviewed||clean.updated;
   const audit=require('./recipe-audit.cjs');
   const declarations=fs.existsSync(path.join(root,'sources/ratwood2-preparation-routes.json'))?load('ratwood2-preparation-routes.json'):[];
@@ -198,7 +199,7 @@ function main(){
         const places=[...(placesOf.get(name)||[])].sort((a,b)=>b[1]-a[1]).map(([p])=>p);
         if(places.length){t.foundIn=places.slice(0,4);if(places.length>4)t.foundInMore=places.length-4;}
       }
-      if(t.id===require('./areas-content.cjs').ID)for(const s of t.sections||[])for(const p of s.places||[])p.map=[...areaNames].find(a=>a.toLowerCase()===p.area.toLowerCase())||'';
+      if(t.id===require('./areas-content.cjs').ID)for(const s of t.sections||[])for(const p of s.places||[]){p.map=[...areaNames].find(a=>a.toLowerCase()===p.area.toLowerCase())||'';p.maps=Object.keys(index.maps).filter(k=>index.maps[k].areas.some(a=>a.type===p.type));delete p.type;}
     }
   }
   // what the map shows that the guide has no entry for, and why, for review after each update

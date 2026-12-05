@@ -67,7 +67,7 @@ test('character choices, role grants and effects have separate source-backed cla
   const flaw=find('/datum/charflaw/lawless');assert.equal(flaw.choiceType,'Vice / flaw');
   assert.ok(flaw.facts.some(f=>f.label==='Creation-time configuration'&&f.value==='Available'));
   const servant=find('/datum/advclass/servant/servant'),household=find('TRAIT_ROYALSERVANT');
-  assert.ok(household.traitClasses.includes('Role granted'));assert.equal(household.category,'Role traits');
+  assert.ok(household.traitClasses.includes('Role granted'));assert.equal(household.category,'Traits');
   assert.ok(servant.related.includes(household.id));assert.ok(household.related.includes(servant.id));
   const drunk=find('/datum/status_effect/buff/drunk');assert.equal(drunk.title,'Drunk');assert.equal(drunk.kind,'effect');
   assert.ok(drunk.facts.some(f=>f.label==='Duration'&&f.value==='5 minutes'));
