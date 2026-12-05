@@ -448,4 +448,33 @@ button.item-tile{width:100%;font:inherit;color:#ead9d3;cursor:pointer}
 .school>summary strong{font:17px var(--display);color:#ecd6c6}.school>summary small{color:var(--gold);font-size:12px}.school>summary span{grid-column:1/-1;font-size:13px;color:var(--muted);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.school[open]>summary span{display:block}
 .school ul{list-style:none;margin:0;padding:0 14px 12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:6px 18px}.school li{font-size:14px;line-height:1.4}.school li small{display:block;font-size:12px;color:var(--muted);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .school-about{margin:0;padding:0 14px 8px;font-size:13px}
+.role-columns{columns:250px;column-gap:18px;margin-bottom:18px}.role-group{break-inside:avoid;margin:0 0 18px;border:1px solid var(--line);border-radius:5px;background:#241a21;padding:10px 12px}
+.role-group h2{font:18px var(--display);color:#e9c5ac;margin:0 0 6px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.role>summary,.role-row{display:flex;gap:8px;align-items:baseline;padding:5px 2px;font-size:15px}.role>summary{cursor:pointer;list-style:none;color:#ecd6c6}.role>summary::-webkit-details-marker{display:none}
+.role>summary::before{content:'▸';color:var(--gold);font-size:11px;transition:transform .15s}.role[open]>summary::before{transform:rotate(90deg)}.role>summary small{margin-left:auto;color:var(--gold);font-size:12px}
+.role em,.role-row em{font-size:11px;color:var(--muted);font-style:italic}.role-row{padding-left:18px}.role p{margin:0 0 4px 18px;font-size:12px}
+.role ul{list-style:none;margin:0 0 6px 18px;padding:0 0 0 10px;border-left:1px solid var(--line)}.role li{font-size:14px;line-height:1.7}
 @media(max-width:620px){.sheet:not(.statpacks) thead{display:none}.sheet:not(.statpacks) tr{display:grid;grid-template-columns:1fr auto;border-top:1px solid var(--line)}.sheet:not(.statpacks) tr>*{border-top:0}.sheet:not(.statpacks) td.does{grid-column:1/-1;min-width:0;padding-top:0}.sheet tbody th{min-width:0}}
+/* Spellbook: spell and alchemy entries, and the spell list, on parchment. The palette variables are redefined inside so shared rules follow. */
+.tome,.school-kind .school{--ink:#3a2716;--muted:#6b5238;--line:#b99a68;--line-strong:#8c6a3c;--surface:#efe2c2;--surface-2:#e6d3a8;--gold:#8a3b1c;color:var(--ink);
+  background:radial-gradient(ellipse at 50% 40%,#f3e7c9 0%,#e9d8b0 62%,#d6bd8a 100%);border:1px solid #a8885a;box-shadow:inset 0 0 50px rgba(120,80,30,.32),0 3px 14px rgba(0,0,0,.45)}
+.tome{border-radius:3px;padding:26px clamp(18px,4vw,40px) 30px;position:relative}
+.tome::before,.tome::after{content:'';position:absolute;left:16px;right:16px;height:6px;border-top:1px solid #9c7a48;border-bottom:1px solid #9c7a48;opacity:.6}.tome::before{top:10px}.tome::after{bottom:10px}
+.tome a,.school-kind .school a{color:#7a2a14}.tome a:hover,.school-kind .school a:hover{color:#4a1408}
+.tome h1{color:#4a1f12;letter-spacing:.5px}.tome h2,.tome h3{color:#5a2a14;font-variant:small-caps;letter-spacing:.6px}
+.tome .guide-section>h2::before,.tome .entry-more>h2::before{content:'❦ ';color:#9a4a26}
+.tome .entry-summary{color:var(--ink);font-size:16px;font-style:italic}.tome .entry-summary::first-letter{float:left;font:3.1em/.9 var(--display);color:#8a2a14;margin:4px 8px 0 0;font-style:normal}
+.tome p,.tome li,.tome dd,.tome dt,.tome summary,.tome small,.tome .entry-path{color:var(--ink)}.tome .entry-path button{color:var(--gold)}
+.tome .guide-section{background:rgba(255,248,228,.3);border:1px solid #b99a68;border-radius:3px}.tome .guide-section .written-steps>li::before{color:#f3e7c9}.tome .entry-more{border-top:1px solid #b39466}
+.tome .more-block,.tome .item-infobox{background:rgba(255,248,228,.35);border-color:#b99a68}
+.tome .infobox-facts dt,.tome .compact-facts dt{color:#6b3a20;background:transparent}.tome .infobox-facts dd,.tome .compact-facts dd{color:var(--ink);background:transparent}
+.tome .chip{background:rgba(255,250,235,.55);border-color:#b99a68;color:var(--ink)}.tome .chip:hover{background:#f7ecd2;border-color:#8a3b1c}
+.tome button{background:rgba(255,250,235,.5);border-color:#b99a68;color:var(--ink)}.tome button:hover{background:#f7ecd2}.tome .bookmark{background:transparent;color:#8a3b1c}
+.school-kind h2{font-variant:small-caps;letter-spacing:.8px}.school-kind h2::before{content:'✦ ';color:var(--gold)}
+.school-kind .school{border-radius:3px;margin:10px 0}.school-kind .school>summary strong{color:#4a1f12;font-variant:small-caps;letter-spacing:.4px}.school-kind .school>summary small{color:#8a3b1c}.school-kind .school>summary span{color:#5b4430;font-style:italic}
+.school-kind .school ul{border-top:1px dashed #b39466;padding-top:10px}.school-kind .school li small{color:#6b5238}
+.tome .recipe-panel,.tome .ingredient-card,.tome .diagram-result,.tome .specification-group{background:rgba(255,248,228,.35)!important;border-color:#b99a68!important}
+@media(min-width:1181px){.tome .entry-more,.tome .guide-section,.tome .recipe-panel{display:flow-root}.tome.with-infobox{padding-right:clamp(18px,4vw,40px);display:flow-root}.tome .infobox-rail{position:static;float:right;width:304px;margin:0 0 18px 26px}.tome .item-infobox{position:static;max-height:none}}
+.tome .item-description p,.tome .entry-lead{color:#4a3420;font-style:italic}
+.tome .game-text,.tome .game-text p{color:#4a3420;border-color:#b99a68}
+.tome [data-route-pick][aria-pressed="true"]{background:#7a2a14!important;color:#f8ecd4!important;border-color:#5a1f0e!important}

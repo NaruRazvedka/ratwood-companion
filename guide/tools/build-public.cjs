@@ -5,7 +5,7 @@ function sanitize(data){
   const clone=structuredClone(data);
   clone.publicEdition=true;
   clone.topics=clone.topics.filter(t=>t.section!=='sources'&&t.kind!=='source'&&t.status!=='historical'); // removed from the game; the guide covers the current version only
-    const sourceFields=['id','title','kind','section','category','aliases','related','sources','status','sourceRevision','sourceType','sourceObjectType','sprite','spriteEvidence','itemInfo','itemProperties','preparationRoutes','sourceRecipeVariants','potRecipes','heatingRoutes','recipeRoutes','ingredients','availability','station','recipe','publicContent','traitClass','traitClasses','choiceType','relationships','stationTools','browseTags','acquisition'];
+    const sourceFields=['id','title','kind','section','category','aliases','related','sources','status','sourceRevision','sourceType','sourceObjectType','sprite','spriteEvidence','itemInfo','itemProperties','preparationRoutes','sourceRecipeVariants','potRecipes','heatingRoutes','recipeRoutes','ingredients','availability','station','recipe','publicContent','traitClass','traitClasses','roleOrder','roleSlots','roleOffMaps','roleTitle','choiceType','relationships','stationTools','browseTags','acquisition'];
   clone.topics=clone.topics.map(t=>{
     const out=Object.fromEntries(sourceFields.filter(k=>t[k]!==undefined).map(k=>[k,t[k]]));
     if(out.category==='Armor')out.category='Clothing & armor';

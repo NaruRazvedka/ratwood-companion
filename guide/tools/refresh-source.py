@@ -10,7 +10,8 @@ from datetime import date
 
 ROOT = Path(__file__).resolve().parents[1]
 CHECKOUT = ROOT.parent / 'lab' / 'Ratwood-2.0'
-PATHS = ['code/__HELPERS/text.dm', 'code/__HELPERS/sanitize.dm', 'code/__HELPERS/fishing_hunting.dm', 'code/__DEFINES', 'roguetown.dme', 'code/game/objects',
+PATHS = ['code/__HELPERS/text.dm', 'code/__HELPERS/sanitize.dm', 'code/__HELPERS/fishing_hunting.dm', '_maps/map_files/dun_world/map_adjustment_dunworld.dm',
+         '_maps/map_files/rockhill/map_adjustment_rockhill.dm', 'code/__DEFINES', 'roguetown.dme', 'code/game/objects',
          'code/datums/armor.dm', 'code/datums/components/storage',
          'code/modules/mob/living/living_defense.dm',
          'code/modules/mob/living/carbon/human/human_defense.dm',

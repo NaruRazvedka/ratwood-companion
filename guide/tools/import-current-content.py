@@ -121,6 +121,13 @@ def main():
     resolved = HELP['resolve_all'](definitions)
     constants = dict(re.findall(r'^#define\s+(\w+)\s+([^\n]+)', '\n'.join(texts.values()), re.M))
     names = {path: plain(row.get('name') or row.get('title')) for path, row in resolved.items()}
+    maps = {}  # per-map job changes (map_adjustment_*.dm, kept out of the dme): roles turned off, titles shown
+    for file in sorted(base.glob('_maps/map_files/*/map_adjustment_*.dm')):
+        text = file.read_text(encoding='utf-8-sig')
+        off = re.search(r'\bblacklist = list\((.*?)\n\s*\)', text, re.S)
+        maps[re.search(r'realm_name = "([^"]+)"', text).group(1)] = {
+            'off': set(re.findall(r'^\s*(/datum/job/[\w/]+)', off.group(1), re.M)) if off else set(),
+            'titles': dict(re.findall(r'(/datum/job/[\w/]+) = list\(display_title = "([^"]+)"', text))}
     old = json.loads((ROOT / 'sources/ratwood2-item-text.json').read_text()) if (ROOT / 'sources/ratwood2-item-text.json').exists() else []
     for row in old:
         if not names.get(row['type']):
@@ -156,6 +163,18 @@ def main():
             t['title'] = title + (' (role)' if path.startswith('/datum/job/') else ' (specialty)')
             for subclass in HELP['list_values'](row.get('job_subclasses')):
                 t['related'].append(uid(subclass['type']))
+            for tag in [] if row.get('job_subclasses') else re.findall(r'CTAG_\w+', row.get('advclass_cat_rolls', '')):  # no list: offered by category tag
+                t['related'] += [uid(p) for p, r in resolved.items() if p.startswith('/datum/advclass/') and re.search(r'\b' + tag + r'\b', r.get('category_tags', '')) and uid(p) not in t['related']]
+            if path.startswith('/datum/job/') and row.get('faction', '').strip('" ') == 'Station':  # the game lists only these jobs
+                order = constants.get(row.get('display_order', ''), row.get('display_order', '')).strip()
+                if re.fullmatch(r'-?[\d.]+', order):
+                    t['roleOrder'] = float(order)
+                if re.fullmatch(r'\d+', row.get('spawn_positions', '').strip()):
+                    t['roleSlots'] = int(row['spawn_positions'])
+                if off := [realm for realm, m in maps.items() if path in m['off']]:
+                    t['roleOffMaps'] = off
+                if maps and len({m['titles'].get(path) for m in maps.values()} - {None}) == 1 and all(path in m['titles'] for m in maps.values()):
+                    t['roleTitle'] = next(iter(maps.values()))['titles'][path]
         t['summary'] = plain(row.get('desc')) or plain(row.get('tutorial')) or ''
         if kind == 'trait':
             t['traitClass'] = 'Special trait'
