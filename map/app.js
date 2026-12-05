@@ -644,7 +644,7 @@
   function readHash() {
     const [map, z, x, y, zoom, item] = location.hash.slice(1).split('/');
     state.findName = item ? decodeURIComponent(item) : '';
-    if (map === 'find' && z) { state.findName = decodeURIComponent(z); state.findAny = true; } // from the guide: an item or place on whichever map has it
+    if (map === 'find' && z) { state.findName = decodeURIComponent(z); state.findAny = true; state.findPrefer = index.maps[x] ? x : ''; } // from the guide: an item or place on whichever map has it, or on the map it names
     if (index.maps[map]) { state.map = map; state.z = Math.max(0, Math.min(index.maps[map].levels.length - 1, (+z || index.maps[map].ground) - 1)); }
     else state.z = index.maps[state.map].ground - 1;
     if (isFinite(+x) && isFinite(+y) && +zoom > 0) { state.cx = +x * TILE; state.cy = +y * TILE; state.zoom = +zoom; state.fromHash = true; }
@@ -660,7 +660,8 @@
     await loadItems();
     const count = k => (itemData?.maps[k] || []).filter((v, i) => i % 6 === 0 && itemData.items[v][0].toLowerCase() === wanted).length;
     const keys = Object.keys(index.maps), most = [...keys].sort((a, b) => count(b) - count(a))[0];
-    const key = count(most) ? most : keys.find(k => index.maps[k].areas.some(a => a.name.toLowerCase() === wanted));
+    let key = count(most) ? most : keys.find(k => index.maps[k].areas.some(a => a.name.toLowerCase() === wanted));
+    if (state.findPrefer) key = state.findPrefer;
     if (key) { state.map = key; state.z = index.maps[key].ground - 1; }
   }
   if (!state.fromHash) fit();

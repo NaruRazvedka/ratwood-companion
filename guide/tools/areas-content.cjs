@@ -20,7 +20,7 @@ function apply(data,areas){
   const effectsOf=a=>Object.keys(EFFECTS).filter(flag=>a.effects.includes(flag)&&!(flag==='warden_area'&&a.outdoors));
   const sections=[...regions].map(([title,list])=>{
     const shared=Object.keys(EFFECTS).filter(flag=>list.length>2&&list.filter(a=>effectsOf(a).includes(flag)).length*4>=list.length*3);
-    const places=list.map(a=>{const own=effectsOf(a);return {name:a.name[0].toUpperCase()+a.name.slice(1),area:a.name,tags:[...own.filter(f=>!shared.includes(f)).map(f=>TAGS[f]),...shared.filter(f=>!own.includes(f)).map(f=>'No '+TAGS[f].toLowerCase())]};});
+    const places=list.map(a=>{const own=effectsOf(a);return {name:a.name[0].toUpperCase()+a.name.slice(1),area:a.name,tags:[...own.filter(f=>!shared.includes(f)).map(f=>TAGS[f]),...shared.filter(f=>!own.includes(f)).map(f=>'No '+TAGS[f].toLowerCase())],...(a.type?{type:a.type}:{})};});
     const all=shared.every(f=>list.every(a=>effectsOf(a).includes(f)));
     return {title,text:shared.length?(all?'Everywhere here: ':'Almost everywhere here (exceptions are marked): ')+shared.map(f=>EFFECTS[f][0].toLowerCase()+EFFECTS[f].slice(1)).join('; ')+'.':undefined,places};
   });

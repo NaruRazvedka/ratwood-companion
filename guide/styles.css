@@ -478,3 +478,4 @@ button.item-tile{width:100%;font:inherit;color:#ead9d3;cursor:pointer}
 .tome .item-description p,.tome .entry-lead{color:#4a3420;font-style:italic}
 .tome .game-text,.tome .game-text p{color:#4a3420;border-color:#b99a68}
 .tome [data-route-pick][aria-pressed="true"]{background:#7a2a14!important;color:#f8ecd4!important;border-color:#5a1f0e!important}
+.place-switch{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}.place-switch button{padding:8px 14px;font-size:14px}.place-switch button[aria-pressed="true"]{background:#50313f;border-color:#a06b72;color:#ffe1c2}
