@@ -55,7 +55,10 @@ async function propose(){
     const compare=`https://github.com/${repository}/compare/main...${branch}?expand=1`;
     const message=`GitHub blocked automatic pull-request creation. The tested update remains on \`${branch}\`; [open its review](${compare}) manually. Repository review permissions were not changed.\n`;
     if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,message);
-    console.log(message);return;
+    console.log(message);
+    // fail the run so the Actions tab shows red: a silent success here left updates unseen for days
+    console.log('::error::GitHub blocked the update pull request. Allow it in Settings > Actions > General > Workflow permissions: "Allow GitHub Actions to create and approve pull requests".');
+    process.exitCode=1;return;
   }
   if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,`[Review the content update](${pr.html_url})\n`);
   console.log(pr.html_url);
