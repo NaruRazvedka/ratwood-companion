@@ -398,7 +398,7 @@
    "loot": {
     "/obj/item/rogueweapon/sword/silver": 1,
     "/obj/item/rogueweapon/mace/steel/silver": 1,
-    "/obj/item/rogueweapon/greataxe/silver": 1,
+    "/obj/item/rogueweapon/greataxe/poleaxe/silver": 1,
     "/obj/item/rogueweapon/flail/sflail/silver": 1,
     "/obj/item/rogueweapon/huntingknife/idagger/silver": 3,
     "/obj/item/rogueweapon/mace/warhammer/steel/silver": 1,
@@ -1045,7 +1045,7 @@
     "/obj/item/rogueweapon/stoneaxe/woodcut/steel": 1,
     "/obj/item/rogueweapon/sword/silver": 1,
     "/obj/item/rogueweapon/mace/steel/silver": 1,
-    "/obj/item/rogueweapon/greataxe/silver": 1,
+    "/obj/item/rogueweapon/greataxe/poleaxe/silver": 1,
     "/obj/item/rogueweapon/flail/sflail/silver": 1,
     "/obj/item/rogueweapon/huntingknife/idagger/silver": 3,
     "/obj/item/rogueweapon/mace/warhammer/steel/silver": 1,
@@ -2799,7 +2799,7 @@
   "/obj/item/rogueweapon/greataxe/militia": [
    "/obj/effect/spawner/lootdrop/peasant_weapon_spawner"
   ],
-  "/obj/item/rogueweapon/greataxe/silver": [
+  "/obj/item/rogueweapon/greataxe/poleaxe/silver": [
    "/obj/effect/spawner/lootdrop/silver_weapon_spawner",
    "/obj/effect/spawner/lootdrop/general_loot_hi"
   ],

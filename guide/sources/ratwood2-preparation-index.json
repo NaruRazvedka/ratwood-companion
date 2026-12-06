@@ -832,6 +832,10 @@
     "file": "sources/ratwood-current/code/__DEFINES/vehicles.dm"
   },
   {
+    "path": "code/__DEFINES/verb_manager.dm",
+    "file": "sources/ratwood-current/code/__DEFINES/verb_manager.dm"
+  },
+  {
     "path": "code/__DEFINES/vv.dm",
     "file": "sources/ratwood-current/code/__DEFINES/vv.dm"
   },
@@ -2840,8 +2844,8 @@
     "file": "sources/ratwood-current/code/modules/clothing/rogueclothes/armor/gambeson.dm"
   },
   {
-    "path": "code/modules/clothing/rogueclothes/armor/gronn.dm",
-    "file": "sources/ratwood-current/code/modules/clothing/rogueclothes/armor/gronn.dm"
+    "path": "code/modules/clothing/rogueclothes/armor/hammerhold.dm",
+    "file": "sources/ratwood-current/code/modules/clothing/rogueclothes/armor/hammerhold.dm"
   },
   {
     "path": "code/modules/clothing/rogueclothes/armor/leather.dm",
@@ -3912,12 +3916,16 @@
     "file": "sources/ratwood-current/code/modules/jobs/job_types/roguetown/mercenaries/classes/grenzelhoft.dm"
   },
   {
-    "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/gronnheavy.dm",
-    "file": "sources/ratwood-current/code/modules/jobs/job_types/roguetown/mercenaries/classes/gronnheavy.dm"
+    "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/gronn.dm",
+    "file": "sources/ratwood-current/code/modules/jobs/job_types/roguetown/mercenaries/classes/gronn.dm"
   },
   {
     "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/grudgebearer.dm",
     "file": "sources/ratwood-current/code/modules/jobs/job_types/roguetown/mercenaries/classes/grudgebearer.dm"
+  },
+  {
+    "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/hammerhold.dm",
+    "file": "sources/ratwood-current/code/modules/jobs/job_types/roguetown/mercenaries/classes/hammerhold.dm"
   },
   {
     "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/hangyaku.dm",
