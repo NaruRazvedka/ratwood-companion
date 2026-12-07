@@ -13,6 +13,12 @@ class ChangesTest(unittest.TestCase):
         rows = list(changes.entries('dev', [{'rscadd': 'Added a  scythe'}, {'code_imp': 'Refactor'}, {'rscadd': 'Added Oviposition'}, {'bugfix': 'Fixed boots'}]))
         self.assertEqual(rows, [{'kind': 'Added', 'text': 'Added a scythe', 'author': 'dev'}, {'kind': 'Fixed', 'text': 'Fixed boots', 'author': 'dev'}])
 
+    def test_merged_pull_requests_use_their_title(self):
+        merge = lambda body: list(changes.merge_entry('Merge pull request #1 from dev/branch', body))
+        self.assertEqual(merge('[FIX] [BALANCE]  Steel Nodachi gets rending cleave.\n\nmore'), [{'kind': 'Merged', 'text': 'Steel Nodachi gets rending cleave.', 'author': 'dev'}])
+        self.assertEqual(merge('Speed up silk unit tests') + merge('Add genital sprite toggles') + merge(''), [])
+        self.assertEqual(list(changes.merge_entry('Merge branch main', 'Title')), [])
+
 
 if __name__ == '__main__':
     unittest.main()
