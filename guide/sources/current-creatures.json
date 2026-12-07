@@ -1094,7 +1094,7 @@
   "defprob": 70,
   "retreat_health": 0.3,
   "type": "/mob/living/simple_animal/hostile/retaliate/rogue/fox/witch_shifted",
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L299"
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L300"
  },
  {
   "faction": [
@@ -2472,7 +2472,7 @@
   "melee_damage_lower": 1,
   "melee_damage_upper": 2,
   "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mudcrab/cabbit/witch_shifted",
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L322"
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L323"
  },
  {
   "faction": [
@@ -2497,7 +2497,7 @@
    "/obj/item/alch/viscera": 2
   },
   "type": "/mob/living/simple_animal/hostile/retaliate/rogue/mudcrab/frog",
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L362"
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L363"
  },
  {
   "faction": [
@@ -4096,7 +4096,7 @@
   "defprob": 70,
   "retreat_health": 0.3,
   "type": "/mob/living/simple_animal/hostile/retaliate/rogue/wolf/witch_shifted",
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L243"
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L244"
  },
  {
   "faction": [
@@ -4164,7 +4164,7 @@
   "STASTR": 1,
   "STACON": 1,
   "type": "/mob/living/simple_animal/hostile/retaliate/smallrat/witch_shifted",
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L311"
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L312"
  },
  {
   "name": "dragger",
@@ -4515,7 +4515,7 @@
   "melee_damage_lower": 2,
   "melee_damage_upper": 5,
   "type": "/mob/living/simple_animal/pet/cat/rogue/black/witch_shifted",
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L265"
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L266"
  },
  {
   "name": "aloof cat",
@@ -4527,6 +4527,6 @@
   "melee_damage_lower": 2,
   "melee_damage_upper": 5,
   "type": "/mob/living/simple_animal/pet/cat/witch_shifted",
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L254"
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L255"
  }
 ]
