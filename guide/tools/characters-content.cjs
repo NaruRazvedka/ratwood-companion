@@ -2,7 +2,7 @@
 // The Characters tab: roles, traits and skills, plus character creation split into Vices, Virtues, Quirks and Statpacks.
 // NOTES say in plain words what a choice does in play, read from the game code at REVIEWED; the game's own text often
 // says only how it feels. A new game version keeps them, and tools/carry-reviews.py flags the files to re-check.
-const REVIEWED='134f67fdd510b905f23042fb21c5d98b783b039c';
+const REVIEWED='85979aa1c5ea1410200945d0a608c7dabff01053';
 const MOVED=['Roles','Role traits','Traits','Skills'];
 const CREATION=[['/datum/charflaw/','Vices'],['/datum/virtue/','Virtues'],['/datum/quirk/','Quirks']];
 const STATS=['STR','PER','INT','CON','WIL','SPD','LCK'];
@@ -66,7 +66,6 @@ const NOTES={
   'virtue/pack/brokensoul':'Gives Tolerant (no stress from certain species and origins) and Deadened (you feel no mood or stress at all).',
   'virtue/pack/travelingscholar':'Gives three virtues: Intellectual, Rich and Shrewd, and Equestrian.',
   'virtue/pack/scrappysurvivor':'Gives two virtues: Forester and Feral Appetite.',
-  'virtue/pack/housekeeper':'Gives two virtues: Resident and Cunning Provisioner.',
   'virtue/pack/enchanter':'Gives two virtues: Socialite and Performer.',
   'virtue/thief/drug_runner':'You run dust for the Thieves\' Guild: Journeyman Knives, Thieves\' Cant, two satchels and a dagger in your stash, and a daily drug delivery by HERMES. You can recognise other Guild members.',
   'virtue/utility/failed_squire':'You can repair and polish arms and armour. A hammer, polishing cream, a fine brush, armour plates and a sewing kit wait in your stash.',
@@ -74,7 +73,6 @@ const NOTES={
   'virtue/utility/mountable':'Others can ride you like a saiga.',
   'virtue/combat/dualwielder':'With a one-handed weapon in each hand (Journeyman or better in both), you alternate attacks between them, and every fifth strike uses both. Your parry and dodge drop by 5% while you do.',
   'virtue/utility/feral_appetite':'You can eat raw, rotten or poisonous food, organs, and drink dirty water without harm.',
-  'virtue/utility/resident':'You live here: you have a home in the city and a treasury account, and the townsfolk know you.',
   'virtue/utility/deadened':'You feel no mood and no stress, good or bad.',
   'virtue/movement/acrobatic':'You can jump further and land exactly where you aim, even at a run.',
   'virtue/utility/woodwalker':'You move through woods without snapping twigs, can stand on leaves without falling, gather twice as much from bushes, and can sleep on branches.',
@@ -96,6 +94,7 @@ const NOTES={
   'quirk/pretty':'People who look at you get a small mood boost.',
   'quirk/ugly':'People who look at you are stressed (unless they are ugly too). Costs no points.',
   'quirk/deadnose':'You do not smell rot or the sewers, so they do not bother you.',
+  'quirk/resident':'You live here: you have a home in the city and a treasury account, and you are not an outlander. As an Adventurer, Mercenary or Court Agent, the townsfolk also know you.',
   'quirk/disgracednoble':'You were once noble; people who look closely can tell your family is disgraced.'
 };
 // The game's class-select screen: roles in display order, split before these titles (SetChoices in preferences.dm).
