@@ -1,10 +1,10 @@
 {
-  "revision": "134f67fdd510b905f23042fb21c5d98b783b039c",
-  "items": 4572,
-  "typedCandidates": 4844,
-  "matched": 4715,
-  "newlyMatched": 450,
-  "downloadedSheets": 36,
+  "revision": "ee681cdd4fc6c8fb451cee892d0885e37a47e97d",
+  "items": 4565,
+  "typedCandidates": 4830,
+  "matched": 4700,
+  "newlyMatched": 63,
+  "downloadedSheets": 12,
   "downloadErrors": [],
   "gaps": [
     {
@@ -405,6 +405,11 @@
     {
       "id": "sheet-8-r39",
       "type": "/datum/reagent/consumable/caffeine/coffee",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "sheet-9-r38",
+      "type": "/obj/item/clothing/suit/roguetown/armor/leather/heavy/atgervi",
       "reason": "No exact object definition in the current snapshot."
     },
     {
@@ -1043,6 +1048,16 @@
       "reason": "No exact object definition in the current snapshot."
     },
     {
+      "id": "prep-77a2ec88b340",
+      "type": "/obj/item/rogueweapon/greataxe/psy",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-708dffad9a10",
+      "type": "/obj/item/rogueweapon/greataxe/silver",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
       "id": "prep-509a107ad0fe",
       "type": "/obj/item/storage/belt/rogue/leather/cloth/sash",
       "reason": "Excluded artwork license directory."
@@ -1066,6 +1081,11 @@
       "id": "prep-6e5cf267cb41",
       "type": "/obj/item/storage/belt/rogue/surgery_bag/full",
       "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-90449fcd5bda",
+      "type": "/obj/structure/handcart",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
       "id": "prep-6faeeac50a94",
@@ -1343,6 +1363,21 @@
       "reason": "No exact object definition in the current snapshot."
     },
     {
+      "id": "prep-1f7f6e5fb2ad",
+      "type": "/obj/structure/handcart/bronze",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "prep-cb4dec4ee76a",
+      "type": "/obj/structure/handcart/iron",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
+      "id": "prep-0c9b6347e21d",
+      "type": "/obj/structure/handcart/steel",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
       "id": "current-6d269438b4c3e3",
       "type": "/obj/effect/proc_holder/spell/self/bloodlet",
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
@@ -1433,7 +1468,7 @@
       "reason": "Excluded artwork license directory."
     },
     {
-      "id": "handler-4aef8c92d8bca2",
+      "id": "item-4aef8c92d8bca2",
       "type": "/obj/item/reagent_containers/food/snacks",
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
@@ -1513,7 +1548,7 @@
       "reason": "Excluded artwork license directory."
     },
     {
-      "id": "handler-088ed6051dd084",
+      "id": "item-088ed6051dd084",
       "type": "/obj/item/reagent_containers/food/snacks/clothing",
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
@@ -1523,7 +1558,7 @@
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
-      "id": "handler-a6022071ad02cc",
+      "id": "item-a6022071ad02cc",
       "type": "/obj/item/clothing/head/roguetown/helmet/janissaryhelm",
       "reason": "Excluded artwork license directory."
     },
@@ -1538,7 +1573,7 @@
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
-      "id": "handler-a32b69debf2e42",
+      "id": "item-a32b69debf2e42",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/cataphract",
       "reason": "Excluded artwork license directory."
     },
@@ -1553,7 +1588,7 @@
       "reason": "Excluded artwork license directory."
     },
     {
-      "id": "handler-6e306a1791c09c",
+      "id": "item-6e306a1791c09c",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/cataphract",
       "reason": "Excluded artwork license directory."
     },
@@ -1588,12 +1623,12 @@
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
-      "id": "handler-373a23c5f5b1ae",
+      "id": "item-373a23c5f5b1ae",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/cataphract/sultan",
       "reason": "Excluded artwork license directory."
     },
     {
-      "id": "handler-bd244583d363ca",
+      "id": "item-bd244583d363ca",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/cataphract/sultan",
       "reason": "Excluded artwork license directory."
     },
@@ -1618,7 +1653,7 @@
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
-      "id": "handler-543401be0f3d15",
+      "id": "item-543401be0f3d15",
       "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/janissary",
       "reason": "Excluded artwork license directory."
     },
@@ -2335,7 +2370,7 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "handler-b520a9c70a2cb6",
+      "id": "equipment-b520a9c70a2cb6",
       "type": "/obj/item/rogueweapon/hammer",
       "sheet": "icons/roguetown/weapons/tools.dmi",
       "state": "hammer",
@@ -2440,6 +2475,13 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
+      "id": "item-283329fbb17694",
+      "type": "/obj/item/rogueweapon/stoneaxe/oath",
+      "sheet": "icons/roguetown/weapons/axes32.dmi",
+      "state": "oath",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
       "id": "item-9f96fb41012b0a",
       "type": "/obj/item/paper/scroll/ministry_writ",
       "sheet": "icons/obj/items_and_weapons.dmi",
@@ -2454,7 +2496,7 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "handler-e542547e3a66b5",
+      "id": "item-e542547e3a66b5",
       "type": "/obj/item/rogueweapon/sword/falx/stalker",
       "sheet": "icons/roguetown/weapons/swords32.dmi",
       "state": "spiderfalx",
@@ -2468,10 +2510,10 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "handler-c01e6302f90747",
-      "type": "/obj/item/rogueweapon/mace/maul/grand/malum",
-      "sheet": "icons/roguetown/weapons/blunt64.dmi",
-      "state": "malumhammer",
+      "id": "item-87d8266893f1ea",
+      "type": "/obj/item/rogueweapon/greataxe/steel/necran",
+      "sheet": "icons/roguetown/weapons/axes64.dmi",
+      "state": "necroberd",
       "reason": "The referenced state is absent from its sheet."
     },
     {
@@ -2489,14 +2531,14 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "handler-2dafefd6d5cbdc",
+      "id": "item-2dafefd6d5cbdc",
       "type": "/obj/item/rogueweapon/flail/peasantwarflail/stalker",
       "sheet": "icons/roguetown/weapons/blunt64.dmi",
       "state": "drowgreatflail",
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "handler-62efba363c0ad8",
+      "id": "item-62efba363c0ad8",
       "type": "/obj/item/rogueweapon/flail/peasantwarflail/stalker/alt",
       "sheet": "icons/roguetown/weapons/blunt64.dmi",
       "state": "drowgreatflailb",
@@ -2524,7 +2566,7 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "handler-2afcd525b2693a",
+      "id": "item-2afcd525b2693a",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/cookie_unused",
       "sheet": "modular/Neu_Food/icons/cooked/cooked_pastry.dmi",
       "state": "cookie",

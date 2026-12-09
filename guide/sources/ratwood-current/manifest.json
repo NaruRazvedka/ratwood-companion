@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "df1f0bfe812dbadeef98bef9e5b4f893c191fa35",
-  "reviewed": "2026-12-08",
+  "revision": "ee681cdd4fc6c8fb451cee892d0885e37a47e97d",
+  "reviewed": "2026-12-09",
   "files": [
     {
       "path": "LICENSE",
@@ -2389,7 +2389,7 @@
     },
     {
       "path": "code/game/objects/structures/stairs.dm",
-      "sha256": "fbd10927cb21af1b5cb0d9428215f1761d2503b6c7f97b4dd14c7fd769b9d301"
+      "sha256": "9f3a55d8a6ab9251feae52b439347445d477722e19ea76e949badcc6d75b03ae"
     },
     {
       "path": "code/game/objects/structures/statues.dm",
@@ -8847,54 +8847,11 @@
     }
   ],
   "changes": {
-    "previousRevision": "85979aa1c5ea1410200945d0a608c7dabff01053",
+    "previousRevision": "df1f0bfe812dbadeef98bef9e5b4f893c191fa35",
     "added": [],
     "removed": [],
     "changed": [
-      "code/__DEFINES/calendar.dm",
-      "code/__DEFINES/chat.dm",
-      "code/__DEFINES/particle_weather.dm",
-      "code/__DEFINES/spans.dm",
-      "code/datums/status_effects/debuffs.dm",
-      "code/game/objects/items.dm",
-      "code/game/objects/items/holster_component.dm",
-      "code/game/objects/items/rogueweapons/melee/axe/axe_intents.dm",
-      "code/game/objects/items/rogueweapons/melee/axe/axes.dm",
-      "code/game/objects/items/rogueweapons/melee/knives.dm",
-      "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
-      "code/game/objects/items/rogueweapons/ranged/firearms/firearm_ammo.dm",
-      "code/game/objects/items/rogueweapons/ranged/firearms/runelock.dm",
-      "code/game/objects/items/rogueweapons/ranged/firearms/runelock_base.dm",
-      "code/game/objects/structures/mirror.dm",
-      "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm",
-      "code/modules/clothing/rogueclothes/headwear/hats.dm",
-      "code/modules/clothing/rogueclothes/robes.dm",
-      "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/arbalist.dm",
-      "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/antag/hedgemage.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/antag/sawbones.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/plaguebearer.dm",
-      "code/modules/jobs/job_types/roguetown/courtier/physician.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/knight/knight_foot.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/knight/knight_heavy.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/manorguard/footman.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/retainer.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm",
-      "code/modules/jobs/job_types/roguetown/mercenaries/classes/atgervi.dm",
-      "code/modules/jobs/job_types/roguetown/mercenaries/classes/ferentia.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/hand.dm",
-      "code/modules/roguetown/roguecrafting/crafting/weapons_tools.dm",
-      "code/modules/spells/spell_cooldown.dm",
-      "code/modules/spells/spell_types/_telegraphed_strike.dm",
-      "code/modules/spells/spell_types/classunique/spellblade/recall_weapon.dm",
-      "code/modules/spells/spell_types/wizard/geomancy/tumult.dm",
-      "code/modules/spells/spell_types/wizard/utility/mirror_transform.dm",
-      "modular/origins/origins.dm",
-      "modular_azurepeak/code/game/objects/items/scabbard.dm",
-      "modular_hearthstone/code/interface/LOOC.dm"
+      "code/game/objects/structures/stairs.dm"
     ]
   }
 }
