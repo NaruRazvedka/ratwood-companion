@@ -2,7 +2,7 @@
 // Items whose use is a special behaviour the game's own text hides: an "In play" note in plain words and the unusual
 // ways to get them, read from the game code at REVIEWED. A new game version keeps them, and tools/carry-reviews.py flags
 // the files to re-check.
-const REVIEWED='85979aa1c5ea1410200945d0a608c7dabff01053';
+const REVIEWED='df1f0bfe812dbadeef98bef9e5b4f893c191fa35';
 const DREAM="Abyssor's dream realm";
 const DREAM_NOTE=`${DREAM}: a strange place you are pulled into for 3 minutes before you wake where you were. Two random finds appear there, most often a volatile abyssal marker, otherwise an otherworldly axe, spear or sword, and rarely the otherworldly trident, a brain squid or an iridescent reaver. You get there by picking up an abyssal eel for the first time, or by a very rare chance while sleeping (five times likelier for Abyssor's faithful), when a fish bites, or when you witness a ritual.`;
 const found={how:'Random loot',title:DREAM}; // the same row loot-content.cjs gives the dream's loot table

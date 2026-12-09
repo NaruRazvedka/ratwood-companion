@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "85979aa1c5ea1410200945d0a608c7dabff01053",
-  "reviewed": "2026-12-07",
+  "revision": "df1f0bfe812dbadeef98bef9e5b4f893c191fa35",
+  "reviewed": "2026-12-08",
   "files": [
     {
       "path": "LICENSE",
@@ -105,7 +105,7 @@
     },
     {
       "path": "code/__DEFINES/calendar.dm",
-      "sha256": "bfad9260209bed624bf7fd00dbbba2ecd6a043d01df9c344e90a008e0ddae6aa"
+      "sha256": "f6ce49fc5d2ee5f5c3af3b1ffa7b0afe5338b899dc0f3c2f868f97031a48274f"
     },
     {
       "path": "code/__DEFINES/callbacks.dm",
@@ -129,7 +129,7 @@
     },
     {
       "path": "code/__DEFINES/chat.dm",
-      "sha256": "c31eb5a35c3ee6d3cd69641c09c4080484abfccebbcbdd6ca59eadf5f0acc5e7"
+      "sha256": "c2bf38b8facca482c507f17cf9a5877fc8315fba2d9df474da3f22a24ed9d700"
     },
     {
       "path": "code/__DEFINES/chess.dm",
@@ -605,7 +605,7 @@
     },
     {
       "path": "code/__DEFINES/particle_weather.dm",
-      "sha256": "d13345100f37821ce62655d80c0f301f1f50d0184beda130c54a6a877a44b22c"
+      "sha256": "163e36188e6fe89d6814ff6b1c04195de200991e27981000e647a5c97f4b9730"
     },
     {
       "path": "code/__DEFINES/particles.dm",
@@ -757,7 +757,7 @@
     },
     {
       "path": "code/__DEFINES/spans.dm",
-      "sha256": "f6b332283082ced2c80b3a6efc527fda0791e77bed1ac54a19fff281dacd3885"
+      "sha256": "adf6d35e4ff1827f9314b0def3db84cfb74c7d603a2a26e41c8a10ad723f32b9"
     },
     {
       "path": "code/__DEFINES/spatial_gridmap.dm",
@@ -1045,7 +1045,7 @@
     },
     {
       "path": "code/datums/status_effects/debuffs.dm",
-      "sha256": "4190208eb9f82d2a389557456a31031e10ada5f5a76936b0e9a98621c1b99be2"
+      "sha256": "afc0e61c92ba4d365acdaaa2714d62936aef42910020d7ecfc616dea4c0498bd"
     },
     {
       "path": "code/datums/status_effects/debuffs/recent_weapon.dm",
@@ -1477,7 +1477,7 @@
     },
     {
       "path": "code/game/objects/items.dm",
-      "sha256": "c1dc9c438eb72a7a6955cc17865a5e23082716a222a9a8a879361ab32c3fab4a"
+      "sha256": "cf550e0cde0f86f263a9f4c630e342268ae0505f46983776373c27a4d8d77ea3"
     },
     {
       "path": "code/game/objects/items/bakers_dozen.dm",
@@ -1545,7 +1545,7 @@
     },
     {
       "path": "code/game/objects/items/holster_component.dm",
-      "sha256": "55f87f264e488d21bd32c2994287622c6c562a183f9ed52a6ae7d4fddde666bf"
+      "sha256": "4939528671b5b7faefb2e94b754e1366bfc081e3391d6350b7be7bff03a1fb69"
     },
     {
       "path": "code/game/objects/items/hourglass.dm",
@@ -1833,11 +1833,11 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/axe/axe_intents.dm",
-      "sha256": "e4b0a0d4777b72fa872439d46e79029ecd69dcbb168958bb0799875f80eddf51"
+      "sha256": "2cb3e8558ccd703b859f86c84258bcad8668ee03f0bd23197bad4c4a24535221"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/axe/axes.dm",
-      "sha256": "3dc7c68b48358af8bf3e795e58e11a50ba769a9dee29d03bc001e00e0bb2eef9"
+      "sha256": "274e4241902db3c7e5cfc7a662ad46b3144646e266b3f4b2f7e1ee630d3af9dc"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/bandit.dm",
@@ -1853,7 +1853,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/knives.dm",
-      "sha256": "d285b6a77258dc746d3270bdb4a1e32c1f41e460db3e3b0466e55e0249b979a0"
+      "sha256": "e713575ba1dc4e6a258409c5a4806edb64475af374fbddf5e7c82d82211e8603"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/polearms/lance.dm",
@@ -1877,7 +1877,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
-      "sha256": "f3d220c0667dd3098a78304c31088ae18e856ac01459bf7c674d7564ca49d45b"
+      "sha256": "a1c6aa9929c201e5bcaf5fc0173c7a63ae3e940864e6cdd99fa6aac9056d5fd9"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/unarmed.dm",
@@ -1929,7 +1929,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/ranged/firearms/firearm_ammo.dm",
-      "sha256": "ea0e9bad4dd29583582b0b08c703926a6f094641eed02c45a3682a689a4c4489"
+      "sha256": "4d2352f0e456abe825577b6cbfab54e863f1b8223086234fd4175b6a19c27454"
     },
     {
       "path": "code/game/objects/items/rogueweapons/ranged/firearms/firearm_base.dm",
@@ -1941,11 +1941,11 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/ranged/firearms/runelock.dm",
-      "sha256": "77c58bb3a0ef41f9642659d72fad801992d68b81f417426a06e1c99864cb7374"
+      "sha256": "21bd9c43f054832d6a8120400583a8525dda61976c9ef59f5bbd9f528be7febb"
     },
     {
       "path": "code/game/objects/items/rogueweapons/ranged/firearms/runelock_base.dm",
-      "sha256": "38b85257dfbd8fd51ef10cff413975de212ddcad2bdd5f827881dea745bb0bec"
+      "sha256": "cfdce80560e87ccf459385ce637fcecb571e82d209b07fc43192101b3bd18b7e"
     },
     {
       "path": "code/game/objects/items/rogueweapons/ranged/slings.dm",
@@ -2245,7 +2245,7 @@
     },
     {
       "path": "code/game/objects/structures/mirror.dm",
-      "sha256": "279d82d1d89f7c5ca19407897f3d465012642a86a3d2291966681b7fed896350"
+      "sha256": "ca77fb95d3c87fa08b0b4022fb61c71dc13673929c013676616b1b23fbc25c68"
     },
     {
       "path": "code/game/objects/structures/musician.dm",
@@ -2589,7 +2589,7 @@
     },
     {
       "path": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm",
-      "sha256": "fbc180619be902c10b491519f19ac56983a9035c575b0255e297cc007507fed7"
+      "sha256": "5543d56fb7a811c6f4e15e2806932ff16a1e310c77b6122867a36fd1d91075f7"
     },
     {
       "path": "code/modules/cargo/packsrogue/bandit/classes/Sellsword.dm",
@@ -2953,7 +2953,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/hats.dm",
-      "sha256": "96de5560bb255a2ebe3b51186eb3ed67f38c8c9101ea236eb69b2877bda29255"
+      "sha256": "39352457377f845d238762025ea2aee5b71462d7cb26bf85c5ad99061de7814f"
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/helmet/blacksteel.dm",
@@ -3037,7 +3037,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/robes.dm",
-      "sha256": "5a8119967dd74fc55c988e9c990b4be0178904ca6363acf916286cd90cf755b2"
+      "sha256": "86b640dbcae6522975a502ecce87d09517c3393d05a480e843a70b7556b5fb6d"
     },
     {
       "path": "code/modules/clothing/rogueclothes/shirts.dm",
@@ -3169,7 +3169,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/arbalist.dm",
-      "sha256": "517c1167cf77039a802df3e9e723c5282f6eff56a96d3af6313d35ebd764cef3"
+      "sha256": "99c2aa092776c9bb347babee671a4a72c48ebc1897029e68e29c8a0053f214ca"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/confessor.dm",
@@ -3205,7 +3205,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm",
-      "sha256": "5fb73f29a47f6b7dce5dd5b6198504ffb2d0906a24c1017346958eca19191864"
+      "sha256": "84f25a48d9fe125953d0333676b47893aa43cbaed277c8b54b3ebdddad25ae65"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/adventurer.dm",
@@ -3281,7 +3281,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/hedgemage.dm",
-      "sha256": "65c779901829c0d4af0d3c0537d8843b0c95f8a749e17262d79373caddff322f"
+      "sha256": "76d8434ce144b2441e5e9e5cfc70c2202e5dee66bd4ba9264e137a40f17abb47"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/knave.dm",
@@ -3293,7 +3293,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/sawbones.dm",
-      "sha256": "97abc08dbf9b36d431213aa87b912ef7a1dcc351b8c3b8d228d1bbf424a080d8"
+      "sha256": "d01df3053f2d9eb13f175a5bc79a250afd55655d5c54e5d79f394979cc49f8a9"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/sellsword.dm",
@@ -3389,7 +3389,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm",
-      "sha256": "d03ce264070c61e2e103f482b94354336a64bf564f263a6392f4e0ea892e824b"
+      "sha256": "0d4096f35a8231c9869038254cc35c5d2d4fd788b50987840036415ac6827984"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/czwarteki/czwartekiheir.dm",
@@ -3649,7 +3649,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm",
-      "sha256": "7ede6e26693a8e0e6e90fc267508036863bbfcacba9d70f94927f6839db25b78"
+      "sha256": "244f0b07b0aa9b1795f0374e1275fc6eea0cbd52169ad0ba29f54f40587231a8"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/herald_of_progress.dm",
@@ -3657,7 +3657,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm",
-      "sha256": "910963ee753a92969e4969186bc5f9b8f0486cc8a4b47b36a595adfbe04c6ef4"
+      "sha256": "d23d41b6142d5cdbf3a10b1efd5acdcc52be86bc9d4eb89f297f09045b42b619"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic_spellblade.dm",
@@ -3685,7 +3685,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/plaguebearer.dm",
-      "sha256": "88c87751dfd40e7b15c7d3abdb20e605e616064fe829a39748fc137be36e50b9"
+      "sha256": "920b0cc5471ef8bb2d32aba907f6702b750cb79892b74e7714fd4cf1ca4b2e46"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/poacher.dm",
@@ -3805,7 +3805,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/courtier/physician.dm",
-      "sha256": "0194f2b5cdfc771d3d579c6209196c18744c760a91c10e682ff91a9e521deac3"
+      "sha256": "3733cb605c4dba0dcc237f5db6723e863e0c098318d350c63ac7d81305d57874"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/courtier/servant.dm",
@@ -3825,11 +3825,11 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_foot.dm",
-      "sha256": "dbff64e96167b83020b89b45ce7d430501ce345267c255097f3d62bab5cf8038"
+      "sha256": "e434f731c078a46c629a251fbdde7462dadd331e09bdfce184eb7bb25ec5750b"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_heavy.dm",
-      "sha256": "84c4a94f009ec441d0bfcc2487e307b132fdb3a7574999e3aa7cef55a2ceb163"
+      "sha256": "d6c6c392e8f45beb3f6885ed457b81673ea11cab0786b889365b9ccaf502cde1"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_mounted.dm",
@@ -3841,7 +3841,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/garrison/manorguard/footman.dm",
-      "sha256": "f41707ba880286889deb26415c2e64036601a988613b3e202b6a63c4849990b9"
+      "sha256": "8e9b36371598234e9442540fe9550b59006d4de7c651902848af6fcdc3be7ed4"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/garrison/manorguard/gormless.dm",
@@ -3865,7 +3865,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/garrison/retainer.dm",
-      "sha256": "1e761545e78358cd95e72be4fde995c8a3f5a9da63d9e739c5ac3205e986e6d8"
+      "sha256": "24c4fd699a2bb05318d37e27716c91a0902a24b5d7e90ea854526d63b2d6137c"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/garrison/rookie.dm",
@@ -3873,7 +3873,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm",
-      "sha256": "c674c3ee007d435eaa0509fd16d9ad1bfe5de67b0e8765cd3a43c22e4de29168"
+      "sha256": "9c0ab35483b9c1d333ff952070cc1c817f5fecab6051272183d2641641eaa24b"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/garrison/squire.dm",
@@ -3905,7 +3905,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/atgervi.dm",
-      "sha256": "80bc15f1745ed1536d0a8a2413cc6e260a48f47f0827f2e2257ac606ab44a3fa"
+      "sha256": "45d5d6ae862ef06ce43187a36268fe70f82f85f2facbe6fe0b26c0dd96106273"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/blackoak.dm",
@@ -3925,7 +3925,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/ferentia.dm",
-      "sha256": "049f633a1c9856fc6f3430c40f75ba31793d0aa2cd3bccb7e518c8120494bbad"
+      "sha256": "1c3361167af1e1fa0d1c31cd7e2ac2acf717cdb8559db0258c6d9ae413077aa8"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/forlorn.dm",
@@ -4009,7 +4009,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/hand.dm",
-      "sha256": "35672ed69b4ba74b2a6a13cacbcaa6c9308dc4ecf1f08475fad71d3760e1ed44"
+      "sha256": "68cbf6b595e31fffb52cf7dfb553587f5fffe83464d78246c11122e1af187541"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/lord.dm",
@@ -4697,7 +4697,7 @@
     },
     {
       "path": "code/modules/roguetown/roguecrafting/crafting/weapons_tools.dm",
-      "sha256": "323dc1d11852a2d200dbb9938dc5695a9c37aa09afbec9bee43ca93501214181"
+      "sha256": "c9e8f4b83a35776f7430c319de3df8de4522bb835dac82f47e03637fa58aa368"
     },
     {
       "path": "code/modules/roguetown/roguecrafting/engineering.dm",
@@ -5921,7 +5921,7 @@
     },
     {
       "path": "code/modules/spells/spell_cooldown.dm",
-      "sha256": "2342d06b553368bb9bebd0ba565b4e06840dcc6b0ab670eed19897bf7ab4465d"
+      "sha256": "8a0bce68f94bf7c180c5963b746d837d894f90f6627659ea0b602e085eea440f"
     },
     {
       "path": "code/modules/spells/spell_cooldown_projectile.dm",
@@ -5937,7 +5937,7 @@
     },
     {
       "path": "code/modules/spells/spell_types/_telegraphed_strike.dm",
-      "sha256": "49d6316b26ed4ffb23318810f65dfec2f87e18d6bcee127ab5dbc1cdd6255ada"
+      "sha256": "9e6de09011e108cf50f5f7747809259c0c9a3ea3350724d1c4b7e01a914fc5e6"
     },
     {
       "path": "code/modules/spells/spell_types/aimed.dm",
@@ -6077,7 +6077,7 @@
     },
     {
       "path": "code/modules/spells/spell_types/classunique/spellblade/recall_weapon.dm",
-      "sha256": "c5a6319a2103d147e79f54fa0a7cda3f4e8447ef06401da415df8ecc669ffc10"
+      "sha256": "4cf78a3c319d04001d8d3a8e08ea71003d82386cc6d8c5a031058001d0dfc045"
     },
     {
       "path": "code/modules/spells/spell_types/classunique/spellblade/shatter.dm",
@@ -6557,7 +6557,7 @@
     },
     {
       "path": "code/modules/spells/spell_types/wizard/geomancy/tumult.dm",
-      "sha256": "d11e3ba47c955972c302552911bd234dd1070657f637766dc4b955973d73a303"
+      "sha256": "45369444eb810e866ab6938bb0b4ff3e0554ff5ce478259a08769f0d83613195"
     },
     {
       "path": "code/modules/spells/spell_types/wizard/hex/wither.dm",
@@ -6801,7 +6801,7 @@
     },
     {
       "path": "code/modules/spells/spell_types/wizard/utility/mirror_transform.dm",
-      "sha256": "cb1db43fe32fbe16240c7a507797728303b91ea3b9b5a6d97507f0663e642932"
+      "sha256": "7c06335cee86fbaf50dbb3d96e4d389dc8caaee14feecab110a42e9a2f9bad77"
     },
     {
       "path": "code/modules/spells/spell_types/wizard/utility/prestidigitation.dm",
@@ -7797,7 +7797,7 @@
     },
     {
       "path": "modular/origins/origins.dm",
-      "sha256": "85569744fe9e18e070ed24a9ee5b385744630b380cefd8e264fc7ed1354818cf"
+      "sha256": "bdeb6610fa15af5a80f6a5a58b9c53d6dba555d3ab117bf6f3c6f3d8d3dddccb"
     },
     {
       "path": "modular/timesoldier/code/_defines.dm",
@@ -7949,7 +7949,7 @@
     },
     {
       "path": "modular_azurepeak/code/game/objects/items/scabbard.dm",
-      "sha256": "4face40d292e1b901bf2782109b63c30bcc53be286e4f0210432e3c47868947d"
+      "sha256": "f7c3449a81f570c30603a61369f8c71024d2264c3631a990b306576d121191d6"
     },
     {
       "path": "modular_azurepeak/code/game/objects/items/surgery_bag.dm",
@@ -8245,7 +8245,7 @@
     },
     {
       "path": "modular_hearthstone/code/interface/LOOC.dm",
-      "sha256": "cfd7047e775814589d153e3120da5471840d050bb3b0956c85a4c83f8f38bb27"
+      "sha256": "b61f9a16847928e31e0c6b02f0e0eb28acb118bdd4cdce57fd991e324233d0a8"
     },
     {
       "path": "modular_hearthstone/code/modules/mob/living/simple_animal/rogue/orc.dm",
@@ -8847,223 +8847,54 @@
     }
   ],
   "changes": {
-    "previousRevision": "134f67fdd510b905f23042fb21c5d98b783b039c",
-    "added": [
-      "code/__DEFINES/verb_manager.dm",
-      "code/modules/clothing/rogueclothes/armor/hammerhold.dm",
-      "code/modules/jobs/job_types/roguetown/mercenaries/classes/gronn.dm",
-      "code/modules/jobs/job_types/roguetown/mercenaries/classes/hammerhold.dm"
-    ],
-    "removed": [
-      "code/modules/clothing/rogueclothes/armor/gronn.dm",
-      "code/modules/jobs/job_types/roguetown/mercenaries/classes/gronnheavy.dm"
-    ],
+    "previousRevision": "85979aa1c5ea1410200945d0a608c7dabff01053",
+    "added": [],
+    "removed": [],
     "changed": [
-      "code/__DEFINES/MC.dm",
-      "code/__DEFINES/callbacks.dm",
-      "code/__DEFINES/keybindings.dm",
-      "code/__DEFINES/preferences.dm",
-      "code/__DEFINES/procpath.dm",
-      "code/__DEFINES/roguetown.dm",
-      "code/__DEFINES/status_effects.dm",
-      "code/__DEFINES/subsystems.dm",
-      "code/__DEFINES/traits.dm",
-      "code/__HELPERS/text.dm",
-      "code/datums/components/crafting/crafting.dm",
-      "code/datums/components/storage/storage_types.dm",
-      "code/datums/status_effects/rogue/debuff.dm",
-      "code/datums/status_effects/rogue/roguebuff.dm",
-      "code/datums/status_effects/status_effect.dm",
-      "code/game/objects/effects/spawners/equipment_spawners.dm",
-      "code/game/objects/effects/spawners/loot_spawners.dm",
-      "code/game/objects/inhands_rogue.dm",
+      "code/__DEFINES/calendar.dm",
+      "code/__DEFINES/chat.dm",
+      "code/__DEFINES/particle_weather.dm",
+      "code/__DEFINES/spans.dm",
+      "code/datums/status_effects/debuffs.dm",
       "code/game/objects/items.dm",
-      "code/game/objects/items/rogueitems/caparison.dm",
-      "code/game/objects/items/rogueitems/inquisitionrelics.dm",
-      "code/game/objects/items/rogueitems/keyrings.dm",
-      "code/game/objects/items/rogueitems/leash.dm",
-      "code/game/objects/items/rogueitems/natural/clothfibersthorn.dm",
-      "code/game/objects/items/rogueitems/repairkit.dm",
-      "code/game/objects/items/rogueitems/seals.dm",
-      "code/game/objects/items/rogueweapons/intents.dm",
+      "code/game/objects/items/holster_component.dm",
       "code/game/objects/items/rogueweapons/melee/axe/axe_intents.dm",
       "code/game/objects/items/rogueweapons/melee/axe/axes.dm",
-      "code/game/objects/items/rogueweapons/melee/blunt.dm",
-      "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm",
-      "code/game/objects/items/rogueweapons/melee/special.dm",
-      "code/game/objects/items/rogueweapons/melee/swords/greatswords.dm",
-      "code/game/objects/items/rogueweapons/melee/swords/sword_intents.dm",
+      "code/game/objects/items/rogueweapons/melee/knives.dm",
       "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
-      "code/game/objects/items/rogueweapons/melee/unarmed.dm",
-      "code/game/objects/structures/beds_chairs/roguechair.dm",
-      "code/game/objects/structures/beds_chairs/silk_bed.dm",
+      "code/game/objects/items/rogueweapons/ranged/firearms/firearm_ammo.dm",
+      "code/game/objects/items/rogueweapons/ranged/firearms/runelock.dm",
+      "code/game/objects/items/rogueweapons/ranged/firearms/runelock_base.dm",
       "code/game/objects/structures/mirror.dm",
-      "code/game/objects/structures/roguetown/handcart.dm",
-      "code/game/objects/structures/roguetown/hidden_doors.dm",
-      "code/game/objects/structures/stairs.dm",
-      "code/game/turfs/turf.dm",
-      "code/modules/cargo/packsrogue/bandit/classes/Brigand.dm",
-      "code/modules/cargo/packsrogue/bandit/classes/Knight.dm",
-      "code/modules/cargo/packsrogue/merchant/alcohols.dm",
-      "code/modules/cargo/packsrogue/merchant/armor/merch_armor_exotic.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm",
-      "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm",
-      "code/modules/cargo/packsrogue/merchant/weapons/merch_weapons_foreign.dm",
-      "code/modules/clothing/rogueclothes/armor/plate.dm",
-      "code/modules/clothing/rogueclothes/feet.dm",
-      "code/modules/clothing/rogueclothes/gloves/_gloves.dm",
-      "code/modules/clothing/rogueclothes/gloves/plate.dm",
+      "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm",
       "code/modules/clothing/rogueclothes/headwear/hats.dm",
-      "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm",
-      "code/modules/clothing/rogueclothes/headwear/helmet/medium_helmet.dm",
-      "code/modules/clothing/rogueclothes/pants/_pants.dm",
-      "code/modules/clothing/rogueclothes/wrists.dm",
-      "code/modules/clothing/shoes/_shoes.dm",
-      "code/modules/clothing/suits/toggles.dm",
-      "code/modules/farming/big_liquid_containers.dm",
-      "code/modules/jobs/job_types/roguetown/Inquisition/absolutionist.dm",
-      "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/adjudicator.dm",
-      "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/confessor.dm",
-      "code/modules/jobs/job_types/roguetown/Inquisition/puritan.dm",
-      "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm",
-      "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm",
+      "code/modules/clothing/rogueclothes/robes.dm",
+      "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/arbalist.dm",
       "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/bandit.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/_advclass.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/antag/gnoll.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/antag/gnoll/gnoll_impure.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/cleric.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/gronn.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/spellblade_chant.dm",
+      "code/modules/jobs/job_types/roguetown/adventurer/types/antag/hedgemage.dm",
+      "code/modules/jobs/job_types/roguetown/adventurer/types/antag/sawbones.dm",
       "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/czwarteki/czwartekilord.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfelthand.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltknight.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/retinue/heartfeltjester.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/retinue/heartfeltwarriors.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/mistwalker.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/antipope.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/berserker.dm",
       "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm",
       "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/lunacyembracer.dm",
-      "code/modules/jobs/job_types/roguetown/byos/tribalguard.dm",
-      "code/modules/jobs/job_types/roguetown/church/druid.dm",
-      "code/modules/jobs/job_types/roguetown/church/keeper.dm",
-      "code/modules/jobs/job_types/roguetown/church/priest.dm",
-      "code/modules/jobs/job_types/roguetown/courtier/jester.dm",
-      "code/modules/jobs/job_types/roguetown/courtier/magician.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/dungeoneer.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/knight/knight.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/knight/knight_champion.dm",
+      "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/plaguebearer.dm",
+      "code/modules/jobs/job_types/roguetown/courtier/physician.dm",
       "code/modules/jobs/job_types/roguetown/garrison/knight/knight_foot.dm",
       "code/modules/jobs/job_types/roguetown/garrison/knight/knight_heavy.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/knight/knight_mounted.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/manorguard/cavalry.dm",
       "code/modules/jobs/job_types/roguetown/garrison/manorguard/footman.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/manorguard/gormless.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/manorguard/retainer.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/manorguard/skirmisher.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/manorguard/standard_bearer.dm",
       "code/modules/jobs/job_types/roguetown/garrison/retainer.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/rookie.dm",
       "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/squire.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/townguard.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/vanguard.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/veteran.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/warden.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/wardenmaster.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/watchcaptain.dm",
       "code/modules/jobs/job_types/roguetown/mercenaries/classes/atgervi.dm",
       "code/modules/jobs/job_types/roguetown/mercenaries/classes/ferentia.dm",
-      "code/modules/jobs/job_types/roguetown/mercenaries/classes/routier.dm",
-      "code/modules/jobs/job_types/roguetown/mercenaries/mercenary.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/bailiff.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/captain.dm",
       "code/modules/jobs/job_types/roguetown/nobility/hand.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/prince.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/steward.dm",
-      "code/modules/jobs/job_types/roguetown/trader/brewer.dm",
-      "code/modules/jobs/job_types/roguetown/yeomen/crier.dm",
-      "code/modules/jobs/job_types/roguetown/yeomen/guildmaster.dm",
-      "code/modules/mob/living/carbon/human/species_types/roguetown/construct/doll.dm",
-      "code/modules/mob/living/living.dm",
-      "code/modules/mob/living/simple_animal/rogue/game/saiga.dm",
-      "code/modules/projectiles/projectile/magic.dm",
-      "code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm",
-      "code/modules/roguetown/heretic_commune.dm",
       "code/modules/roguetown/roguecrafting/crafting/weapons_tools.dm",
-      "code/modules/roguetown/roguecrafting/leather/leather_unique_recipes.dm",
-      "code/modules/roguetown/roguecrafting/structure.dm",
-      "code/modules/roguetown/roguejobs/alchemist/container.dm",
-      "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/armor.dm",
-      "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/weapons.dm",
-      "code/modules/roguetown/roguejobs/mages/magestructures.dm",
-      "code/modules/roguetown/roguejobs/mages/ritualrunes.dm",
-      "code/modules/roguetown/roguemachine/merchant/trade/fulfillment_crate.dm",
-      "code/modules/roguetown/roguemachine/merchant/trade/realms/realm_gronn.dm",
-      "code/modules/roguetown/roguemachine/merchant/trade/realms/realm_hammerhold.dm",
-      "code/modules/roguetown/roguemachine/stockpile/stockpile.dm",
-      "code/modules/roguetown/roguemachine/zadcote/zad_voyeur.dm",
-      "code/modules/roguetown/roguestock/crown_imports.dm",
-      "code/modules/spells/components/arcyne_conduit.dm",
-      "code/modules/spells/roguetown/acolyte/necra.dm",
-      "code/modules/spells/roguetown/spider.dm",
-      "code/modules/spells/spell.dm",
       "code/modules/spells/spell_cooldown.dm",
-      "code/modules/spells/spell_types/classunique/spellblade/_spellblade_strike.dm",
-      "code/modules/spells/spell_types/classunique/spellblade/advance.dm",
-      "code/modules/spells/spell_types/classunique/spellblade/air_strike.dm",
-      "code/modules/spells/spell_types/classunique/spellblade/arcyne_momentum.dm",
-      "code/modules/spells/spell_types/classunique/spellblade/azurean_phalanx.dm",
-      "code/modules/spells/spell_types/classunique/spellblade/azurean_pilum.dm",
-      "code/modules/spells/spell_types/classunique/spellblade/caedo.dm",
-      "code/modules/spells/spell_types/classunique/spellblade/leyline_nock.dm",
-      "code/modules/spells/spell_types/classunique/spellblade/thornfall.dm",
-      "code/modules/spells/spell_types/classunique/spellblade/withdraw.dm",
-      "code/modules/spells/spell_types/classunique/spellfist/fist_of_psydon.dm",
-      "code/modules/spells/spell_types/classunique/spellfist/grasp_of_psydon.dm",
-      "code/modules/spells/spell_types/divine/projectiles_single/divine_blast.dm",
-      "code/modules/spells/spell_types/divine/projectiles_single/unholy_blast.dm",
-      "code/modules/spells/spell_types/wildshape.dm",
-      "code/modules/spells/spell_types/wizard/misc/aetherknife.dm",
+      "code/modules/spells/spell_types/_telegraphed_strike.dm",
+      "code/modules/spells/spell_types/classunique/spellblade/recall_weapon.dm",
+      "code/modules/spells/spell_types/wizard/geomancy/tumult.dm",
       "code/modules/spells/spell_types/wizard/utility/mirror_transform.dm",
-      "code/modules/surgery/bodyparts/_bodyparts.dm",
-      "code/modules/surgery/bodyparts/bodypart_dismemberment.dm",
-      "code/modules/surgery/bodyparts/bodypart_wounds.dm",
-      "code/modules/surgery/organs/feature_organs/genitals.dm",
-      "code/modules/surgery/organs/organ_internal.dm",
-      "modular/code/modules/admin/bunker_bypass.dm",
-      "modular/code/modules/slave_collar/collar_master_component.dm",
-      "modular/code/modules/slave_collar/collar_master_tgui.dm",
-      "modular/code/modules/slave_collar/collar_master_verbs.dm",
-      "modular/timesoldier/code/adminstuff.dm",
-      "modular_azurepeak/_customization_trait.dm",
-      "modular_azurepeak/_virtue.dm",
-      "modular_azurepeak/code/datums/loadout.dm",
-      "modular_azurepeak/code/game/objects/items/matthios_tools.dm",
-      "modular_azurepeak/code/game/objects/structures/fartravel.dm",
-      "modular_azurepeak/code/modules/spells/pantheon/inhumen/zizo.dm",
-      "modular_azurepeak/quirks/quirks.dm",
-      "modular_azurepeak/virtues/combat.dm",
-      "modular_azurepeak/virtues/packs.dm",
-      "modular_azurepeak/virtues/saddleborn.dm",
-      "modular_azurepeak/virtues/utility.dm",
-      "modular_deserttown/desertstuff.dm",
-      "modular_deserttown/jobs/garrison/azeb.dm",
-      "modular_deserttown/jobs/garrison/azebagha.dm",
-      "modular_deserttown/jobs/garrison/cataphract.dm",
-      "modular_deserttown/jobs/garrison/janissary/flagbearer.dm",
-      "modular_deserttown/jobs/garrison/janissary/footman.dm",
-      "modular_deserttown/jobs/garrison/janissary/jezail.dm",
-      "modular_deserttown/jobs/garrison/janissary/zephyr.dm",
-      "modular_deserttown/jobs/garrison/janissarysergeant.dm",
-      "modular_deserttown/jobs/garrison/slavemaster.dm",
-      "roguetown.dme"
+      "modular/origins/origins.dm",
+      "modular_azurepeak/code/game/objects/items/scabbard.dm",
+      "modular_hearthstone/code/interface/LOOC.dm"
     ]
   }
 }

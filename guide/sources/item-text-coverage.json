@@ -21518,6 +21518,13 @@
     "mechanics": 0
   },
   {
+    "id": "prep-9e2ed9172f05",
+    "title": "Runelock Pistol",
+    "type": "/obj/item/gun/ballistic/revolver/rune/twilight_runelock/rifle/bayonet",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "prep-0abb08b6c800",
     "title": "Poleaxe",
     "type": "/obj/item/rogueweapon/greataxe/poleaxe",
@@ -21635,6 +21642,13 @@
     "type": "/obj/item/repair_kit/metal/bad",
     "status": "description",
     "mechanics": 0
+  },
+  {
+    "id": "prep-85cd22ad0c9c",
+    "title": "Runelock Pistol (Rifle)",
+    "type": "/obj/item/gun/ballistic/revolver/rune/twilight_runelock/rifle",
+    "status": "description",
+    "mechanics": 1
   },
   {
     "id": "prep-17c7046c7678",
@@ -27503,6 +27517,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-5163e95a302769",
+    "title": "Cucurum",
+    "type": "/obj/item/quiver/twilight_bullet/runicbag/lesser",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-1e8ef5781c3ebc",
     "title": "Porcelain Teacup",
     "type": "/obj/item/reagent_containers/glass/cup/porcelain",
@@ -28469,13 +28490,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-45ab73e8981c78",
-    "title": "Fancy Cane",
-    "type": "/obj/item/rogueweapon/scabbard/sheath/courtphysician",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "handler-08f9677a28e10b",
     "title": "Banner of Psydonic Reformism",
     "type": "/obj/item/rogueweapon/spear/boar/frei/pike/reformist",
@@ -29127,13 +29141,6 @@
     "mechanics": 3
   },
   {
-    "id": "handler-a7f0c2838d14eb",
-    "title": "Runelock Pistol",
-    "type": "/obj/item/gun/ballistic/revolver/rune/twilight_runelock",
-    "status": "description",
-    "mechanics": 1
-  },
-  {
     "id": "item-c392ad6fe4d26e",
     "title": "Markers Pouch",
     "type": "/obj/item/quiver/twilight_bullet/runicbag/arbalist/mark",
@@ -29680,9 +29687,9 @@
     "mechanics": 0
   },
   {
-    "id": "item-861039d15233b4",
-    "title": "Velvet Sister",
-    "type": "/obj/item/rogueweapon/scabbard/sheath/courtphysician/hand",
+    "id": "item-4162b85e68cac4",
+    "title": "Fancy Cane",
+    "type": "/obj/item/rogueweapon/scabbard/sword/royal/courtphysician",
     "status": "description",
     "mechanics": 0
   },
@@ -30807,6 +30814,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-8c35801c9fabf1",
+    "title": "Velvet Sister",
+    "type": "/obj/item/rogueweapon/scabbard/sword/royal/courtphysician/hand",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-4aa6bb9c2804d4",
     "title": "Captain's Snouted Bascinet",
     "type": "/obj/item/clothing/head/roguetown/helmet/heavy/captain/bascinet",
@@ -31398,13 +31412,6 @@
     "id": "handler-121dd518a55fc1",
     "title": "Armored Inquisitorial Duster",
     "type": "/obj/item/clothing/suit/roguetown/armor/plate/scale/inqcoat/armored",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-a052eaa8553040",
-    "title": "Reinforced Plague Coat",
-    "type": "/obj/item/clothing/suit/roguetown/shirt/robe/physician/plaguebearer",
     "status": "description",
     "mechanics": 0
   },

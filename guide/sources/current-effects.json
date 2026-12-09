@@ -4836,7 +4836,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L505"
+    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L513"
    }
   },
   "/datum/status_effect/buff/order/heartfelt/forheartfelt": {
@@ -4868,7 +4868,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L334"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L338"
    }
   },
   "/datum/status_effect/buff/ozium": {
@@ -5998,7 +5998,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L843"
+    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L848"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/convert_heretic_priest": {
@@ -6480,7 +6480,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L439"
+    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L447"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/brotherhood": {
@@ -6496,7 +6496,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L466"
+    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L474"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/charge": {
@@ -6512,7 +6512,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L522"
+    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L530"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/focustarget": {
@@ -6528,7 +6528,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L422"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L426"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/heartfelt/focustarget": {
@@ -6560,7 +6560,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L350"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L354"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/movemovemove": {
@@ -6576,7 +6576,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L157"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L161"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/onfeet": {
@@ -6592,7 +6592,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L278"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L282"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/retreat": {
@@ -6608,7 +6608,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L378"
+    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L386"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/takeaim": {
@@ -6624,7 +6624,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L233"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L237"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/painkiller": {
@@ -10220,12 +10220,12 @@
     "WIL": 3
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L424"
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L432"
   },
   "/datum/status_effect/buff/order/brotherhood": {
    "stats": {},
    "duration": "30 SECONDS",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L495"
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L503"
   },
   "/datum/status_effect/buff/order/charge": {
    "stats": {
@@ -10233,7 +10233,7 @@
     "PER": 2
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L544"
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L552"
   },
   "/datum/status_effect/buff/order/heartfelt/bolster": {
    "stats": {
@@ -10269,33 +10269,33 @@
     "CON": 2
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L399"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L403"
   },
   "/datum/status_effect/buff/order/movemovemove": {
    "stats": {
     "SPD": 5
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L198"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L202"
   },
   "/datum/status_effect/buff/order/onfeet": {
    "stats": {},
    "duration": "30 SECONDS",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L324"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L328"
   },
   "/datum/status_effect/buff/order/retreat": {
    "stats": {
     "SPD": 3
    },
    "duration": "0.5 / 1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L402"
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L410"
   },
   "/datum/status_effect/buff/order/takeaim": {
    "stats": {
     "PER": 5
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L218"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L222"
   },
   "/datum/status_effect/buff/originhealing": {
    "stats": {},
@@ -11064,7 +11064,7 @@
   "/datum/status_effect/debuff/cast_disrupted": {
    "stats": {},
    "duration": "EXPOSED_CAST_LOCKOUT",
-   "source": "code/datums/status_effects/debuffs.dm#L994"
+   "source": "code/datums/status_effects/debuffs.dm#L993"
   },
   "/datum/status_effect/debuff/chilled": {
    "stats": {
@@ -11100,7 +11100,7 @@
   "/datum/status_effect/debuff/crit_resistance_cd": {
    "stats": {},
    "duration": "CRIT_RESISTANCE_TIMER_CD",
-   "source": "code/datums/status_effects/debuffs.dm#L956"
+   "source": "code/datums/status_effects/debuffs.dm#L955"
   },
   "/datum/status_effect/debuff/cursed": {
    "stats": {
@@ -11285,7 +11285,7 @@
   "/datum/status_effect/debuff/feinted": {
    "stats": {},
    "duration": "30 SECONDS",
-   "source": "code/datums/status_effects/debuffs.dm#L1005"
+   "source": "code/datums/status_effects/debuffs.dm#L1004"
   },
   "/datum/status_effect/debuff/freezing": {
    "stats": {
@@ -11464,7 +11464,7 @@
   "/datum/status_effect/debuff/mishap_confused": {
    "stats": {},
    "duration": "5 MINUTES",
-   "source": "code/datums/status_effects/debuffs.dm#L934"
+   "source": "code/datums/status_effects/debuffs.dm#L933"
   },
   "/datum/status_effect/debuff/mishap_dimwitted": {
    "stats": {},
@@ -11541,7 +11541,7 @@
     "CON": -2
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L439"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L443"
   },
   "/datum/status_effect/debuff/order/heartfelt/focustarget": {
    "stats": {
@@ -11898,7 +11898,7 @@
   "/datum/status_effect/debuff/yeetcd": {
    "stats": {},
    "duration": "5 SECONDS",
-   "source": "code/datums/status_effects/debuffs.dm#L984"
+   "source": "code/datums/status_effects/debuffs.dm#L983"
   },
   "/datum/status_effect/debuff/yield_prompt": {
    "stats": {},

@@ -5370,9 +5370,9 @@
    "name": "Trustworthy Hat",
    "group": "Sawbones",
    "seller": "Bandit hideout",
-   "cost": 5,
+   "cost": 10,
    "contains": {
-    "/obj/item/clothing/head/roguetown/physician": 1
+    "/obj/item/clothing/head/roguetown/physician/plaguebearer": 1
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/bandit/classes/Sawbones.dm#L11"
@@ -5382,7 +5382,7 @@
    "name": "Trustworthy Mask",
    "group": "Sawbones",
    "seller": "Bandit hideout",
-   "cost": 20,
+   "cost": 10,
    "contains": {
     "/obj/item/clothing/mask/rogue/physician/plaguebearer": 1
    },
@@ -5394,7 +5394,7 @@
    "name": "Trustworthy Robes",
    "group": "Sawbones",
    "seller": "Bandit hideout",
-   "cost": 20,
+   "cost": 15,
    "contains": {
     "/obj/item/clothing/suit/roguetown/shirt/robe/physician/plaguebearer": 1
    },
