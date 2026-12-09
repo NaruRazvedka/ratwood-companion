@@ -190,7 +190,7 @@
       "title": "Iron Dust",
       "type": "/obj/item/alch/irondust",
       "state": "source-procedure",
-      "procedures": 3,
+      "procedures": 8,
       "note": "Recipe from the game source."
     },
     {
@@ -542,7 +542,7 @@
       "title": "Riddle of Steel",
       "type": "/obj/item/riddleofsteel",
       "state": "source-procedure",
-      "procedures": 1,
+      "procedures": 4,
       "note": "Recipe from the game source."
     },
     {
@@ -3381,16 +3381,16 @@
       "id": "item-iron-bar",
       "title": "Iron Bar",
       "type": "/obj/item/ingot/iron",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 155,
+      "note": "Recipe from the game source."
     },
     {
       "id": "item-coal",
       "title": "Coal",
       "type": "/obj/item/rogueore/coal",
       "state": "source-procedure",
-      "procedures": 1,
+      "procedures": 20,
       "note": "Recipe from the game source."
     },
     {
@@ -3414,7 +3414,7 @@
       "title": "Toper",
       "type": "/obj/item/roguegem/yellow",
       "state": "source-procedure",
-      "procedures": 1,
+      "procedures": 3,
       "note": "Recipe from the game source."
     },
     {
@@ -3422,7 +3422,7 @@
       "title": "Gemerald",
       "type": "/obj/item/roguegem/green",
       "state": "source-procedure",
-      "procedures": 1,
+      "procedures": 4,
       "note": "Recipe from the game source."
     },
     {
@@ -3430,7 +3430,7 @@
       "title": "Blortz",
       "type": "/obj/item/roguegem/blue",
       "state": "source-procedure",
-      "procedures": 1,
+      "procedures": 3,
       "note": "Recipe from the game source."
     },
     {
@@ -3438,7 +3438,7 @@
       "title": "Fibers",
       "type": "/obj/item/natural/fibers",
       "state": "source-procedure",
-      "procedures": 1,
+      "procedures": 7,
       "note": "Recipe from the game source."
     },
     {
@@ -3446,7 +3446,7 @@
       "title": "Wheat Grain",
       "type": "/obj/item/reagent_containers/food/snacks/grown/wheat",
       "state": "source-procedure",
-      "procedures": 1,
+      "procedures": 3,
       "note": "Recipe from the game source."
     },
     {
@@ -3469,9 +3469,9 @@
       "id": "item-ash",
       "title": "Ash",
       "type": "/obj/item/ash",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 646,
+      "note": "Recipe from the game source."
     },
     {
       "id": "item-swampweed",
@@ -3541,9 +3541,9 @@
       "id": "item-rice",
       "title": "Rice",
       "type": "/obj/item/reagent_containers/food/snacks/grown/rice",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
     },
     {
       "id": "item-sugarcane",
@@ -4189,17 +4189,17 @@
       "id": "item-steel-bar",
       "title": "Steel Bar",
       "type": "/obj/item/ingot/steel",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 410,
+      "note": "Recipe from the game source."
     },
     {
       "id": "item-copper-bar",
       "title": "Copper Bar",
       "type": "/obj/item/ingot/copper",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 15,
+      "note": "Recipe from the game source."
     },
     {
       "id": "item-fur",
@@ -4238,7 +4238,7 @@
       "title": "Bone",
       "type": "/obj/item/natural/bone",
       "state": "source-procedure",
-      "procedures": 70,
+      "procedures": 71,
       "note": "Recipe from the game source."
     },
     {
@@ -5133,9 +5133,9 @@
       "id": "r2-food-5f893176ea23",
       "title": "Oat Grain",
       "type": "/obj/item/reagent_containers/food/snacks/grown/oat",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-6c3b329c8477",
@@ -15598,7 +15598,7 @@
       "title": "Cured Leather",
       "type": "/obj/item/natural/hide/cured",
       "state": "source-procedure",
-      "procedures": 1,
+      "procedures": 2,
       "note": "Recipe from the game source."
     },
     {
@@ -17102,7 +17102,7 @@
       "title": "Glut",
       "type": "/obj/item/roguegem/blood_diamond",
       "state": "source-procedure",
-      "procedures": 1,
+      "procedures": 2,
       "note": "Recipe from the game source."
     },
     {
@@ -17110,7 +17110,7 @@
       "title": "Dorpel",
       "type": "/obj/item/roguegem/diamond",
       "state": "source-procedure",
-      "procedures": 1,
+      "procedures": 3,
       "note": "Recipe from the game source."
     },
     {
@@ -17118,7 +17118,7 @@
       "title": "Saffira",
       "type": "/obj/item/roguegem/violet",
       "state": "source-procedure",
-      "procedures": 1,
+      "procedures": 3,
       "note": "Recipe from the game source."
     },
     {
@@ -17126,7 +17126,7 @@
       "title": "Raw Iron",
       "type": "/obj/item/rogueore/iron",
       "state": "source-procedure",
-      "procedures": 2,
+      "procedures": 3,
       "note": "Recipe from the game source."
     },
     {
@@ -19278,7 +19278,7 @@
       "title": "Berserkers Sword",
       "type": "/obj/item/rogueweapon/sword/long/exe/berserk",
       "state": "source-procedure",
-      "procedures": 2,
+      "procedures": 3,
       "note": "Recipe from the game source."
     },
     {
@@ -19998,7 +19998,7 @@
       "title": "Chain",
       "type": "/obj/item/rope/chain",
       "state": "source-procedure",
-      "procedures": 1,
+      "procedures": 2,
       "note": "Recipe from the game source."
     },
     {
@@ -22965,9 +22965,9 @@
       "id": "prep-9ef6966901ed",
       "title": "Gold Bar",
       "type": "/obj/item/ingot/gold",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 35,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-52073b5796f3",
@@ -22989,9 +22989,9 @@
       "id": "prep-01aac13d382a",
       "title": "Silver Bar",
       "type": "/obj/item/ingot/silver",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 41,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-e9514a88145a",
@@ -23005,9 +23005,9 @@
       "id": "prep-1d73eaa4e810",
       "title": "Blessed Silver Bar",
       "type": "/obj/item/ingot/silverblessed",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 34,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-4a4ba4fed9f2",
@@ -23029,17 +23029,17 @@
       "id": "prep-abf62a2fa5a8",
       "title": "Blacksteel Bar",
       "type": "/obj/item/ingot/blacksteel",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 57,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-befaee1f58e8",
       "title": "Bronze Bar",
       "type": "/obj/item/ingot/bronze",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 67,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-0bebbc14e7ee",
@@ -23053,9 +23053,9 @@
       "id": "prep-77a91459066e",
       "title": "Gilbranze Ingot",
       "type": "/obj/item/ingot/gilbranze",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-4356fd1d2030",
@@ -23077,9 +23077,9 @@
       "id": "prep-1eb0771ec6fc",
       "title": "Holy Steel Bar",
       "type": "/obj/item/ingot/steelholy",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-3860cc903595",
@@ -23357,9 +23357,9 @@
       "id": "prep-fc4eb3cadeb0",
       "title": "Rontz",
       "type": "/obj/item/roguegem/ruby",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-246e5de28205",
@@ -23429,9 +23429,9 @@
       "id": "prep-a13b6ca3d28c",
       "title": "Tin Bar",
       "type": "/obj/item/ingot/tin",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-aa919514ec9f",
@@ -23933,25 +23933,25 @@
       "id": "prep-bf7566b509eb",
       "title": "Draconic Ingot",
       "type": "/obj/item/ingot/draconic",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-68b6438aacd3",
       "title": "Enduring Ingot",
       "type": "/obj/item/ingot/weeping",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-8d5f03ba3e16",
       "title": "Crystalline Glut",
       "type": "/obj/item/ingot/component/glutcrystal",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-0233204bc7d4",
@@ -24038,16 +24038,16 @@
       "title": "Brick",
       "type": "/obj/item/natural/brick",
       "state": "source-procedure",
-      "procedures": 1,
+      "procedures": 2,
       "note": "Recipe from the game source."
     },
     {
       "id": "prep-73df1beff713",
       "title": "Wheat Stalks",
       "type": "/obj/item/natural/chaff/wheat",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "current-c65b08aec03819",
@@ -25074,8 +25074,8 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-95984acdc1f44a",
-      "title": "Bottlin' Kit",
+      "id": "handler-95984acdc1f44a",
+      "title": "Bottle Kit",
       "type": "/obj/item/bottle_kit",
       "state": "acquisition-gap",
       "procedures": 0,
@@ -25242,7 +25242,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-a191271b1c71d5",
+      "id": "handler-a191271b1c71d5",
       "title": "Random Piece of Machinery",
       "type": "/obj/item/contraption",
       "state": "acquisition-gap",
@@ -25362,12 +25362,12 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-427f59abeebebe",
+      "id": "handler-427f59abeebebe",
       "title": "Glimmering Slag",
       "type": "/obj/item/ingot/aaslag",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 80,
+      "note": "Recipe from the game source."
     },
     {
       "id": "item-b4ad531603070f",
@@ -25434,7 +25434,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-f6e56883e7f484",
+      "id": "handler-f6e56883e7f484",
       "title": "Raw Tin",
       "type": "/obj/item/rogueore/tin",
       "state": "acquisition-gap",
@@ -25866,7 +25866,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-15bdcecb7e2efd",
+      "id": "handler-15bdcecb7e2efd",
       "title": "Substanceless Presence",
       "type": "/obj/item/ingot/component",
       "state": "acquisition-gap",
@@ -26298,7 +26298,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-318ade8ae2b0a5",
+      "id": "handler-318ade8ae2b0a5",
       "title": "Oat Stalks",
       "type": "/obj/item/natural/chaff/oat",
       "state": "acquisition-gap",
@@ -26450,7 +26450,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-17f5ebcf93f6fd",
+      "id": "handler-17f5ebcf93f6fd",
       "title": "Engineering Wrench",
       "type": "/obj/item/contraption/linker",
       "state": "acquisition-gap",
@@ -26458,7 +26458,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-02b516f251ab30",
+      "id": "handler-02b516f251ab30",
       "title": "Auto Shears",
       "type": "/obj/item/contraption/shears",
       "state": "acquisition-gap",
@@ -26498,7 +26498,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c4391e14b1f939",
+      "id": "handler-c4391e14b1f939",
       "title": "Rice Stalks",
       "type": "/obj/item/natural/chaff/rice",
       "state": "acquisition-gap",
@@ -26530,7 +26530,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "equipment-b520a9c70a2cb6",
+      "id": "handler-b520a9c70a2cb6",
       "title": "Template Hammer",
       "type": "/obj/item/rogueweapon/hammer",
       "state": "acquisition-gap",
@@ -26538,7 +26538,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-78d75fbbe25429",
+      "id": "handler-78d75fbbe25429",
       "title": "Scythe",
       "type": "/obj/item/rogueweapon/scythe",
       "state": "acquisition-gap",
@@ -26642,7 +26642,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-661de51a60657a",
+      "id": "handler-661de51a60657a",
       "title": "Portable Smelter",
       "type": "/obj/item/contraption/smelter",
       "state": "acquisition-gap",
@@ -26762,7 +26762,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-100312d9a83988",
+      "id": "handler-100312d9a83988",
       "title": "Gilded Chain",
       "type": "/obj/item/rope/chain/matthios",
       "state": "acquisition-gap",
@@ -26962,12 +26962,12 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-2ccf8f5f16bfa8",
+      "id": "handler-2ccf8f5f16bfa8",
       "title": "Heated Glass",
       "type": "/obj/item/natural/glass/heated",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
     },
     {
       "id": "item-30a2bff81902a7",
@@ -27226,7 +27226,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-644dc3c0499926",
+      "id": "handler-644dc3c0499926",
       "title": "Gold Statuette",
       "type": "/obj/item/roguestatue/gold/loot",
       "state": "acquisition-gap",
@@ -27450,15 +27450,15 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-5b544140039ea1",
+      "id": "handler-5b544140039ea1",
       "title": "Charcoal",
       "type": "/obj/item/rogueore/coal/charcoal",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
     },
     {
-      "id": "item-c5919dadb1471f",
+      "id": "handler-c5919dadb1471f",
       "title": "Copper Hoe",
       "type": "/obj/item/rogueweapon/hoe/copper",
       "state": "acquisition-gap",
@@ -27650,7 +27650,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c5d5a08cac08f9",
+      "id": "handler-c5d5a08cac08f9",
       "title": "EA-Hasir High-quality Gold Ingot",
       "type": "/obj/item/ingot/gilbranze/eahasir",
       "state": "acquisition-gap",
@@ -27778,7 +27778,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-3aa3ef9d2412fd",
+      "id": "handler-3aa3ef9d2412fd",
       "title": "Master's Rod",
       "type": "/obj/item/rogueweapon/lordscepter",
       "state": "acquisition-gap",
@@ -27786,7 +27786,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-e1104978ca5335",
+      "id": "handler-e1104978ca5335",
       "title": "Bell Ringer",
       "type": "/obj/item/rogueweapon/mace/church",
       "state": "acquisition-gap",
@@ -27794,7 +27794,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-eb81ec45c51db4",
+      "id": "handler-eb81ec45c51db4",
       "title": "Nomad Spear",
       "type": "/obj/item/rogueweapon/spear/nomad",
       "state": "acquisition-gap",
@@ -27802,7 +27802,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-4d3a4112f2b443",
+      "id": "handler-4d3a4112f2b443",
       "title": "Banner of Otava",
       "type": "/obj/item/rogueweapon/spear/otava",
       "state": "acquisition-gap",
@@ -27962,7 +27962,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-7126e8d74a1b30",
+      "id": "handler-7126e8d74a1b30",
       "title": "Oathmarked's Signet",
       "type": "/obj/item/clothing/ring/oathmarked",
       "state": "acquisition-gap",
@@ -28218,7 +28218,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-4fbae967c9876c",
+      "id": "handler-4fbae967c9876c",
       "title": "Guild Master's Wrench",
       "type": "/obj/item/contraption/linker/master",
       "state": "acquisition-gap",
@@ -28274,7 +28274,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-299ffa5756046b",
+      "id": "handler-299ffa5756046b",
       "title": "Barotrauma",
       "type": "/obj/item/rogueweapon/katar/abyssor",
       "state": "acquisition-gap",
@@ -28282,7 +28282,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-688c2d447964ff",
+      "id": "handler-688c2d447964ff",
       "title": "Stunmace",
       "type": "/obj/item/rogueweapon/mace/stunmace",
       "state": "acquisition-gap",
@@ -28290,7 +28290,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-91f0a855953d00",
+      "id": "handler-91f0a855953d00",
       "title": "Steel Assegai",
       "type": "/obj/item/rogueweapon/spear/assegai",
       "state": "acquisition-gap",
@@ -28298,7 +28298,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-283329fbb17694",
+      "id": "handler-283329fbb17694",
       "title": "Oath",
       "type": "/obj/item/rogueweapon/stoneaxe/oath",
       "state": "acquisition-gap",
@@ -28410,7 +28410,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-d7242e99240446",
+      "id": "handler-d7242e99240446",
       "title": "Golden Prosthetic",
       "type": "/obj/item/contraption/goldprosthetic",
       "state": "acquisition-gap",
@@ -28418,7 +28418,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-15464cef6339ad",
+      "id": "handler-15464cef6339ad",
       "title": "Iron Prosthetic",
       "type": "/obj/item/contraption/ironprosthetic",
       "state": "acquisition-gap",
@@ -28426,7 +28426,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-8db14b954c3861",
+      "id": "handler-8db14b954c3861",
       "title": "Lock Imprinter",
       "type": "/obj/item/contraption/lock_imprinter",
       "state": "acquisition-gap",
@@ -28434,7 +28434,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-4ad5b032799961",
+      "id": "handler-4ad5b032799961",
       "title": "Wood Metalizer",
       "type": "/obj/item/contraption/wood_metalizer",
       "state": "acquisition-gap",
@@ -28514,7 +28514,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-26ace2dba3f170",
+      "id": "handler-26ace2dba3f170",
       "title": "Glaive",
       "type": "/obj/item/rogueweapon/halberd/glaive",
       "state": "acquisition-gap",
@@ -28522,7 +28522,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-319a76d4ae4c12",
+      "id": "handler-319a76d4ae4c12",
       "title": "Ancient Hammer",
       "type": "/obj/item/rogueweapon/hammer/ancient",
       "state": "acquisition-gap",
@@ -28530,7 +28530,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-80ed95c4ae8fef",
+      "id": "handler-80ed95c4ae8fef",
       "title": "Saperka",
       "type": "/obj/item/rogueweapon/shovel/saperka",
       "state": "acquisition-gap",
@@ -28538,7 +28538,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-d23061b4a3a133",
+      "id": "handler-d23061b4a3a133",
       "title": "Aavnic Lándzsa",
       "type": "/obj/item/rogueweapon/spear/boar/aav",
       "state": "acquisition-gap",
@@ -28554,7 +28554,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c5e740fc2662f2",
+      "id": "handler-c5e740fc2662f2",
       "title": "'Law'",
       "type": "/obj/item/rogueweapon/sword/capsabre",
       "state": "acquisition-gap",
@@ -28562,7 +28562,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-20fab9d9128701",
+      "id": "handler-20fab9d9128701",
       "title": "Elven Longsword",
       "type": "/obj/item/rogueweapon/sword/long/elf",
       "state": "acquisition-gap",
@@ -28634,7 +28634,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c0c1907b85f6d8",
+      "id": "handler-c0c1907b85f6d8",
       "title": "Steel Prosthetic",
       "type": "/obj/item/contraption/steelprosthetic",
       "state": "acquisition-gap",
@@ -28682,7 +28682,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-d786b35d668429",
+      "id": "handler-d786b35d668429",
       "title": "Iron Greatsword",
       "type": "/obj/item/rogueweapon/greatsword/iron",
       "state": "acquisition-gap",
@@ -28690,7 +28690,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-2845b963e0526b",
+      "id": "handler-2845b963e0526b",
       "title": "Czwarteki Lándzsa",
       "type": "/obj/item/rogueweapon/spear/boar/frei",
       "state": "acquisition-gap",
@@ -28714,7 +28714,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-5f9199cdcd454e",
+      "id": "handler-5f9199cdcd454e",
       "title": "Avantyne Longsword",
       "type": "/obj/item/rogueweapon/sword/long/zizo",
       "state": "acquisition-gap",
@@ -28722,7 +28722,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-d9cd665b663a65",
+      "id": "handler-d9cd665b663a65",
       "title": "Elven Shortsword",
       "type": "/obj/item/rogueweapon/sword/short/elf",
       "state": "acquisition-gap",
@@ -28746,7 +28746,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-a6a381f18b4954",
+      "id": "handler-a6a381f18b4954",
       "title": "Bronze Head Hook",
       "type": "/obj/item/storage/hip/headhook/bronze",
       "state": "acquisition-gap",
@@ -28754,7 +28754,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-f50a40a5bb289a",
+      "id": "handler-f50a40a5bb289a",
       "title": "Mechanized Ore Bag",
       "type": "/obj/item/storage/hip/orestore/bronze",
       "state": "acquisition-gap",
@@ -28866,7 +28866,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-44552b7ef4fca9",
+      "id": "handler-44552b7ef4fca9",
       "title": "Bronze Prosthetic",
       "type": "/obj/item/contraption/bronzeprosthetic",
       "state": "acquisition-gap",
@@ -28874,7 +28874,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-5cad5cda48dbf8",
+      "id": "handler-5cad5cda48dbf8",
       "title": "Essence of Lumber",
       "type": "/obj/item/grown/log/tree/small/essence",
       "state": "acquisition-gap",
@@ -28930,7 +28930,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-525f2cb981dca7",
+      "id": "handler-525f2cb981dca7",
       "title": "Wortträger",
       "type": "/obj/item/rogueweapon/estoc/worttrager",
       "state": "acquisition-gap",
@@ -28938,7 +28938,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-e80c52b33ddbc0",
+      "id": "handler-e80c52b33ddbc0",
       "title": "Zweihander",
       "type": "/obj/item/rogueweapon/greatsword/grenz",
       "state": "acquisition-gap",
@@ -28946,7 +28946,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-89fc5713911a25",
+      "id": "handler-89fc5713911a25",
       "title": "DRAKKYRMAW",
       "type": "/obj/item/rogueweapon/katar/drakkyrmaw",
       "state": "acquisition-gap",
@@ -28954,7 +28954,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-b9766bb2201f0a",
+      "id": "handler-b9766bb2201f0a",
       "title": "Ancient Hoplon Shield",
       "type": "/obj/item/rogueweapon/shield/gilbranze",
       "state": "acquisition-gap",
@@ -28962,7 +28962,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-b2ab531bfcc9f4",
+      "id": "handler-b2ab531bfcc9f4",
       "title": "Rider Shield",
       "type": "/obj/item/rogueweapon/shield/tower/zyb",
       "state": "acquisition-gap",
@@ -28970,7 +28970,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-1f178fcd52421e",
+      "id": "handler-1f178fcd52421e",
       "title": "Dory",
       "type": "/obj/item/rogueweapon/spear/spellblade",
       "state": "acquisition-gap",
@@ -28986,7 +28986,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-8a7f2b8dc7d7d4",
+      "id": "handler-8a7f2b8dc7d7d4",
       "title": "Psydonic Rapier",
       "type": "/obj/item/rogueweapon/sword/rapier/psy",
       "state": "acquisition-gap",
@@ -29146,7 +29146,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-028bad89cb888e",
+      "id": "handler-028bad89cb888e",
       "title": "Elvish Curveblade",
       "type": "/obj/item/rogueweapon/greatsword/elvish",
       "state": "acquisition-gap",
@@ -29154,7 +29154,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-9bde362f57006a",
+      "id": "handler-9bde362f57006a",
       "title": "'Deliverer'",
       "type": "/obj/item/rogueweapon/halberd/capglaive",
       "state": "acquisition-gap",
@@ -29170,7 +29170,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-a71cf4ced33faa",
+      "id": "handler-a71cf4ced33faa",
       "title": "'Order'",
       "type": "/obj/item/rogueweapon/shield/capbuckler",
       "state": "acquisition-gap",
@@ -29178,7 +29178,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-5bb51c15b7aaf1",
+      "id": "handler-5bb51c15b7aaf1",
       "title": "Nomad Shield",
       "type": "/obj/item/rogueweapon/shield/iron/nomad",
       "state": "acquisition-gap",
@@ -29186,7 +29186,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-e89c5b2df3dbdb",
+      "id": "handler-e89c5b2df3dbdb",
       "title": "Mortician's Staff",
       "type": "/obj/item/rogueweapon/shovel/mort_staff",
       "state": "acquisition-gap",
@@ -29210,7 +29210,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-92df670927d2c2",
+      "id": "handler-92df670927d2c2",
       "title": "Avantyne Arming Sword",
       "type": "/obj/item/rogueweapon/sword/arming/zizo",
       "state": "acquisition-gap",
@@ -29226,7 +29226,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-daae7c2046e415",
+      "id": "handler-daae7c2046e415",
       "title": "Dark Sister",
       "type": "/obj/item/rogueweapon/sword/rapier/hand",
       "state": "acquisition-gap",
@@ -29234,7 +29234,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-b2b98ba66c77b6",
+      "id": "handler-b2b98ba66c77b6",
       "title": "Sword of the Mad Duke",
       "type": "/obj/item/rogueweapon/sword/rapier/lord",
       "state": "acquisition-gap",
@@ -29242,7 +29242,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-d05a7251298dee",
+      "id": "handler-d05a7251298dee",
       "title": "Avantyne Rapier",
       "type": "/obj/item/rogueweapon/sword/rapier/zizo",
       "state": "acquisition-gap",
@@ -29250,7 +29250,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-37569d568eb4e8",
+      "id": "handler-37569d568eb4e8",
       "title": "Lunae",
       "type": "/obj/item/rogueweapon/sword/sabre/eiren",
       "state": "acquisition-gap",
@@ -29258,7 +29258,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-8e33092d986052",
+      "id": "handler-8e33092d986052",
       "title": "Drow Urumi",
       "type": "/obj/item/rogueweapon/whip/urumi/spider",
       "state": "acquisition-gap",
@@ -29370,7 +29370,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-ee9fbbf3cf0298",
+      "id": "handler-ee9fbbf3cf0298",
       "title": "Arquebus Rifle",
       "type": "/obj/item/gun/ballistic/firearm/arquebus",
       "state": "acquisition-gap",
@@ -29394,7 +29394,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-4aef8c92d8bca2",
+      "id": "handler-4aef8c92d8bca2",
       "title": "Snack",
       "type": "/obj/item/reagent_containers/food/snacks",
       "state": "acquisition-gap",
@@ -29426,7 +29426,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-8c42172bc88147",
+      "id": "handler-8c42172bc88147",
       "title": "Hefty Tome of Psydon",
       "type": "/obj/item/rogueweapon/mace/cudgel/psyble",
       "state": "acquisition-gap",
@@ -29434,7 +29434,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-9d68f8c88600c2",
+      "id": "handler-9d68f8c88600c2",
       "title": "Enduring Mace",
       "type": "/obj/item/rogueweapon/mace/goden/psy/old",
       "state": "acquisition-gap",
@@ -29442,7 +29442,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c21d2b8e46305b",
+      "id": "handler-c21d2b8e46305b",
       "title": "Elven Swordspear",
       "type": "/obj/item/rogueweapon/spear/naginata/elf",
       "state": "acquisition-gap",
@@ -29450,7 +29450,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-77a065a100f1fb",
+      "id": "handler-77a065a100f1fb",
       "title": "Enduring Spear",
       "type": "/obj/item/rogueweapon/spear/psyspear/old",
       "state": "acquisition-gap",
@@ -29466,7 +29466,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-e542547e3a66b5",
+      "id": "handler-e542547e3a66b5",
       "title": "Stalker Falx",
       "type": "/obj/item/rogueweapon/sword/falx/stalker",
       "state": "acquisition-gap",
@@ -29474,7 +29474,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-e3c86649f4bdf5",
+      "id": "handler-e3c86649f4bdf5",
       "title": "Drow Longsword",
       "type": "/obj/item/rogueweapon/sword/long/stalker",
       "state": "acquisition-gap",
@@ -29618,7 +29618,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-1ad9b05535c8c1",
+      "id": "handler-1ad9b05535c8c1",
       "title": "Handgonne",
       "type": "/obj/item/gun/ballistic/firearm/handgonne",
       "state": "acquisition-gap",
@@ -29666,7 +29666,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-12f5908e872c08",
+      "id": "handler-12f5908e872c08",
       "title": "Avantyne-threaded Greatsword",
       "type": "/obj/item/rogueweapon/greatsword/avantyne",
       "state": "acquisition-gap",
@@ -29674,7 +29674,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-13a7cb04a6497b",
+      "id": "handler-13a7cb04a6497b",
       "title": "Ravager Beast Claws",
       "type": "/obj/item/rogueweapon/handclaw/hammerhold",
       "state": "acquisition-gap",
@@ -29682,7 +29682,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-5e6bb6c257bb72",
+      "id": "handler-5e6bb6c257bb72",
       "title": "'Justice'",
       "type": "/obj/item/rogueweapon/mace/cudgel/justice",
       "state": "acquisition-gap",
@@ -29690,7 +29690,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-8fd30a3430ee76",
+      "id": "handler-8fd30a3430ee76",
       "title": "Enduring Handmace",
       "type": "/obj/item/rogueweapon/mace/cudgel/psy/old",
       "state": "acquisition-gap",
@@ -29698,7 +29698,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-a3ce041ca18156",
+      "id": "handler-a3ce041ca18156",
       "title": "Deep Duke's Staff",
       "type": "/obj/item/rogueweapon/mace/goden/deepduke",
       "state": "acquisition-gap",
@@ -29706,7 +29706,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-f92b3ebec2a5a8",
+      "id": "handler-f92b3ebec2a5a8",
       "title": "L'Melisende",
       "type": "/obj/item/rogueweapon/mace/maul/grand/psy",
       "state": "acquisition-gap",
@@ -29722,7 +29722,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-f093d707b76cc5",
+      "id": "handler-f093d707b76cc5",
       "title": "Vicious Targe",
       "type": "/obj/item/rogueweapon/shield/iron/graggar",
       "state": "acquisition-gap",
@@ -29730,7 +29730,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-1923fb71625755",
+      "id": "handler-1923fb71625755",
       "title": "Avantyne Billhook",
       "type": "/obj/item/rogueweapon/spear/billhook/zizo",
       "state": "acquisition-gap",
@@ -29738,7 +29738,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-641696469df3d2",
+      "id": "handler-641696469df3d2",
       "title": "Ducal Standard",
       "type": "/obj/item/rogueweapon/spear/keep_standard",
       "state": "acquisition-gap",
@@ -29746,7 +29746,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-6bb975e6bb8292",
+      "id": "handler-6bb975e6bb8292",
       "title": "Basket-hilted Longsword",
       "type": "/obj/item/rogueweapon/sword/long/etruscan",
       "state": "acquisition-gap",
@@ -29754,7 +29754,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-de871ee55febbc",
+      "id": "handler-de871ee55febbc",
       "title": "Old Longsword",
       "type": "/obj/item/rogueweapon/sword/long/heirloom",
       "state": "acquisition-gap",
@@ -29762,7 +29762,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-b220a75ff7dd1a",
+      "id": "handler-b220a75ff7dd1a",
       "title": "Emancipator",
       "type": "/obj/item/rogueweapon/sword/long/matthios",
       "state": "acquisition-gap",
@@ -29770,7 +29770,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-0822b5a2995b50",
+      "id": "handler-0822b5a2995b50",
       "title": "Rapier Di Aliseo",
       "type": "/obj/item/rogueweapon/sword/rapier/aliseo",
       "state": "acquisition-gap",
@@ -29778,7 +29778,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-3035f69fbf6c56",
+      "id": "handler-3035f69fbf6c56",
       "title": "Freezing Saber",
       "type": "/obj/item/rogueweapon/sword/sabre/newmoon",
       "state": "acquisition-gap",
@@ -29786,7 +29786,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-b4f0eb8582141d",
+      "id": "handler-b4f0eb8582141d",
       "title": "Stalker Sabre",
       "type": "/obj/item/rogueweapon/sword/sabre/stalker",
       "state": "acquisition-gap",
@@ -29898,7 +29898,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-2b6c23c7d5cd4b",
+      "id": "handler-2b6c23c7d5cd4b",
       "title": "Modified Construct Skill Exhibitor",
       "type": "/obj/item/construct_skill_core/blackmarket",
       "state": "acquisition-gap",
@@ -29946,7 +29946,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-843d17e142a3e8",
+      "id": "handler-843d17e142a3e8",
       "title": "Oathmarked's Lucerne",
       "type": "/obj/item/rogueweapon/eaglebeak/oathmarked",
       "state": "acquisition-gap",
@@ -29970,7 +29970,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-d23e105580ee48",
+      "id": "handler-d23e105580ee48",
       "title": "Banner of Szöréndnížina",
       "type": "/obj/item/rogueweapon/spear/boar/frei/pike",
       "state": "acquisition-gap",
@@ -29978,7 +29978,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-3b1ad4814c6fe3",
+      "id": "handler-3b1ad4814c6fe3",
       "title": "Grenzelhoftian Longsword",
       "type": "/obj/item/rogueweapon/sword/long/fencerguy",
       "state": "acquisition-gap",
@@ -29986,7 +29986,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-168b83fccf4147",
+      "id": "handler-168b83fccf4147",
       "title": "Cup-hilt Rapier",
       "type": "/obj/item/rogueweapon/sword/rapier/vaquero",
       "state": "acquisition-gap",
@@ -30002,7 +30002,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-3c983558845cb1",
+      "id": "handler-3c983558845cb1",
       "title": "Daybreak",
       "type": "/obj/item/rogueweapon/whip/antique/psywhip",
       "state": "acquisition-gap",
@@ -30090,7 +30090,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-15821a7fcfe80c",
+      "id": "handler-15821a7fcfe80c",
       "title": "Blunderbuss",
       "type": "/obj/item/gun/ballistic/firearm/blunderbuss",
       "state": "acquisition-gap",
@@ -30114,7 +30114,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-12db70dd6c7ac8",
+      "id": "handler-12db70dd6c7ac8",
       "title": "Psydonic Flail",
       "type": "/obj/item/rogueweapon/flail/sflail/psyflail",
       "state": "acquisition-gap",
@@ -30122,7 +30122,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-50e77b5d96b597",
+      "id": "handler-50e77b5d96b597",
       "title": "Gilded Greataxe",
       "type": "/obj/item/rogueweapon/greataxe/steel/gilded",
       "state": "acquisition-gap",
@@ -30130,7 +30130,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-87d8266893f1ea",
+      "id": "handler-87d8266893f1ea",
       "title": "Respite",
       "type": "/obj/item/rogueweapon/greataxe/steel/necran",
       "state": "acquisition-gap",
@@ -30138,7 +30138,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-916c622fdf9320",
+      "id": "handler-916c622fdf9320",
       "title": "Forgotten Blade",
       "type": "/obj/item/rogueweapon/greatsword/bsword/psy",
       "state": "acquisition-gap",
@@ -30154,7 +30154,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-121bad3d50fff7",
+      "id": "handler-121bad3d50fff7",
       "title": "Regret",
       "type": "/obj/item/rogueweapon/greatsword/zwei/eiren",
       "state": "acquisition-gap",
@@ -30162,7 +30162,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-3d213d9fde0883",
+      "id": "handler-3d213d9fde0883",
       "title": "Malum's Tool",
       "type": "/obj/item/rogueweapon/hammer/artefact/malum",
       "state": "acquisition-gap",
@@ -30170,7 +30170,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-51294dc1d6e539",
+      "id": "handler-51294dc1d6e539",
       "title": "Aavnic Punchdagger",
       "type": "/obj/item/rogueweapon/katar/punchdagger/aav",
       "state": "acquisition-gap",
@@ -30178,7 +30178,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c01e6302f90747",
+      "id": "handler-c01e6302f90747",
       "title": "Kargrund Maul",
       "type": "/obj/item/rogueweapon/mace/maul/grand/malum",
       "state": "acquisition-gap",
@@ -30202,7 +30202,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-efbc44a2926068",
+      "id": "handler-efbc44a2926068",
       "title": "Brass Shield",
       "type": "/obj/item/rogueweapon/shield/iron/zybantine",
       "state": "acquisition-gap",
@@ -30226,7 +30226,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-405ccc6e5b50e6",
+      "id": "handler-405ccc6e5b50e6",
       "title": "Oathkeeper",
       "type": "/obj/item/rogueweapon/sword/long/oathkeeper",
       "state": "acquisition-gap",
@@ -30370,7 +30370,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-f9fde43ba29d3a",
+      "id": "handler-f9fde43ba29d3a",
       "title": "Avantyne Bevor",
       "type": "/obj/item/clothing/neck/roguetown/bevor/zizo",
       "state": "acquisition-gap",
@@ -30426,7 +30426,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-a1dad191b6ca91",
+      "id": "handler-a1dad191b6ca91",
       "title": "Vývrtka",
       "type": "/obj/item/rogueweapon/katar/punchdagger/frei",
       "state": "acquisition-gap",
@@ -30434,7 +30434,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-1cd465776850d8",
+      "id": "handler-1cd465776850d8",
       "title": "Steppesman Shield",
       "type": "/obj/item/rogueweapon/shield/iron/steppesman",
       "state": "acquisition-gap",
@@ -30442,7 +30442,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-29f173cb74ee38",
+      "id": "handler-29f173cb74ee38",
       "title": "Covenant",
       "type": "/obj/item/rogueweapon/shield/tower/metal/psy",
       "state": "acquisition-gap",
@@ -30450,7 +30450,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-4525b44ccc15dc",
+      "id": "handler-4525b44ccc15dc",
       "title": "Crude Heavy Axe",
       "type": "/obj/item/rogueweapon/stoneaxe/woodcut/troll",
       "state": "acquisition-gap",
@@ -30474,7 +30474,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-ee088d2149d749",
+      "id": "handler-ee088d2149d749",
       "title": "Drow Greatsabre",
       "type": "/obj/item/rogueweapon/sword/long/elf/stalker",
       "state": "acquisition-gap",
@@ -30482,7 +30482,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-3a999009247b18",
+      "id": "handler-3a999009247b18",
       "title": "Enduring Longsword",
       "type": "/obj/item/rogueweapon/sword/long/oldpsysword",
       "state": "acquisition-gap",
@@ -30490,7 +30490,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-534d65cd8fc6a8",
+      "id": "handler-534d65cd8fc6a8",
       "title": "Eucharist",
       "type": "/obj/item/rogueweapon/sword/rapier/psy/relic",
       "state": "acquisition-gap",
@@ -30506,7 +30506,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-7cb78acae54e5b",
+      "id": "handler-7cb78acae54e5b",
       "title": "Moonlight Khopesh",
       "type": "/obj/item/rogueweapon/sword/sabre/nockhopesh",
       "state": "acquisition-gap",
@@ -30514,7 +30514,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-e303d9206657f1",
+      "id": "handler-e303d9206657f1",
       "title": "Hammerholdian Hinterblade",
       "type": "/obj/item/rogueweapon/sword/short/hammerhold",
       "state": "acquisition-gap",
@@ -30538,7 +30538,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-71db19908d4f65",
+      "id": "handler-71db19908d4f65",
       "title": "Blacksteel Gaunties",
       "type": "/obj/item/clothing/gloves/roguetown/plate/blk",
       "state": "mechanics-only",
@@ -30594,7 +30594,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-62a92b7363e6fd",
+      "id": "handler-62a92b7363e6fd",
       "title": "Fencing Guard",
       "type": "/obj/item/clothing/neck/roguetown/fencerguard",
       "state": "acquisition-gap",
@@ -30658,7 +30658,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-c8f1d55e6e8b4f",
+      "id": "handler-c8f1d55e6e8b4f",
       "title": "Swift Journey",
       "type": "/obj/item/rogueweapon/flail/sflail/necraflail",
       "state": "acquisition-gap",
@@ -30666,7 +30666,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-fc4b2bef01c124",
+      "id": "handler-fc4b2bef01c124",
       "title": "Weeper's Lathe",
       "type": "/obj/item/rogueweapon/greatsword/weeperslathe",
       "state": "acquisition-gap",
@@ -30674,7 +30674,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-abdf18d810503e",
+      "id": "handler-abdf18d810503e",
       "title": "Summer Scythe",
       "type": "/obj/item/rogueweapon/halberd/bardiche/scythe",
       "state": "acquisition-gap",
@@ -30682,7 +30682,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-4f843c469ab852",
+      "id": "handler-4f843c469ab852",
       "title": "Psydonic Flanged Mace",
       "type": "/obj/item/rogueweapon/mace/cudgel/flanged/psy",
       "state": "acquisition-gap",
@@ -30698,7 +30698,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-0701336cb96c69",
+      "id": "handler-0701336cb96c69",
       "title": "Avantyne Darkshield",
       "type": "/obj/item/rogueweapon/shield/tower/metal/zizo",
       "state": "acquisition-gap",
@@ -30706,7 +30706,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-55457f7453e43a",
+      "id": "handler-55457f7453e43a",
       "title": "People's Banner",
       "type": "/obj/item/rogueweapon/spear/matthios_standard",
       "state": "acquisition-gap",
@@ -30730,7 +30730,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c7e59d3018f52a",
+      "id": "handler-c7e59d3018f52a",
       "title": "Cinis",
       "type": "/obj/item/rogueweapon/sword/sabre/eiren/small",
       "state": "acquisition-gap",
@@ -30738,7 +30738,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-e4a53c0158a5de",
+      "id": "handler-e4a53c0158a5de",
       "title": "Szöréndnížine Sabre",
       "type": "/obj/item/rogueweapon/sword/sabre/freifechter",
       "state": "acquisition-gap",
@@ -30794,7 +30794,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-eeebe47cb0056f",
+      "id": "handler-eeebe47cb0056f",
       "title": "Avantyne Plate Gauntlets",
       "type": "/obj/item/clothing/gloves/roguetown/plate/zizo",
       "state": "mechanics-only",
@@ -30858,7 +30858,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-7236738d000825",
+      "id": "handler-7236738d000825",
       "title": "Dragonscale Necklace",
       "type": "/obj/item/clothing/neck/roguetown/dragon_scale",
       "state": "acquisition-gap",
@@ -30890,7 +30890,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-09fcf6fb455eb3",
+      "id": "handler-09fcf6fb455eb3",
       "title": "Kurche",
       "type": "/obj/item/clothing/suit/roguetown/armor/kurche",
       "state": "acquisition-gap",
@@ -30946,7 +30946,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c543aa7e4b5d61",
+      "id": "handler-c543aa7e4b5d61",
       "title": "Drow Bardiche",
       "type": "/obj/item/rogueweapon/halberd/bardiche/stalker",
       "state": "acquisition-gap",
@@ -30954,7 +30954,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-27dd9cc5e13ad6",
+      "id": "handler-27dd9cc5e13ad6",
       "title": "Stigmata",
       "type": "/obj/item/rogueweapon/halberd/psyhalberd/relic",
       "state": "acquisition-gap",
@@ -30978,7 +30978,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-eaba90679ccee1",
+      "id": "handler-eaba90679ccee1",
       "title": "Drow Hook Sword",
       "type": "/obj/item/rogueweapon/sword/sabre/hook/stalker",
       "state": "acquisition-gap",
@@ -30986,7 +30986,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-eb4937534294fc",
+      "id": "handler-eb4937534294fc",
       "title": "Chipped Iron Shortsword",
       "type": "/obj/item/rogueweapon/sword/short/iron/chipped",
       "state": "acquisition-gap",
@@ -31058,7 +31058,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-174eec58ab652e",
+      "id": "handler-174eec58ab652e",
       "title": "Goblin Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/goblin",
       "state": "mechanics-only",
@@ -31066,7 +31066,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-f0936d4e083b9a",
+      "id": "handler-f0936d4e083b9a",
       "title": "Otavan Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/otavan",
       "state": "mechanics-only",
@@ -31114,7 +31114,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-592741be2c4f94",
+      "id": "handler-592741be2c4f94",
       "title": "Blacksteel Collar",
       "type": "/obj/item/clothing/neck/roguetown/gorget/boatha",
       "state": "acquisition-gap",
@@ -31186,7 +31186,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-54be6da2b54376",
+      "id": "handler-54be6da2b54376",
       "title": "Arquebus Pistol",
       "type": "/obj/item/gun/ballistic/firearm/arquebus_pistol",
       "state": "acquisition-gap",
@@ -31194,7 +31194,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-e82b24475d0d0c",
+      "id": "handler-e82b24475d0d0c",
       "title": "Corrugated Tinpot",
       "type": "/obj/item/reagent_containers/food/snacks/canned",
       "state": "acquisition-gap",
@@ -31202,7 +31202,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-687f9909c3aa4b",
+      "id": "handler-687f9909c3aa4b",
       "title": "Enduring Flail",
       "type": "/obj/item/rogueweapon/flail/sflail/psyflail/old",
       "state": "acquisition-gap",
@@ -31210,7 +31210,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-5cd22b7d627731",
+      "id": "handler-5cd22b7d627731",
       "title": "Decrepit Hoplon Shield",
       "type": "/obj/item/rogueweapon/shield/gilbranze/decrepit",
       "state": "acquisition-gap",
@@ -31218,7 +31218,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-0282305eb16006",
+      "id": "handler-0282305eb16006",
       "title": "Spider Shield",
       "type": "/obj/item/rogueweapon/shield/tower/spidershield",
       "state": "acquisition-gap",
@@ -31226,7 +31226,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-92c64e34071fe1",
+      "id": "handler-92c64e34071fe1",
       "title": "Eclipsum Longsword",
       "type": "/obj/item/rogueweapon/sword/long/holysee_lesser",
       "state": "acquisition-gap",
@@ -31234,7 +31234,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-b2278859d1a9f6",
+      "id": "handler-b2278859d1a9f6",
       "title": "Drow Shotel",
       "type": "/obj/item/rogueweapon/sword/long/shotel/stalker",
       "state": "acquisition-gap",
@@ -31290,7 +31290,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-4c734c00fc251c",
+      "id": "handler-4c734c00fc251c",
       "title": "Baothan Bracelets",
       "type": "/obj/item/clothing/gloves/roguetown/chain/baotha",
       "state": "mechanics-only",
@@ -31298,7 +31298,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-34e7e4ee4b1443",
+      "id": "handler-34e7e4ee4b1443",
       "title": "Psydonic Chain-wrapped Gloves",
       "type": "/obj/item/clothing/gloves/roguetown/chain/psydon",
       "state": "mechanics-only",
@@ -31306,7 +31306,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-a0bd2187bb5f96",
+      "id": "handler-a0bd2187bb5f96",
       "title": "Woad Elven Gloves",
       "type": "/obj/item/clothing/gloves/roguetown/elven_gloves",
       "state": "mechanics-only",
@@ -31386,7 +31386,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-be26ac88664eb4",
+      "id": "handler-be26ac88664eb4",
       "title": "Avantyne Bracers",
       "type": "/obj/item/clothing/wrists/roguetown/bracers/zizo",
       "state": "mechanics-only",
@@ -31466,7 +31466,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-1328dc20a4d657",
+      "id": "handler-1328dc20a4d657",
       "title": "Votive Thorns",
       "type": "/obj/item/rogueweapon/greatsword/zwei/inverserun",
       "state": "acquisition-gap",
@@ -31474,7 +31474,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-8f80d261d3a211",
+      "id": "handler-8f80d261d3a211",
       "title": "'De Tace'",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/dtace",
       "state": "acquisition-gap",
@@ -31482,7 +31482,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-2689d7538d8d10",
+      "id": "handler-2689d7538d8d10",
       "title": "Sharpened Stake",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/stake",
       "state": "acquisition-gap",
@@ -31490,7 +31490,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-9d355629da3f99",
+      "id": "handler-9d355629da3f99",
       "title": "Porcelain Rungu",
       "type": "/obj/item/rogueweapon/mace/cudgel/porcelainrungu",
       "state": "acquisition-gap",
@@ -31506,7 +31506,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-71858fabb8c662",
+      "id": "handler-71858fabb8c662",
       "title": "Ancient Shield",
       "type": "/obj/item/rogueweapon/shield/tower/metal/ancient",
       "state": "acquisition-gap",
@@ -31514,7 +31514,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-bb1c3b07204228",
+      "id": "handler-bb1c3b07204228",
       "title": "Tidecleaver",
       "type": "/obj/item/rogueweapon/stoneaxe/battle/abyssoraxe",
       "state": "acquisition-gap",
@@ -31522,7 +31522,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-dd1891035f2396",
+      "id": "handler-dd1891035f2396",
       "title": "Enduring War Axe",
       "type": "/obj/item/rogueweapon/stoneaxe/battle/psyaxe/old",
       "state": "acquisition-gap",
@@ -31530,7 +31530,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-fba40914d5cce7",
+      "id": "handler-fba40914d5cce7",
       "title": "Aavnic Valaška",
       "type": "/obj/item/rogueweapon/stoneaxe/battle/steppesman",
       "state": "acquisition-gap",
@@ -31538,7 +31538,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-bda3a4e9a0de20",
+      "id": "handler-bda3a4e9a0de20",
       "title": "Psydonic Broadsword",
       "type": "/obj/item/rogueweapon/sword/long/kriegmesser/psy",
       "state": "acquisition-gap",
@@ -31546,7 +31546,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-ebbd2d92b33a90",
+      "id": "handler-ebbd2d92b33a90",
       "title": "Silver Hwando",
       "type": "/obj/item/rogueweapon/sword/sabre/mulyeog/silver",
       "state": "acquisition-gap",
@@ -31578,7 +31578,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-623ebac22f5253",
+      "id": "handler-623ebac22f5253",
       "title": "Close Caress",
       "type": "/obj/item/clothing/gloves/roguetown/knuckles/eora",
       "state": "mechanics-only",
@@ -31586,7 +31586,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-8073f8cd249256",
+      "id": "handler-8073f8cd249256",
       "title": "Beast Claws",
       "type": "/obj/item/clothing/gloves/roguetown/plate/atgervi",
       "state": "mechanics-only",
@@ -31594,7 +31594,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-b98f55beb5dcb4",
+      "id": "handler-b98f55beb5dcb4",
       "title": "Vicious Gauntlets",
       "type": "/obj/item/clothing/gloves/roguetown/plate/graggar",
       "state": "mechanics-only",
@@ -31626,7 +31626,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-be9079f02e971f",
+      "id": "handler-be9079f02e971f",
       "title": "Puritan's Hat",
       "type": "/obj/item/clothing/head/roguetown/puritan/armored",
       "state": "mechanics-only",
@@ -31650,7 +31650,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-9eaf2c1c1a6b98",
+      "id": "handler-9eaf2c1c1a6b98",
       "title": "Psydonic Mask",
       "type": "/obj/item/clothing/mask/rogue/facemask/psydonmask",
       "state": "acquisition-gap",
@@ -31658,7 +31658,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-0abfb8159d5269",
+      "id": "handler-0abfb8159d5269",
       "title": "Oni Mask",
       "type": "/obj/item/clothing/mask/rogue/facemask/yoruku_oni",
       "state": "acquisition-gap",
@@ -31746,7 +31746,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-0b076e109faf9d",
+      "id": "handler-0b076e109faf9d",
       "title": "Coat of Armor",
       "type": "/obj/item/clothing/suit/roguetown/armor/heartfelt",
       "state": "acquisition-gap",
@@ -31810,7 +31810,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-088ed6051dd084",
+      "id": "handler-088ed6051dd084",
       "title": "Temporary Moth Clothing Snack Item",
       "type": "/obj/item/reagent_containers/food/snacks/clothing",
       "state": "acquisition-gap",
@@ -31818,7 +31818,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-53845f7549c90e",
+      "id": "handler-53845f7549c90e",
       "title": "Consecratia",
       "type": "/obj/item/rogueweapon/flail/sflail/psyflail/relic",
       "state": "acquisition-gap",
@@ -31826,7 +31826,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-d6d7b7c197d043",
+      "id": "handler-d6d7b7c197d043",
       "title": "Oathmarked's Flamberge",
       "type": "/obj/item/rogueweapon/greatsword/grenz/oathmarked",
       "state": "acquisition-gap",
@@ -31834,7 +31834,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-7a4ee474e369f6",
+      "id": "handler-7a4ee474e369f6",
       "title": "Navaja",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/navaja",
       "state": "acquisition-gap",
@@ -31842,7 +31842,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-b77aa287268453",
+      "id": "handler-b77aa287268453",
       "title": "Parrying Dagger",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/virtue",
       "state": "acquisition-gap",
@@ -31850,7 +31850,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-263b0f5fb607f9",
+      "id": "handler-263b0f5fb607f9",
       "title": "Enduring Flanged Mace",
       "type": "/obj/item/rogueweapon/mace/cudgel/flanged/psy/old",
       "state": "acquisition-gap",
@@ -31858,7 +31858,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-6bd046a416445c",
+      "id": "handler-6bd046a416445c",
       "title": "Wardens' Axe",
       "type": "/obj/item/rogueweapon/stoneaxe/woodcut/wardenpick",
       "state": "acquisition-gap",
@@ -31866,7 +31866,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-a75f7c4fed5fcc",
+      "id": "handler-a75f7c4fed5fcc",
       "title": "Avantyne Kriegmesser",
       "type": "/obj/item/rogueweapon/sword/long/kriegmesser/zizo",
       "state": "acquisition-gap",
@@ -31874,7 +31874,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-6d4268005e048b",
+      "id": "handler-6d4268005e048b",
       "title": "Cane Blade",
       "type": "/obj/item/rogueweapon/sword/rapier/courtphysician",
       "state": "acquisition-gap",
@@ -31882,7 +31882,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-36417aa5d27661",
+      "id": "handler-36417aa5d27661",
       "title": "Silver Kodachi",
       "type": "/obj/item/rogueweapon/sword/short/silver/kazengun",
       "state": "acquisition-gap",
@@ -31906,7 +31906,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-d1faac3246cdee",
+      "id": "handler-d1faac3246cdee",
       "title": "Gilded Gauntlets",
       "type": "/obj/item/clothing/gloves/roguetown/plate/matthios",
       "state": "mechanics-only",
@@ -31914,7 +31914,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-eb2a6cceb0e7cc",
+      "id": "handler-eb2a6cceb0e7cc",
       "title": "City Watch Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/citywatch",
       "state": "mechanics-only",
@@ -31978,7 +31978,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-b2f59f875bb7b9",
+      "id": "handler-b2f59f875bb7b9",
       "title": "Weeping Psicross",
       "type": "/obj/item/clothing/neck/roguetown/psicross/weeping",
       "state": "acquisition-gap",
@@ -32002,7 +32002,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-e570e72997ac2c",
+      "id": "handler-e570e72997ac2c",
       "title": "Baothan Bracers",
       "type": "/obj/item/clothing/wrists/roguetown/bracers/baotha",
       "state": "mechanics-only",
@@ -32042,7 +32042,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-86aecf72614245",
+      "id": "handler-86aecf72614245",
       "title": "Drow Aruval",
       "type": "/obj/item/rogueweapon/sword/long/rhomphaia/stalker",
       "state": "acquisition-gap",
@@ -32090,7 +32090,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-59694f456c3d36",
+      "id": "handler-59694f456c3d36",
       "title": "Avantyne Barbute",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/zizo",
       "state": "mechanics-only",
@@ -32098,7 +32098,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-5cfd3fdf74ebfc",
+      "id": "handler-5cfd3fdf74ebfc",
       "title": "Kulah Khud",
       "type": "/obj/item/clothing/head/roguetown/helmet/sallet/zyb",
       "state": "mechanics-only",
@@ -32162,7 +32162,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c33c9989976d88",
+      "id": "handler-c33c9989976d88",
       "title": "Avantyne Boots",
       "type": "/obj/item/clothing/shoes/roguetown/boots/armor/zizo",
       "state": "acquisition-gap",
@@ -32194,7 +32194,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-e184fe2c75b743",
+      "id": "handler-e184fe2c75b743",
       "title": "Blacksteeled Bracers",
       "type": "/obj/item/clothing/wrists/roguetown/bracers/arbiter",
       "state": "mechanics-only",
@@ -32202,7 +32202,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-5181cd54945463",
+      "id": "handler-5181cd54945463",
       "title": "Vicious Bracers",
       "type": "/obj/item/clothing/wrists/roguetown/bracers/graggar",
       "state": "mechanics-only",
@@ -32218,7 +32218,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-debc1992cf2e0e",
+      "id": "handler-debc1992cf2e0e",
       "title": "Inquisitorial Tallow",
       "type": "/obj/item/reagent_containers/food/snacks/tallow/red",
       "state": "mechanics-only",
@@ -32226,7 +32226,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-2dafefd6d5cbdc",
+      "id": "handler-2dafefd6d5cbdc",
       "title": "Spined Drow Greatflail",
       "type": "/obj/item/rogueweapon/flail/peasantwarflail/stalker",
       "state": "acquisition-gap",
@@ -32242,7 +32242,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-917c170bd7d209",
+      "id": "handler-917c170bd7d209",
       "title": "Ruma Hwando",
       "type": "/obj/item/rogueweapon/sword/sabre/mulyeog/rumahench",
       "state": "acquisition-gap",
@@ -32282,7 +32282,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-24c0dd624433ff",
+      "id": "handler-24c0dd624433ff",
       "title": "Varangian Byrine Gloves",
       "type": "/obj/item/clothing/gloves/roguetown/chain/hammerhold",
       "state": "mechanics-only",
@@ -32306,7 +32306,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-14ce8e91904baa",
+      "id": "handler-14ce8e91904baa",
       "title": "Oathmarked Gauntlets",
       "type": "/obj/item/clothing/gloves/roguetown/plate/oathmarked",
       "state": "mechanics-only",
@@ -32330,7 +32330,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-f0157568b45d47",
+      "id": "handler-f0157568b45d47",
       "title": "Nomad Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/nomadhelmet",
       "state": "mechanics-only",
@@ -32362,7 +32362,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-92a42b2d115ee5",
+      "id": "handler-92a42b2d115ee5",
       "title": "Vicious Jawmask",
       "type": "/obj/item/clothing/mask/rogue/facemask/steel/graggar",
       "state": "acquisition-gap",
@@ -32394,7 +32394,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-4d9938d099aff6",
+      "id": "handler-4d9938d099aff6",
       "title": "Woad Elven Boots",
       "type": "/obj/item/clothing/shoes/roguetown/boots/elven_boots",
       "state": "acquisition-gap",
@@ -32434,7 +32434,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-5ef1b43e378496",
+      "id": "handler-5ef1b43e378496",
       "title": "Baothan Cuirass",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/baotha",
       "state": "acquisition-gap",
@@ -32442,7 +32442,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-47196dd9b6adea",
+      "id": "handler-47196dd9b6adea",
       "title": "Winged Plate",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/hussar",
       "state": "acquisition-gap",
@@ -32450,7 +32450,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-348581e98db9bd",
+      "id": "handler-348581e98db9bd",
       "title": "Otavan Half-plate",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/otavan",
       "state": "acquisition-gap",
@@ -32466,7 +32466,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-8ce7d89a8cd0bd",
+      "id": "handler-8ce7d89a8cd0bd",
       "title": "Captain's Chausses",
       "type": "/obj/item/clothing/under/roguetown/chainlegs/captain",
       "state": "mechanics-only",
@@ -32490,7 +32490,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-02f4668ab60a7a",
+      "id": "handler-02f4668ab60a7a",
       "title": "Gilded Bracers",
       "type": "/obj/item/clothing/wrists/roguetown/bracers/matthios",
       "state": "mechanics-only",
@@ -32514,7 +32514,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-dda1c8d748bad5",
+      "id": "handler-dda1c8d748bad5",
       "title": "Sugarglass Statue",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue",
       "state": "acquisition-gap",
@@ -32546,7 +32546,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-85a4f31e39183d",
+      "id": "handler-85a4f31e39183d",
       "title": "Gilded Flail",
       "type": "/obj/item/rogueweapon/flail/peasantwarflail/matthios",
       "state": "acquisition-gap",
@@ -32562,7 +32562,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-08f9677a28e10b",
+      "id": "handler-08f9677a28e10b",
       "title": "Banner of Psydonic Reformism",
       "type": "/obj/item/rogueweapon/spear/boar/frei/pike/reformist",
       "state": "acquisition-gap",
@@ -32570,7 +32570,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-af25284fd6ca8a",
+      "id": "handler-af25284fd6ca8a",
       "title": "Bearded Axe",
       "type": "/obj/item/rogueweapon/stoneaxe/woodcut/steel/atgervi",
       "state": "acquisition-gap",
@@ -32578,7 +32578,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-52ac468117365a",
+      "id": "handler-52ac468117365a",
       "title": "Vicious Tomahawk",
       "type": "/obj/item/rogueweapon/stoneaxe/woodcut/steel/graggar",
       "state": "acquisition-gap",
@@ -32602,7 +32602,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-90c9c26191fd5d",
+      "id": "handler-90c9c26191fd5d",
       "title": "Drow Kriegsmesser",
       "type": "/obj/item/rogueweapon/sword/long/kriegmesser/stalker",
       "state": "acquisition-gap",
@@ -32610,7 +32610,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-74912b3f50e607",
+      "id": "handler-74912b3f50e607",
       "title": "Enduring Urumi",
       "type": "/obj/item/rogueweapon/whip/urumi/silver/psydonic/old",
       "state": "acquisition-gap",
@@ -32650,7 +32650,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-ad2c86298e0c28",
+      "id": "handler-ad2c86298e0c28",
       "title": "Avantyne Gauntlets",
       "type": "/obj/item/clothing/gloves/roguetown/plate/medium/zizo",
       "state": "mechanics-only",
@@ -32666,7 +32666,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-038ba8c5640250",
+      "id": "handler-038ba8c5640250",
       "title": "Elven Barbute",
       "type": "/obj/item/clothing/head/roguetown/helmet/elvenbarbute",
       "state": "mechanics-only",
@@ -32674,7 +32674,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-0f77b279d47899",
+      "id": "handler-0f77b279d47899",
       "title": "Helm of Desire",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/baotha",
       "state": "mechanics-only",
@@ -32698,7 +32698,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-f971fc8a6d2175",
+      "id": "handler-f971fc8a6d2175",
       "title": "Spider Rider's Mask",
       "type": "/obj/item/clothing/mask/rogue/facemask/shadowfacemask",
       "state": "acquisition-gap",
@@ -32706,7 +32706,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-6a785af2a5abbe",
+      "id": "handler-6a785af2a5abbe",
       "title": "Kitsune Mask",
       "type": "/obj/item/clothing/mask/rogue/facemask/yoruku_kitsune",
       "state": "acquisition-gap",
@@ -32738,7 +32738,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c4bde2340caaf9",
+      "id": "handler-c4bde2340caaf9",
       "title": "Plated Babouche",
       "type": "/obj/item/clothing/shoes/roguetown/boots/armor/shalal",
       "state": "acquisition-gap",
@@ -32770,7 +32770,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-7fb70bb8c229f4",
+      "id": "handler-7fb70bb8c229f4",
       "title": "Psydonic Thorns",
       "type": "/obj/item/clothing/wrists/roguetown/bracers/psythorns",
       "state": "mechanics-only",
@@ -32802,7 +32802,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-d46ff312885d93",
+      "id": "handler-d46ff312885d93",
       "title": "Blacktallow",
       "type": "/obj/item/reagent_containers/food/snacks/tallow/black",
       "state": "mechanics-only",
@@ -32818,7 +32818,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-f4894553eb9ae7",
+      "id": "handler-f4894553eb9ae7",
       "title": "Gilded Eleonora",
       "type": "/obj/item/rogueweapon/pick/woodcutter/dolabra/pioneer",
       "state": "acquisition-gap",
@@ -32842,7 +32842,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-3b0c2a40ace8dc",
+      "id": "handler-3b0c2a40ace8dc",
       "title": "Psydonic Reformist Longsword",
       "type": "/obj/item/rogueweapon/sword/long/etruscan/freifechter",
       "state": "acquisition-gap",
@@ -32850,7 +32850,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c58c39d8c3a2f6",
+      "id": "handler-c58c39d8c3a2f6",
       "title": "Samjeongdo",
       "type": "/obj/item/rogueweapon/sword/sabre/mulyeog/rumacaptain",
       "state": "acquisition-gap",
@@ -32890,7 +32890,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-8a43147d8779c4",
+      "id": "handler-8a43147d8779c4",
       "title": "Captain's Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/captain",
       "state": "mechanics-only",
@@ -32898,7 +32898,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-153f28a1ee5bb6",
+      "id": "handler-153f28a1ee5bb6",
       "title": "Vicious Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/graggar",
       "state": "mechanics-only",
@@ -32914,7 +32914,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-a6022071ad02cc",
+      "id": "handler-a6022071ad02cc",
       "title": "Janissary Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/janissaryhelm",
       "state": "mechanics-only",
@@ -32930,7 +32930,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-71c67999e41c82",
+      "id": "handler-71c67999e41c82",
       "title": "Strange Mask",
       "type": "/obj/item/clothing/mask/rogue/facemask/steel/confessor",
       "state": "acquisition-gap",
@@ -32938,7 +32938,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-2a3a63b23d8353",
+      "id": "handler-2a3a63b23d8353",
       "title": "Vreccale",
       "type": "/obj/item/clothing/neck/roguetown/gorget/forlorncollar",
       "state": "acquisition-gap",
@@ -32946,7 +32946,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-908ca7cd38782f",
+      "id": "handler-908ca7cd38782f",
       "title": "Vicious Gorget",
       "type": "/obj/item/clothing/neck/roguetown/gorget/steel/graggar",
       "state": "acquisition-gap",
@@ -32954,7 +32954,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-b47694325ea525",
+      "id": "handler-b47694325ea525",
       "title": "Gemerald Skull Amulet",
       "type": "/obj/item/clothing/neck/roguetown/skullamulet/gemerald",
       "state": "acquisition-gap",
@@ -32962,7 +32962,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-730bf4a9848ddd",
+      "id": "handler-730bf4a9848ddd",
       "title": "Vicious Boots",
       "type": "/obj/item/clothing/shoes/roguetown/boots/armor/graggar",
       "state": "acquisition-gap",
@@ -33050,7 +33050,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-7d5308884b4016",
+      "id": "handler-7d5308884b4016",
       "title": "Censure",
       "type": "/obj/item/rogueweapon/greatsword/grenz/flamberge/ravox",
       "state": "acquisition-gap",
@@ -33058,7 +33058,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-e3798ac147bc5a",
+      "id": "handler-e3798ac147bc5a",
       "title": "Czwarteki Ćiupaga",
       "type": "/obj/item/rogueweapon/stoneaxe/battle/steppesman/chupa",
       "state": "acquisition-gap",
@@ -33066,7 +33066,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-39aa9feda74d1a",
+      "id": "handler-39aa9feda74d1a",
       "title": "Heavy Scimitar",
       "type": "/obj/item/rogueweapon/sword/long/kriegmesser/zybantine",
       "state": "acquisition-gap",
@@ -33122,7 +33122,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-df4b7db3e25e08",
+      "id": "handler-df4b7db3e25e08",
       "title": "Enduring Knuckles",
       "type": "/obj/item/clothing/gloves/roguetown/knuckles/psydon/old",
       "state": "mechanics-only",
@@ -33130,7 +33130,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-c5f226bba17a5c",
+      "id": "handler-c5f226bba17a5c",
       "title": "Vicious Plated Gauntlets",
       "type": "/obj/item/clothing/gloves/roguetown/plate/graggar/heavy",
       "state": "mechanics-only",
@@ -33146,7 +33146,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-739528f13b39cd",
+      "id": "handler-739528f13b39cd",
       "title": "Bucket Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/crusader",
       "state": "mechanics-only",
@@ -33154,7 +33154,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-0f2577c24b36b1",
+      "id": "handler-0f2577c24b36b1",
       "title": "Gilded Visage",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/matthios",
       "state": "mechanics-only",
@@ -33162,7 +33162,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-46021a5c269cc1",
+      "id": "handler-46021a5c269cc1",
       "title": "Steel Shishak",
       "type": "/obj/item/clothing/head/roguetown/helmet/sallet/shishak",
       "state": "mechanics-only",
@@ -33178,7 +33178,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-572b3b98e11b6a",
+      "id": "handler-572b3b98e11b6a",
       "title": "Steppesman War Mask",
       "type": "/obj/item/clothing/mask/rogue/facemask/steel/steppesman",
       "state": "acquisition-gap",
@@ -33210,7 +33210,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-0275038077f9df",
+      "id": "handler-0275038077f9df",
       "title": "Beriddled Amulet",
       "type": "/obj/item/clothing/neck/roguetown/psicross/malum/secret",
       "state": "acquisition-gap",
@@ -33226,7 +33226,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-d583173c834efe",
+      "id": "handler-d583173c834efe",
       "title": "Gilded Boots",
       "type": "/obj/item/clothing/shoes/roguetown/boots/armor/matthios",
       "state": "acquisition-gap",
@@ -33234,7 +33234,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-6b01a88b635a24",
+      "id": "handler-6b01a88b635a24",
       "title": "Agha Scale",
       "type": "/obj/item/clothing/suit/roguetown/armor/brigandine/agha",
       "state": "acquisition-gap",
@@ -33250,7 +33250,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-6f94f752a21ed8",
+      "id": "handler-6f94f752a21ed8",
       "title": "Darkened Steel Plate",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/blkknight",
       "state": "acquisition-gap",
@@ -33258,7 +33258,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-6cacbb1a267834",
+      "id": "handler-6cacbb1a267834",
       "title": "Citywatch Armor",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/citywatch",
       "state": "acquisition-gap",
@@ -33266,7 +33266,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-3f628edf50246f",
+      "id": "handler-3f628edf50246f",
       "title": "Avantyne Fullplate",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/full/zizo",
       "state": "acquisition-gap",
@@ -33282,7 +33282,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-0a0df4d40237ad",
+      "id": "handler-0a0df4d40237ad",
       "title": "Varangian Byrine Chausses",
       "type": "/obj/item/clothing/under/roguetown/chainlegs/hammerhold",
       "state": "mechanics-only",
@@ -33314,7 +33314,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-97ab4194df36dc",
+      "id": "handler-97ab4194df36dc",
       "title": "Base Fried Egg",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/friedegg",
       "state": "mechanics-only",
@@ -33354,7 +33354,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-62efba363c0ad8",
+      "id": "handler-62efba363c0ad8",
       "title": "Drow Greatflail",
       "type": "/obj/item/rogueweapon/flail/peasantwarflail/stalker/alt",
       "state": "acquisition-gap",
@@ -33362,7 +33362,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-567af200d4f113",
+      "id": "handler-567af200d4f113",
       "title": "Vicious Greataxe",
       "type": "/obj/item/rogueweapon/greataxe/steel/doublehead/graggar",
       "state": "acquisition-gap",
@@ -33370,7 +33370,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-9888a6d6146c3f",
+      "id": "handler-9888a6d6146c3f",
       "title": "Unforgotten Blade",
       "type": "/obj/item/rogueweapon/greatsword/bsword/psy/unforgotten",
       "state": "acquisition-gap",
@@ -33378,7 +33378,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-bf0cbbdb51bacd",
+      "id": "handler-bf0cbbdb51bacd",
       "title": "Talons",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/harpy_talons",
       "state": "acquisition-gap",
@@ -33386,7 +33386,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-f0b4518e4169fd",
+      "id": "handler-f0b4518e4169fd",
       "title": "Silver-tipped Stake",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/silver/stake",
       "state": "acquisition-gap",
@@ -33394,7 +33394,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-3a2c953be22f4f",
+      "id": "handler-3a2c953be22f4f",
       "title": "Elvish Dirk",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/elvish",
       "state": "acquisition-gap",
@@ -33426,7 +33426,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-60a6536748c2ad",
+      "id": "handler-60a6536748c2ad",
       "title": "Blessed Druid Gloves",
       "type": "/obj/item/clothing/gloves/roguetown/elven_gloves/druidic",
       "state": "mechanics-only",
@@ -33442,7 +33442,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-853aad3411a386",
+      "id": "handler-853aad3411a386",
       "title": "Wardens's Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/bascinet/antler",
       "state": "mechanics-only",
@@ -33466,7 +33466,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-074d4488f62a4c",
+      "id": "handler-074d4488f62a4c",
       "title": "Darkened Steel Boots",
       "type": "/obj/item/clothing/shoes/roguetown/boots/armor/blkknight",
       "state": "acquisition-gap",
@@ -33490,7 +33490,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-a32b69debf2e42",
+      "id": "handler-a32b69debf2e42",
       "title": "Cataphract Armor",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/cataphract",
       "state": "acquisition-gap",
@@ -33498,7 +33498,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-f78867f5d3e532",
+      "id": "handler-f78867f5d3e532",
       "title": "Elven Guardian Cuirass",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/half/elven",
       "state": "acquisition-gap",
@@ -33578,7 +33578,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-f44b8f31eaa06c",
+      "id": "handler-f44b8f31eaa06c",
       "title": "Minotaur Greataxe",
       "type": "/obj/item/rogueweapon/greataxe/steel/doublehead/minotaur",
       "state": "acquisition-gap",
@@ -33586,7 +33586,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-50f01c48ac189f",
+      "id": "handler-50f01c48ac189f",
       "title": "Vicious Seax",
       "type": "/obj/item/rogueweapon/huntingknife/combat/messer/graggar",
       "state": "acquisition-gap",
@@ -33602,7 +33602,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c8cf1c287a3350",
+      "id": "handler-c8cf1c287a3350",
       "title": "Eclipsum Dagger",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/holysee",
       "state": "acquisition-gap",
@@ -33610,7 +33610,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-a13a30ffa187f5",
+      "id": "handler-a13a30ffa187f5",
       "title": "Profane Dagger",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/profane",
       "state": "acquisition-gap",
@@ -33642,7 +33642,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-630d4bfd1ee15b",
+      "id": "handler-630d4bfd1ee15b",
       "title": "Norsii Iron Gauntlets",
       "type": "/obj/item/clothing/gloves/roguetown/plate/iron/hammerhold",
       "state": "mechanics-only",
@@ -33650,7 +33650,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-cda517a49a48b3",
+      "id": "handler-cda517a49a48b3",
       "title": "Darkplate Gauntlets",
       "type": "/obj/item/clothing/gloves/roguetown/plate/shadowgauntlets",
       "state": "mechanics-only",
@@ -33666,7 +33666,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-ea6cf86e65d9d2",
+      "id": "handler-ea6cf86e65d9d2",
       "title": "Owl Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/bascinet/atgervi",
       "state": "mechanics-only",
@@ -33674,7 +33674,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-6e306a1791c09c",
+      "id": "handler-6e306a1791c09c",
       "title": "Cataphracts Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/cataphract",
       "state": "mechanics-only",
@@ -33682,7 +33682,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-3532ae330ace65",
+      "id": "handler-3532ae330ace65",
       "title": "Woad Elven Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/elven_helm",
       "state": "mechanics-only",
@@ -33690,7 +33690,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-8d774c87abfff5",
+      "id": "handler-8d774c87abfff5",
       "title": "Oathmarked Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/oathmarked",
       "state": "mechanics-only",
@@ -33746,7 +33746,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-82bfcac5890495",
+      "id": "handler-82bfcac5890495",
       "title": "Oathmarked Boots",
       "type": "/obj/item/clothing/shoes/roguetown/boots/armor/oathmarked",
       "state": "acquisition-gap",
@@ -33778,7 +33778,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-10677a9c97fcf6",
+      "id": "handler-10677a9c97fcf6",
       "title": "Woad Elven Plate",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/elven_plate",
       "state": "acquisition-gap",
@@ -33786,7 +33786,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-7f04489a73f8d8",
+      "id": "handler-7f04489a73f8d8",
       "title": "Avantyne-threaded Maille",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/fluted/zizo",
       "state": "acquisition-gap",
@@ -33794,7 +33794,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-b9e14eab787413",
+      "id": "handler-b9e14eab787413",
       "title": "Foreign Half-plate",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/iron/stolen",
       "state": "acquisition-gap",
@@ -33818,7 +33818,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c38283589d6d64",
+      "id": "handler-c38283589d6d64",
       "title": "Vicious Wristguards",
       "type": "/obj/item/clothing/wrists/roguetown/bracers/graggar/heavy",
       "state": "mechanics-only",
@@ -33834,7 +33834,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-3d6d7ed71ca285",
+      "id": "handler-3d6d7ed71ca285",
       "title": "Ashen Aril",
       "type": "/obj/item/reagent_containers/food/snacks/eoran_aril/ashen",
       "state": "acquisition-gap",
@@ -33842,7 +33842,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-9feae6d89c3b4f",
+      "id": "handler-9feae6d89c3b4f",
       "title": "Ochre Aril",
       "type": "/obj/item/reagent_containers/food/snacks/eoran_aril/ochre",
       "state": "acquisition-gap",
@@ -33850,7 +33850,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-f6bac1315d57fb",
+      "id": "handler-f6bac1315d57fb",
       "title": "Wild Honey",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/honey/wild",
       "state": "mechanics-only",
@@ -33858,7 +33858,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-9de5d26229c29c",
+      "id": "handler-9de5d26229c29c",
       "title": "Sugarglass Arch",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/arch",
       "state": "acquisition-gap",
@@ -33866,7 +33866,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-bbb9d13946bdbe",
+      "id": "handler-bbb9d13946bdbe",
       "title": "Sugarglass Flag",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/flag",
       "state": "acquisition-gap",
@@ -33874,7 +33874,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-7338c806c7a84d",
+      "id": "handler-7338c806c7a84d",
       "title": "Sugarglass Tree",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/tree",
       "state": "acquisition-gap",
@@ -33898,7 +33898,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-5def81f932fa1a",
+      "id": "handler-5def81f932fa1a",
       "title": "Corroded Dagger",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/corroded",
       "state": "acquisition-gap",
@@ -33914,7 +33914,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-860b353e022592",
+      "id": "handler-860b353e022592",
       "title": "Wardens' Seax",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/warden_machete",
       "state": "acquisition-gap",
@@ -33938,7 +33938,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-ab4098070d17ce",
+      "id": "handler-ab4098070d17ce",
       "title": "Decrepit Shield",
       "type": "/obj/item/rogueweapon/shield/tower/metal/ancient/decrepit",
       "state": "acquisition-gap",
@@ -33962,7 +33962,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-7927d7dfa53dc6",
+      "id": "handler-7927d7dfa53dc6",
       "title": "Watch Captain Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/citywatch/captain",
       "state": "mechanics-only",
@@ -33970,7 +33970,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-630d791b490943",
+      "id": "handler-630d791b490943",
       "title": "Decorated Bucket Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/bucket/gold",
       "state": "mechanics-only",
@@ -33986,7 +33986,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-7d5db2c2148278",
+      "id": "handler-7d5db2c2148278",
       "title": "Avantyne Bascinet",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/knight/zizo",
       "state": "mechanics-only",
@@ -33994,7 +33994,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-8241ab6dd3f4d0",
+      "id": "handler-8241ab6dd3f4d0",
       "title": "Plumed Ravox Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/ravox_visor",
       "state": "mechanics-only",
@@ -34002,7 +34002,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-b8e02dc5abdd92",
+      "id": "handler-b8e02dc5abdd92",
       "title": "Beast Skull",
       "type": "/obj/item/clothing/head/roguetown/helmet/sallet/beastskull",
       "state": "mechanics-only",
@@ -34010,7 +34010,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-9831eac37b6201",
+      "id": "handler-9831eac37b6201",
       "title": "Hussar's Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/sallet/hussarhelm",
       "state": "mechanics-only",
@@ -34018,7 +34018,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-29ae6d579f9393",
+      "id": "handler-29ae6d579f9393",
       "title": "Warden's Rouskull Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/sallet/warden/rat",
       "state": "mechanics-only",
@@ -34042,7 +34042,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-4d56e2ee84d453",
+      "id": "handler-4d56e2ee84d453",
       "title": "Captain's Brigandine",
       "type": "/obj/item/clothing/suit/roguetown/armor/brigandine/captain",
       "state": "acquisition-gap",
@@ -34082,7 +34082,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-7247a822544529",
+      "id": "handler-7247a822544529",
       "title": "Vicious Full-plate",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/full/graggar",
       "state": "acquisition-gap",
@@ -34098,7 +34098,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-9ebf1a9d98bc0e",
+      "id": "handler-9ebf1a9d98bc0e",
       "title": "Steel Heavy Lamellar",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/scale/steppe",
       "state": "acquisition-gap",
@@ -34130,7 +34130,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-564a86d3e05c64",
+      "id": "handler-564a86d3e05c64",
       "title": "Strange Honey",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/honey/toxic",
       "state": "mechanics-only",
@@ -34138,7 +34138,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-2ad8975bbeb0cf",
+      "id": "handler-2ad8975bbeb0cf",
       "title": "Holy Sugarglass Mark",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/amark",
       "state": "acquisition-gap",
@@ -34146,7 +34146,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-41b5a517c318b9",
+      "id": "handler-41b5a517c318b9",
       "title": "Ducal Sugarglass Mark",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/dmark",
       "state": "acquisition-gap",
@@ -34154,7 +34154,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-ac3719f0d5224b",
+      "id": "handler-ac3719f0d5224b",
       "title": "Hearted Sugarglass Mark",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/hmark",
       "state": "acquisition-gap",
@@ -34162,7 +34162,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-2e96605c09ac5f",
+      "id": "handler-2e96605c09ac5f",
       "title": "Sugarglass House",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/house",
       "state": "acquisition-gap",
@@ -34170,7 +34170,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-264797a8659fcd",
+      "id": "handler-264797a8659fcd",
       "title": "Psydonic Sugarglass Mark",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/pmark",
       "state": "acquisition-gap",
@@ -34178,7 +34178,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-87ca64923526e8",
+      "id": "handler-87ca64923526e8",
       "title": "Skulled Sugarglass Mark",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/smark",
       "state": "acquisition-gap",
@@ -34186,7 +34186,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-5ace5af557651f",
+      "id": "handler-5ace5af557651f",
       "title": "Sugarglass Tower",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/tower",
       "state": "acquisition-gap",
@@ -34194,7 +34194,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-54e2ddf3c35204",
+      "id": "handler-54e2ddf3c35204",
       "title": "Zizonic Sugarglass Mark",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/zmark",
       "state": "acquisition-gap",
@@ -34218,7 +34218,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-f4dc024406a2df",
+      "id": "handler-f4dc024406a2df",
       "title": "Silver Tanto",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/silver/kazengun",
       "state": "acquisition-gap",
@@ -34226,7 +34226,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-dd8efe1c2efe40",
+      "id": "handler-dd8efe1c2efe40",
       "title": "Avantyne Dagger",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/kris/zizo",
       "state": "acquisition-gap",
@@ -34242,7 +34242,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-29fb83ee8b735e",
+      "id": "handler-29fb83ee8b735e",
       "title": "Warden's Bearskull Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/sallet/warden/bear",
       "state": "mechanics-only",
@@ -34250,7 +34250,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-9dde9b46df5e62",
+      "id": "handler-9dde9b46df5e62",
       "title": "Warden's Ramskull Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/sallet/warden/goat",
       "state": "mechanics-only",
@@ -34258,7 +34258,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-0fb1db72acd1e4",
+      "id": "handler-0fb1db72acd1e4",
       "title": "Warden's Volfskull Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/sallet/warden/wolf",
       "state": "mechanics-only",
@@ -34330,7 +34330,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-bd0c2d6f800e29",
+      "id": "handler-bd0c2d6f800e29",
       "title": "Gilded Fullplate",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/full/matthios",
       "state": "acquisition-gap",
@@ -34338,7 +34338,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-6204941bd50ae2",
+      "id": "handler-6204941bd50ae2",
       "title": "Inquisitorial Duster",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/scale/inqcoat",
       "state": "acquisition-gap",
@@ -34354,7 +34354,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-5b8f571a40f1e0",
+      "id": "handler-5b8f571a40f1e0",
       "title": "Crimson Aril",
       "type": "/obj/item/reagent_containers/food/snacks/eoran_aril/crimson",
       "state": "acquisition-gap",
@@ -34362,7 +34362,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-aa5a235dfcb424",
+      "id": "handler-aa5a235dfcb424",
       "title": "Fractal Aril",
       "type": "/obj/item/reagent_containers/food/snacks/eoran_aril/fractal",
       "state": "acquisition-gap",
@@ -34370,7 +34370,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-f5ec5e7863d0d0",
+      "id": "handler-f5ec5e7863d0d0",
       "title": "Roseate Aril",
       "type": "/obj/item/reagent_containers/food/snacks/eoran_aril/roseate",
       "state": "acquisition-gap",
@@ -34378,7 +34378,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-f7b3cbf2350569",
+      "id": "handler-f7b3cbf2350569",
       "title": "Cooked Carp",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/carp",
       "state": "mechanics-only",
@@ -34386,7 +34386,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-587d5eb46f31dc",
+      "id": "handler-587d5eb46f31dc",
       "title": "Sugarglass Castle",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/castle",
       "state": "acquisition-gap",
@@ -34394,7 +34394,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-296f707c14fd65",
+      "id": "handler-296f707c14fd65",
       "title": "Small Sugarglass Tower",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/towers",
       "state": "acquisition-gap",
@@ -34418,7 +34418,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-68d42080693aad",
+      "id": "handler-68d42080693aad",
       "title": "Sojourner Staff",
       "type": "/obj/item/rogueweapon/woodstaff/implement/greater/sojourner",
       "state": "acquisition-gap",
@@ -34442,7 +34442,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-4e077b2fd329a7",
+      "id": "handler-4e077b2fd329a7",
       "title": "Voltic Contraption Gauntlets",
       "type": "/obj/item/clothing/gloves/roguetown/chain/contraption/voltic",
       "state": "mechanics-only",
@@ -34458,7 +34458,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-0b30256531d176",
+      "id": "handler-0b30256531d176",
       "title": "Winged Elven Barbute",
       "type": "/obj/item/clothing/head/roguetown/helmet/elvenbarbute/winged",
       "state": "mechanics-only",
@@ -34466,7 +34466,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-045874d41b89b3",
+      "id": "handler-045874d41b89b3",
       "title": "Vicious Skullhelm",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/graggar/skull",
       "state": "mechanics-only",
@@ -34474,7 +34474,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-c34f5e8e400628",
+      "id": "handler-c34f5e8e400628",
       "title": "Fluted Armet",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/knight/fluted",
       "state": "mechanics-only",
@@ -34482,7 +34482,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-5d12786a8897de",
+      "id": "handler-5d12786a8897de",
       "title": "Ordinator's Blessed Froggemund",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/ordinatorhelm",
       "state": "mechanics-only",
@@ -34490,7 +34490,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-d0525bee099e55",
+      "id": "handler-d0525bee099e55",
       "title": "Psydonic Barbute",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/psydonbarbute",
       "state": "mechanics-only",
@@ -34514,7 +34514,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-d2846b99fb9a38",
+      "id": "handler-d2846b99fb9a38",
       "title": "Avantyne-threaded Sabatons",
       "type": "/obj/item/clothing/shoes/roguetown/boots/armor/avantyne/zizo",
       "state": "acquisition-gap",
@@ -34522,7 +34522,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-68dc2142912b36",
+      "id": "handler-68dc2142912b36",
       "title": "Blessed Druid Boots",
       "type": "/obj/item/clothing/shoes/roguetown/boots/elven_boots/druidic",
       "state": "acquisition-gap",
@@ -34538,7 +34538,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-61940c2021061c",
+      "id": "handler-61940c2021061c",
       "title": "Heartfelt Brigandine",
       "type": "/obj/item/clothing/suit/roguetown/armor/brigandine/heartfelt",
       "state": "acquisition-gap",
@@ -34578,7 +34578,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-982027b2f7896e",
+      "id": "handler-982027b2f7896e",
       "title": "Vicious Half-plate",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/fluted/graggar",
       "state": "acquisition-gap",
@@ -34602,7 +34602,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-411f30a73d0167",
+      "id": "handler-411f30a73d0167",
       "title": "Norsii Iron Chausses",
       "type": "/obj/item/clothing/under/roguetown/platelegs/iron/hammerhold",
       "state": "mechanics-only",
@@ -34618,7 +34618,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-013c2514bac392",
+      "id": "handler-013c2514bac392",
       "title": "Cerulean Aril",
       "type": "/obj/item/reagent_containers/food/snacks/eoran_aril/cerulean",
       "state": "acquisition-gap",
@@ -34626,7 +34626,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-2afcd525b2693a",
+      "id": "handler-2afcd525b2693a",
       "title": "Cookie of Smiles",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/cookie_unused",
       "state": "mechanics-only",
@@ -34634,7 +34634,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-adefa5df1b0afb",
+      "id": "handler-adefa5df1b0afb",
       "title": "Cooked Sunny",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/sunny",
       "state": "mechanics-only",
@@ -34642,7 +34642,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-581dd106c1f725",
+      "id": "handler-581dd106c1f725",
       "title": "Medicinal Honey",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/honey/healing",
       "state": "mechanics-only",
@@ -34650,7 +34650,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-b20bca6f8ed44b",
+      "id": "handler-b20bca6f8ed44b",
       "title": "Sugarglass Archway",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/archway",
       "state": "acquisition-gap",
@@ -34658,7 +34658,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-ccc3eb3acfa4dd",
+      "id": "handler-ccc3eb3acfa4dd",
       "title": "Knightly Sugarglass Statue",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/statuek",
       "state": "acquisition-gap",
@@ -34666,7 +34666,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-28e5db283b2b5a",
+      "id": "handler-28e5db283b2b5a",
       "title": "Lordly Sugarglass Statue",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/statuel",
       "state": "acquisition-gap",
@@ -34674,7 +34674,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-4ed783070e4358",
+      "id": "handler-4ed783070e4358",
       "title": "Royal Sugarglass Statue",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/statuer",
       "state": "acquisition-gap",
@@ -34682,7 +34682,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c3ce59f0d70d8f",
+      "id": "handler-c3ce59f0d70d8f",
       "title": "Yeomannic Sugarglass Statue",
       "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/statuey",
       "state": "acquisition-gap",
@@ -34738,7 +34738,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-02a2f2d874325c",
+      "id": "handler-02a2f2d874325c",
       "title": "Length of Psydonian Chains",
       "type": "/obj/item/clothing/head/roguetown/helmet/blacksteel/psychains",
       "state": "mechanics-only",
@@ -34746,7 +34746,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-cea0ad46926a6a",
+      "id": "handler-cea0ad46926a6a",
       "title": "Crown of Psydonian Thorns",
       "type": "/obj/item/clothing/head/roguetown/helmet/blacksteel/psythorns",
       "state": "mechanics-only",
@@ -34754,7 +34754,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-6af48f1d757e96",
+      "id": "handler-6af48f1d757e96",
       "title": "Barbaric Stechhelm",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/aventail/gronn",
       "state": "mechanics-only",
@@ -34762,7 +34762,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-d55b6a8a5b4d78",
+      "id": "handler-d55b6a8a5b4d78",
       "title": "Captain's Snouted Sallet",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/captain/sallet",
       "state": "mechanics-only",
@@ -34770,7 +34770,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-ccc80979f1d293",
+      "id": "handler-ccc80979f1d293",
       "title": "Avantyne Froggemund",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/frogmouth/zizo",
       "state": "mechanics-only",
@@ -34778,7 +34778,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-b09324bee444ad",
+      "id": "handler-b09324bee444ad",
       "title": "Avantyne Volf-face Bascinet",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/volfplate/zizo",
       "state": "mechanics-only",
@@ -34794,7 +34794,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-d19c0cb513f1ca",
+      "id": "handler-d19c0cb513f1ca",
       "title": "Stranger Mask",
       "type": "/obj/item/clothing/mask/rogue/facemask/steel/confessor/lensed",
       "state": "acquisition-gap",
@@ -34858,7 +34858,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-eb7bd2af5ed02d",
+      "id": "handler-eb7bd2af5ed02d",
       "title": "Varangian Byrine Hauberk",
       "type": "/obj/item/clothing/suit/roguetown/armor/brigandine/hammerhold",
       "state": "acquisition-gap",
@@ -34890,7 +34890,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-4762d72de610a3",
+      "id": "handler-4762d72de610a3",
       "title": "Oathmarked Armor",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/full/oathmarked",
       "state": "acquisition-gap",
@@ -34898,7 +34898,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-fdc87724e32388",
+      "id": "handler-fdc87724e32388",
       "title": "Norsii Iron Plate",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/iron/hammerhold",
       "state": "acquisition-gap",
@@ -34922,7 +34922,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-dd3b0f72729deb",
+      "id": "handler-dd3b0f72729deb",
       "title": "Roasted Sunflower Seeds",
       "type": "/obj/item/reagent_containers/food/snacks/roastseeds/sunflower",
       "state": "acquisition-gap",
@@ -34930,7 +34930,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-5b663813724fa7",
+      "id": "handler-5b663813724fa7",
       "title": "Cooked Anglerfish",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/angler",
       "state": "mechanics-only",
@@ -34938,7 +34938,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-004e5eeb178466",
+      "id": "handler-004e5eeb178466",
       "title": "Relaxing Honey",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/honey/ambrosia",
       "state": "mechanics-only",
@@ -34994,7 +34994,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-07d87b1174812b",
+      "id": "handler-07d87b1174812b",
       "title": "Mountaineer's Navaja",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/navaja/freifechter",
       "state": "acquisition-gap",
@@ -35002,7 +35002,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-9876e4d457fa27",
+      "id": "handler-9876e4d457fa27",
       "title": "Dark Elvish Dagger",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/silver/elvish/drow",
       "state": "acquisition-gap",
@@ -35010,7 +35010,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-2d8341f0582768",
+      "id": "handler-2d8341f0582768",
       "title": "Plaguebringer Sickle",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/pestrasickle",
       "state": "acquisition-gap",
@@ -35026,7 +35026,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-7a93de7d69a959",
+      "id": "handler-7a93de7d69a959",
       "title": "Silver Ssangsudo",
       "type": "/obj/item/rogueweapon/sword/long/kriegmesser/silver/ssangsudo",
       "state": "acquisition-gap",
@@ -35042,7 +35042,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-bfa378f0018d1d",
+      "id": "handler-bfa378f0018d1d",
       "title": "Forester's Antler Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/bascinet/antler/melee",
       "state": "mechanics-only",
@@ -35050,7 +35050,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-821eda01f13ab2",
+      "id": "handler-821eda01f13ab2",
       "title": "Steppesman Beast Mask",
       "type": "/obj/item/clothing/mask/rogue/facemask/steel/steppesman/anthro",
       "state": "acquisition-gap",
@@ -35074,7 +35074,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-896523bb82c76c",
+      "id": "handler-896523bb82c76c",
       "title": "Norsii Iron Boots",
       "type": "/obj/item/clothing/shoes/roguetown/boots/armor/iron/hammerhold",
       "state": "acquisition-gap",
@@ -35082,7 +35082,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-51274fe1366246",
+      "id": "handler-51274fe1366246",
       "title": "Avantyne Hauberk",
       "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/zizo",
       "state": "acquisition-gap",
@@ -35138,7 +35138,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-e0c39ce9812424",
+      "id": "handler-e0c39ce9812424",
       "title": "Baothan Straps",
       "type": "/obj/item/clothing/suit/roguetown/armor/leather/studded/baotha",
       "state": "acquisition-gap",
@@ -35146,7 +35146,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-5715d588af3382",
+      "id": "handler-5715d588af3382",
       "title": "Goblin Mail",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/half/iron/goblin",
       "state": "acquisition-gap",
@@ -35154,7 +35154,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-5fdc9bf93c7f8e",
+      "id": "handler-5fdc9bf93c7f8e",
       "title": "Opalescent Aril",
       "type": "/obj/item/reagent_containers/food/snacks/eoran_aril/opalescent",
       "state": "acquisition-gap",
@@ -35210,7 +35210,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-758dfdcb5c3887",
+      "id": "handler-758dfdcb5c3887",
       "title": "Saccharine Misericorde",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/rondel/baotha",
       "state": "acquisition-gap",
@@ -35226,7 +35226,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-4aa6bb9c2804d4",
+      "id": "handler-4aa6bb9c2804d4",
       "title": "Captain's Snouted Bascinet",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/captain/bascinet",
       "state": "mechanics-only",
@@ -35234,7 +35234,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-3be4daad077ac1",
+      "id": "handler-3be4daad077ac1",
       "title": "Woad Elven Barbute",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/elven_helm/light",
       "state": "mechanics-only",
@@ -35242,7 +35242,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-94d53e9166455d",
+      "id": "handler-94d53e9166455d",
       "title": "Hooded Necra Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/necrahelm/hooded",
       "state": "mechanics-only",
@@ -35258,7 +35258,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-5a26862e5e9f9e",
+      "id": "handler-5a26862e5e9f9e",
       "title": "Coat of the Commander",
       "type": "/obj/item/clothing/suit/roguetown/armor/brigandine/retinue/coat",
       "state": "acquisition-gap",
@@ -35266,7 +35266,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-57d1addcbb0237",
+      "id": "handler-57d1addcbb0237",
       "title": "Bronze Chainmail Corslet",
       "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/bikini/bronze",
       "state": "acquisition-gap",
@@ -35298,7 +35298,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-e2da42dd512322",
+      "id": "handler-e2da42dd512322",
       "title": "Artificed Half-plate",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/ancient/artificer",
       "state": "acquisition-gap",
@@ -35306,7 +35306,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-373a23c5f5b1ae",
+      "id": "handler-373a23c5f5b1ae",
       "title": "Sultan Scale",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/cataphract/sultan",
       "state": "acquisition-gap",
@@ -35314,7 +35314,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-51fcbce2492c48",
+      "id": "handler-51fcbce2492c48",
       "title": "Watch Captain Armor",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/citywatch/captain",
       "state": "acquisition-gap",
@@ -35322,7 +35322,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-107935351694bc",
+      "id": "handler-107935351694bc",
       "title": "Woad Elven Maille",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/elven_plate/light",
       "state": "acquisition-gap",
@@ -35338,7 +35338,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-168c184856c5ab",
+      "id": "handler-168c184856c5ab",
       "title": "Siegebow",
       "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow/heavy",
       "state": "mechanics-only",
@@ -35346,7 +35346,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-4849be1fe095b7",
+      "id": "handler-4849be1fe095b7",
       "title": "Pearlescent Aril",
       "type": "/obj/item/reagent_containers/food/snacks/eoran_aril/pearlescent",
       "state": "acquisition-gap",
@@ -35354,7 +35354,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-e0abd5d8bd7492",
+      "id": "handler-e0abd5d8bd7492",
       "title": "Mushroom Handpie",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/handpie/mushroom",
       "state": "mechanics-only",
@@ -35394,7 +35394,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-58f1ee445f1b96",
+      "id": "handler-58f1ee445f1b96",
       "title": "Plumed Astrata Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/astratahelm/visor",
       "state": "mechanics-only",
@@ -35402,7 +35402,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-0a4c095fea71ac",
+      "id": "handler-0a4c095fea71ac",
       "title": "Norsii Horned Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/bucket/hammerhold",
       "state": "mechanics-only",
@@ -35410,7 +35410,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-bd244583d363ca",
+      "id": "handler-bd244583d363ca",
       "title": "Sultan Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/cataphract/sultan",
       "state": "mechanics-only",
@@ -35418,7 +35418,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-e5b57d70314d7b",
+      "id": "handler-e5b57d70314d7b",
       "title": "Volfskulle Bascinet",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/volfplate/puritan",
       "state": "mechanics-only",
@@ -35426,7 +35426,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-8766bd0f2d4697",
+      "id": "handler-8766bd0f2d4697",
       "title": "Forester's Rouskull Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/sallet/warden/rat/melee",
       "state": "mechanics-only",
@@ -35434,7 +35434,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-483684e6fcf6d8",
+      "id": "handler-483684e6fcf6d8",
       "title": "Gilded Chain Mantle",
       "type": "/obj/item/clothing/neck/roguetown/chaincoif/chainmantle/matthios",
       "state": "acquisition-gap",
@@ -35498,7 +35498,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-b63cab687a1377",
+      "id": "handler-b63cab687a1377",
       "title": "Scourge Breastplate",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/fluted/shadowplate",
       "state": "acquisition-gap",
@@ -35514,7 +35514,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-86738d9a30c769",
+      "id": "handler-86738d9a30c769",
       "title": "Cooked Clownfish",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/clownfish",
       "state": "mechanics-only",
@@ -35522,7 +35522,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-9ade7c36d2b0c2",
+      "id": "handler-9ade7c36d2b0c2",
       "title": "Glowing Honey",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/honey/luminescent",
       "state": "mechanics-only",
@@ -35530,7 +35530,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-856ff707815232",
+      "id": "handler-856ff707815232",
       "title": "Venison Steak",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga/cooked",
       "state": "mechanics-only",
@@ -35570,7 +35570,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-2c6d404a55c4ac",
+      "id": "handler-2c6d404a55c4ac",
       "title": "Blessed Druid Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/elven_helm/druidic",
       "state": "mechanics-only",
@@ -35578,7 +35578,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-8ced7fe7adbc8f",
+      "id": "handler-8ced7fe7adbc8f",
       "title": "Drow Cavalier Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/knight/shadowplate",
       "state": "mechanics-only",
@@ -35586,7 +35586,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-a52d6c86027b26",
+      "id": "handler-a52d6c86027b26",
       "title": "Forester's Bearskull Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/sallet/warden/bear/melee",
       "state": "mechanics-only",
@@ -35594,7 +35594,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-7869d3920b45ef",
+      "id": "handler-7869d3920b45ef",
       "title": "Forester's Ramskull Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/sallet/warden/goat/melee",
       "state": "mechanics-only",
@@ -35602,7 +35602,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-2ed0f57931a121",
+      "id": "handler-2ed0f57931a121",
       "title": "Forester's Volfskull Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/sallet/warden/wolf/melee",
       "state": "mechanics-only",
@@ -35650,7 +35650,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-e748bd355138e9",
+      "id": "handler-e748bd355138e9",
       "title": "Varangian Hauberk",
       "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/atgervi",
       "state": "acquisition-gap",
@@ -35658,7 +35658,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-130d4456ccc940",
+      "id": "handler-130d4456ccc940",
       "title": "Vicious Hauberk",
       "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/graggar",
       "state": "acquisition-gap",
@@ -35730,7 +35730,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-ab1c07d77a5320",
+      "id": "handler-ab1c07d77a5320",
       "title": "Ancient Crossbow",
       "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow/ancient",
       "state": "mechanics-only",
@@ -35738,7 +35738,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-02b23dc224b063",
+      "id": "handler-02b23dc224b063",
       "title": "Cooked Mudskipper",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/mudskipper",
       "state": "mechanics-only",
@@ -35746,7 +35746,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-7d80a2edd52975",
+      "id": "handler-7d80a2edd52975",
       "title": "Sail Dagger",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/parrying/vaquero",
       "state": "acquisition-gap",
@@ -35778,7 +35778,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-aaf591245772ae",
+      "id": "handler-aaf591245772ae",
       "title": "Gilded Hauberk",
       "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/matthios",
       "state": "acquisition-gap",
@@ -35794,7 +35794,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-d9fa01e409caaf",
+      "id": "handler-d9fa01e409caaf",
       "title": "Cuir-bouilli Armor",
       "type": "/obj/item/clothing/suit/roguetown/armor/leather/studded/psyaltrist",
       "state": "acquisition-gap",
@@ -35810,7 +35810,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-3af19cce462097",
+      "id": "handler-3af19cce462097",
       "title": "Sauterelle",
       "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow/arbalest",
       "state": "mechanics-only",
@@ -35818,7 +35818,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-7b0cf5d588a1b0",
+      "id": "handler-7b0cf5d588a1b0",
       "title": "Royal Venison Steak",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_w/cooked",
       "state": "mechanics-only",
@@ -35826,7 +35826,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-717456b74112f6",
+      "id": "handler-717456b74112f6",
       "title": "Vile Venison Steak",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_z/cooked",
       "state": "mechanics-only",
@@ -35866,7 +35866,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-543401be0f3d15",
+      "id": "handler-543401be0f3d15",
       "title": "Janissary Chainmail",
       "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/janissary",
       "state": "acquisition-gap",
@@ -35874,7 +35874,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-0d58884c8c4f70",
+      "id": "handler-0d58884c8c4f70",
       "title": "Cuir-bouilli Vest",
       "type": "/obj/item/clothing/suit/roguetown/armor/leather/studded/cuirbouilli",
       "state": "acquisition-gap",
@@ -35898,7 +35898,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-121dd518a55fc1",
+      "id": "handler-121dd518a55fc1",
       "title": "Armored Inquisitorial Duster",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/scale/inqcoat/armored",
       "state": "acquisition-gap",
@@ -35906,7 +35906,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-93025592e8769c",
+      "id": "handler-93025592e8769c",
       "title": "Fried Rous",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/rat/fried",
       "state": "mechanics-only",
@@ -35930,7 +35930,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-b4376a86ee08a8",
+      "id": "handler-b4376a86ee08a8",
       "title": "Hammerholdian Ravager Helm",
       "type": "/obj/item/clothing/head/roguetown/helmet/bascinet/atgervi/hammerhold",
       "state": "mechanics-only",
@@ -35986,7 +35986,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-acc414e0858a56",
+      "id": "handler-acc414e0858a56",
       "title": "T-bone Bear Steak",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/bear/fried",
       "state": "mechanics-only",
@@ -35994,7 +35994,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-6ef5682ca11ae1",
+      "id": "handler-6ef5682ca11ae1",
       "title": "Ferentian Ration Can",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/timesoldier/ferenchow",
       "state": "mechanics-only",
@@ -36002,7 +36002,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-7d66892d9c40cf",
+      "id": "handler-7d66892d9c40cf",
       "title": "Smiling Bascinet",
       "type": "/obj/item/clothing/head/roguetown/helmet/bascinet/pigface/shadowplate",
       "state": "mechanics-only",
@@ -36026,7 +36026,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-c7755f827c029d",
+      "id": "handler-c7755f827c029d",
       "title": "Harness Corset",
       "type": "/obj/item/clothing/suit/roguetown/armor/leather/studded/bikini/horsey",
       "state": "acquisition-gap",
@@ -36082,7 +36082,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-6b793c1c5d941f",
+      "id": "handler-6b793c1c5d941f",
       "title": "Succulent Venison Ribs",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs/cooked",
       "state": "mechanics-only",
@@ -36146,7 +36146,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-7e0db823c15dbc",
+      "id": "handler-7e0db823c15dbc",
       "title": "Tender Venison Loins",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins/cooked",
       "state": "mechanics-only",
@@ -36154,7 +36154,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-c241306d213e82",
+      "id": "handler-c241306d213e82",
       "title": "Venison Prime Steak",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime/cooked",
       "state": "mechanics-only",
@@ -36162,7 +36162,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-fd0804220ae7c4",
+      "id": "handler-fd0804220ae7c4",
       "title": "Seared Gnoll",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/gnoll/seared",
       "state": "mechanics-only",
@@ -36170,7 +36170,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-bf9c4c877f0ece",
+      "id": "handler-bf9c4c877f0ece",
       "title": "Limey Sweetglass",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins/sweetglass/lime",
       "state": "mechanics-only",
@@ -36178,7 +36178,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-539efec7755063",
+      "id": "handler-539efec7755063",
       "title": "Peared Sweetglass",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins/sweetglass/pear",
       "state": "mechanics-only",
@@ -36186,7 +36186,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-2bb8239f8a8506",
+      "id": "handler-2bb8239f8a8506",
       "title": "Plummic Sweetglass",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins/sweetglass/plum",
       "state": "mechanics-only",
@@ -36234,7 +36234,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-6fa068037795a2",
+      "id": "handler-6fa068037795a2",
       "title": "Royal Venison Ribs",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_w/cooked",
       "state": "mechanics-only",
@@ -36242,7 +36242,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-5de22e6a7bc90f",
+      "id": "handler-5de22e6a7bc90f",
       "title": "Putrid Venison Ribs",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_z/cooked",
       "state": "mechanics-only",
@@ -36250,7 +36250,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-e86af2b589bb46",
+      "id": "handler-e86af2b589bb46",
       "title": "Lemony Sweetglass",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins/sweetglass/lemon",
       "state": "mechanics-only",
@@ -36258,7 +36258,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-e75e0db1d77f91",
+      "id": "handler-e75e0db1d77f91",
       "title": "Royal Venison Loins",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins_w/cooked",
       "state": "mechanics-only",
@@ -36266,7 +36266,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-4704e97ba148bb",
+      "id": "handler-4704e97ba148bb",
       "title": "Decomposing Venison Loins",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins_z/cooked",
       "state": "mechanics-only",
@@ -36274,7 +36274,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-d332447c3e4218",
+      "id": "handler-d332447c3e4218",
       "title": "Royal Venison Prime Steak",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime_w/cooked",
       "state": "mechanics-only",
@@ -36282,7 +36282,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-8147264893526a",
+      "id": "handler-8147264893526a",
       "title": "Odorous Venison Prime Steak",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime_z/cooked",
       "state": "mechanics-only",
@@ -36314,7 +36314,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-5aabc583ca1f23",
+      "id": "handler-5aabc583ca1f23",
       "title": "Gilded Drow Crossbow",
       "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow/slurbow/stalker",
       "state": "mechanics-only",
@@ -36330,7 +36330,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-042dbfa3b212b9",
+      "id": "handler-042dbfa3b212b9",
       "title": "Hammerholdian Ownel Helmet",
       "type": "/obj/item/clothing/head/roguetown/helmet/bascinet/atgervi/hammerhold/ownel",
       "state": "mechanics-only",
@@ -36354,7 +36354,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-d80867507df6f3",
+      "id": "handler-d80867507df6f3",
       "title": "Ordinator's Blessed Plate",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/full/fluted/ornate/ordinator",
       "state": "acquisition-gap",
@@ -36362,7 +36362,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-d8ad8cb070d048",
+      "id": "handler-d8ad8cb070d048",
       "title": "Fried Spidermeatball",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/spider/meatball/cooked",
       "state": "mechanics-only",
@@ -36370,7 +36370,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-3c9e925f4da073",
+      "id": "handler-3c9e925f4da073",
       "title": "Spider Surprise",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/spider/surprise/cooked",
       "state": "mechanics-only",
@@ -36378,7 +36378,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-f94f8f5228eaa7",
+      "id": "handler-f94f8f5228eaa7",
       "title": "Raspberried Sweetglass",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins/sweetglass/raspberry",
       "state": "mechanics-only",
@@ -36386,7 +36386,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-1ac2adebd10844",
+      "id": "handler-1ac2adebd10844",
       "title": "Tangerine Sweetglass",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins/sweetglass/tangerine",
       "state": "mechanics-only",
@@ -36394,7 +36394,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-844a9fcf4d8529",
+      "id": "handler-844a9fcf4d8529",
       "title": "Arsonist Coat",
       "type": "/obj/item/clothing/suit/roguetown/armor/leather/studded/timesoldier_arsonist",
       "state": "acquisition-gap",
@@ -36410,7 +36410,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-58eaa650c2c2f3",
+      "id": "handler-58eaa650c2c2f3",
       "title": "Blackberried Sweetglass",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins/sweetglass/blackberry",
       "state": "mechanics-only",
@@ -36418,7 +36418,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-f04556e29e6ee7",
+      "id": "handler-f04556e29e6ee7",
       "title": "Strawberried Sweetglass",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins/sweetglass/strawberry",
       "state": "mechanics-only",
@@ -36450,7 +36450,7 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-f7d1774dcae36f",
+      "id": "handler-f7d1774dcae36f",
       "title": "Drow Crossbow",
       "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow/slurbow/stalker/lesser",
       "state": "mechanics-only",
@@ -36482,7 +36482,7 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-44bff1c2badcb4",
+      "id": "handler-44bff1c2badcb4",
       "title": "Otavais Gas Mask",
       "type": "/obj/item/clothing/mask/rogue/facemask/steel/confessor/timesoldier/temperance/redmask",
       "state": "acquisition-gap",
@@ -36514,12 +36514,284 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "item-58e54a44c9d05e",
+      "id": "handler-58e54a44c9d05e",
       "title": "Fabricated Armor",
       "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/timesoldier/temperance/eb_armor",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "handler-32e0d3889b9a62",
+      "title": "Wooden Club (Base Variant)",
+      "type": "/obj/item/rogueweapon/mace/woodclub",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "handler-5370482e051be4",
+      "title": "Wheat Seeds",
+      "type": "/obj/item/seeds/wheat",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-14aa7d10f16a62",
+      "title": "Berry Seeds",
+      "type": "/obj/item/seeds/berryrogue",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-7feb638b969184",
+      "title": "Swampweed Seeds",
+      "type": "/obj/item/seeds/swampweed",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-0d6c662f62e1e4",
+      "title": "Manabloom Seeds",
+      "type": "/obj/item/herbseed/manabloom",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-fa6be8ca52c49b",
+      "title": "Rice Seeds",
+      "type": "/obj/item/seeds/rice",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-2dfa5b6ec02960",
+      "title": "Sugarcane Seeds",
+      "type": "/obj/item/seeds/sugarcane",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-0d8257f3c9072c",
+      "title": "Coffee Seeds",
+      "type": "/obj/item/seeds/coffee",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-ad1df7612055d3",
+      "title": "Cabbage Seeds",
+      "type": "/obj/item/seeds/cabbage",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-639690ba8f3129",
+      "title": "Onion Seeds",
+      "type": "/obj/item/seeds/onion",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-e6f4670aed520d",
+      "title": "Potato Seeds",
+      "type": "/obj/item/seeds/potato",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-50dc43012c6bd4",
+      "title": "Garlick Seeds",
+      "type": "/obj/item/seeds/garlick",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-896dbb060d7ced",
+      "title": "Turnip Seeds",
+      "type": "/obj/item/seeds/turnip",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-bf694e2659f098",
+      "title": "Apple Seeds",
+      "type": "/obj/item/seeds/apple",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-923f43b0f6db62",
+      "title": "Berry Seeds (Poison)",
+      "type": "/obj/item/seeds/berryrogue/poison",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-ecafd5677a2074",
+      "title": "Tangerine Seeds",
+      "type": "/obj/item/seeds/tangerine",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-9bd3f88672594a",
+      "title": "Plum Seeds",
+      "type": "/obj/item/seeds/plum",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-6fcea9fc2e0792",
+      "title": "Blackberry Seeds",
+      "type": "/obj/item/seeds/blackberry",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-07ec2b19bddf04",
+      "title": "Raspberry Seeds",
+      "type": "/obj/item/seeds/raspberry",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-0010fa787f085c",
+      "title": "Strawberry Seeds",
+      "type": "/obj/item/seeds/strawberry",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-94c836b9233778",
+      "title": "Pear Seeds",
+      "type": "/obj/item/seeds/pear",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-1ca91f1eeb59de",
+      "title": "Carrot Seeds",
+      "type": "/obj/item/seeds/carrot",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-deb5f4a30b640f",
+      "title": "Lemon Seeds",
+      "type": "/obj/item/seeds/lemon",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-c2ae59a199a43a",
+      "title": "Lime Seeds",
+      "type": "/obj/item/seeds/lime",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-f767d6e41e8f71",
+      "title": "Rocknut Seeds",
+      "type": "/obj/item/seeds/nut",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-676d6121624d9d",
+      "title": "Eggplant Seeds",
+      "type": "/obj/item/seeds/eggplant",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-3bd64682a8a72e",
+      "title": "Tomato Seeds",
+      "type": "/obj/item/seeds/tomato",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-ca18a5075ad83b",
+      "title": "Oat Seeds",
+      "type": "/obj/item/seeds/wheat/oat",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-eb1339f531928c",
+      "title": "Poppy Seeds",
+      "type": "/obj/item/seeds/poppy",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-e041335fe92c0a",
+      "title": "Westleach Leaf Seeds",
+      "type": "/obj/item/seeds/pipeweed",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-c3d9c46d0e509a",
+      "title": "Tea Seeds",
+      "type": "/obj/item/seeds/tea",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-1c0a9e88ef2cc1",
+      "title": "Baker's Root Seeds",
+      "type": "/obj/item/seeds/bakersroot",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-1c5bd8fb0fb652",
+      "title": "Fyritius Seeds",
+      "type": "/obj/item/seeds/fyritius",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-32ae7fe42c472d",
+      "title": "Sunflower Seeds",
+      "type": "/obj/item/seeds/sunflower",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     }
   ],
   "processingCoverage": [
