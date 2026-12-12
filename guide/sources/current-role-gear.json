@@ -32,7 +32,7 @@
    "/obj/item/bedroll": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/absolutionist.dm#L88",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/absolutionist.dm#L89",
   "age": {
    "old": [
     {
@@ -122,7 +122,7 @@
    "/obj/item/storage/belt/rogue/pouch/coins/mid": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/arbalist.dm#L50",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/arbalist.dm#L51",
   "age": {}
  },
  "/datum/advclass/archivist": {
@@ -1178,7 +1178,7 @@
    "l_hand",
    "r_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/confessor.dm#L52",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/confessor.dm#L53",
   "age": {}
  },
  "/datum/advclass/cook": {
@@ -1483,7 +1483,7 @@
    "gloves",
    "r_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/disciple.dm#L48",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/disciple.dm#L49",
   "age": {}
  },
  "/datum/advclass/druid": {
@@ -6326,7 +6326,7 @@
   "varies": [
    "backr"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/psyalmist.dm#L39",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/psyalmist.dm#L40",
   "age": {}
  },
  "/datum/advclass/psydoniantemplar": {
@@ -6348,7 +6348,7 @@
    "/obj/item/clothing/ring/signet/silver/inqscomm": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/adjudicator.dm#L49",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/adjudicator.dm#L50",
   "age": {}
  },
  "/datum/advclass/puritan/arbiter": {
@@ -7748,7 +7748,7 @@
    "/obj/item/rogueweapon/spellbook": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/sojourner.dm#L52",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/sojourner.dm#L53",
   "age": {}
  },
  "/datum/advclass/squire/footman": {
@@ -9214,14 +9214,13 @@
  "/datum/advclass/wretch/deserter/maa": {
   "outfit": "/datum/outfit/job/roguetown/wretch/deserter_maa",
   "gear": {
-   "shirt": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk",
    "pants": "/obj/item/clothing/under/roguetown/chainlegs",
    "neck": "/obj/item/clothing/neck/roguetown/bevor",
    "wrists": "/obj/item/clothing/wrists/roguetown/bracers",
    "gloves": "/obj/item/clothing/gloves/roguetown/chain",
    "shoes": "/obj/item/clothing/shoes/roguetown/boots/armor/iron",
    "beltl": "/obj/item/rogueweapon/mace/cudgel",
-   "belt": "/obj/item/storage/belt/rogue/leather",
+   "belt": "/obj/item/storage/belt/rogue/leather/steel/tasset",
    "backr": "/obj/item/storage/backpack/rogue/satchel"
   },
   "pack": {
@@ -9239,7 +9238,8 @@
    "cloak",
    "head",
    "mask",
-   "r_hand"
+   "r_hand",
+   "shirt"
   ],
   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/deserter.dm#L268",
   "age": {}
@@ -9360,7 +9360,7 @@
    "shoes",
    "wrists"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L610",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L615",
   "age": {}
  },
  "/datum/advclass/wretch/heretic/spy": {
@@ -9387,7 +9387,7 @@
    "beltr",
    "l_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L352",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L357",
   "age": {}
  },
  "/datum/advclass/wretch/heretic_spellblade": {
