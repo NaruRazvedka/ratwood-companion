@@ -1,5 +1,5 @@
 {
-  "revision": "df1f0bfe812dbadeef98bef9e5b4f893c191fa35",
+  "revision": "1defdc4a8e8169a50a10e5f5f8a32ddc735f61cc",
   "evidenceKind": "native-isolated-handler",
   "sourceBlocks": [
     {
@@ -25,7 +25,7 @@
     },
     {
       "path": "code/__DEFINES/roguetown/armor_defines.dm",
-      "sourceSha256": "25b8bad88327cea3b45d6c6392d213be14f12a8421b9d6398f4695989e30ad54",
+      "sourceSha256": "cb046bfc61bb3b63ddea4a6056a762a7292db4a1f4a2fac447e7dc8eefa75fea",
       "firstLine": 13,
       "lastLine": 84,
       "normalizedBlockSha256": "e0e9ca661b137455f371efb909eb218325c31ed5c4ef4d826d81ce9b9afc80da"
@@ -97,7 +97,7 @@
   "harnessFiles": [
     {
       "path": "prepare.py",
-      "sha256": "0e83dedb20821bf595a998ef5c99c2952cb748e968d9616944094f5909b7e882"
+      "sha256": "d371d3e5513a0eb0ac12b4ebc9f574f5ba6a2a58492b80950bbb53e4b63d07c6"
     },
     {
       "path": "scaffold.dm",
