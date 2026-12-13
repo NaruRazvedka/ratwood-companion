@@ -1,0 +1,50 @@
+{
+ "modules": {
+  "guide/tools/guides-content.cjs": {
+   "reviewedAt": "ee681cdd4fc6c8fb451cee892d0885e37a47e97d",
+   "files": [
+    "code/modules/farming/soil.dm",
+    "code/modules/farming/tools.dm",
+    "code/modules/reagents/chemistry/reagents/other_reagents.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/ingredients.dm",
+    "code/modules/roguetown/roguecrafting/sewing.dm",
+    "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/armor.dm"
+   ]
+  },
+  "guide/tools/handler-content.cjs": {
+   "reviewedAt": "ee681cdd4fc6c8fb451cee892d0885e37a47e97d",
+   "files": [
+    "code/game/objects/items.dm",
+    "code/modules/farming/soil.dm"
+   ]
+  },
+  "guide/tools/characters-content.cjs": {
+   "reviewedAt": "ee681cdd4fc6c8fb451cee892d0885e37a47e97d",
+   "files": [
+    "code/__DEFINES/traits.dm",
+    "code/datums/character_flaw/_character_flaw.dm",
+    "code/modules/client/preferences.dm",
+    "modular_azurepeak/virtues/combat.dm"
+   ]
+  },
+  "guide/tools/special-items-content.cjs": {
+   "reviewedAt": "ee681cdd4fc6c8fb451cee892d0885e37a47e97d",
+   "files": [
+    "code/modules/clothing/rogueclothes/mask.dm",
+    "code/modules/mob/living/carbon/life.dm",
+    "modular_azurepeak/code/game/objects/items/ritualcircles.dm"
+   ]
+  },
+  "guide/tools/scenario-data.cjs": {
+   "reviewedAt": "ee681cdd4fc6c8fb451cee892d0885e37a47e97d",
+   "files": [
+    "code/game/objects/items.dm",
+    "code/modules/farming/composter.dm",
+    "code/modules/farming/helpers.dm",
+    "code/modules/farming/soil.dm",
+    "code/modules/farming/tools.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/ingredients.dm"
+   ]
+  }
+ }
+}

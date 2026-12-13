@@ -8489,6 +8489,30 @@
    "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_exotic.dm#L21"
   },
   {
+   "type": "/datum/supply_pack/rogue/armor_iron/aventail_iron",
+   "name": "Aventail",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 50,
+   "contains": {
+    "/obj/item/clothing/neck/roguetown/gorget/aventail/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L209"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/aventailbascinet",
+   "name": "Helmet, Bascinet, Aventailed",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 45,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/bascinet/iron/aventail": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L134"
+  },
+  {
    "type": "/datum/supply_pack/rogue/armor_iron/bevor_iron",
    "name": "Bevor",
    "group": "Armor (Iron)",
@@ -8538,15 +8562,15 @@
   },
   {
    "type": "/datum/supply_pack/rogue/armor_iron/chaincoif_iron",
-   "name": "Chain Coif",
+   "name": "Full Chain Coif",
    "group": "Armor (Iron)",
    "seller": "Merchant",
    "cost": 25,
    "contains": {
-    "/obj/item/clothing/neck/roguetown/chaincoif/iron": 1
+    "/obj/item/clothing/neck/roguetown/chaincoif/iron/full": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L19"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L214"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_iron/chaingloves_iron",
@@ -8559,6 +8583,18 @@
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L59"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/chainhose_iron",
+   "name": "Hosen, Chain",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 25,
+   "contains": {
+    "/obj/item/clothing/under/roguetown/chainlegs/iron/hose": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L219"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_iron/chainkilt",
@@ -8669,6 +8705,162 @@
    "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L14"
   },
   {
+   "type": "/datum/supply_pack/rogue/armor_iron/heavyaventailbascinet",
+   "name": "Helmet, Visored Bascinet, Aventailed",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 70,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/heavy/aventail/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L139"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/helmet_armet",
+   "name": "Helmet, Armet",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 90,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/heavy/knight/armet/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L189"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/helmet_barbute",
+   "name": "Helmet, Barbute",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 50,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/heavy/barbute/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L159"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/helmet_barbute_visor",
+   "name": "Helmet, Barbute with Visor",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 90,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/heavy/barbute/visor/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L164"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/helmet_barred",
+   "name": "Helmet, Barred",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 90,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/heavy/sheriff/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L199"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/helmet_bucket",
+   "name": "Helmet, Bucket",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 90,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/heavy/bucket/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L154"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/helmet_etruscan_bascinet",
+   "name": "Helmet, Etruscan Bascinet",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 90,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/bascinet/etruscan/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L184"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/helmet_hounskull",
+   "name": "Helmet, Hounskull Bascinet",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 90,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/bascinet/pigface/hounskull/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L174"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/helmet_nasal",
+   "name": "Helmet, Nasal",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 50,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/nasal/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L144"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/helmet_pigface",
+   "name": "Helmet, Pigface Bascinet",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 90,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/bascinet/pigface/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L169"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/helmet_roundface",
+   "name": "Helmet, Roundface Bascinet",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 90,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/bascinet/pigface/roundface/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L179"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/helmet_savoyard",
+   "name": "Helmet, Savoyard",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 90,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/heavy/guard/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L194"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/helmet_winged",
+   "name": "Helmet, Winged",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 50,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/winged/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L149"
+  },
+  {
    "type": "/datum/supply_pack/rogue/armor_iron/horned",
    "name": "Helmet, Horned",
    "group": "Armor (Iron)",
@@ -8691,6 +8883,18 @@
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L114"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_iron/kettle_slitted",
+   "name": "Helmet, Slitted Kettle",
+   "group": "Armor (Iron)",
+   "seller": "Merchant",
+   "cost": 90,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/heavy/knight/skettle/iron": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_iron.dm#L204"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_iron/knight",
@@ -8798,7 +9002,7 @@
     "/obj/item/clothing/neck/roguetown/gorget/aventail": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L274"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L284"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/bevor",
@@ -8810,7 +9014,7 @@
     "/obj/item/clothing/neck/roguetown/bevor": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L264"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L274"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/boots_steel",
@@ -8822,7 +9026,7 @@
     "/obj/item/clothing/shoes/roguetown/boots/armor": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L279"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L289"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/bracers_chain",
@@ -8834,7 +9038,7 @@
     "/obj/item/clothing/wrists/roguetown/bracers/chain": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L129"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L134"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/bracers_plate",
@@ -8846,7 +9050,7 @@
     "/obj/item/clothing/wrists/roguetown/bracers": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L124"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L129"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/brigandine",
@@ -8909,6 +9113,18 @@
    "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L84"
   },
   {
+   "type": "/datum/supply_pack/rogue/armor_steel/chainhose_steel",
+   "name": "Hosen, Chain",
+   "group": "Armor (Steel)",
+   "seller": "Merchant",
+   "cost": 50,
+   "contains": {
+    "/obj/item/clothing/under/roguetown/chainlegs/hose": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L104"
+  },
+  {
    "type": "/datum/supply_pack/rogue/armor_steel/chainkilt",
    "name": "Chain Kilt",
    "group": "Armor (Steel)",
@@ -8918,7 +9134,7 @@
     "/obj/item/clothing/under/roguetown/chainlegs/kilt": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L109"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L114"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/chainleg_steel",
@@ -8990,7 +9206,7 @@
     "/obj/item/clothing/head/roguetown/helmet/elvenbarbute": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L234"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L244"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/elvenbarbutewinged",
@@ -9002,7 +9218,7 @@
     "/obj/item/clothing/head/roguetown/helmet/elvenbarbute/winged": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L239"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L249"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/fullplate",
@@ -9038,7 +9254,7 @@
     "/obj/item/clothing/neck/roguetown/gorget/steel": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L269"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L279"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/halfplate",
@@ -9098,7 +9314,7 @@
     "/obj/item/clothing/head/roguetown/helmet/heavy/knight/armet": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L209"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L219"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_aventailbascinet",
@@ -9110,7 +9326,7 @@
     "/obj/item/clothing/head/roguetown/helmet/bascinet/aventail": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L244"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L254"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_barbute",
@@ -9122,7 +9338,7 @@
     "/obj/item/clothing/head/roguetown/helmet/heavy/barbute": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L164"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L174"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_barbute_great",
@@ -9134,7 +9350,7 @@
     "/obj/item/clothing/head/roguetown/helmet/heavy/barbute/great": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L174"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L184"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_barbute_visor",
@@ -9146,7 +9362,7 @@
     "/obj/item/clothing/head/roguetown/helmet/heavy/barbute/visor": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L169"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L179"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_barred",
@@ -9158,7 +9374,7 @@
     "/obj/item/clothing/head/roguetown/helmet/heavy/sheriff": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L224"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L234"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_bascinet",
@@ -9170,7 +9386,7 @@
     "/obj/item/clothing/head/roguetown/helmet/bascinet": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L194"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L204"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_beak",
@@ -9182,7 +9398,7 @@
     "/obj/item/clothing/head/roguetown/helmet/heavy/beakhelm": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L229"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L239"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_bucket",
@@ -9194,7 +9410,7 @@
     "/obj/item/clothing/head/roguetown/helmet/heavy/bucket": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L159"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L169"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_etruscan_bascinet",
@@ -9206,7 +9422,7 @@
     "/obj/item/clothing/head/roguetown/helmet/bascinet/etruscan": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L199"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L209"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_frogmouth",
@@ -9218,7 +9434,7 @@
     "/obj/item/clothing/head/roguetown/helmet/heavy/frogmouth/greatplume": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L259"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L269"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_heavyaventailbascinet",
@@ -9230,7 +9446,7 @@
     "/obj/item/clothing/head/roguetown/helmet/heavy/aventail": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L249"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L259"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_hounskull",
@@ -9242,7 +9458,7 @@
     "/obj/item/clothing/head/roguetown/helmet/bascinet/pigface/hounskull": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L184"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L194"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_kettle",
@@ -9254,7 +9470,7 @@
     "/obj/item/clothing/head/roguetown/helmet/kettle": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L144"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L154"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_knight",
@@ -9266,7 +9482,7 @@
     "/obj/item/clothing/head/roguetown/helmet/heavy/knight": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L204"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L214"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_knight_armetgreatplume",
@@ -9278,7 +9494,7 @@
     "/obj/item/clothing/head/roguetown/helmet/heavy/knight/greatplume": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L214"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L224"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_nasal",
@@ -9290,7 +9506,7 @@
     "/obj/item/clothing/head/roguetown/helmet": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L134"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L139"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_pigface",
@@ -9302,7 +9518,7 @@
     "/obj/item/clothing/head/roguetown/helmet/bascinet/pigface": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L179"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L189"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_sallet",
@@ -9314,7 +9530,7 @@
     "/obj/item/clothing/head/roguetown/helmet/sallet": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L149"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L159"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_sallet_visor",
@@ -9326,7 +9542,7 @@
     "/obj/item/clothing/head/roguetown/helmet/sallet/visored": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L154"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L164"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_savoyard",
@@ -9338,7 +9554,19 @@
     "/obj/item/clothing/head/roguetown/helmet/heavy/guard": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L219"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L229"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/armor_steel/helmet_skullcap",
+   "name": "Helmet, Skullcap",
+   "group": "Armor (Steel)",
+   "seller": "Merchant",
+   "cost": 50,
+   "contains": {
+    "/obj/item/clothing/head/roguetown/helmet/skullcap/steel": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L144"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_volfplate",
@@ -9350,7 +9578,7 @@
     "/obj/item/clothing/head/roguetown/helmet/heavy/volfplate": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L189"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L199"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/helmet_winged",
@@ -9362,7 +9590,7 @@
     "/obj/item/clothing/head/roguetown/helmet/winged": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L139"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L149"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/jackchains",
@@ -9374,7 +9602,7 @@
     "/obj/item/clothing/wrists/roguetown/bracers/jackchain": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L119"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L124"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/mailleboots_steel",
@@ -9386,7 +9614,7 @@
     "/obj/item/clothing/shoes/roguetown/boots/maille": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L284"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L294"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/mask_steel",
@@ -9398,7 +9626,7 @@
     "/obj/item/clothing/mask/rogue/facemask/steel": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L289"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L299"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/plategloves",
@@ -9422,7 +9650,7 @@
     "/obj/item/clothing/under/roguetown/platelegs": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L104"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L109"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/rearbraces",
@@ -9434,7 +9662,7 @@
     "/obj/item/clothing/wrists/roguetown/splintarms": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L114"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L119"
   },
   {
    "type": "/datum/supply_pack/rogue/armor_steel/scalemail",
@@ -9458,7 +9686,7 @@
     "/obj/item/storage/belt/rogue/leather/steel/tasset": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L299"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_steel.dm#L309"
   },
   {
    "type": "/datum/supply_pack/rogue/bath_clothes/anklets",
@@ -13983,7 +14211,7 @@
     "/obj/item/clothing/wrists/roguetown/bracers/leather": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L24"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L34"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/fingerless_leather_gloves",
@@ -13995,7 +14223,7 @@
     "/obj/item/clothing/gloves/roguetown/fingerless_leather": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L89"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L99"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/heavy_leather_armor",
@@ -14007,7 +14235,7 @@
     "/obj/item/clothing/suit/roguetown/armor/leather/heavy": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L59"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L69"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/heavy_leather_boots",
@@ -14019,7 +14247,7 @@
     "/obj/item/clothing/shoes/roguetown/boots/leather/reinforced": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L84"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L94"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/heavy_leather_coat",
@@ -14031,7 +14259,7 @@
     "/obj/item/clothing/suit/roguetown/armor/leather/heavy/coat": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L69"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L79"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/heavy_leather_gloves",
@@ -14043,7 +14271,7 @@
     "/obj/item/clothing/gloves/roguetown/angle": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L79"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L89"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/heavy_leather_jacket",
@@ -14055,7 +14283,7 @@
     "/obj/item/clothing/suit/roguetown/armor/leather/heavy/jacket": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L74"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L84"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/heavy_leather_pants",
@@ -14067,7 +14295,7 @@
     "/obj/item/clothing/under/roguetown/heavy_leather_pants": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L29"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L39"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/heavy_padded_coif",
@@ -14079,7 +14307,7 @@
     "/obj/item/clothing/neck/roguetown/coif/heavypadding": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L104"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L114"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/hide_armor",
@@ -14091,7 +14319,7 @@
     "/obj/item/clothing/suit/roguetown/armor/leather/hide": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L39"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L49"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/leather_armor",
@@ -14103,7 +14331,7 @@
     "/obj/item/clothing/suit/roguetown/armor/leather": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L49"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L59"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/leather_bracers",
@@ -14115,7 +14343,7 @@
     "/obj/item/clothing/wrists/roguetown/bracers/leather/heavy": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L19"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L29"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/leather_cuirass",
@@ -14127,7 +14355,7 @@
     "/obj/item/clothing/suit/roguetown/armor/leather/cuirass": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L44"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L54"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/leather_gloves",
@@ -14139,7 +14367,7 @@
     "/obj/item/clothing/gloves/roguetown/leather": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L94"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L104"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/leather_gorget",
@@ -14151,7 +14379,7 @@
     "/obj/item/clothing/neck/roguetown/leather": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L14"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L24"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/leather_helmet",
@@ -14163,7 +14391,7 @@
     "/obj/item/clothing/head/roguetown/helmet/leather": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L54"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L64"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/leather_trousers",
@@ -14175,7 +14403,7 @@
     "/obj/item/clothing/under/roguetown/trou/leather": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L34"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L44"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/padded_arming_cap",
@@ -14187,7 +14415,7 @@
     "/obj/item/clothing/head/roguetown/paddedcap": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L99"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L109"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/padded_gambeson",
@@ -14211,7 +14439,31 @@
     "/obj/item/clothing/head/roguetown/helmet/leather/armorhood": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L115"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L125"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/light_armor/paddedchausses",
+   "name": "Chausses, Padded",
+   "group": "Armor (Light)",
+   "seller": "Merchant",
+   "cost": 18,
+   "contains": {
+    "/obj/item/clothing/under/roguetown/tights/clothlegs": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L14"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/light_armor/paddedmittens",
+   "name": "Mittens, Padded",
+   "group": "Armor (Light)",
+   "seller": "Merchant",
+   "cost": 15,
+   "contains": {
+    "/obj/item/clothing/gloves/roguetown/cloth": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L19"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/reinforced_hood",
@@ -14223,7 +14475,7 @@
     "/obj/item/clothing/head/roguetown/roguehood/reinforced": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L109"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L119"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/studded_leather_armor",
@@ -14235,7 +14487,7 @@
     "/obj/item/clothing/suit/roguetown/armor/leather/studded": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L64"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L74"
   },
   {
    "type": "/datum/supply_pack/rogue/light_armor/studded_leather_hood",
@@ -14247,7 +14499,7 @@
     "/obj/item/clothing/head/roguetown/helmet/leather/armorhood/advanced": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L121"
+   "source": "code/modules/cargo/packsrogue/merchant/armor/merch_armor_light.dm#L131"
   },
   {
    "type": "/datum/supply_pack/rogue/livestock/queen_bee",
@@ -18142,7 +18394,7 @@
     "/obj/item/caparison": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L162"
+   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L169"
   },
   {
    "type": "/datum/supply_pack/rogue/wardrobe/caparison/caparison_astrata",
@@ -18154,7 +18406,7 @@
     "/obj/item/caparison/astrata": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L176"
+   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L183"
   },
   {
    "type": "/datum/supply_pack/rogue/wardrobe/caparison/caparison_eora",
@@ -18166,7 +18418,7 @@
     "/obj/item/caparison/eora": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L183"
+   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L190"
   },
   {
    "type": "/datum/supply_pack/rogue/wardrobe/caparison/caparison_fogbeast",
@@ -18178,7 +18430,7 @@
     "/obj/item/caparison/fogbeast": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L190"
+   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L197"
   },
   {
    "type": "/datum/supply_pack/rogue/wardrobe/caparison/caparison_psy",
@@ -18190,7 +18442,7 @@
     "/obj/item/caparison/psy": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L169"
+   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L176"
   },
   {
    "type": "/datum/supply_pack/rogue/wardrobe/cloaks/bhalfcloaks",
@@ -18313,6 +18565,18 @@
    "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L50"
   },
   {
+   "type": "/datum/supply_pack/rogue/wardrobe/pants/clothhosen",
+   "name": "Cloth Hosen",
+   "group": "Wardrobe",
+   "seller": "Merchant",
+   "cost": 20,
+   "contains": {
+    "/obj/item/clothing/under/roguetown/tights/hose": 1
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L113"
+  },
+  {
    "type": "/datum/supply_pack/rogue/wardrobe/pants/formal",
    "name": "Formal Pants",
    "group": "Wardrobe",
@@ -18334,7 +18598,7 @@
     "/obj/item/clothing/shoes/roguetown/boots/nobleboot": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L113"
+   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L120"
   },
   {
    "type": "/datum/supply_pack/rogue/wardrobe/shoes/sandals",
@@ -18346,7 +18610,7 @@
     "/obj/item/clothing/shoes/roguetown/gladiator": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L127"
+   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L134"
   },
   {
    "type": "/datum/supply_pack/rogue/wardrobe/shoes/shalal",
@@ -18358,7 +18622,7 @@
     "/obj/item/clothing/shoes/roguetown/shalal": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L120"
+   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L127"
   },
   {
    "type": "/datum/supply_pack/rogue/wardrobe/suits/anklets",
@@ -18370,7 +18634,7 @@
     "/obj/item/clothing/shoes/roguetown/anklets": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L141"
+   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L148"
   },
   {
    "type": "/datum/supply_pack/rogue/wardrobe/suits/artijacket",
@@ -18406,7 +18670,7 @@
     "/obj/item/storage/belt/rogue/leather/exoticsilkbelt": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L148"
+   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L155"
   },
   {
    "type": "/datum/supply_pack/rogue/wardrobe/suits/exoticsilkbra",
@@ -18418,7 +18682,7 @@
     "/obj/item/clothing/suit/roguetown/shirt/exoticsilkbra": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L134"
+   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L141"
   },
   {
    "type": "/datum/supply_pack/rogue/wardrobe/suits/exoticsilkmask",
@@ -18430,7 +18694,7 @@
     "/obj/item/clothing/mask/rogue/exoticsilkmask": 1
    },
    "hidden": false,
-   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L155"
+   "source": "code/modules/cargo/packsrogue/merchant/wardrobe.dm#L162"
   },
   {
    "type": "/datum/supply_pack/rogue/wardrobe/suits/formal",

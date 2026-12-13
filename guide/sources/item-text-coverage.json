@@ -2723,6 +2723,13 @@
     "mechanics": 1
   },
   {
+    "id": "sheet-9-r121",
+    "title": "Savoyard",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/guard/iron",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "sheet-9-r122",
     "title": "Abyssorite Helmet",
     "type": "/obj/item/clothing/head/roguetown/helmet/heavy/abyssorgreathelm",
@@ -5968,35 +5975,35 @@
     "title": "Bedsheet",
     "type": "/obj/item/bedsheet/rogue/cloth",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 1
   },
   {
     "id": "prep-27038b7b6249",
     "title": "Bedsheet, Double Pelt",
     "type": "/obj/item/bedsheet/rogue/double_pelt",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 1
   },
   {
     "id": "prep-904fbf8fe638",
     "title": "Bedsheet (Fabric)",
     "type": "/obj/item/bedsheet/rogue/fabric",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 1
   },
   {
     "id": "prep-f23e13ca2262",
     "title": "Bedsheet, Double Fabric",
     "type": "/obj/item/bedsheet/rogue/fabric_double",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 1
   },
   {
     "id": "prep-0e15f2d6b761",
     "title": "Bedsheet (Pelt)",
     "type": "/obj/item/bedsheet/rogue/pelt",
     "status": "empty",
-    "mechanics": 0
+    "mechanics": 1
   },
   {
     "id": "prep-11230040878a",
@@ -8432,7 +8439,7 @@
     "title": "Astratan Helmet",
     "type": "/obj/item/clothing/head/roguetown/helmet/heavy/astratan",
     "status": "description",
-    "mechanics": 1
+    "mechanics": 2
   },
   {
     "id": "prep-f43ff927da28",
@@ -21406,9 +21413,93 @@
     "mechanics": 0
   },
   {
+    "id": "prep-68121570113f",
+    "title": "Padded Mittens",
+    "type": "/obj/item/clothing/gloves/roguetown/cloth",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "prep-79810677e222",
     "title": "Banded Iron Gauntlets",
     "type": "/obj/item/clothing/gloves/roguetown/plate/iron/banded",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-3b1b1ba182aa",
+    "title": "Iron Klappvisier Bascinet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/bascinet/etruscan/iron",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-a31746b8a1a3",
+    "title": "Iron Bascinet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/bascinet/iron",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-885e8a80c80d",
+    "title": "Iron Bascinet with Aventail",
+    "type": "/obj/item/clothing/head/roguetown/helmet/bascinet/iron/aventail",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-bc85e3849148",
+    "title": "Iron Hounskull Bascinet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/bascinet/pigface/hounskull/iron",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-7a40e5e95ff6",
+    "title": "Iron Pigface Bascinet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/bascinet/pigface/iron",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-115928e5c61a",
+    "title": "Astrata Plumed Helmet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/astratahelm/cleric",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-13b5256f2924",
+    "title": "Iron Hounskull with Aventail",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/aventail/iron",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-95a6d2fa7f26",
+    "title": "Iron Barbute",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/barbute/iron",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-24293133edfc",
+    "title": "Visored Iron Barbute",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/barbute/visor/iron",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-b96360118ee4",
+    "title": "Beaked Iron Helmet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/beakhelm/iron",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-8bb084006bcc",
+    "title": "Bogman's Helmet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/guard/bogman/iron",
     "status": "description",
     "mechanics": 1
   },
@@ -21420,6 +21511,41 @@
     "mechanics": 1
   },
   {
+    "id": "prep-07bd730acfe8",
+    "title": "Iron Greatplumed Armet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/knight/iron/greatplume",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-1870dbecd8c7",
+    "title": "Slitted Iron Kettle Helm",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/knight/skettle/iron",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-be4afcd886e4",
+    "title": "Ravox Helmet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/ravoxhelm/cleric",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-d39bfe5acd44",
+    "title": "Barred Iron Helmet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/sheriff/iron",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-9f2fc5080286",
+    "title": "Iron Nasal Helmet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/nasal/iron",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "prep-a8f9e1e0b21f",
     "title": "Banded Iron Helmet",
     "type": "/obj/item/clothing/head/roguetown/helmet/sallet/iron/banded",
@@ -21427,9 +21553,72 @@
     "mechanics": 1
   },
   {
+    "id": "prep-39133e0c75e1",
+    "title": "Skull Cap (Steel)",
+    "type": "/obj/item/clothing/head/roguetown/helmet/skullcap/steel",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-ba58d98bb4d6",
+    "title": "Iron Winged Helmet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/winged/iron",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-b69de38a0537",
+    "title": "Full Iron Chain Coif",
+    "type": "/obj/item/clothing/neck/roguetown/chaincoif/iron/full",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-0de09bf25ace",
+    "title": "Iron Aventail",
+    "type": "/obj/item/clothing/neck/roguetown/gorget/aventail/iron",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-1a3118111e8e",
+    "title": "Brigandine with Plate",
+    "type": "/obj/item/clothing/suit/roguetown/armor/brigandine/heavy/henry",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-a834a9fa0ba1",
+    "title": "Iron Coat of Plates",
+    "type": "/obj/item/clothing/suit/roguetown/armor/brigandine/heavy/iron",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "prep-837a69b1f387",
     "title": "Samsibsa Scaleplate (Brigandine)",
     "type": "/obj/item/clothing/suit/roguetown/armor/brigandine/samsibsa",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-b7e8700d403d",
+    "title": "Iron Plate-and-maille",
+    "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/iron/heavy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-4e366d8d643a",
+    "title": "Padded Arming Jacket",
+    "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/lord/heavy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-4c6ae52ac54b",
+    "title": "Light Arming Jacket",
+    "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/lord/light",
     "status": "description",
     "mechanics": 0
   },
@@ -21448,9 +21637,51 @@
     "mechanics": 0
   },
   {
+    "id": "prep-6aecc0fda907",
+    "title": "Lamellar",
+    "type": "/obj/item/clothing/suit/roguetown/armor/plate/scale/iron",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-1382a150e584",
+    "title": "Steel Chain Hosen",
+    "type": "/obj/item/clothing/under/roguetown/chainlegs/hose",
+    "status": "description",
+    "mechanics": 3
+  },
+  {
+    "id": "prep-c772f523f8b3",
+    "title": "Steel Chain Hosen with Coverings",
+    "type": "/obj/item/clothing/under/roguetown/chainlegs/hose/dyeable",
+    "status": "description",
+    "mechanics": 3
+  },
+  {
+    "id": "prep-4dacb3ca97a6",
+    "title": "Iron Chain Hosen",
+    "type": "/obj/item/clothing/under/roguetown/chainlegs/iron/hose",
+    "status": "description",
+    "mechanics": 3
+  },
+  {
+    "id": "prep-6117c362dad6",
+    "title": "Iron Chain Hosen with Coverings",
+    "type": "/obj/item/clothing/under/roguetown/chainlegs/iron/hose/dyeable",
+    "status": "description",
+    "mechanics": 3
+  },
+  {
     "id": "prep-8810cb7b52dd",
     "title": "Steel Poleyns",
     "type": "/obj/item/clothing/under/roguetown/splintlegs/kneelpad",
+    "status": "description",
+    "mechanics": 3
+  },
+  {
+    "id": "prep-8b744ef68bf4",
+    "title": "Padded Chausses",
+    "type": "/obj/item/clothing/under/roguetown/tights/clothlegs",
     "status": "description",
     "mechanics": 3
   },
@@ -25214,6 +25445,13 @@
     "mechanics": 1
   },
   {
+    "id": "item-d1c65e697fbdd3",
+    "title": "Vanguard's Sash",
+    "type": "/obj/item/clothing/cloak/sash/vanguard",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "item-e58cbbfc15af72",
     "title": "Chef's Hat",
     "type": "/obj/item/clothing/head/roguetown/chef",
@@ -26957,6 +27195,13 @@
     "mechanics": 1
   },
   {
+    "id": "handler-6c51643d83995f",
+    "title": "Nasal Helmet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/nasal",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "item-920973aa024652",
     "title": "Decrepit Witch Hat",
     "type": "/obj/item/clothing/head/roguetown/witchhat/old",
@@ -28399,6 +28644,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-81f7afc0690c8d",
+    "title": "Templar's Half-plate",
+    "type": "/obj/item/clothing/suit/roguetown/armor/plate/silver",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-a644c0549d3dc3",
     "title": "Regenerating Armour",
     "type": "/obj/item/clothing/suit/roguetown/armor/regenerating",
@@ -28798,6 +29050,13 @@
     "mechanics": 1
   },
   {
+    "id": "item-ce120781434e81",
+    "title": "Templar Bucket Helmet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/see_alt",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "handler-a6022071ad02cc",
     "title": "Janissary Helmet",
     "type": "/obj/item/clothing/head/roguetown/helmet/janissaryhelm",
@@ -28878,6 +29137,13 @@
     "id": "item-d4eec7330f0f65",
     "title": "Sapper's Trousers",
     "type": "/obj/item/clothing/under/roguetown/trou/artipants/lich",
+    "status": "description",
+    "mechanics": 3
+  },
+  {
+    "id": "handler-ea498d0eb90653",
+    "title": "Iron Chain Sleeves",
+    "type": "/obj/item/clothing/wrists/roguetown/bracers/iron/chain",
     "status": "description",
     "mechanics": 3
   },
@@ -29568,6 +29834,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-20d47cc98261cb",
+    "title": "Iron Half-plate Corslet",
+    "type": "/obj/item/clothing/suit/roguetown/armor/plate/iron/bikini",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-b9e14eab787413",
     "title": "Foreign Half-plate",
     "type": "/obj/item/clothing/suit/roguetown/armor/plate/iron/stolen",
@@ -29958,6 +30231,13 @@
     "type": "/obj/item/ammo_casing/caseless/bullet/lead/runelock/blessed",
     "status": "description",
     "mechanics": 0
+  },
+  {
+    "id": "handler-cb937bed43e6b5",
+    "title": "Templar Silver Sallet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/silversallet",
+    "status": "description",
+    "mechanics": 1
   },
   {
     "id": "handler-29fb83ee8b735e",
@@ -30429,9 +30709,30 @@
     "mechanics": 1
   },
   {
+    "id": "handler-a6d840ba05ddb9",
+    "title": "Holy See Barbute",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/holyseebarbute",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "handler-61606f23367125",
+    "title": "Iron Volf-face Helm",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/volfplate/iron",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "handler-b09324bee444ad",
     "title": "Avantyne Volf-face Bascinet",
     "type": "/obj/item/clothing/head/roguetown/helmet/heavy/volfplate/zizo",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "item-d6ec983cb3ad9f",
+    "title": "Sunwrought Visage",
+    "type": "/obj/item/clothing/head/roguetown/roguehood/astrata/stonekeep",
     "status": "description",
     "mechanics": 1
   },
@@ -30751,6 +31052,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-6f8cdb27d3957b",
+    "title": "Iron Full-plate Corset",
+    "type": "/obj/item/clothing/suit/roguetown/armor/plate/full/iron/bikini",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-5715d588af3382",
     "title": "Goblin Mail",
     "type": "/obj/item/clothing/suit/roguetown/armor/plate/half/iron/goblin",
@@ -30964,13 +31272,6 @@
     "id": "item-1394b7f4f5e0be",
     "title": "Rontz-set Caestus",
     "type": "/obj/item/clothing/gloves/roguetown/bandages/weighted/iconoclast",
-    "status": "description",
-    "mechanics": 1
-  },
-  {
-    "id": "handler-58f1ee445f1b96",
-    "title": "Plumed Astrata Helmet",
-    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/astratahelm/visor",
     "status": "description",
     "mechanics": 1
   },
@@ -31220,6 +31521,13 @@
     "mechanics": 1
   },
   {
+    "id": "handler-a7ed8981a65670",
+    "title": "Holy See Cuirass",
+    "type": "/obj/item/clothing/suit/roguetown/armor/plate/half/fluted/holysee",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-364de45c60ef8e",
     "title": "Crier's Garb",
     "type": "/obj/item/clothing/suit/roguetown/shirt/dress/silkdress/loudmouth",
@@ -31281,6 +31589,13 @@
     "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/parrying/vaquero",
     "status": "description",
     "mechanics": 0
+  },
+  {
+    "id": "handler-a43a65b35f12e0",
+    "title": "Iron Bucket Helmet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/bucket/iron/classic",
+    "status": "description",
+    "mechanics": 1
   },
   {
     "id": "item-07628c123201f2",
