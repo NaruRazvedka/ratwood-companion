@@ -15,7 +15,7 @@ test('restricted GitHub policy keeps the prepared branch and returns a manual re
   const source=fs.readFileSync(require.resolve('../tools/propose-update.cjs'),'utf8'),messages=[],calls=[];
   const module={exports:{}};
   const fakeFS={readFileSync(){return JSON.stringify({revision:'a'.repeat(40),changes:{added:[],changed:['recipe.dm'],removed:[]}});},existsSync(){return false;},appendFileSync(_file,text){messages.push(text);}};
-  const context={module,require:name=>name==='node:fs'?fakeFS:{execFileSync(_cmd,args){calls.push(args);return args[0]==='status'?' M guide/data.js':'';}},process:{env:{GITHUB_ACTIONS:'true',GITHUB_REPOSITORY:'Owner/guide',GH_TOKEN:'test-only',GITHUB_STEP_SUMMARY:'summary'}},console:{log:text=>messages.push(text)}};
+  const context={module,require:name=>name==='node:fs'?fakeFS:{execFileSync(_cmd,args){calls.push(args);return args[0]==='status'?' M guide/data.js':'';}},process:{env:{GITHUB_ACTIONS:'true',GITHUB_REPOSITORY:'Owner/guide',GH_TOKEN:'test-only',GITHUB_STEP_SUMMARY:'summary',CHECKS_FAILED:'true'}},console:{log:text=>messages.push(text)}};
   context.fetch=async(url,options)=>({ok:!url.endsWith('/pulls')||options.method!=='POST',status:403,json:async()=>url.includes('matching-refs')||url.includes('/pulls?')?[]:{message:'GitHub Actions is not permitted to create or approve pull requests.'}});
   vm.runInNewContext(source,context);await module.exports.propose();
   assert.ok(calls.some(args=>args[0]==='push'));
@@ -39,4 +39,19 @@ test('failed checks still open the update, titled and labelled for review, with 
   const created=requests.find(r=>r.method==='POST'&&r.url.endsWith('/pulls'));
   assert.match(created.body.title,/^Needs review: /);assert.match(created.body.body,/not ok 24 - wheat acquisition/);
   assert.deepEqual(requests.find(r=>r.url.endsWith('/issues/7/labels')).body,{labels:['needs-review']});
+});
+test('passing checks publish to main, start the deploy, close the old update and list notes to recheck',async()=>{
+  const source=fs.readFileSync(require.resolve('../tools/propose-update.cjs'),'utf8'),requests=[],pushes=[];
+  const module={exports:{}};
+  const queue={modules:{'guide/tools/handler-content.cjs':{reviewedAt:'c'.repeat(40),files:['code/game/objects/items.dm']}}};
+  const fakeFS={readFileSync(file){return JSON.stringify(file.endsWith('review-queue.json')?queue:{revision:'b'.repeat(40),changes:{}});},existsSync:file=>file.endsWith('review-queue.json'),appendFileSync(){}};
+  const context={module,require:name=>name==='node:fs'?fakeFS:{execFileSync(_cmd,args){if(args[0]==='push')pushes.push(args);return args[0]==='status'?' M guide/sources/x.json':'';}},process:{env:{GITHUB_ACTIONS:'true',GITHUB_REPOSITORY:'Owner/guide',GH_TOKEN:'test-only'},exitCode:0},console:{log(){}}};
+  context.fetch=async(url,options={})=>{requests.push({url,method:options.method||'GET',body:options.body&&JSON.parse(options.body)});const list=url.includes('/pulls?')?[{number:5}]:url.includes('/issues?')?[]:{};return {ok:true,status:url.includes('dispatches')?204:200,json:async()=>list};};
+  vm.runInNewContext(source,context);await module.exports.propose();
+  assert.equal(JSON.stringify(pushes),JSON.stringify([['push','origin','HEAD:refs/heads/main']]));
+  assert.ok(requests.some(r=>r.url.endsWith('/actions/workflows/pages.yml/dispatches')&&r.body.ref==='main'));
+  assert.deepEqual(requests.find(r=>r.url.endsWith('/pulls/5')).body,{state:'closed'});
+  const issue=requests.find(r=>r.method==='POST'&&r.url.endsWith('/issues'));
+  assert.match(issue.body.body,/handler-content\.cjs[\s\S]*code\/game\/objects\/items\.dm/);
+  assert.ok(!requests.some(r=>r.method==='POST'&&r.url.endsWith('/pulls')));
 });

@@ -59,7 +59,7 @@ function writeBundles(data){
     return out;
   });
   // the map's item popups and the guide's "Show on the map" buttons look items up by game type
-  const links={};for(const t of data.topics)for(const p of [t.sourceObjectType,t.sourceType,t.itemInfo?.type])if(/^\/(obj\/item|mob\/living)\//.test(p||'')&&!links[p])links[p]=[t.id,(t.sprite||'').replace('assets/sprites/current/','')];
+  const links={};for(const t of data.topics)for(const p of [t.sourceObjectType,t.sourceType,t.itemInfo?.type])if(/^\/(obj\/item|mob\/living)\//.test(p||'')&&!links[p])links[p]=[t.id,(t.sprite||'').replace('assets/sprites/','')]; // relative to assets/sprites/, which holds more than one folder
   fs.writeFileSync(path.join(root,'map-links.json'),JSON.stringify(links)+'\n');
   const dir=path.join(root,'details');fs.mkdirSync(dir,{recursive:true});
   for(const [file,topics] of buckets)fs.writeFileSync(path.join(root,file),`/* Generated public topic details. */\nObject.assign(globalThis.GUIDE_TOPIC_DETAILS||(globalThis.GUIDE_TOPIC_DETAILS={}),${JSON.stringify(topics)});\n`);
@@ -166,6 +166,8 @@ function main(){
   require('./special-items-content.cjs').apply(clean);
   require('./traits-content.cjs').apply(clean);
   require('./organize-content.cjs').apply(clean);
+  const queue=path.join(root,'sources/review-queue.json');
+  if(fs.existsSync(queue))require('./review-flags.cjs').apply(clean,JSON.parse(fs.readFileSync(queue)));
   clean.updated=clean.currentSource?.reviewed||clean.updated;
   const audit=require('./recipe-audit.cjs');
   const declarations=fs.existsSync(path.join(root,'sources/ratwood2-preparation-routes.json'))?load('ratwood2-preparation-routes.json'):[];

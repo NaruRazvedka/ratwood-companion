@@ -1,10 +1,10 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """After a source refresh, move hand-reviewed modules to the new Ratwood revision when nothing they rely on changed.
 
-A module is carried forward only if it pinned the previous revision and none of the game files it depends on
-changed between the two revisions. Files the native mechanics run extracts code blocks from count as unchanged
-when every extracted block is byte-identical. Everything else stays pinned, so the checks fail and the update
-pull request is marked for review. Prints a Markdown summary for the pull request.
+Every module moves to the new revision, so an update is never held back. A module whose game files changed
+(files the native mechanics run extracts count as unchanged when every extracted block is byte-identical) is also
+listed in guide/sources/review-queue.json with the files to recheck; its pages show a "may be out of date" line
+until someone rechecks them and deletes the entry. Prints a Markdown summary for the update.
 """
 import hashlib
 import json
@@ -33,6 +33,19 @@ MODULES = {  # file -> files it depends on (None: the paths it cites)
                                               'code/modules/mob/living/carbon/life.dm'],
     'guide/tools/scenario-data.cjs': SCENARIO,  # re-extracted each build; feeds potion combinations and handler routes
 }
+
+
+QUEUE = ROOT / 'guide/sources/review-queue.json'
+FOLDER = re.compile(r"(\w+)\s*=\s*'((?:code|modular\w*)/[\w./-]+/)'")
+
+
+def cited(text):
+    """Game files a module cites. A folder held in a constant counts only through the files built from it."""
+    folders = dict(FOLDER.findall(text))
+    paths = set(CITED.findall(text)) - set(folders.values())
+    for name, folder in folders.items():
+        paths |= {folder + f for f in re.findall(rf"\b{name}\s*\+\s*'([^']+)'", text)}
+    return sorted(paths)
 
 
 def touched(deps, changed):
@@ -90,27 +103,34 @@ def main():
     manifest = json.loads((NATIVE / 'manifest.json').read_text())
     same = native_blocks_same(prepare, manifest) if prepare['REVISION'] == OLD else None
     effective = changed - (same or set())
-    lines, held = [], []
+    queue = json.loads(QUEUE.read_text()) if QUEUE.exists() else {'modules': {}}
+    lines, queued = [], []
     for name, deps in MODULES.items():
         path = ROOT / name
         text = path.read_text()
-        if OLD not in text:
-            held.append(f'- `{name}`: not on the previous revision; review by hand.')
-            continue
-        hits = touched(deps if deps is not None else sorted(set(CITED.findall(text))), effective)
+        pinned = (re.search(r"'([0-9a-f]{40})'", text) or [None, NEW])[1]
+        files = deps if deps is not None else cited(text)
+        # behind by more than one update: what changed in between is unknown, so everything it cites is rechecked
+        hits = touched(files, effective) if pinned in (OLD, NEW) else files
+        path.write_text(text.replace(pinned, NEW))
         if hits:
-            held.append(f'- `{name}`: ' + ', '.join(f'`{h}`' for h in hits[:8]) + (' …' if len(hits) > 8 else ''))
+            entry = queue['modules'].setdefault(name, {'reviewedAt': pinned if pinned != NEW else OLD, 'files': []})
+            entry['files'] = sorted(set(entry['files']) | set(hits))
+            queued.append(f'- `{name}`: ' + ', '.join(f'`{h}`' for h in hits[:8]) + (' …' if len(hits) > 8 else ''))
         else:
-            path.write_text(text.replace(OLD, NEW))
             lines.append(f'- `{name}`')
     if same is not None and {r['path'] for r in manifest['sourceBlocks']} <= same:
         carry_native(prepare)
         lines.append('- native mechanics results (tested blocks byte-identical)')
     elif prepare['REVISION'] == OLD:
-        held.append('- native mechanics: a tested code block changed; rerun `tools/native-mechanics/run.ps1`.')
-    out = [f'Hand-reviewed content moved to `{NEW[:10]}` (nothing it relies on changed):', *(lines or ['- none'])]
-    if held:
-        out += ['', 'Still pinned, because files they rely on changed (review, then update the pinned revision):', *held]
+        entry = queue['modules'].setdefault('tools/native-mechanics', {'reviewedAt': OLD, 'files': []})
+        entry['files'] = sorted(set(entry['files']) | {r['path'] for r in manifest['sourceBlocks']} - (same or set()))
+        queued.append('- native mechanics: a tested code block changed; rerun `tools/native-mechanics/run.ps1`.')
+    if queue['modules']:
+        QUEUE.write_text(json.dumps(queue, indent=1) + '\n')
+    out = [f'Hand-reviewed content moved to `{NEW[:10]}`. Unchanged game files:', *(lines or ['- none'])]
+    if queued:
+        out += ['', 'Published, but game files they rely on changed (their pages say they may be out of date until rechecked):', *queued]
     print('\n'.join(out))
 
 

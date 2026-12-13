@@ -1,7 +1,7 @@
-name: Propose Ratwood update
+name: Publish Ratwood update
 # Checks Ratwood-2.0 main every 3 hours (about one round). When it has moved, refreshes the guide and the map to that same commit,
-# carries hand-reviewed content forward where nothing it relies on changed, runs the checks and opens (or
-# refreshes) one pull request. Failed checks still open it, marked for review.
+# moves hand-reviewed content forward (listing notes whose game files changed in an issue), runs the checks and, when they
+# pass, publishes straight to main. Failed checks open (or refresh) one pull request instead, marked for review.
 on:
   schedule:
     - cron: '17 */3 * * *'
@@ -9,6 +9,8 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  issues: write
+  actions: write  # starts the site deploy, which a push made with this token does not trigger
 concurrency:
   group: ratwood-update
   cancel-in-progress: false
