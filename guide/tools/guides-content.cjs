@@ -39,16 +39,16 @@ const guides={
     summary:'Soil, seed, harvesting, herbs and grain.',
     sections:[
       {title:'Preparing soil',steps:[
-        'Use a hoe on dirt to make soil, or on existing soil to till it again.',
+        'Use a hoe on dirt to make soil, or on existing soil to till it again. Tilling takes 3 seconds; from Journeyman Farming it takes 2 seconds, half a second less per level after that, down to half a second at Legendary.',
         'Plant seed in the soil. Making a mound for ordinary crop seed on bare dirt needs Journeyman Farming; herb seed makes its own mound.',
-        'Water the soil with any filled container and feed it: ash adds 80 nutrition, manure or compost 150.',
+        'Water the soil with any filled container and feed it: ash adds 80 nutrition, manure or compost 150. Middle-click a composter to collect all its ready compost at your feet.',
         'Pull weeds by hand or with a hoe.'],
         facts:[
           {label:'Faster growth',value:'Freshly tilled soil ×1.6, fertilizer ×2, pollinated soil ×1.75. They multiply together.'},
           {label:'Fertilizer',value:'Lasts 60 minutes. It also kills weeds and cuts how much nutrition the plant uses to 40%.'},
           {label:'Feeding limit',value:'Soil holds up to 300 nutrition; ash, manure and compost are refused once it is 80% full.'}],
         links:['Hoe','Shovel','Ash','Compost','Composter','Bucket','Fertilizer']},
-      {title:'Harvesting',text:'Harvest a ripe crop with a sickle. A scythe on the Reap intent harvests every ripe plant in a 3×2 area in front of you. A shovel uproots a plant or flattens the soil. Base wheat harvest is 3 to 5 stalks; Farming skill and conditions change it.',links:['Sickle','Shovel']},
+      {title:'Harvesting',text:'Harvest a ripe crop with a sickle. A scythe on the Reap intent harvests every ripe plant in a 3×2 area in front of you. A shovel uproots a plant or flattens the soil. Base wheat harvest is 3 to 5 stalks; Farming skill and conditions change it. With Master Farming or better, a crop that would be pulled up by harvesting stays planted and grows again.',links:['Sickle','Shovel']},
       {title:'Seed',text:'Put whole produce on the ground and strike it with a blunt attack. You get one seed, a second 90% of the time, a third 23% and a fourth 6%. The produce is used up, and one try in twenty fails and gives nothing, so keep spare crops. Grind harvested herbs in an alchemical mortar to get matching herb seed.',links:['Wheat Seeds','Alchemical Mortar','Pestle']},
       {title:'Grain',steps:[
         'Shuck a wheat, oat or rice stalk by right-clicking it with an empty active hand: you get grain and fiber.',
