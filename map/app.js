@@ -415,7 +415,7 @@
         const li = document.createElement('li'), b = document.createElement('button');
         b.innerHTML = '<span></span><small></small>'; b.firstChild.textContent = g.name; b.lastChild.textContent = g.spots.length + (g.spots.length === 1 ? ' spot' : ' spots');
         b.onclick = () => { showFind(g); list.hidden = true; search.blur(); };
-        const e = linkFor(g.path); if (e && e[1]) { const img = document.createElement('img'); img.src = '../guide/assets/sprites/current/' + e[1]; img.alt = ''; img.className = 'find-icon'; b.prepend(img); }
+        const e = linkFor(g.path); if (e && e[1]) { const img = document.createElement('img'); img.src = '../guide/assets/sprites/' + e[1]; img.alt = ''; img.className = 'find-icon'; b.prepend(img); }
         li.append(b); return li;
       }));
     }
@@ -429,12 +429,12 @@
   // ---------- item search: where an item can turn up, shown as marks until closed ----------
   let itemData = null, itemLoad = null, find = null, popSpot = null, links = null, place = null;
   // the guide's entry and sprite for each game type; a creature variant ("angry" mire crawler) uses its parent's
-  const loadLinks = () => links ? Promise.resolve(links) : fetch('../guide/map-links.json?v=' + index.revision.slice(0, 12)).then(r => r.json()).catch(() => ({})).then(l => (links = l));
+  const loadLinks = () => links ? Promise.resolve(links) : fetch('../guide/map-links.json?v=' + index.revision.slice(0, 12) + '-2').then(r => r.json()).catch(() => ({})).then(l => (links = l));
   const linkFor = p => { if (!links || !p) return null; while (!links[p] && p.startsWith('/mob/living/') && p.split('/').length > 4) p = p.slice(0, p.lastIndexOf('/')); return links[p] || null; };
   const icons = new Map();
   const iconFor = p => {
     const e = linkFor(p); if (!e || !e[1]) return null;
-    let img = icons.get(e[1]); if (!img) { img = new Image(); img.onload = () => renderMarks(); img.src = '../guide/assets/sprites/current/' + e[1]; icons.set(e[1], img); }
+    let img = icons.get(e[1]); if (!img) { img = new Image(); img.onload = () => renderMarks(); img.src = '../guide/assets/sprites/' + e[1]; icons.set(e[1], img); }
     return img.complete && img.naturalWidth ? img : null;
   };
   const KIND = ['always here', 'may appear', 'in a container'];
@@ -537,7 +537,7 @@
     const oneIn = best.pct >= 100 ? '' : `1 in ${Math.round(100 / best.pct)}`;
     const odds = best.kind === 2 ? [from ? 'In a ' + from : 'In a container', oneIn].filter(Boolean).join(' · ') : [oneIn || 'Always', from && 'from ' + from].filter(Boolean).join(' · ');
     pop.replaceChildren();
-    if (entry && entry[1]) { const img = document.createElement('img'); img.src = '../guide/assets/sprites/current/' + entry[1]; img.alt = ''; pop.append(img); }
+    if (entry && entry[1]) { const img = document.createElement('img'); img.src = '../guide/assets/sprites/' + entry[1]; img.alt = ''; pop.append(img); }
     const text = document.createElement('div'), name = document.createElement('strong'), chance = document.createElement('span');
     name.textContent = find.name; chance.textContent = odds; text.append(name, chance);
     if (entry) { const a = document.createElement('a'); a.href = '../guide/#topic=' + encodeURIComponent(entry[0]); a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Guide entry →'; text.append(a); }

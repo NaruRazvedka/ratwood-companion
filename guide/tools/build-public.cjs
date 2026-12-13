@@ -59,7 +59,7 @@ function writeBundles(data){
     return out;
   });
   // the map's item popups and the guide's "Show on the map" buttons look items up by game type
-  const links={};for(const t of data.topics)for(const p of [t.sourceObjectType,t.sourceType,t.itemInfo?.type])if(/^\/(obj\/item|mob\/living)\//.test(p||'')&&!links[p])links[p]=[t.id,(t.sprite||'').replace('assets/sprites/current/','')];
+  const links={};for(const t of data.topics)for(const p of [t.sourceObjectType,t.sourceType,t.itemInfo?.type])if(/^\/(obj\/item|mob\/living)\//.test(p||'')&&!links[p])links[p]=[t.id,(t.sprite||'').replace('assets/sprites/','')]; // relative to assets/sprites/, which holds more than one folder
   fs.writeFileSync(path.join(root,'map-links.json'),JSON.stringify(links)+'\n');
   const dir=path.join(root,'details');fs.mkdirSync(dir,{recursive:true});
   for(const [file,topics] of buckets)fs.writeFileSync(path.join(root,file),`/* Generated public topic details. */\nObject.assign(globalThis.GUIDE_TOPIC_DETAILS||(globalThis.GUIDE_TOPIC_DETAILS={}),${JSON.stringify(topics)});\n`);

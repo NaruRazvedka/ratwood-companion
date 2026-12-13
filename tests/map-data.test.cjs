@@ -74,5 +74,5 @@ test('map item popups find guide entries for most items',()=>{
   const items=JSON.parse(fs.readFileSync(path.join(dir,'items.json'),'utf8')).items;
   const links=JSON.parse(fs.readFileSync(path.join(__dirname,'../guide/map-links.json'),'utf8'));
   assert.ok(items.filter(([,p])=>links[p]).length>items.length/2);
-  assert.ok(Object.values(links).every(([id,sprite])=>id&&(!sprite||/^[\w-]+\.png$/.test(sprite))));
+  assert.ok(Object.values(links).every(([id,sprite])=>id&&(!sprite||/^(?:[\w-]+\/)?[\w-]+\.png$/.test(sprite))));
 });
