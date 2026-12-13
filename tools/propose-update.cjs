@@ -19,17 +19,19 @@ async function propose(){
   const token=process.env.GH_TOKEN;if(!token)throw Error('GitHub Actions token unavailable.');
   async function api(endpoint,method='GET',body){
     const response=await fetch('https://api.github.com/repos/'+repository+endpoint,{method,headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},body:body?JSON.stringify(body):undefined});
-    const value=await response.json();if(!response.ok){const error=Error(`GitHub ${response.status}: ${value.message||'Request failed'}`);error.status=response.status;throw error;}return value;
+    const value=response.status===204?{}:await response.json();if(!response.ok){const error=Error(`GitHub ${response.status}: ${value.message||'Request failed'}`);error.status=response.status;throw error;}return value;
   }
-  const previous=await api('/git/matching-refs/heads/'+branch);
-  const lease=previous.find(ref=>ref.ref==='refs/heads/'+branch)?.object.sha;
-  git('switch','-c',branch);
   git('config','user.name','github-actions[bot]');
   git('config','user.email','41898282+github-actions[bot]@users.noreply.github.com');
   git('add','--',...paths);
   git('commit','-m','Update guide and map to Ratwood '+revision.slice(0,10));
+  const owner=repository.split('/')[0],failed=process.env.CHECKS_FAILED==='true';
+  // passing checks publish straight to main: notes whose game files changed carry a "may be out of date" line instead
+  if(!failed&&await publish(api,git,owner))return;
+  const previous=await api('/git/matching-refs/heads/'+branch);
+  const lease=previous.find(ref=>ref.ref==='refs/heads/'+branch)?.object.sha;
+  git('switch','-c',branch);
   git('push',lease?'--force-with-lease=refs/heads/'+branch+':'+lease:'--force-with-lease=refs/heads/'+branch+':','origin','HEAD:refs/heads/'+branch);
-  const owner=repository.split('/')[0];
   const pending=await api('/pulls?state=open&head='+encodeURIComponent(owner+':'+branch));
   const diffPath='guide/sources/public-change-report.json';
   const topicChanges=fs.existsSync(diffPath)?JSON.parse(fs.readFileSync(diffPath,'utf8')):{};
@@ -40,7 +42,6 @@ async function propose(){
   const mapNote=git('status','--porcelain','--','map/data')?`The map was rebuilt at \`${mapRevision.slice(0,10)}\`; check the map page before merging.\n\n`:'The map did not change.\n\n';
   const body=carried+mapNote+report(manifest)+'\nTopic changes: '+summary+'\n\nSee `guide/sources/public-change-report.json` for affected topic IDs and names.\n\nUpstream paths outside the supported snapshot: '+outside+'. Review `guide/sources/public-upstream-changes.json` before merging.\n',title='Update guide and map to Ratwood '+revision.slice(0,10);
   // Failed checks still produce a pull request, marked so it is reviewed rather than merged blindly.
-  const failed=process.env.CHECKS_FAILED==='true';
   const failedChecks=failed&&fs.existsSync('failed-checks.txt')?fs.readFileSync('failed-checks.txt','utf8').trim().split('\n').filter(Boolean):[];
   const held=failed?['guide/data.js'].filter(f=>fs.existsSync(f)).flatMap(f=>{const d=require(require('node:path').resolve(f));return [d.handlerContentHeld&&'Hand-checked mechanics (handler-content.cjs) are held until reviewed against this revision.'].filter(Boolean);}):[];
   const reviewTitle=failed?'Needs review: '+title:title;
@@ -63,5 +64,31 @@ async function propose(){
   if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,`[Review the content update](${pr.html_url})\n`);
   console.log(pr.html_url);
 }
+async function publish(api,git,owner){
+  try{git('push','origin','HEAD:refs/heads/main');}
+  catch(error){console.log('Could not push to main ('+error.message.split('\n')[0]+'); opening a pull request instead.');return false;}
+  // a push made with the workflow token starts no other workflow, so the site deploy is started by hand
+  await api('/actions/workflows/pages.yml/dispatches','POST',{ref:'main'}).catch(error=>console.log('::warning::Published, but could not start the site deploy: '+error.message));
+  for(const pr of await api('/pulls?state=open&head='+encodeURIComponent(owner+':'+branch))){
+    await api('/issues/'+pr.number+'/comments','POST',{body:'A newer update passed its checks and was published directly, so this pull request is no longer needed.'});
+    await api('/pulls/'+pr.number,'PATCH',{state:'closed'});
+  }
+  await syncRecheck(api);
+  const message='Published the update to main.\n';
+  if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,message);
+  console.log(message);return true;
+}
+// one open issue lists the hand-written notes to recheck; it closes itself once the list is empty
+async function syncRecheck(api){
+  const file='guide/sources/review-queue.json',modules=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')).modules||{}:{};
+  const [issue]=await api('/issues?state=open&labels='+recheckLabel);
+  const names=Object.keys(modules);
+  if(!names.length){if(issue)await api('/issues/'+issue.number,'PATCH',{state:'closed'});return;}
+  const body=`The game changed files these hand-written notes rely on. The updates were published anyway; the affected pages say they may be out of date.\n\nTo clear an entry: check the notes against the listed files, fix anything wrong, then delete the module's entry from \`${file}\`. This issue closes itself once the list is empty.\n\n`+
+    names.map(n=>`- \`${n}\` (last checked at \`${modules[n].reviewedAt.slice(0,10)}\`)\n${modules[n].files.map(f=>'  - `'+f+'`').join('\n')}`).join('\n');
+  if(issue)await api('/issues/'+issue.number,'PATCH',{body});
+  else await api('/issues','POST',{title:'Recheck hand-written notes against the game',body,labels:[recheckLabel]});
+}
+const recheckLabel='content-recheck';
 if(require.main===module)propose().catch(error=>{console.error(error.message);process.exitCode=1;});
-module.exports={report,propose};
+module.exports={report,propose,syncRecheck};

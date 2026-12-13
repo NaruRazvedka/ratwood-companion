@@ -76,7 +76,7 @@ Never publish local drafts, chat backups, `.validation/`, cached client artwork,
 
 Run `node tools/refresh-guide.cjs [revision]` to refresh the public content and affected-topic report. Omit the optional revision to check upstream main. The command needs Git, Node, Python and network access; it does not publish.
 
-The hourly/manual `source-update.yml` workflow checks Ratwood-2.0 main, refreshes the guide and the map to the same commit and prepares one reviewable update pull request rather than publishing balance updates automatically. `pages.yml` checks and packages accepted updates for GitHub Pages. Accepted content updates deploy from `main`; source revision, review date and [release notes](../CHANGELOG.md) should change together. Maintenance commands and coverage reports are documented in the guide README.
+The scheduled/manual `source-update.yml` workflow checks Ratwood-2.0 main and refreshes the guide and the map to the same commit. When the checks pass it publishes straight to `main` and starts `pages.yml`, which packages and deploys the site; when they fail it opens one pull request marked for review instead. Hand-written notes are never held back: if a game file they rely on changed, `tools/carry-reviews.py` lists them in `guide/sources/review-queue.json`, their pages say they may be out of date, and a `content-recheck` issue lists the files to check. Deleting a module's entry from the queue after checking it clears both. Content deploys from `main`; source revision, review date and [release notes](../CHANGELOG.md) should change together. Maintenance commands and coverage reports are documented in the guide README.
 
 ## License
 

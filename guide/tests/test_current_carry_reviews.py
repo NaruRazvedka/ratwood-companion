@@ -13,5 +13,9 @@ class CarryReviewsTests(unittest.TestCase):
         self.assertEqual(CARRY['touched'](['code/modules/farming'], {'code/modules/farmingtools.dm'}), [])
 
 
+    def test_folder_constants_count_only_through_the_files_built_from_them(self):
+        text = "const farming='code/modules/farming/',jobs='code/modules/roguetown/roguejobs/';\nsource(farming+'chaff.dm',3);source(jobs+'tailor/tanning.dm',32);source('code/game/objects/items.dm',1)"
+        self.assertEqual(CARRY['cited'](text), ['code/game/objects/items.dm', 'code/modules/farming/chaff.dm', 'code/modules/roguetown/roguejobs/tailor/tanning.dm'])
+
 if __name__ == '__main__':
     unittest.main()

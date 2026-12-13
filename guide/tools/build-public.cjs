@@ -166,6 +166,8 @@ function main(){
   require('./special-items-content.cjs').apply(clean);
   require('./traits-content.cjs').apply(clean);
   require('./organize-content.cjs').apply(clean);
+  const queue=path.join(root,'sources/review-queue.json');
+  if(fs.existsSync(queue))require('./review-flags.cjs').apply(clean,JSON.parse(fs.readFileSync(queue)));
   clean.updated=clean.currentSource?.reviewed||clean.updated;
   const audit=require('./recipe-audit.cjs');
   const declarations=fs.existsSync(path.join(root,'sources/ratwood2-preparation-routes.json'))?load('ratwood2-preparation-routes.json'):[];
