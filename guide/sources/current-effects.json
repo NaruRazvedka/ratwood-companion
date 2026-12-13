@@ -5545,7 +5545,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/surgery/surgery_tools_rogue.dm#L788"
+    "source": "code/modules/surgery/surgery_tools_rogue.dm#L723"
    }
   },
   "/datum/status_effect/pacify": {
@@ -12056,7 +12056,7 @@
   "/datum/status_effect/mouth_branded": {
    "stats": {},
    "duration": "2 MINUTES",
-   "source": "code/modules/surgery/surgery_tools_rogue.dm#L777"
+   "source": "code/modules/surgery/surgery_tools_rogue.dm#L712"
   },
   "/datum/status_effect/neck_slice": {
    "stats": {},
