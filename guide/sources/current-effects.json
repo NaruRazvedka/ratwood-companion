@@ -4472,7 +4472,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/roguebuff.dm#L428"
+    "source": "code/modules/spells/spell_types/wizard/augmentation/augmentation_status_effects.dm#L236"
    }
   },
   "/datum/status_effect/buff/dendor_vigil": {
@@ -4572,7 +4572,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/roguebuff.dm#L408"
+    "source": "code/modules/spells/spell_types/wizard/augmentation/augmentation_status_effects.dm#L213"
    }
   },
   "/datum/status_effect/buff/fortitude": {
@@ -9603,8 +9603,8 @@
   },
   "/datum/status_effect/buff/darkvision": {
    "stats": {},
-   "duration": "15 MINUTES",
-   "source": "code/modules/spells/spell_types/wizard/augmentation/augmentation_status_effects.dm#L231"
+   "duration": "UTILITY_AOE_BUFF_DURATION",
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L423"
   },
   "/datum/status_effect/buff/dendor_vigil": {
    "stats": {},
@@ -9717,8 +9717,8 @@
   },
   "/datum/status_effect/buff/featherfall": {
    "stats": {},
-   "duration": "1 MINUTES",
-   "source": "code/modules/spells/spell_types/wizard/augmentation/augmentation_status_effects.dm#L208"
+   "duration": "UTILITY_AOE_BUFF_DURATION",
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L403"
   },
   "/datum/status_effect/buff/fermented_crab": {
    "stats": {
