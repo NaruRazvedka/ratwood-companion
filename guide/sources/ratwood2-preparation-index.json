@@ -960,6 +960,10 @@
     "file": "sources/ratwood-current/code/datums/character_flaw/limbloss.dm"
   },
   {
+    "path": "code/datums/character_flaw/weak_heart.dm",
+    "file": "sources/ratwood-current/code/datums/character_flaw/weak_heart.dm"
+  },
+  {
     "path": "code/datums/components/crafting/crafting.dm",
     "file": "sources/ratwood-current/code/datums/components/crafting/crafting.dm"
   },
@@ -3088,6 +3092,10 @@
     "file": "sources/ratwood-current/code/modules/farming/helpers.dm"
   },
   {
+    "path": "code/modules/farming/irrigation.dm",
+    "file": "sources/ratwood-current/code/modules/farming/irrigation.dm"
+  },
+  {
     "path": "code/modules/farming/plant_def.dm",
     "file": "sources/ratwood-current/code/modules/farming/plant_def.dm"
   },
@@ -3118,6 +3126,10 @@
   {
     "path": "code/modules/farming/trash.dm",
     "file": "sources/ratwood-current/code/modules/farming/trash.dm"
+  },
+  {
+    "path": "code/modules/farming/watering_hole.dm",
+    "file": "sources/ratwood-current/code/modules/farming/watering_hole.dm"
   },
   {
     "path": "code/modules/farming/wild_plant.dm",

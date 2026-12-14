@@ -21749,6 +21749,20 @@
     "mechanics": 0
   },
   {
+    "id": "prep-87b8d00a1663",
+    "title": "Gavel Block",
+    "type": "/obj/item/gavelblock",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-48febc4db502",
+    "title": "Gavel Hammer",
+    "type": "/obj/item/gavelhammer",
+    "status": "description",
+    "mechanics": 4
+  },
+  {
     "id": "prep-9e2ed9172f05",
     "title": "Runelock Pistol",
     "type": "/obj/item/gun/ballistic/revolver/rune/twilight_runelock/rifle/bayonet",
@@ -22218,13 +22232,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-87b8d00a1663ef",
-    "title": "Gavel Block",
-    "type": "/obj/item/gavelblock",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-1584995289af6f",
     "title": "Love Potion",
     "type": "/obj/item/lovepotion",
@@ -22242,6 +22249,13 @@
     "id": "item-7b88933eab0cb5",
     "title": "Enchanted Contract Scroll",
     "type": "/obj/item/quest_writ",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-6c152029b29647",
+    "title": "Baron's Seal",
+    "type": "/obj/item/seal/baron",
     "status": "description",
     "mechanics": 0
   },
@@ -22327,13 +22341,6 @@
     "title": "Blank Custom Key",
     "type": "/obj/item/customblank",
     "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-48febc4db50242",
-    "title": "Gavel Hammer",
-    "type": "/obj/item/gavelhammer",
-    "status": "empty",
     "mechanics": 0
   },
   {
@@ -24587,6 +24594,13 @@
     "id": "item-fedb16fe2213f6",
     "title": "Zizite Killer Round",
     "type": "/obj/item/ammo_casing/brutal_round",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-03d5f813c732de",
+    "title": "Book of Revelry",
+    "type": "/obj/item/book/rogue/bibble/baotha",
     "status": "description",
     "mechanics": 0
   },

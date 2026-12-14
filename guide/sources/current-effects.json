@@ -9538,7 +9538,7 @@
     "WIL": 1
    },
    "duration": "-1",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L450"
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L451"
   },
   "/datum/status_effect/buff/churnernegative": {
    "stats": {},
@@ -10034,7 +10034,7 @@
   "/datum/status_effect/buff/knight_prox": {
    "stats": {},
    "duration": "-1",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight.dm#L161"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight.dm#L162"
   },
   "/datum/status_effect/buff/lay_hands": {
    "stats": {},
@@ -10642,7 +10642,7 @@
   "/datum/status_effect/buff/squire_prox": {
    "stats": {},
    "duration": "-1",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight.dm#L117"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight.dm#L118"
   },
   "/datum/status_effect/buff/stagehands_silence": {
    "stats": {},
@@ -10758,7 +10758,7 @@
     "WIL": 1
    },
    "duration": "-1",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L484"
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L485"
   },
   "/datum/status_effect/buff/wardenbuff": {
    "stats": {
@@ -10878,7 +10878,7 @@
     "LCK": -1
    },
    "duration": "100",
-   "source": "code/datums/character_flaw/_character_flaw.dm#L588"
+   "source": "code/datums/character_flaw/_character_flaw.dm#L589"
   },
   "/datum/status_effect/debuff/addiction/junkie": {
    "stats": {
@@ -10963,7 +10963,7 @@
     "SPD": -5
    },
    "duration": "10 SECONDS",
-   "source": "code/datums/character_flaw/_character_flaw.dm#L198"
+   "source": "code/datums/character_flaw/_character_flaw.dm#L199"
   },
   "/datum/status_effect/debuff/baitcd": {
    "stats": {},
@@ -11107,7 +11107,7 @@
     "LCK": -3
    },
    "duration": "10 MINUTES",
-   "source": "code/modules/roguetown/roguejobs/gravedigger/hole.dm#L252"
+   "source": "code/modules/roguetown/roguejobs/gravedigger/hole.dm#L255"
   },
   "/datum/status_effect/debuff/dazed": {
    "stats": {

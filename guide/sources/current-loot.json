@@ -546,6 +546,7 @@
     "/obj/item/clothing/head/roguetown/helmet/heavy/zizo": 8,
     "/obj/item/clothing/gloves/roguetown/plate/zizo": 5,
     "/obj/item/book/rogue/bibble/zizo": 15,
+    "/obj/item/book/rogue/bibble/baotha": 15,
     "/obj/item/necro_relics/necro_crystal": 10,
     "/obj/item/flashlight/flare/torch/lantern/pumpkin/zizo": 1,
     "/obj/item/carvedgem/onyxa/snake": 5,
@@ -614,7 +615,7 @@
     "/obj/item/clothing/neck/roguetown/psicross/inhumen/ancient": 5,
     "/obj/item/clothing/neck/roguetown/psicross/inhumen/g": 2
    },
-   "source": "code/game/objects/effects/spawners/equipment_spawners.dm#L448"
+   "source": "code/game/objects/effects/spawners/equipment_spawners.dm#L449"
   },
   "/obj/effect/spawner/lootdrop/graggar": {
    "loot": {
@@ -629,7 +630,7 @@
     "/obj/item/clothing/neck/roguetown/psicross/inhumen/graggar": 5,
     "/obj/item/clothing/neck/roguetown/psicross/inhumen/graggar/bronze": 5
    },
-   "source": "code/game/objects/effects/spawners/equipment_spawners.dm#L470"
+   "source": "code/game/objects/effects/spawners/equipment_spawners.dm#L471"
   },
   "/obj/effect/spawner/lootdrop/matt": {
    "loot": {
@@ -644,7 +645,7 @@
     "/obj/item/mattcoin": 10,
     "/obj/item/clothing/neck/roguetown/psicross/inhumen/matthios": 10
    },
-   "source": "code/game/objects/effects/spawners/equipment_spawners.dm#L486"
+   "source": "code/game/objects/effects/spawners/equipment_spawners.dm#L487"
   },
   "/obj/effect/spawner/lootdrop/baotha": {
    "loot": {
@@ -671,7 +672,7 @@
     "/obj/item/rogueweapon/whip/baotha": 10,
     "/obj/item/storage/belt/rogue/leather/plaquegold/baotha": 10
    },
-   "source": "code/game/objects/effects/spawners/equipment_spawners.dm#L502"
+   "source": "code/game/objects/effects/spawners/equipment_spawners.dm#L503"
   },
   "/obj/effect/spawner/lootdrop/contraband": {
    "loot": {
@@ -690,7 +691,7 @@
     "/obj/item/tntstick": 5,
     "/obj/item/bomb": 10
    },
-   "source": "code/game/objects/effects/spawners/equipment_spawners.dm#L535"
+   "source": "code/game/objects/effects/spawners/equipment_spawners.dm#L536"
   },
   "/obj/effect/spawner/lootdrop/spider_cave": {
    "loot": {
@@ -706,7 +707,7 @@
     "/obj/item/clothing/under/roguetown/platelegs": 75,
     "/obj/item/clothing/head/roguetown/helmet/bascinet": 100
    },
-   "source": "code/game/objects/effects/spawners/equipment_spawners.dm#L555"
+   "source": "code/game/objects/effects/spawners/equipment_spawners.dm#L556"
   },
   "/obj/effect/spawner/lootdrop/general_loot_low": {
    "loot": {
@@ -1266,6 +1267,9 @@
   "/obj/item/bomb": [
    "/obj/effect/spawner/lootdrop/graggar",
    "/obj/effect/spawner/lootdrop/contraband"
+  ],
+  "/obj/item/book/rogue/bibble/baotha": [
+   "/obj/effect/spawner/lootdrop/heresy"
   ],
   "/obj/item/book/rogue/bibble/zizo": [
    "/obj/effect/spawner/lootdrop/heresy",

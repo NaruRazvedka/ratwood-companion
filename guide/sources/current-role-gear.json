@@ -444,7 +444,6 @@
   "gear": {
    "shirt": "/obj/item/clothing/suit/roguetown/armor/gambeson/lord/heavy",
    "beltl": "/obj/item/rogueweapon/scabbard/sword/royal",
-   "r_hand": "/obj/item/rogueweapon/sword/sabre/dec",
    "backl": "/obj/item/rogueweapon/shield/iron",
    "backr": "/obj/item/storage/backpack/rogue/satchel"
   },
@@ -452,9 +451,14 @@
    "/obj/item/roguekey/baron": 1,
    "/obj/item/rogueweapon/huntingknife/idagger/steel": 1,
    "/obj/item/rogueweapon/scabbard/sheath/royal": 1,
-   "/obj/item/storage/keyring/baronretainer": 1
+   "/obj/item/storage/keyring/baronretainer": 1,
+   "/obj/item/seal/baron": 1,
+   "/obj/item/inqarticles/tallowpot": 1,
+   "/obj/item/reagent_containers/food/snacks/tallow/soft": 1
   },
-  "varies": [],
+  "varies": [
+   "r_hand"
+  ],
   "source": "code/modules/jobs/job_types/roguetown/nobility/baron.dm#L110",
   "age": {}
  },
@@ -468,7 +472,10 @@
    "/obj/item/roguekey/baron": 1,
    "/obj/item/rogueweapon/huntingknife/idagger/steel": 1,
    "/obj/item/rogueweapon/scabbard/sheath/royal": 1,
-   "/obj/item/storage/keyring/baronretainer": 1
+   "/obj/item/storage/keyring/baronretainer": 1,
+   "/obj/item/seal/baron": 1,
+   "/obj/item/inqarticles/tallowpot": 1,
+   "/obj/item/reagent_containers/food/snacks/tallow/soft": 1
   },
   "varies": [],
   "source": "code/modules/jobs/job_types/roguetown/nobility/baron.dm#L76",
@@ -784,7 +791,7 @@
    "l_hand",
    "r_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/nobility/captain.dm#L115",
+  "source": "code/modules/jobs/job_types/roguetown/nobility/captain.dm#L116",
   "age": {}
  },
  "/datum/advclass/cataphract/dervish": {
@@ -1118,7 +1125,7 @@
    "/obj/item/ritechalk": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/cleric.dm#L794",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/cleric.dm#L795",
   "age": {}
  },
  "/datum/advclass/clerk": {
@@ -1222,7 +1229,7 @@
    "shirt",
    "shoes"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L84",
+  "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L85",
   "age": {}
  },
  "/datum/advclass/councillor/huntmaster": {
@@ -1248,7 +1255,7 @@
    "head",
    "shoes"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L108",
+  "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L109",
   "age": {}
  },
  "/datum/advclass/courtmage": {
@@ -3139,7 +3146,7 @@
    "shirt",
    "shoes"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L201",
+  "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L202",
   "age": {}
  },
  "/datum/advclass/heir/bookworm": {
@@ -3168,7 +3175,7 @@
    "shirt",
    "shoes"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L126",
+  "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L127",
   "age": {}
  },
  "/datum/advclass/heir/daring": {
@@ -3191,7 +3198,7 @@
    "shirt",
    "shoes"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L68",
+  "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L69",
   "age": {}
  },
  "/datum/advclass/heir/inbred": {
@@ -3220,7 +3227,7 @@
    "shirt",
    "shoes"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L268",
+  "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L269",
   "age": {}
  },
  "/datum/advclass/heir/scamp": {
@@ -3247,7 +3254,7 @@
    "shirt",
    "shoes"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L348",
+  "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L349",
   "age": {}
  },
  "/datum/advclass/homesteader": {
@@ -4047,7 +4054,7 @@
    "cloak",
    "shirt"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/nobility/consort.dm#L59",
+  "source": "code/modules/jobs/job_types/roguetown/nobility/consort.dm#L60",
   "age": {}
  },
  "/datum/advclass/lady/housespouse": {
@@ -4074,7 +4081,7 @@
    "shirt",
    "shoes"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/nobility/consort.dm#L160",
+  "source": "code/modules/jobs/job_types/roguetown/nobility/consort.dm#L161",
   "age": {}
  },
  "/datum/advclass/lady/trophy": {
@@ -4100,7 +4107,7 @@
    "shirt",
    "shoes"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/nobility/consort.dm#L106",
+  "source": "code/modules/jobs/job_types/roguetown/nobility/consort.dm#L107",
   "age": {}
  },
  "/datum/advclass/lord/inbred": {
@@ -7875,7 +7882,7 @@
    "/obj/item/storage/belt/rogue/pouch/coins/mid": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/nobility/suitor.dm#L165",
+  "source": "code/modules/jobs/job_types/roguetown/nobility/suitor.dm#L166",
   "age": {}
  },
  "/datum/advclass/suitor/schemer": {
@@ -7900,7 +7907,7 @@
   "varies": [
    "armor"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/nobility/suitor.dm#L113",
+  "source": "code/modules/jobs/job_types/roguetown/nobility/suitor.dm#L114",
   "age": {}
  },
  "/datum/advclass/tailor": {
@@ -8484,7 +8491,7 @@
   "varies": [
    "id"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/unknightly_heretic_journey/ukj_dark_itinerant.dm#L229",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/unknightly_heretic_journey/ukj_dark_itinerant.dm#L230",
   "age": {}
  },
  "/datum/advclass/ukj_varlet": {
@@ -8545,7 +8552,7 @@
   "varies": [
    "id"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/unknightly_heretic_journey/ukj_varlet.dm#L296",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/unknightly_heretic_journey/ukj_varlet.dm#L298",
   "age": {}
  },
  "/datum/advclass/ukj_varlet_stablehand": {
@@ -8576,7 +8583,7 @@
   "varies": [
    "id"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/unknightly_heretic_journey/ukj_varlet.dm#L170",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/unknightly_heretic_journey/ukj_varlet.dm#L171",
   "age": {}
  },
  "/datum/advclass/vagabond_deprived": {
