@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "8e775c501d3211fc7b0282a0161d1a3e5b4a81e2",
-  "reviewed": "2026-12-14",
+  "revision": "03c31bd2c35293070601ae32dfa655350c20adbc",
+  "reviewed": "2026-12-15",
   "files": [
     {
       "path": "LICENSE",
@@ -8859,55 +8859,9 @@
     }
   ],
   "changes": {
-    "previousRevision": "542bc966877c467c2f3ffa59a4278afb7c0577bc",
-    "added": [
-      "code/datums/character_flaw/weak_heart.dm",
-      "code/modules/farming/irrigation.dm",
-      "code/modules/farming/watering_hole.dm"
-    ],
+    "previousRevision": "8e775c501d3211fc7b0282a0161d1a3e5b4a81e2",
+    "added": [],
     "removed": [],
-    "changed": [
-      "code/__DEFINES/preferences.dm",
-      "code/__DEFINES/traits.dm",
-      "code/datums/character_flaw/_character_flaw.dm",
-      "code/game/objects/effects/spawners/equipment_spawners.dm",
-      "code/game/objects/items/courtroom.dm",
-      "code/game/objects/items/rogueitems/books.dm",
-      "code/game/objects/items/rogueitems/dmusicbox.dm",
-      "code/game/objects/items/rogueitems/instruments.dm",
-      "code/game/objects/items/rogueitems/seals.dm",
-      "code/game/objects/items/rogueweapons/melee/axe/axes.dm",
-      "code/game/objects/items/rogueweapons/ranged/firearms/firearm_ammo.dm",
-      "code/game/objects/items/rogueweapons/ranged/firearms/runelock.dm",
-      "code/game/objects/structures/roguetown/rogueflora.dm",
-      "code/modules/clothing/rogueclothes/armor/misc.dm",
-      "code/modules/farming/plough.dm",
-      "code/modules/farming/soil.dm",
-      "code/modules/farming/tools.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/antag/Iconoclast.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/cleric.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/unknightly_heretic_journey/ukj_dark_chaplain.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/unknightly_heretic_journey/ukj_dark_itinerant.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/unknightly_heretic_journey/ukj_varlet.dm",
-      "code/modules/jobs/job_types/roguetown/church/druid.dm",
-      "code/modules/jobs/job_types/roguetown/church/monk.dm",
-      "code/modules/jobs/job_types/roguetown/courtier/councillor.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/knight/knight.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/bailiff.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/baron.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/captain.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/consort.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/hand.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/lord.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/prince.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/steward.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/suitor.dm",
-      "code/modules/roguetown/roguecrafting/crafting/weapons_tools.dm",
-      "code/modules/roguetown/roguejobs/gravedigger/hole.dm",
-      "code/modules/roguetown/roguejobs/gravedigger/tools.dm",
-      "modular_azurepeak/code/datums/loadout.dm",
-      "modular_azurepeak/quirks/quirks.dm",
-      "roguetown.dme"
-    ]
+    "changed": []
   }
 }
