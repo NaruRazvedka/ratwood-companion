@@ -27,9 +27,9 @@ t={id:uid(type),title,kind:'recipe',category:/raw|uncooked|dough|base/i.test(row
     const variants=rows.map(row=>{
       const base=input({type:row.base,name:row.baseName,amount:null},row);
       const ingredients=row.ingredients.map(i=>input(i,row));
-      const steps=[`Place ${base.name} on a table.`,...ingredients.map(i=>i.tool?`Use a ${i.name} on it; the tool is not used up.`:`Use ${i.amount?i.amount+' units of ':''}${i.name} on it${ingredients.length>1?' next':''}; wait for the preparation action to finish.`)];
-      if(row.needsCooking)steps.push(`The assembled base is now ready to cook; it has not yet become ${row.resultName}. Cook it in a pan over a lit hearth or bake it in an oven to produce ${row.resultName}.`);
-      else {steps.push(`This assembly produces ${row.resultAmount>1?row.resultAmount+' × ':''}${row.resultName}.`);for(const heat of row.heatResults||[])if(heat.name)steps.push(`Optional next preparation: ${heat.method.toLowerCase()} the assembled item produces ${heat.name}.`);}
+      const steps=[`Place ${base.name} on a table.`,...ingredients.map(i=>i.tool?`Use a ${i.name} on it (it isn't used up).`:`Use ${i.amount?i.amount+' units of ':''}${i.name} on it.`)];
+      if(row.needsCooking)steps.push('Bake it in an oven, or cook it in a pan on a lit hearth, to finish it.');
+      else {if(row.resultAmount>1)steps.push(`Makes ${row.resultAmount}.`);for(const heat of row.heatResults||[])if(heat.name)steps.push(`You can then ${heat.method==='Frying'?'fry':'bake'} it into ${heat.name}.`);}
       return {...row,base,ingredients,steps};
     });
     t.sourceRecipeVariants=variants;t.status='source';t.summary='Table assembly from Ratwood 2.0. Follow the ingredient order shown.';
@@ -68,7 +68,7 @@ function applyStews(topics,rows){
       types.set(i.type,target);
       return {...i,name:target.title,id:target.id};
     });
-    const steps=['Fill a cooking pot with water; allow 30 drams for each ingredient you plan to convert.','Place the pot on a lit hearth and let it come to a boil. Right-click the hearthbound pot to fan the flames if needed.',`Left-click the boiling pot with one of the listed inputs. This variant simmers for about ${row.seconds} seconds per ingredient.`,`Serve the resulting ${row.name} into a bowl or suitable container.`];
+    const steps=['Fill a cooking pot with 30 drams of water per ingredient.','Bring it to a boil on a lit hearth. Right-click the pot to fan the flames if needed.',`Add one of the listed ingredients. Each takes about ${row.seconds} seconds to cook.`,`Serve the ${row.name} into a bowl or other container.`];
     t.potRecipes.push({...row,inputs,steps});
     t.status='source';t.category=/\/caffeine\/|\/water\/|\/consumable\/(?:spiced_chocolate|chocolate|poppy_milk)$/.test(row.output)?'Drinks':'Soups & stews';
     t.summary='Boiling-pot recipe from Ratwood 2.0. Listed food inputs are alternatives.';
@@ -125,7 +125,7 @@ function applyHeating(topics,routes,createMissing){
     t.status='source';t.kind='recipe';t.recipe=true;t.heatingRoutes=inputs;
     t.summary='Choose one of the listed heating routes; they are alternatives.';
     t.ingredients=[{label:'Raw input — choose one heating route',tool:false,options:inputs.map(i=>({name:i.inputName,id:i.id}))}];
-    t.steps=[...new Set(inputs.map(i=>`${i.method} ${i.inputName}${i.method==='Bake'?' in a lit oven':' in a pan over a lit hearth'} to produce ${i.outputName}.`))];
+    t.steps=[...new Set(inputs.map(i=>i.method==='Bake'?`Bake the ${i.inputName} in a lit oven.`:`Fry the ${i.inputName} in a pan on a lit hearth.`))];
     t.requirements=inputs.map(i=>i.inputName);t.gaps=['Heating transformations are source-defined; cooking times, fuel requirements and live deployment have not been checked for each item.'];
     t.sources=[...inputs.map(i=>({title:'Ratwood 2.0 · '+i.method+' '+i.inputName,url:i.source})),...t.sources];
     t.related=[...new Set([...t.related,...inputs.map(i=>i.id)])];
