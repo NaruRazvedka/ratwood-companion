@@ -88,10 +88,11 @@
     if(food&&known(p?.shelfLife?.label))facts.push({label:'Shelf life',value:p.shelfLife.label});
     if(food&&known(p?.quality?.label))facts.push({label:p?.brewing||p?.quality?.code?.startsWith('DRINK_')?'Drink quality':'Food quality',value:p.quality.label});
     if(p?.portion)facts.push({label:'Meal size',value:p.portion.label});
+    if(p?.taste)facts.push({label:'Tastes of',value:p.taste.label});
     if(p?.eatEffect)facts.push({label:'When eaten',value:p.eatEffect.label});
     if(known(p?.value?.label))facts.push({label:'Base value',value:p.value.label});
     if(p?.shelfLife?.outcome){const o=p.shelfLife.outcome;facts.push({label:'After the timer',value:(o.name||'Source-defined replacement')+(o.shelfLife?.label?' · '+o.shelfLife.label:'')});}
-    const fields=[p?.shelfLife,p?.quality,p?.portion,p?.eatEffect,p?.value].filter(Boolean);
+    const fields=[p?.shelfLife,p?.quality,p?.portion,p?.taste,p?.eatEffect,p?.value].filter(Boolean);
     const conditions=[...new Set(fields.flatMap(f=>[].concat(f.conditions||[])))];
     if(p?.brewing){const b=p.brewing;facts.push({label:'Finished untapped keg',value:b.barrelValue==null?'Not traced.':b.barrelValue+' mammons base value'},{label:'Sealed bottle',value:b.bottleValue==null?'Not traced.':b.bottleValue+' mammons base value'},{label:'Recipe quote',value:b.recipeQuote==null?'Not traced.':b.recipeQuote+' mammons; excludes the empty keg value'});conditions.push(...[].concat(b.conditions||[]));}
     const b=p?.brewing,brewing=b?`<details><summary>Brewing yield, timing & aging</summary>${factsHTML([{label:'Batch yield',value:b.bottles+' bottles; '+b.batchVolume+' source reagent units'},{label:'Brewing time',value:b.brewSeconds==null?'Not traced.':b.brewSeconds+' seconds before aging'}])}${(b.ageTimes||[]).map(a=>`<p>${esc(a.name||a.type)}: ${esc(a.seconds)} seconds after brewing.</p>`).join('')}</details>`:'';
@@ -129,6 +130,7 @@
       if(known(p?.shelfLife?.label)&&!rows.some(r=>r.value===p.shelfLife.label))add({label:'Shelf life',value:p.shelfLife.label});
       if(known(p?.quality?.label)&&!rows.some(r=>r.value===p.quality.label))add({label:p?.brewing?'Drink quality':'Quality',value:p.quality.label});
       if(p?.portion)add({label:'Meal size',value:p.portion.label});
+      if(p?.taste)add({label:'Tastes of',value:p.taste.label});
       if(p?.eatEffect)add({label:'When eaten',value:p.eatEffect.label});
     }
     // a reference entry's facts are its at-a-glance view; casting costs lead for spells
