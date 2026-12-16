@@ -16,7 +16,7 @@ HELPERS = runpy.run_path(str(ROOT/'tools/extract-sprites.py'))
 USE = runpy.run_path(str(ROOT/'tools/item-use-properties.py'))
 FIELDS = USE['FIELDS'] | {'name','bottle_name','rotprocess','warming','become_rot_type','faretype','quality','sellprice','static_price',
           'sell_value','brew_time','brewed_amount','per_brew_amount','reagent_to_brew','parent_type',
-          'eat_effect','extra_eat_effect','effectedstats','duration','alert_type','list_reagents','nutriment_factor','tastes','taste_description'}
+          'eat_effect','extra_eat_effect','effectedstats','duration','alert_type','list_reagents','nutriment_factor','tastes','taste_description','taste_mult'}
 FARE = {'FARE_IMPOVERISHED':'Fit for the desperate','FARE_POOR':'Fit for the poor',
         'FARE_NEUTRAL':'Decent','FARE_FINE':'Fine','FARE_LAVISH':'Lavish'}
 DRINK = {'DRINK_NICE':'Nice','DRINK_GOOD':'Good','DRINK_VERYGOOD':'Very good',
@@ -180,27 +180,82 @@ def split_list(expression):
     return [p.strip() for p in parts if p.strip()]
 
 
-def meal_size(fields,objects,constants,macros):
-    """How much of a meal a food is, as its examine text says; None when its reagents are not static numbers."""
+def own_contents(path,objects,constants,macros):
+    """Reagents an item starts with: {reagent: [amount, {flavour: weight}]}; None when they are not static numbers.
+    add_initial_reagents() gives nutriment (and vitamin) the item's tastes list as its flavour data."""
+    fields=objects.get(path,{})
     field=fields.get('list_reagents')
-    entries=split_list(field['expression']) if field else None
+    entries=[] if not field or field['expression'].strip()=='null' else split_list(field['expression'])  # harvested crops set none and really start empty
     if entries is None:return None
-    total=0
+    flavours=[(n,float(w)) for n,w in re.findall(r'"([^"]+)"\s*=\s*(\d+(?:\.\d+)?)',fields.get('tastes',{}).get('expression',''))]
+    total=sum(w for _,w in flavours)
+    result={}
     for entry in entries:
         found=re.fullmatch(r'(/datum/reagent/[\w/]+)\s*=\s*(.+)',entry,re.S)
-        if not found:return None
-        if not found[1].startswith('/datum/reagent/consumable'):continue
-        amount=number(expand(found[2],macros),constants)
-        factor=number(expand(objects.get(found[1],{}).get('nutriment_factor',{}).get('expression','1'),macros),constants)
-        if amount is None or factor is None:return None
-        total+=amount*factor
+        amount=number(expand(found[2],macros),constants) if found else None
+        if amount is None:return None
+        data={n:w/total*amount for n,w in flavours} if found[1].startswith('/datum/reagent/consumable/nutriment') and total else {}
+        merge(result,{found[1]:[amount,data]})
+    return result
+
+
+def merge(into,more,scale=1):
+    for reagent,(amount,data) in more.items():
+        slot=into.setdefault(reagent,[0,{}])
+        slot[0]+=amount*scale
+        for flavour,weight in data.items():slot[1][flavour]=slot[1].get(flavour,0)+weight*scale
+
+
+def contents(path,objects,constants,macros,made_from,sliced_from,trail=()):
+    """What a freshly made item holds, following what the game carries over (snacks.dm):
+    a slice gets an equal share of the whole item and nothing of its own (initialize_slice);
+    baking or frying pours the raw item into the new one, up to its volume (initialize_cooked_food)."""
+    own=own_contents(path,objects,constants,macros)
+    if own is None or path in trail:return own
+    trail+=(path,)
+    for parent,count in sliced_from.get(path,[]):
+        whole=contents(parent,objects,constants,macros,made_from,sliced_from,trail)
+        if whole is not None and count:
+            share={};merge(share,whole,1/count);return share
+    for raw in made_from.get(path,[]):
+        before=contents(raw,objects,constants,macros,made_from,sliced_from,trail)
+        if before is None:continue
+        room=number(expand(objects.get(path,{}).get('volume',{}).get('expression','50'),macros),constants) or 50
+        space=max(0,room-sum(a for a,_ in own.values()));poured=sum(a for a,_ in before.values())
+        merge(own,before,min(1,space/poured) if poured else 0)
+        break
+    return own
+
+
+def meal_size(path,held,objects,constants,macros):
+    """How much of a meal a food is, as its examine text says (get_nutrition_to_text)."""
+    total=sum(amount*(number(expand(objects.get(r,{}).get('nutriment_factor',{}).get('expression','1'),macros),constants) or 0)
+              for r,(amount,_) in held.items() if r.startswith('/datum/reagent/consumable'))
     base=constants.get('BASE_NUTRIMENT_NUTRITION',35)
     label='an inedible item' if total==0 else next((text for limit,text in PORTIONS if 1<=total<=base*limit),'five meals or more')
-    return {'label':label[0].upper()+label[1:],'nutrition':total,'source':field['source'],
-            'conditions':'What the game says on examine (\u201cIt looks like ...\u201d), from the nutrition in its starting reagents. One full meal is 420 nutrition. Bites taken, slicing and anything added while cooking change it.'}
+    return {'label':label[0].upper()+label[1:],'nutrition':round(total,2),'source':objects[path].get('list_reagents',objects[path]['_definition'])['source'],
+            'conditions':'What the game says on examine (\u201cIt looks like ...\u201d). One full meal is 420 nutrition. A baked or fried food keeps what was in its raw form, and a slice gets its share of the whole. Bites taken and anything added while cooking change it.'}
 
 
-TASTE_NOTE = 'From the game\u2019s flavour list for this item, strongest first. Anything else inside it (sugar, poison, a drink) adds its own taste.'
+def taste_message(held,objects,constants,macros,literal):
+    """\u201cI can taste ...\u201d for a normal tongue (generate_taste_message, 15% threshold), strongest first."""
+    strengths={}
+    for reagent,(amount,data) in held.items():
+        fields=objects.get(reagent,{})
+        mult=number(expand(fields.get('taste_mult',{}).get('expression','1'),macros),constants)
+        if not mult:continue
+        if reagent.startswith('/datum/reagent/consumable/nutriment'):
+            for flavour,weight in data.items():strengths[flavour]=strengths.get(flavour,0)+weight*mult
+        elif (text:=literal(fields,'taste_description')):
+            strengths[text]=strengths.get(text,0)+amount*mult
+    total=sum(strengths.values())
+    names=[n for n,w in sorted(strengths.items(),key=lambda f:-f[1]) if total and w/total*100>=15]
+    if not names:return None
+    return names[0] if len(names)==1 else ', '.join(names[:-1])+' and '+names[-1]
+
+
+TASTE_NOTE = ('What a normal tongue tastes when eating a freshly made one, strongest first: its own flavours, plus what it keeps from its raw form '
+              'when baked or fried, or from the whole when sliced. Faint flavours (under 15%) do not come through.')
 
 
 def taste(path,fields,literal):
@@ -208,12 +263,7 @@ def taste(path,fields,literal):
     if path.startswith('/datum/reagent/'):
         text=literal(fields,'taste_description')
         return {'label':text,'source':fields['taste_description']['source']} if text else None
-    field=fields.get('tastes')
-    flavours=re.findall(r'"([^"]+)"\s*=\s*(\d+(?:\.\d+)?)',field['expression']) if field else []
-    if not flavours:return None
-    names=[n for n,_ in sorted(flavours,key=lambda f:-float(f[1]))]  # stable: equal weights keep source order
-    label=names[0] if len(names)==1 else ', '.join(names[:-1])+' and '+names[-1]
-    return {'label':label,'source':field['source'],'conditions':TASTE_NOTE}
+    return None
 
 
 def main():
@@ -261,6 +311,18 @@ def main():
         for key,expression in macros.items():
             value=number(expression,constants)
             if value is not None:constants[key]=value
+    made_from,sliced_from={},{}
+    for path,fields in objects.items():
+        if not path.startswith('/obj/item/reagent_containers/food/'):continue
+        for key in ('cooked_type','fried_type'):
+            target=fields.get(key,{}).get('expression','')
+            if target.startswith('/obj/') and target!=path and path not in made_from.setdefault(target,[]):made_from[target].append(path)
+        target=fields.get('slice_path',{}).get('expression','');count=number(expand(fields.get('slices_num',{}).get('expression','0'),macros),constants)
+        if target.startswith('/obj/') and count:sliced_from.setdefault(target,[]).append((path,count))
+    # an assembled base that still needs cooking becomes the recipe's result in the oven (NeuFood.dm sets its cooked_type)
+    recipes=ROOT/'sources/ratwood2-food-recipes.json'
+    for row in json.loads(recipes.read_text()) if recipes.exists() else []:
+        if row.get('needsCooking') and row.get('base') and row.get('result') and row['base'] not in made_from.setdefault(row['result'],[]):made_from[row['result']].append(row['base'])
     result=[]
     aging={}
     for source,file in files.items():
@@ -293,8 +355,11 @@ def main():
         if (path.startswith('/obj/item/reagent_containers/food/') or path.startswith('/datum/reagent/consumable')) and (flavour:=taste(path,fields,literal)):
             row['taste']=flavour;row['sources'].append(flavour['source'])
         if path.startswith('/obj/item/reagent_containers/food/'):
-            if path.startswith('/obj/item/reagent_containers/food/snacks') and (size:=meal_size(fields,objects,constants,macros)):
-                row['portion']=size;row['sources'].append(size['source'])
+            held=contents(path,objects,constants,macros,made_from,sliced_from) if path.startswith('/obj/item/reagent_containers/food/snacks') else None
+            if held is not None:
+                row['portion']=meal_size(path,held,objects,constants,macros);row['sources'].append(row['portion']['source'])
+                if (flavour:=taste_message(held,objects,constants,macros,literal)):
+                    row['taste']={'label':flavour,'source':fields.get('tastes',fields.get('list_reagents',fields['_definition']))['source'],'conditions':TASTE_NOTE}
             effects=[(f,fields[f]) for f in ('eat_effect','extra_eat_effect') if fields.get(f,{}).get('expression','').startswith('/datum/status_effect/')]
             labels=[eat_effect(f['expression'],objects,constants,literal) for _,f in effects]
             if any(labels):
