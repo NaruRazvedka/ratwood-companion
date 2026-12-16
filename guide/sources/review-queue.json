@@ -3,15 +3,35 @@
   "guide/tools/guides-content.cjs": {
    "reviewedAt": "542bc966877c467c2f3ffa59a4278afb7c0577bc",
    "files": [
+    "code/game/objects/items/rogueitems/coins.dm",
+    "code/modules/farming/seeds.dm",
     "code/modules/farming/soil.dm",
     "code/modules/farming/tools.dm",
-    "code/modules/roguetown/roguecrafting/crafting/weapons_tools.dm"
+    "code/modules/roguetown/roguecrafting/alchemy/alch_grind_recipes.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/ingredients.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/mortarpestle.dm",
+    "code/modules/roguetown/roguecrafting/crafting/clothes.dm",
+    "code/modules/roguetown/roguecrafting/crafting/weapons_tools.dm",
+    "code/modules/roguetown/roguecrafting/sewing.dm",
+    "code/modules/roguetown/roguecrafting/statues.dm",
+    "code/modules/roguetown/roguecrafting/structure.dm",
+    "code/modules/roguetown/roguecrafting/turfs.dm",
+    "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm",
+    "code/modules/roguetown/roguejobs/alchemist/herb_seeds.dm",
+    "code/modules/spells/spell_types/wizard/magic_aspect.dm",
+    "modular/Neu_Food/code/NeuFood.dm",
+    "modular/Neu_Food/code/cookware/pan.dm",
+    "modular/Neu_Food/code/cookware/pot.dm"
    ]
   },
   "guide/tools/handler-content.cjs": {
    "reviewedAt": "542bc966877c467c2f3ffa59a4278afb7c0577bc",
    "files": [
-    "code/modules/farming/soil.dm"
+    "code/game/objects/lighting/rogue_fires.dm",
+    "code/modules/farming/produce.dm",
+    "code/modules/farming/soil.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/mortarpestle.dm",
+    "code/modules/roguetown/roguejobs/cook/tools/grinding.dm"
    ]
   },
   "guide/tools/characters-content.cjs": {
@@ -20,6 +40,7 @@
     "code/__DEFINES/traits.dm",
     "code/datums/character_flaw/_character_flaw.dm",
     "code/datums/character_flaw/weak_heart.dm",
+    "code/modules/jobs/jobs.dm",
     "modular_azurepeak/quirks/quirks.dm"
    ]
   },
@@ -28,9 +49,22 @@
    "files": [
     "code/modules/farming/irrigation.dm",
     "code/modules/farming/plough.dm",
+    "code/modules/farming/produce.dm",
+    "code/modules/farming/seeds.dm",
     "code/modules/farming/soil.dm",
     "code/modules/farming/tools.dm",
-    "code/modules/farming/watering_hole.dm"
+    "code/modules/farming/watering_hole.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/alch_grind_recipes.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/ingredients.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/mortarpestle.dm"
+   ]
+  },
+  "guide/tools/special-items-content.cjs": {
+   "reviewedAt": "03c31bd2c35293070601ae32dfa655350c20adbc",
+   "files": [
+    "code/datums/components/armour_filtering.dm",
+    "code/modules/antagonists/roguetown/villain/dreamwalker.dm",
+    "code/modules/clothing/rogueclothes/mask.dm"
    ]
   }
  }

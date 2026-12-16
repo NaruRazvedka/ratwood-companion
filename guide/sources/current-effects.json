@@ -702,6 +702,45 @@
     "source": "code/modules/reagents/chemistry/reagents/drink_reagents.dm#L14"
    }
   },
+  "/datum/reagent/consumable/brew/baothatea": {
+   "on_mob_life": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "poison",
+      "amount": 1.0,
+      "cond": true
+     },
+     {
+      "kind": "poison",
+      "amount": 2.5,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/tea_reagents.dm#L237"
+   }
+  },
+  "/datum/reagent/consumable/brew/gerevine": {
+   "on_mob_life": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "poison",
+      "amount": -1.0,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/tea_reagents.dm#L90"
+   }
+  },
   "/datum/reagent/consumable/caffeine": {
    "on_mob_life": {
     "status": [
@@ -720,7 +759,39 @@
     ],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L63"
+    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L69"
+   }
+  },
+  "/datum/reagent/consumable/caffeine/coffee/milk": {
+   "on_mob_life": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "burns",
+      "amount": -0.1,
+      "cond": true
+     },
+     {
+      "kind": "bruises and cuts",
+      "amount": -0.3,
+      "cond": true
+     },
+     {
+      "kind": "burns",
+      "amount": -0.3,
+      "cond": true
+     },
+     {
+      "kind": "suffocation",
+      "amount": -0.15,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/mixed_drinks.dm#L270"
    }
   },
   "/datum/reagent/consumable/caffeine/coffee_spiced": {
@@ -752,7 +823,55 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L122"
+    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L128"
+   }
+  },
+  "/datum/reagent/consumable/caffeine/schorle": {
+   "on_mob_life": {
+    "status": [],
+    "traits": [],
+    "damage": [],
+    "energy": [
+     {
+      "amount": 5.0,
+      "cond": true
+     }
+    ],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/tea_reagents.dm#L104"
+   }
+  },
+  "/datum/reagent/consumable/caffeine/tea/milk": {
+   "on_mob_life": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "burns",
+      "amount": -0.1,
+      "cond": true
+     },
+     {
+      "kind": "bruises and cuts",
+      "amount": -0.3,
+      "cond": true
+     },
+     {
+      "kind": "burns",
+      "amount": -0.3,
+      "cond": true
+     },
+     {
+      "kind": "suffocation",
+      "amount": -0.15,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/mixed_drinks.dm#L318"
    }
   },
   "/datum/reagent/consumable/caffeine/tea_spiced": {
@@ -784,7 +903,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L156"
+    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L162"
    }
   },
   "/datum/reagent/consumable/chocolate": {
@@ -821,7 +940,7 @@
     ],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L223"
+    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L229"
    }
   },
   "/datum/reagent/consumable/ethanol": {
@@ -849,6 +968,65 @@
     "stamina": [],
     "stats": [],
     "source": "code/modules/reagents/chemistry/reagents/alcohol_reagents.dm#L38"
+   }
+  },
+  "/datum/reagent/consumable/ethanol/cider/ambrosia": {
+   "on_mob_life": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "bruises and cuts",
+      "amount": -5.0,
+      "cond": true
+     },
+     {
+      "kind": "burns",
+      "amount": -5.0,
+      "cond": true
+     },
+     {
+      "kind": "suffocation",
+      "amount": -5.0,
+      "cond": true
+     },
+     {
+      "kind": "cell damage",
+      "amount": -5.0,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/brews.dm#L87"
+   }
+  },
+  "/datum/reagent/consumable/ethanol/fyreball": {
+   "on_mob_life": {
+    "status": [
+     {
+      "type": "/datum/status_effect/buff/fyreball",
+      "cond": false
+     }
+    ],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "poison",
+      "amount": 0.2,
+      "cond": true
+     },
+     {
+      "kind": "burns",
+      "amount": 1.0,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/brews.dm#L21"
    }
   },
   "/datum/reagent/consumable/ethanol/luxwine": {
@@ -921,6 +1099,72 @@
     "source": "code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L543"
    }
   },
+  "/datum/reagent/consumable/ethanol/spicedwine": {
+   "on_mob_life": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "bruises and cuts",
+      "amount": -0.2,
+      "cond": true
+     },
+     {
+      "kind": "burns",
+      "amount": -0.2,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/brews.dm#L48"
+   }
+  },
+  "/datum/reagent/consumable/ethanol/spicedwine/aged": {
+   "on_mob_life": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "bruises and cuts",
+      "amount": -0.4,
+      "cond": true
+     },
+     {
+      "kind": "burns",
+      "amount": -0.4,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/brews.dm#L61"
+   }
+  },
+  "/datum/reagent/consumable/ethanol/spicedwine/delectable": {
+   "on_mob_life": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "bruises and cuts",
+      "amount": -0.7,
+      "cond": true
+     },
+     {
+      "kind": "burns",
+      "amount": -0.7,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/brews.dm#L74"
+   }
+  },
   "/datum/reagent/consumable/golden_calendula_tea": {
    "on_mob_life": {
     "status": [],
@@ -955,7 +1199,7 @@
     ],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L200"
+    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L206"
    }
   },
   "/datum/reagent/consumable/honey": {
@@ -1003,7 +1247,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L181"
+    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L187"
    },
    "overdose_process": {
     "status": [],
@@ -1018,7 +1262,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L186"
+    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L192"
    }
   },
   "/datum/reagent/consumable/soothing_valerian_tea": {
@@ -1034,7 +1278,7 @@
     ],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L269"
+    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L275"
    }
   },
   "/datum/reagent/consumable/soup": {
@@ -1073,7 +1317,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/stew.dm#L845"
+    "source": "modular/Neu_Food/code/drinks/stew.dm#L800"
    }
   },
   "/datum/reagent/consumable/soup/porridge/thickpoisonfrostedpudding": {
@@ -1095,7 +1339,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/stew.dm#L855"
+    "source": "modular/Neu_Food/code/drinks/stew.dm#L810"
    }
   },
   "/datum/reagent/consumable/soup/purebutter": {
@@ -1117,7 +1361,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/stew.dm#L875"
+    "source": "modular/Neu_Food/code/drinks/stew.dm#L830"
    }
   },
   "/datum/reagent/consumable/soup/stew/bakedchicken": {
@@ -1154,7 +1398,7 @@
     ],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/stew.dm#L901"
+    "source": "modular/Neu_Food/code/drinks/stew.dm#L856"
    }
   },
   "/datum/reagent/consumable/soup/stew/bakedthickchicken": {
@@ -1191,7 +1435,7 @@
     ],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/stew.dm#L931"
+    "source": "modular/Neu_Food/code/drinks/stew.dm#L886"
    }
   },
   "/datum/reagent/consumable/soup/stew/berry_poisoned": {
@@ -1213,7 +1457,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/stew.dm#L835"
+    "source": "modular/Neu_Food/code/drinks/stew.dm#L790"
    }
   },
   "/datum/reagent/consumable/soup/stew/chicken": {
@@ -1250,7 +1494,7 @@
     ],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/stew.dm#L886"
+    "source": "modular/Neu_Food/code/drinks/stew.dm#L841"
    }
   },
   "/datum/reagent/consumable/soup/stew/lavishchicken": {
@@ -1287,7 +1531,7 @@
     ],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/stew.dm#L976"
+    "source": "modular/Neu_Food/code/drinks/stew.dm#L931"
    }
   },
   "/datum/reagent/consumable/soup/stew/pepperchicken": {
@@ -1324,7 +1568,7 @@
     ],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/stew.dm#L961"
+    "source": "modular/Neu_Food/code/drinks/stew.dm#L916"
    }
   },
   "/datum/reagent/consumable/soup/stew/slop": {
@@ -1346,7 +1590,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/stew.dm#L865"
+    "source": "modular/Neu_Food/code/drinks/stew.dm#L820"
    }
   },
   "/datum/reagent/consumable/soup/stew/thickchicken": {
@@ -1383,7 +1627,7 @@
     ],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/stew.dm#L916"
+    "source": "modular/Neu_Food/code/drinks/stew.dm#L871"
    }
   },
   "/datum/reagent/consumable/soup/stew/veggiethickchicken": {
@@ -1420,7 +1664,7 @@
     ],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/stew.dm#L946"
+    "source": "modular/Neu_Food/code/drinks/stew.dm#L901"
    }
   },
   "/datum/reagent/consumable/spiced_chocolate": {
@@ -1457,7 +1701,173 @@
     ],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L246"
+    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L252"
+   }
+  },
+  "/datum/reagent/consumable/tea/badidea": {
+   "on_mob_life": {
+    "status": [
+     {
+      "type": "/datum/status_effect/debuff/rotfood",
+      "cond": true
+     }
+    ],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "poison",
+      "amount": 0.5,
+      "cond": true
+     },
+     {
+      "kind": "poison",
+      "amount": 3.0,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/tea_reagents.dm#L393"
+   }
+  },
+  "/datum/reagent/consumable/tea/compot": {
+   "on_mob_life": {
+    "status": [
+     {
+      "type": "/datum/status_effect/buff/sweet",
+      "cond": false
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/tea_reagents.dm#L459"
+   }
+  },
+  "/datum/reagent/consumable/tea/fourtwenty": {
+   "on_mob_life": {
+    "status": [
+     {
+      "type": "/datum/status_effect/buff/weed",
+      "cond": true
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/tea_reagents.dm#L418"
+   }
+  },
+  "/datum/reagent/consumable/tea/manabloom": {
+   "on_mob_life": {
+    "status": [],
+    "traits": [],
+    "damage": [],
+    "energy": [
+     {
+      "amount": 3.0,
+      "cond": true
+     }
+    ],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/tea_reagents.dm#L435"
+   },
+   "overdose_process": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "poison",
+      "amount": 1.0,
+      "cond": false
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/tea_reagents.dm#L440"
+   }
+  },
+  "/datum/reagent/consumable/tea/sbiten": {
+   "on_mob_life": {
+    "status": [
+     {
+      "type": "/datum/status_effect/buff/sweet",
+      "cond": false
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/tea_reagents.dm#L477"
+   }
+  },
+  "/datum/reagent/consumable/tea/taraxamint": {
+   "on_mob_life": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "burns",
+      "amount": -0.75,
+      "cond": true
+     },
+     {
+      "kind": "poison",
+      "amount": -1.0,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/tea_reagents.dm#L350"
+   }
+  },
+  "/datum/reagent/consumable/tea/utricasalvia": {
+   "on_mob_life": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "bruises and cuts",
+      "amount": -1.0,
+      "cond": true
+     },
+     {
+      "kind": "burns",
+      "amount": -1.0,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/tea_reagents.dm#L372"
+   }
+  },
+  "/datum/reagent/consumable/virgin_drink/abyssors_rest": {
+   "on_mob_metabolize": {
+    "status": [
+     {
+      "type": "/datum/status_effect/debuff/knockout",
+      "cond": false
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/mixed_drinks.dm#L130"
    }
   },
   "/datum/reagent/deaditerot": {
@@ -2566,6 +2976,38 @@
     "source": "code/modules/reagents/chemistry/reagents/medicine_reagents.dm#L66"
    }
   },
+  "/datum/reagent/medicine/zarum": {
+   "on_mob_life": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "bruises and cuts",
+      "amount": -1.5,
+      "cond": true
+     },
+     {
+      "kind": "burns",
+      "amount": -1.5,
+      "cond": true
+     },
+     {
+      "kind": "suffocation",
+      "amount": -1.25,
+      "cond": true
+     },
+     {
+      "kind": "cell damage",
+      "amount": -1.5,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/brews.dm#L127"
+   }
+  },
   "/datum/reagent/moondust": {
    "overdose_process": {
     "status": [],
@@ -2724,6 +3166,33 @@
     "stamina": [],
     "stats": [],
     "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L1212"
+   }
+  },
+  "/datum/reagent/poison/drowsbane": {
+   "on_mob_life": {
+    "status": [],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "poison",
+      "amount": 1.0,
+      "cond": true
+     },
+     {
+      "kind": "suffocation",
+      "amount": 4.0,
+      "cond": true
+     },
+     {
+      "kind": "suffocation",
+      "amount": 1.5,
+      "cond": true
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "modular/Neu_Food/code/expansion/interactions.dm#L371"
    }
   },
   "/datum/reagent/rogueacid": {
@@ -3563,7 +4032,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L36"
+    "source": "modular/Neu_Food/code/drinks/drinks_reagents.dm#L42"
    }
   },
   "/datum/reagent/water/salty": {
@@ -4492,7 +4961,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/game/objects/structures/roguetown/sanctified_tree.dm#L885"
+    "source": "code/game/objects/structures/roguetown/sanctified_tree.dm#L901"
    }
   },
   "/datum/status_effect/buff/dragonhide": {
@@ -6018,7 +6487,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/church/priest.dm#L681"
+    "source": "code/modules/jobs/job_types/roguetown/church/priest.dm#L683"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/cure_rot": {
@@ -7250,7 +7719,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/spell.dm#L1004"
+    "source": "code/modules/spells/spell.dm#L1012"
    }
   },
   "/obj/effect/proc_holder/spell/self/bloodlet": {
@@ -7653,7 +8122,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/game/objects/items/rogueitems/inquisitionrelics.dm#L1139"
+    "source": "code/game/objects/items/rogueitems/inquisitionrelics.dm#L1141"
    }
   },
   "/obj/item/clothing/head/peaceflower": {
@@ -7721,7 +8190,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1366"
+    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1360"
    }
   },
   "/obj/item/clothing/head/roguetown/helmet/heavy/jar": {
@@ -7737,7 +8206,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1595"
+    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1577"
    }
   },
   "/obj/item/clothing/head/roguetown/helmet/heavy/mimic": {
@@ -7759,7 +8228,7 @@
       "cond": false
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1561"
+    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1543"
    }
   },
   "/obj/item/clothing/head/roguetown/helmet/heavy/pestran": {
@@ -7791,7 +8260,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1104"
+    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1098"
    }
   },
   "/obj/item/clothing/head/roguetown/wizhat/gen/wise": {
@@ -7833,7 +8302,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/mask.dm#L479"
+    "source": "code/modules/clothing/rogueclothes/mask.dm#L477"
    }
   },
   "/obj/item/clothing/mask/rogue/facemask/steel/confessor/lensed": {
@@ -7849,7 +8318,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/mask.dm#L281"
+    "source": "code/modules/clothing/rogueclothes/mask.dm#L279"
    }
   },
   "/obj/item/clothing/mask/rogue/lordmask/naledi": {
@@ -7865,7 +8334,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/mask.dm#L676"
+    "source": "code/modules/clothing/rogueclothes/mask.dm#L670"
    }
   },
   "/obj/item/clothing/mask/rogue/physician": {
@@ -7881,7 +8350,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/mask.dm#L604"
+    "source": "code/modules/clothing/rogueclothes/mask.dm#L600"
    }
   },
   "/obj/item/clothing/mask/rogue/spectacles/goggles": {
@@ -7897,7 +8366,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/mask.dm#L166"
+    "source": "code/modules/clothing/rogueclothes/mask.dm#L164"
    }
   },
   "/obj/item/clothing/mask/rogue/spectacles/golden": {
@@ -7917,7 +8386,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/mask.dm#L116"
+    "source": "code/modules/clothing/rogueclothes/mask.dm#L117"
    }
   },
   "/obj/item/clothing/mask/rogue/spectacles/inq": {
@@ -7974,7 +8443,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L1196"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L1158"
    }
   },
   "/obj/item/clothing/neck/roguetown/dragon_scale": {
@@ -8008,7 +8477,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L1264"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L1226"
    }
   },
   "/obj/item/clothing/neck/roguetown/luckcharm": {
@@ -8025,7 +8494,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L1046"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L1008"
    }
   },
   "/obj/item/clothing/neck/roguetown/psicross/inhumen/matthios/gilded": {
@@ -8078,7 +8547,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L1086"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L1048"
    }
   },
   "/obj/item/clothing/neck/roguetown/psicross/silver": {
@@ -8094,7 +8563,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L780"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L742"
    }
   },
   "/obj/item/clothing/neck/roguetown/psicross/weeping": {
@@ -8142,7 +8611,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L1128"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L1090"
    }
   },
   "/obj/item/clothing/ring/dragon_ring": {
@@ -8403,7 +8872,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L779"
+    "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L771"
    }
   },
   "/obj/item/clothing/suit/roguetown/armor/plate/scale/inqcoat/armored": {
@@ -8419,7 +8888,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L731"
+    "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L723"
    }
   },
   "/obj/item/clothing/suit/roguetown/shirt/robe/monk/holy": {
@@ -8844,6 +9313,7 @@
   "/obj/item/reagent_containers/food/snacks/grown/apple/gold": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/bakersroot": "/datum/reagent/toxin/bad_food",
   "/obj/item/reagent_containers/food/snacks/grown/bakersroot/clean": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/grown/beans": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/berries/rogue": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/berries/rogue/poison": "/datum/reagent/berrypoison",
   "/obj/item/reagent_containers/food/snacks/grown/cabbage/rogue": "/datum/reagent/consumable/nutriment",
@@ -8856,11 +9326,17 @@
   "/obj/item/reagent_containers/food/snacks/grown/fruit/blackberry_sugared": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/fruit/tangerine_sugared": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/garlick/rogue": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/grown/lentils": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/grown/maize": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/grown/mushroom": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/grown/mushroom/capillus": "/datum/reagent/berrypoison",
+  "/obj/item/reagent_containers/food/snacks/grown/mushroom/drowsbane": "/datum/reagent/poison/drowsbane",
   "/obj/item/reagent_containers/food/snacks/grown/nut": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/nut_sugared": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/onion/rogue": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/potato/rogue": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/rice": "/datum/reagent/floure",
+  "/obj/item/reagent_containers/food/snacks/grown/rogue/blend": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/rogue/chocolate_spiced": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/rogue/fyritius": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/rogue/fyritius/bloodied": "/datum/reagent/consumable/nutriment",
@@ -8879,12 +9355,17 @@
   "/obj/item/reagent_containers/food/snacks/grown/sugarcane": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/sugarshape": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/sunflower": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/grown/tar_brick": "/datum/reagent/drug/nicotine",
+  "/obj/item/reagent_containers/food/snacks/grown/tar_slice": "/datum/reagent/drug/nicotine",
   "/obj/item/reagent_containers/food/snacks/grown/tea": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/grown/vegetable/turnip": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/jamtallow": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/jamtallowslice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/marmalade": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/marmaladeslice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/mix_sbiten": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/mix_taraxamint": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/mix_utricasalvia": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/organ": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/organ/heart": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/pepper": "/datum/reagent/consumable/blackpepper",
@@ -8917,8 +9398,13 @@
   "/obj/item/reagent_containers/food/snacks/rogue/breadslice/toast/buttered": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/breadslice/toast/jamtallowed_slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/breadslice/toast/marmaladed_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/bulgur": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/bulgur/carrot": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/bulgur/meal": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/bulgur/onion": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/bun": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/bun_grenz": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/bun_grenz_cocaumole": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/bun_jamtallow": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/bun_marmalade": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/bun_raston": "/datum/reagent/consumable/nutriment",
@@ -8932,14 +9418,28 @@
   "/obj/item/reagent_containers/food/snacks/rogue/ccake": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/ccakeslice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/ccakeuncooked": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/challah": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/challah_slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/cheddar": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/cheddarslice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/cheddarwedge": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/cheese": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/cheesebun": "/datum/reagent/consumable/nutriment",
-  "/obj/item/reagent_containers/food/snacks/rogue/chocolatebiscuit": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/chip": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/chip_cocaumole": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/chip_drowsbane": "/datum/reagent/poison/drowsbane",
+  "/obj/item/reagent_containers/food/snacks/rogue/chippile": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/chippile/cocaumole": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/chippile/drowsbane": "/datum/reagent/poison/drowsbane",
+  "/obj/item/reagent_containers/food/snacks/rogue/choco_bun": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/choco_bun_raw": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/choco_butterdough_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/choco_pastry": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/chocolate_carp": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/chocolatebookbread": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/chocolatebookbread_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/cocaumole": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/cocaumole/slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/cookie": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/cookiec": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/cookied": "/datum/reagent/consumable/nutriment",
@@ -8948,19 +9448,64 @@
   "/obj/item/reagent_containers/food/snacks/rogue/cookieslicec": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/cookiesliced": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/cookieslicer": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/corn_ball_cooked": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/cornbread": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/cornbread_honey": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/cornbread_honey_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/cornbread_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/corncake": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/corncake_lemon": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/corncake_lemon_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/corncake_lime": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/corncake_lime_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/corncake_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread_guac": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread_guac_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread_salsa": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread_salsa_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread_slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/crabcake": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/crackerscooked": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/crimsoncake": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/crimsoncake_cooked": "/datum/reagent/consumable/ethanol/plum_wine",
+  "/obj/item/reagent_containers/food/snacks/rogue/crimsoncake_ready": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/crimsoncake_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/decabun": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/decabun_jamtallowed": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/decabun_marmaladed": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/dendorsalmon": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/dot_tart/goldapple": "/datum/reagent/medicine/stronghealth",
+  "/obj/item/reagent_containers/food/snacks/rogue/dressed_etruscalad": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/drowsbanejam": "/datum/reagent/poison/drowsbane",
+  "/obj/item/reagent_containers/food/snacks/rogue/drowsbanejam/slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/durum_beans_mince": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/durum_bulgur": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/durum_cheese_beans": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/durum_mince_cabbage": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/durum_poultry_bulgur": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/estrella": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/etruscalad": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/filetmeal": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/fishtomatoplate": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/fishtomatoplate_slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/foodbase/cheesebun_raw": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/foodbase/crossbun_raw": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/foodbase/fritter_raw": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/foodbase/handpieraw/mushroom": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/foodbase/handpieraw/poison": "/datum/reagent/berrypoison",
+  "/obj/item/reagent_containers/food/snacks/rogue/foodbase/huskbunbase": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/foodbase/huskbunraw": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/foodbase/pumpkinloaf_raw": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/foodbase/saigaita": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw_choco": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw_plum": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw_tangerine": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tartcrust": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tartdough_goldapple": "/datum/reagent/medicine/stronghealth",
   "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tomatoplate_raw_poisontruffles": "/datum/reagent/berrypoison",
+  "/obj/item/reagent_containers/food/snacks/rogue/foodbase/xylixbun_raw": "/datum/reagent/poison/drowsbane",
   "/obj/item/reagent_containers/food/snacks/rogue/friedegg": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/friedegg/bacon": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/friedegg/hammerhold": "/datum/reagent/consumable/nutriment",
@@ -8968,31 +9513,65 @@
   "/obj/item/reagent_containers/food/snacks/rogue/friedegg/sausagebacon": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/friedegg/tiberian": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/friedegg/two": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/fritter": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/frostedcake": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/frostedcakeslice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/frostedcakeuncooked": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/frosting": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/fruit/apple_sliced": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/fruit/apple_sliced/gold": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/fruit/avocado_half": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/fruit/cured_ollie": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/fruit/dragonfruit_half": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/fruit/mango_half": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/fruit/mangosteen_opened": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/fruit/pineapple_slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/fruit/pumpkin_sliced": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/frybirdbucket": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/frybirdtato": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/frybread": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/fryfish": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/fryfish/lobster/meal": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/frysteak_drowsbane": "/datum/reagent/poison/drowsbane",
   "/obj/item/reagent_containers/food/snacks/rogue/garlickbass": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/griddle": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/apple": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/berry": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/lemon": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/poisonberry": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/griddlewiener": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/grilledcorn": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/hcake": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/hcakeslice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/hcakeuncooked": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/herbbird": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/herbsteak": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/honey": "/datum/reagent/consumable/honey",
   "/obj/item/reagent_containers/food/snacks/rogue/honey/ambrosia": "/datum/reagent/consumable/honey",
   "/obj/item/reagent_containers/food/snacks/rogue/honey/healing": "/datum/reagent/consumable/honey",
   "/obj/item/reagent_containers/food/snacks/rogue/honey/luminescent": "/datum/reagent/consumable/honey",
   "/obj/item/reagent_containers/food/snacks/rogue/honey/toxic": "/datum/reagent/consumable/honey",
   "/obj/item/reagent_containers/food/snacks/rogue/honey/wild": "/datum/reagent/consumable/honey",
+  "/obj/item/reagent_containers/food/snacks/rogue/huskbun": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/jackberrybookbread": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/jackberrybookbread_slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/jelliedeel": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/jellycake_apple": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/jellycake_base": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/jellycake_lime": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/jellycake_pear": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/jellycake_plum": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/jellycake_tangerine": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_apple": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_base": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_lime": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_pear": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_plum": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_tangerine": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/lasagna": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/lasagna_pesto": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/lasagna_redwhite": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/lasagna_white": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/lemonbookbread": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/lemonbookbread_slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/lemoncake": "/datum/reagent/consumable/nutriment",
@@ -9002,6 +9581,7 @@
   "/obj/item/reagent_containers/food/snacks/rogue/limecakeslice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/manacake": "/datum/reagent/medicine/manapot",
   "/obj/item/reagent_containers/food/snacks/rogue/manacakeslice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/markook": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/meat": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/meat/brothbrique": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/meat/brothbrique/slice": "/datum/reagent/consumable/nutriment",
@@ -9023,9 +9603,20 @@
   "/obj/item/reagent_containers/food/snacks/rogue/meattomatoplate_slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/menthacake": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/menthacakeslice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/mett": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/mett/slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/milkclam": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/muffin": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/muffin/cheese/baked": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/mujadara": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/mujadara_meal": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/noodles": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/omelette": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/omelette_meat": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/omelette_meat_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/omelette_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/omelette_veggie": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/omelette_veggie_slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/onionplaice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/onionsteak": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/oniontomatoplate": "/datum/reagent/consumable/nutriment",
@@ -9040,15 +9631,18 @@
   "/obj/item/reagent_containers/food/snacks/rogue/pepperfish": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/pepperlobsta": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/peppersteak": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/pesto": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/pestranstick": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/apple": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/berry": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/borowiki": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/crab": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/poison": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/pot": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/pumpkin": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/pieslice": "/datum/reagent/consumable/nutriment",
-  "/obj/item/reagent_containers/food/snacks/rogue/plumbiscuit": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/plaicepepper": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/plumbookbread": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/plumbookbread_slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/poisonberrybookbread": "/datum/reagent/consumable/nutriment",
@@ -9085,8 +9679,14 @@
   "/obj/item/reagent_containers/food/snacks/rogue/raspberrybookbread_slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/raspberrycake": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/raspberrycakeslice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/raw_pie/borowiki": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/raw_tart": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/rbread_half": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/rbreaduncooked": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/rib": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/rib/honey": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/ribrack": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/ribrack/honey": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/ricebeef": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/ricebeefcar": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/ricebird": "/datum/reagent/consumable/nutriment",
@@ -9101,25 +9701,56 @@
   "/obj/item/reagent_containers/food/snacks/rogue/ricewet": "/datum/reagent/floure",
   "/obj/item/reagent_containers/food/snacks/rogue/rocknutcake": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/rocknutcakeslice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/royal_etruscalad": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/royal_truffle": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/saigaita_cooked": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/salad": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/saltfish": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/saltseeds": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/sandwich": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/sandwich/bacon": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/sandwich/egg": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/sandwich/salo": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/sausage_cocaumole": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/scone": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/scone_choco": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/scone_plum": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/scone_tangerine": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/sheetnoodles": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/smoked_ham": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/smoked_ham_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/smokefish": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/solyanka_fixings": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/spaghetti": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/spaghetti_pesto": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/steakcarrotonion": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/strawberrycake": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/strawberrycakeslice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/strudel": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/strudelslice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/stuffedegg/cooked": "/datum/reagent/consumable/nutriment",
-  "/obj/item/reagent_containers/food/snacks/rogue/tangerinebiscuit": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/sunnyonion": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/sunnypepper": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/sunnypotato": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/tamtocake": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/tamtocake_cooked": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/tamtocake_ready": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/tamtocake_slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/tangerinebookbread": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/tangerinebookbread_slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/tangerinecake": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/tangerinecakeslice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/tartslice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/timesoldier/ferenchow": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/toastcrumbs": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/tomatoplate": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/tomatoplate_slice": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/tostada": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat/chicken": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat/egg": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat/fish": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/toxicshrooms": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/trailmix": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/truffles": "/datum/reagent/consumable/nutriment",
@@ -9127,10 +9758,16 @@
   "/obj/item/reagent_containers/food/snacks/rogue/truffletomatoplate_slice": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/veg/cucumber_sliced": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/veg/garlick_clove": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/waddle_dried": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/wienercabbage": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/wieneronions": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/wienerpotato": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/rogue/wienerpotatonions": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/xylixbun": "/datum/reagent/poison/drowsbane",
+  "/obj/item/reagent_containers/food/snacks/rogue/zbun": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/zbun_jamtallow": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/zbun_marmalade": "/datum/reagent/consumable/nutriment",
+  "/obj/item/reagent_containers/food/snacks/rogue/zbun_zyn": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/squiresdelight": "/datum/reagent/consumable/nutriment",
   "/obj/item/reagent_containers/food/snacks/sugar": "/datum/reagent/consumable/sugar",
   "/obj/item/reagent_containers/food/snacks/sugarstatue": "/datum/reagent/consumable/nutriment",
@@ -9220,7 +9857,9 @@
   "/obj/item/reagent_containers/glass/cup/golden/poison": "/datum/reagent/toxin/killersice",
   "/obj/item/reagent_containers/lux": "/datum/reagent/vitae",
   "/obj/item/reagent_containers/powder/coarse_salt": "/datum/reagent/floure",
+  "/obj/item/reagent_containers/powder/cornmeal": "/datum/reagent/floure",
   "/obj/item/reagent_containers/powder/flour": "/datum/reagent/floure",
+  "/obj/item/reagent_containers/powder/herbs": "/datum/reagent/ash",
   "/obj/item/reagent_containers/powder/herozium": "/datum/reagent/herozium",
   "/obj/item/reagent_containers/powder/mana": "/datum/reagent/medicine/manapot",
   "/obj/item/reagent_containers/powder/mineral": "/datum/reagent/floure",
@@ -9484,6 +10123,47 @@
    "duration": "BLOODHEAL_DUR_DEFAULT",
    "source": "code/datums/status_effects/rogue/roguebuff.dm#L962"
   },
+  "/datum/status_effect/buff/brew": {
+   "stats": {},
+   "duration": "10 MINUTES",
+   "source": "modular/Neu_Food/code/expansion/brew_effects.dm#L23"
+  },
+  "/datum/status_effect/buff/brew/constitution": {
+   "stats": {
+    "CON": 1
+   },
+   "duration": "10 MINUTES",
+   "source": "modular/Neu_Food/code/expansion/brew_effects.dm#L60"
+  },
+  "/datum/status_effect/buff/brew/intelligence": {
+   "stats": {
+    "INT": 1
+   },
+   "duration": "10 MINUTES",
+   "source": "modular/Neu_Food/code/expansion/brew_effects.dm#L70"
+  },
+  "/datum/status_effect/buff/brew/perception": {
+   "stats": {
+    "PER": 1
+   },
+   "duration": "10 MINUTES",
+   "source": "modular/Neu_Food/code/expansion/brew_effects.dm#L55"
+  },
+  "/datum/status_effect/buff/brew/ravox_calm": {
+   "stats": {
+    "SPD": 1,
+    "CON": 1
+   },
+   "duration": "10 MINUTES",
+   "source": "modular/Neu_Food/code/expansion/brew_effects.dm#L50"
+  },
+  "/datum/status_effect/buff/brew/willpower": {
+   "stats": {
+    "WIL": 1
+   },
+   "duration": "10 MINUTES",
+   "source": "modular/Neu_Food/code/expansion/brew_effects.dm#L65"
+  },
   "/datum/status_effect/buff/call_to_arms": {
    "stats": {
     "STR": 1,
@@ -9609,12 +10289,12 @@
   "/datum/status_effect/buff/dendor_vigil": {
    "stats": {},
    "duration": "30 MINUTES",
-   "source": "code/game/objects/structures/roguetown/sanctified_tree.dm#L876"
+   "source": "code/game/objects/structures/roguetown/sanctified_tree.dm#L892"
   },
   "/datum/status_effect/buff/dendor_vigil/dendorite": {
    "stats": {},
    "duration": "30 MINUTES",
-   "source": "code/game/objects/structures/roguetown/sanctified_tree.dm#L882"
+   "source": "code/game/objects/structures/roguetown/sanctified_tree.dm#L898"
   },
   "/datum/status_effect/buff/divine_rebirth_healing": {
    "stats": {},
@@ -9775,6 +10455,13 @@
    "stats": {},
    "duration": "6 SECONDS",
    "source": "code/modules/spells/spell_types/wizard/spells_status_effects.dm#L24"
+  },
+  "/datum/status_effect/buff/fyreball": {
+   "stats": {
+    "WIL": 1
+   },
+   "duration": "2 MINUTES",
+   "source": "modular/Neu_Food/code/expansion/brew_effects.dm#L39"
   },
   "/datum/status_effect/buff/gate_phalanx": {
    "stats": {},
@@ -10985,6 +11672,13 @@
    "duration": "-1",
    "source": "modular_azurepeak/code/modules/spells/pantheon/inhumen/baotha.dm#L600"
   },
+  "/datum/status_effect/debuff/baothaforget": {
+   "stats": {
+    "INT": -5
+   },
+   "duration": "3 MINUTES",
+   "source": "modular/Neu_Food/code/expansion/brew_effects.dm#L94"
+  },
   "/datum/status_effect/debuff/bardic_malaise": {
    "stats": {},
    "duration": "RHYTHM_MALAISE_DURATION",
@@ -11708,7 +12402,7 @@
   "/datum/status_effect/debuff/sanctified_tree_slow": {
    "stats": {},
    "duration": "8 SECONDS",
-   "source": "code/game/objects/structures/roguetown/sanctified_tree.dm#L1388"
+   "source": "code/game/objects/structures/roguetown/sanctified_tree.dm#L1404"
   },
   "/datum/status_effect/debuff/scorched1": {
    "stats": {},
@@ -11797,7 +12491,7 @@
   "/datum/status_effect/debuff/soulbind_broken": {
    "stats": {},
    "duration": "-1",
-   "source": "code/game/objects/structures/roguetown/sanctified_tree.dm#L1112"
+   "source": "code/game/objects/structures/roguetown/sanctified_tree.dm#L1128"
   },
   "/datum/status_effect/debuff/specialcd": {
    "stats": {},

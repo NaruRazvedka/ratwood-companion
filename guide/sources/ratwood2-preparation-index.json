@@ -824,6 +824,10 @@
     "file": "sources/ratwood-current/code/__DEFINES/unit_tests.dm"
   },
   {
+    "path": "code/__DEFINES/usurpation.dm",
+    "file": "sources/ratwood-current/code/__DEFINES/usurpation.dm"
+  },
+  {
     "path": "code/__DEFINES/vampires.dm",
     "file": "sources/ratwood-current/code/__DEFINES/vampires.dm"
   },
@@ -1742,6 +1746,10 @@
   {
     "path": "code/game/objects/items/rogueitems/perfume.dm",
     "file": "sources/ratwood-current/code/game/objects/items/rogueitems/perfume.dm"
+  },
+  {
+    "path": "code/game/objects/items/rogueitems/pillow.dm",
+    "file": "sources/ratwood-current/code/game/objects/items/rogueitems/pillow.dm"
   },
   {
     "path": "code/game/objects/items/rogueitems/repair_kits.dm",
@@ -7136,6 +7144,10 @@
     "file": "sources/ratwood-current/modular/Neu_Food/code/cooked/cooked_veggies.dm"
   },
   {
+    "path": "modular/Neu_Food/code/cookware/bakers_trough.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/cookware/bakers_trough.dm"
+  },
+  {
     "path": "modular/Neu_Food/code/cookware/bowl.dm",
     "file": "sources/ratwood-current/modular/Neu_Food/code/cookware/bowl.dm"
   },
@@ -7172,6 +7184,10 @@
     "file": "sources/ratwood-current/modular/Neu_Food/code/cookware/ration.dm"
   },
   {
+    "path": "modular/Neu_Food/code/cookware/smoker.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/cookware/smoker.dm"
+  },
+  {
     "path": "modular/Neu_Food/code/cookware/spoon.dm",
     "file": "sources/ratwood-current/modular/Neu_Food/code/cookware/spoon.dm"
   },
@@ -7186,6 +7202,102 @@
   {
     "path": "modular/Neu_Food/code/drinks/tea_coffee_drinks.dm",
     "file": "sources/ratwood-current/modular/Neu_Food/code/drinks/tea_coffee_drinks.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/baked.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/baked.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/brew_effects.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/brew_effects.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/brews.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/brews.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/cakes.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/cakes.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/corn.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/corn.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/interactions.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/interactions.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/maize_snacks.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/maize_snacks.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/meals.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/meals.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/meats.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/meats.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/mixed_drinks.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/mixed_drinks.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/pasta_durum.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/pasta_durum.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/pastry.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/pastry.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/plants.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/plants.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/produce_fruit_mushroom.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/produce_fruit_mushroom.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/produce_grain.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/produce_grain.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/recipes_crafting.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/recipes_crafting.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/recipes_food.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/recipes_food.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/recipes_stew.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/recipes_stew.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/smoked.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/smoked.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/smoking_results.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/smoking_results.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/spreads.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/spreads.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/tarts_pies.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/tarts_pies.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/tea_items.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/tea_items.dm"
+  },
+  {
+    "path": "modular/Neu_Food/code/expansion/tea_reagents.dm",
+    "file": "sources/ratwood-current/modular/Neu_Food/code/expansion/tea_reagents.dm"
   },
   {
     "path": "modular/Neu_Food/code/others/dairy.dm",

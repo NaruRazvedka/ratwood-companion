@@ -4280,22 +4280,32 @@
   {
    "from": "artemisia",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L175"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L178"
   },
   {
    "from": "atropa",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L97"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L100"
+  },
+  {
+   "from": "azurosa",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L190"
   },
   {
    "from": "baker's root",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L194"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L215"
   },
   {
    "from": "benedictus",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L163"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L166"
+  },
+  {
+   "from": "blue azalea",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L196"
   },
   {
    "from": "bunch of swampweed",
@@ -4315,7 +4325,7 @@
   {
    "from": "calendula",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L133"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L136"
   },
   {
    "from": "desert grass",
@@ -4325,7 +4335,7 @@
   {
    "from": "euphrasia",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L121"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L124"
   },
   {
    "from": "grass",
@@ -4345,7 +4355,7 @@
   {
    "from": "hypericum",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L157"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L160"
   },
   {
    "from": "jungle bush",
@@ -4365,7 +4375,7 @@
   {
    "from": "manabloom",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L187"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L208"
   },
   {
    "from": "marrow-cap",
@@ -4375,12 +4385,12 @@
   {
    "from": "matricaria",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L103"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L106"
   },
   {
    "from": "mentha",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L139"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L142"
   },
   {
    "from": "odd group of flowers",
@@ -4390,7 +4400,12 @@
   {
    "from": "paris",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L127"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L130"
+  },
+  {
+   "from": "pink azalea",
+   "how": "Gathered from",
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L202"
   },
   {
    "from": "random herb",
@@ -4410,7 +4425,7 @@
   {
    "from": "rosa",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L181"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L184"
   },
   {
    "from": "saigahorn",
@@ -4420,17 +4435,17 @@
   {
    "from": "salvia",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L151"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L154"
   },
   {
    "from": "symphitum",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L109"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L112"
   },
   {
    "from": "taraxacum",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L115"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L118"
   },
   {
    "from": "treelet",
@@ -4440,12 +4455,12 @@
   {
    "from": "urtica",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L145"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L148"
   },
   {
    "from": "valeriana",
    "how": "Gathered from",
-   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L169"
+   "source": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm#L172"
   },
   {
    "from": "westleach bush",
@@ -4513,7 +4528,7 @@
   {
    "from": "mud",
    "how": "Caught by fishing",
-   "source": "code/__HELPERS/fishing_hunting.dm#L97"
+   "source": "code/__HELPERS/fishing_hunting.dm#L98"
   }
  ],
  "/obj/item/needle/thorn": [
@@ -4685,7 +4700,7 @@
   {
    "from": "a baited fishing cage",
    "how": "Caught in",
-   "source": "code/__HELPERS/fishing_hunting.dm#L110"
+   "source": "code/__HELPERS/fishing_hunting.dm#L111"
   }
  ],
  "/obj/item/reagent_containers/food/snacks/fish/creepy_eel": [
@@ -4735,7 +4750,7 @@
   {
    "from": "a baited fishing cage",
    "how": "Caught in",
-   "source": "code/__HELPERS/fishing_hunting.dm#L110"
+   "source": "code/__HELPERS/fishing_hunting.dm#L111"
   },
   {
    "from": "the coast",
@@ -4752,14 +4767,14 @@
   {
    "from": "mud",
    "how": "Caught by fishing",
-   "source": "code/__HELPERS/fishing_hunting.dm#L97"
+   "source": "code/__HELPERS/fishing_hunting.dm#L98"
   }
  ],
  "/obj/item/reagent_containers/food/snacks/fish/oyster": [
   {
    "from": "a baited fishing cage",
    "how": "Caught in",
-   "source": "code/__HELPERS/fishing_hunting.dm#L110"
+   "source": "code/__HELPERS/fishing_hunting.dm#L111"
   }
  ],
  "/obj/item/reagent_containers/food/snacks/fish/plaice": [
@@ -4785,7 +4800,7 @@
   {
    "from": "a baited fishing cage",
    "how": "Caught in",
-   "source": "code/__HELPERS/fishing_hunting.dm#L110"
+   "source": "code/__HELPERS/fishing_hunting.dm#L111"
   }
  ],
  "/obj/item/reagent_containers/food/snacks/fish/sole": [
@@ -4805,6 +4820,13 @@
    "from": "fresh water",
    "how": "Caught by fishing",
    "source": "code/__HELPERS/fishing_hunting.dm#L16"
+  }
+ ],
+ "/obj/item/reagent_containers/food/snacks/fish/swordfish": [
+  {
+   "from": "the deep sea",
+   "how": "Caught by fishing",
+   "source": "code/__HELPERS/fishing_hunting.dm#L67"
   }
  ],
  "/obj/item/reagent_containers/food/snacks/rogue/meat_rotten": [

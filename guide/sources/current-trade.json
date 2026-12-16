@@ -16372,6 +16372,18 @@
    "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L16"
   },
   {
+   "type": "/datum/supply_pack/rogue/seeds/avocado",
+   "name": "Avocado",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 6,
+   "contains": {
+    "/obj/item/seeds/avocado": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L341"
+  },
+  {
    "type": "/datum/supply_pack/rogue/seeds/bakersroot",
    "name": "Baker's Root",
    "group": "Seeds",
@@ -16382,6 +16394,18 @@
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L72"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/seeds/beans",
+   "name": "Beans",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 3,
+   "contains": {
+    "/obj/item/seeds/beans": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L317"
   },
   {
    "type": "/datum/supply_pack/rogue/seeds/blackberry",
@@ -16396,6 +16420,18 @@
    "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L155"
   },
   {
+   "type": "/datum/supply_pack/rogue/seeds/borowiki",
+   "name": "Borowiki Spores",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 5,
+   "contains": {
+    "/obj/item/seeds/spore/borowiki": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L397"
+  },
+  {
    "type": "/datum/supply_pack/rogue/seeds/cabbage",
    "name": "Cabbage",
    "group": "Seeds",
@@ -16408,6 +16444,18 @@
    "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L56"
   },
   {
+   "type": "/datum/supply_pack/rogue/seeds/capillus",
+   "name": "Capillus Mort Spores",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 5,
+   "contains": {
+    "/obj/item/seeds/spore/capillus": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L405"
+  },
+  {
    "type": "/datum/supply_pack/rogue/seeds/carrot",
    "name": "Carrot",
    "group": "Seeds",
@@ -16418,6 +16466,30 @@
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L243"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/seeds/caveweep",
+   "name": "Caveweep Spores",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 5,
+   "contains": {
+    "/obj/item/seeds/spore/caveweep": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L413"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/seeds/cocaudo",
+   "name": "Cocaudo",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 6,
+   "contains": {
+    "/obj/item/seeds/cocaudo": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L389"
   },
   {
    "type": "/datum/supply_pack/rogue/seeds/coffee",
@@ -16442,6 +16514,30 @@
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L259"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/seeds/dragonfruit",
+   "name": "Piyata",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 6,
+   "contains": {
+    "/obj/item/seeds/dragonfruit": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L373"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/seeds/drowsbane",
+   "name": "Drowsbane Spores",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 5,
+   "contains": {
+    "/obj/item/seeds/spore/drowsbane": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L421"
   },
   {
    "type": "/datum/supply_pack/rogue/seeds/eggplant",
@@ -16492,6 +16588,18 @@
    "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L115"
   },
   {
+   "type": "/datum/supply_pack/rogue/seeds/lentils",
+   "name": "Lentils",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 3,
+   "contains": {
+    "/obj/item/seeds/lentils": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L325"
+  },
+  {
    "type": "/datum/supply_pack/rogue/seeds/lime",
    "name": "Lime",
    "group": "Seeds",
@@ -16504,6 +16612,54 @@
    "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L123"
   },
   {
+   "type": "/datum/supply_pack/rogue/seeds/maize",
+   "name": "Maize",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 3,
+   "contains": {
+    "/obj/item/seeds/maize": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L333"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/seeds/mango",
+   "name": "Mangga",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 6,
+   "contains": {
+    "/obj/item/seeds/mango": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L349"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/seeds/mangosteen",
+   "name": "Mangosteen",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 6,
+   "contains": {
+    "/obj/item/seeds/mangosteen": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L357"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/seeds/merkel",
+   "name": "Merkel Spores",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 5,
+   "contains": {
+    "/obj/item/seeds/spore/merkel": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L429"
+  },
+  {
    "type": "/datum/supply_pack/rogue/seeds/oat",
    "name": "Oats",
    "group": "Seeds",
@@ -16514,6 +16670,18 @@
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L179"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/seeds/ollie",
+   "name": "Ollie",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 6,
+   "contains": {
+    "/obj/item/seeds/ollie": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L365"
   },
   {
    "type": "/datum/supply_pack/rogue/seeds/onion",
@@ -16538,6 +16706,18 @@
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L195"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/seeds/pineapple",
+   "name": "Ananas",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 6,
+   "contains": {
+    "/obj/item/seeds/pineapple": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L381"
   },
   {
    "type": "/datum/supply_pack/rogue/seeds/plum",
@@ -16793,6 +16973,18 @@
    },
    "hidden": false,
    "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L211"
+  },
+  {
+   "type": "/datum/supply_pack/rogue/seeds/waddle",
+   "name": "Waddle Spores",
+   "group": "Seeds",
+   "seller": "Merchant",
+   "cost": 5,
+   "contains": {
+    "/obj/item/seeds/spore/waddle": 2
+   },
+   "hidden": false,
+   "source": "code/modules/cargo/packsrogue/merchant/seeds.dm#L437"
   },
   {
    "type": "/datum/supply_pack/rogue/seeds/weed",
@@ -19130,6 +19322,14 @@
  ],
  "stockpile": [
   {
+   "type": "/datum/roguestock/stockpile/ananas",
+   "name": "Ananas",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/fruit/pineapple",
+   "category": "Fruit",
+   "basePrice": 5,
+   "source": "code/modules/roguetown/roguestock/stockpile_fruit.dm#L186"
+  },
+  {
    "type": "/datum/roguestock/stockpile/apple",
    "name": "Apple",
    "item": "/obj/item/reagent_containers/food/snacks/grown/apple",
@@ -19138,12 +19338,28 @@
    "source": "code/modules/roguetown/roguestock/stockpile_fruit.dm#L1"
   },
   {
+   "type": "/datum/roguestock/stockpile/avocado",
+   "name": "Avocado",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/fruit/avocado",
+   "category": "Fruit",
+   "basePrice": 5,
+   "source": "code/modules/roguetown/roguestock/stockpile_fruit.dm#L146"
+  },
+  {
    "type": "/datum/roguestock/stockpile/bass",
    "name": "Seabass",
    "item": "/obj/item/reagent_containers/food/snacks/fish/bass",
    "category": "Seafood",
    "basePrice": 4,
    "source": "code/modules/roguetown/roguestock/stockpile_seafood.dm#L41"
+  },
+  {
+   "type": "/datum/roguestock/stockpile/beans",
+   "name": "Beans",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/beans",
+   "category": "Vegetable",
+   "basePrice": 3,
+   "source": "code/modules/roguetown/roguestock/stockpile_vegetable.dm#L167"
   },
   {
    "type": "/datum/roguestock/stockpile/blackberry",
@@ -19160,6 +19376,14 @@
    "category": "Animal",
    "basePrice": null,
    "source": "code/modules/roguetown/roguestock/stockpile_animal.dm#L80"
+  },
+  {
+   "type": "/datum/roguestock/stockpile/borowiki",
+   "name": "Borowiki",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/mushroom/borowiki",
+   "category": "Vegetable",
+   "basePrice": 4,
+   "source": "code/modules/roguetown/roguestock/stockpile_vegetable.dm#L197"
   },
   {
    "type": "/datum/roguestock/stockpile/butter",
@@ -19186,6 +19410,14 @@
    "source": "code/modules/roguetown/roguestock/stockpile_alchemy.dm#L19"
   },
   {
+   "type": "/datum/roguestock/stockpile/capillus",
+   "name": "Capillus Mort",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/mushroom/capillus",
+   "category": "Vegetable",
+   "basePrice": 4,
+   "source": "code/modules/roguetown/roguestock/stockpile_vegetable.dm#L247"
+  },
+  {
    "type": "/datum/roguestock/stockpile/carp",
    "name": "Carp",
    "item": "/obj/item/reagent_containers/food/snacks/fish/carp",
@@ -19200,6 +19432,14 @@
    "category": "Vegetable",
    "basePrice": 3,
    "source": "code/modules/roguetown/roguestock/stockpile_vegetable.dm#L87"
+  },
+  {
+   "type": "/datum/roguestock/stockpile/caveweep",
+   "name": "Caveweep",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/mushroom/caveweep",
+   "category": "Vegetable",
+   "basePrice": 4,
+   "source": "code/modules/roguetown/roguestock/stockpile_vegetable.dm#L227"
   },
   {
    "type": "/datum/roguestock/stockpile/cheese",
@@ -19248,6 +19488,14 @@
    "category": "",
    "basePrice": 4,
    "source": "code/modules/roguetown/roguestock/stockpile_rawmat.dm#L13"
+  },
+  {
+   "type": "/datum/roguestock/stockpile/cocaudo",
+   "name": "Cocaudo",
+   "item": "/obj/item/natural/cocaudo",
+   "category": "Fruit",
+   "basePrice": 5,
+   "source": "code/modules/roguetown/roguestock/stockpile_fruit.dm#L196"
   },
   {
    "type": "/datum/roguestock/stockpile/cod",
@@ -19328,6 +19576,14 @@
    "category": "Seafood",
    "basePrice": 7,
    "source": "code/modules/roguetown/roguestock/stockpile_seafood.dm#L22"
+  },
+  {
+   "type": "/datum/roguestock/stockpile/drowsbane",
+   "name": "Drowsbane",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/mushroom/drowsbane",
+   "category": "Vegetable",
+   "basePrice": 4,
+   "source": "code/modules/roguetown/roguestock/stockpile_vegetable.dm#L237"
   },
   {
    "type": "/datum/roguestock/stockpile/egg",
@@ -19474,6 +19730,14 @@
    "source": "code/modules/roguetown/roguestock/stockpile_fruit.dm#L70"
   },
   {
+   "type": "/datum/roguestock/stockpile/lentils",
+   "name": "Lentils",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/lentils",
+   "category": "Vegetable",
+   "basePrice": 3,
+   "source": "code/modules/roguetown/roguestock/stockpile_vegetable.dm#L177"
+  },
+  {
    "type": "/datum/roguestock/stockpile/lime",
    "name": "Lime",
    "item": "/obj/item/reagent_containers/food/snacks/grown/fruit/lime",
@@ -19498,6 +19762,30 @@
    "source": "code/modules/roguetown/roguestock/stockpile_alchemy.dm#L37"
   },
   {
+   "type": "/datum/roguestock/stockpile/maize",
+   "name": "Maize",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/maize",
+   "category": "Vegetable",
+   "basePrice": 3,
+   "source": "code/modules/roguetown/roguestock/stockpile_vegetable.dm#L187"
+  },
+  {
+   "type": "/datum/roguestock/stockpile/mangga",
+   "name": "Mangga",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/fruit/mango",
+   "category": "Fruit",
+   "basePrice": 5,
+   "source": "code/modules/roguetown/roguestock/stockpile_fruit.dm#L156"
+  },
+  {
+   "type": "/datum/roguestock/stockpile/mangosteen",
+   "name": "Mangosteen",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/fruit/mangosteen",
+   "category": "Fruit",
+   "basePrice": 5,
+   "source": "code/modules/roguetown/roguestock/stockpile_fruit.dm#L166"
+  },
+  {
    "type": "/datum/roguestock/stockpile/meat",
    "name": "Meat",
    "item": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak",
@@ -19506,12 +19794,28 @@
    "source": "code/modules/roguetown/roguestock/stockpile_animal.dm#L18"
   },
   {
+   "type": "/datum/roguestock/stockpile/merkel",
+   "name": "Merkel",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/mushroom/merkel",
+   "category": "Vegetable",
+   "basePrice": 4,
+   "source": "code/modules/roguetown/roguestock/stockpile_vegetable.dm#L217"
+  },
+  {
    "type": "/datum/roguestock/stockpile/oat",
    "name": "Oats",
    "item": "/obj/item/reagent_containers/food/snacks/grown/oat",
    "category": "Vegetable",
    "basePrice": 3,
    "source": "code/modules/roguetown/roguestock/stockpile_vegetable.dm#L17"
+  },
+  {
+   "type": "/datum/roguestock/stockpile/ollie",
+   "name": "Ollies",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/fruit/ollie",
+   "category": "Fruit",
+   "basePrice": 4,
+   "source": "code/modules/roguetown/roguestock/stockpile_fruit.dm#L136"
   },
   {
    "type": "/datum/roguestock/stockpile/onion",
@@ -19528,6 +19832,14 @@
    "category": "Fruit",
    "basePrice": 3,
    "source": "code/modules/roguetown/roguestock/stockpile_fruit.dm#L13"
+  },
+  {
+   "type": "/datum/roguestock/stockpile/piyata",
+   "name": "Piyata",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/fruit/dragonfruit",
+   "category": "Fruit",
+   "basePrice": 5,
+   "source": "code/modules/roguetown/roguestock/stockpile_fruit.dm#L176"
   },
   {
    "type": "/datum/roguestock/stockpile/plum",
@@ -19800,6 +20112,14 @@
    "category": "Animal",
    "basePrice": null,
    "source": "code/modules/roguetown/roguestock/stockpile_animal.dm#L6"
+  },
+  {
+   "type": "/datum/roguestock/stockpile/waddle",
+   "name": "Waddle",
+   "item": "/obj/item/reagent_containers/food/snacks/grown/mushroom/waddle",
+   "category": "Vegetable",
+   "basePrice": 4,
+   "source": "code/modules/roguetown/roguestock/stockpile_vegetable.dm#L207"
   },
   {
    "type": "/datum/roguestock/stockpile/wood",

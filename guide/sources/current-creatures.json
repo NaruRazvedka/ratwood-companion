@@ -224,6 +224,7 @@
   },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
+   "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw": 1,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
    "/obj/item/natural/bundle/bone/full": 1,
@@ -235,6 +236,7 @@
   },
   "perfectDrops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 5,
+   "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 2,
    "/obj/item/reagent_containers/food/snacks/fat": 3,
    "/obj/item/natural/bundle/bone/full": 1,
@@ -3437,6 +3439,7 @@
   },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
+   "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw": 1,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
@@ -3447,6 +3450,7 @@
   },
   "perfectDrops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 6,
+   "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
    "/obj/item/reagent_containers/food/snacks/fat": 4,
@@ -3481,6 +3485,7 @@
   },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
+   "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw": 1,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
@@ -3491,6 +3496,7 @@
   },
   "perfectDrops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 6,
+   "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
    "/obj/item/reagent_containers/food/snacks/fat": 4,
@@ -3505,7 +3511,7 @@
   "STASTR": 12,
   "STASPD": 6,
   "type": "/mob/living/simple_animal/hostile/retaliate/rogue/swine/hog",
-  "source": "code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L136"
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L138"
  },
  {
   "faction": [
@@ -3525,6 +3531,7 @@
   },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
+   "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw": 1,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
@@ -3535,6 +3542,7 @@
   },
   "perfectDrops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 6,
+   "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
    "/obj/item/reagent_containers/food/snacks/fat": 4,
@@ -3549,7 +3557,7 @@
   "STASTR": 5,
   "STASPD": 2,
   "type": "/mob/living/simple_animal/hostile/retaliate/rogue/swine/hog/piglet",
-  "source": "code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L238"
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L242"
  },
  {
   "faction": [
@@ -3569,6 +3577,7 @@
   },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
+   "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw": 1,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
@@ -3579,6 +3588,7 @@
   },
   "perfectDrops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 6,
+   "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
    "/obj/item/reagent_containers/food/snacks/fat": 4,
@@ -3593,7 +3603,7 @@
   "STASTR": 12,
   "STASPD": 6,
   "type": "/mob/living/simple_animal/hostile/retaliate/rogue/swine/hog/tame",
-  "source": "code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L293"
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L297"
  },
  {
   "faction": [
@@ -3613,6 +3623,7 @@
   },
   "drops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 4,
+   "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw": 1,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 1,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
    "/obj/item/reagent_containers/food/snacks/fat": 2,
@@ -3623,6 +3634,7 @@
   },
   "perfectDrops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/fatty": 6,
+   "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/pork_belly": 2,
    "/obj/item/reagent_containers/food/snacks/rogue/meat/ham/boar": 2,
    "/obj/item/reagent_containers/food/snacks/fat": 4,
@@ -3638,7 +3650,7 @@
   "STASPD": 2,
   "defprob": 50,
   "type": "/mob/living/simple_animal/hostile/retaliate/rogue/swine/piglet",
-  "source": "code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L73"
+  "source": "code/modules/mob/living/simple_animal/rogue/farm/hog.dm#L75"
  },
  {
   "faction": [

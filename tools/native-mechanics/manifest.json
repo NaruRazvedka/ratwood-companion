@@ -1,5 +1,5 @@
 {
-  "revision": "03c31bd2c35293070601ae32dfa655350c20adbc",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
   "evidenceKind": "native-isolated-handler",
   "sourceBlocks": [
     {
@@ -46,14 +46,14 @@
     },
     {
       "path": "modular/Neu_Food/code/raw/raw_dough.dm",
-      "sourceSha256": "6eac68931432bd5d077b5f5b24c1cdb917c25647cd0bcfbb599db6bd3569f68f",
+      "sourceSha256": "bd93301c4b1aa470d22594f56316c7e6a0491c2b1aa88950fc59ee43c7e02e7b",
       "firstLine": 41,
       "lastLine": 101,
       "normalizedBlockSha256": "545acc0aa0fde1d0c0f3caf69ec4c7208e2284a0bb591841188803dcf25bdbe4"
     },
     {
       "path": "modular/Neu_Food/code/raw/raw_dough.dm",
-      "sourceSha256": "6eac68931432bd5d077b5f5b24c1cdb917c25647cd0bcfbb599db6bd3569f68f",
+      "sourceSha256": "bd93301c4b1aa470d22594f56316c7e6a0491c2b1aa88950fc59ee43c7e02e7b",
       "firstLine": 115,
       "lastLine": 156,
       "normalizedBlockSha256": "b5582ffdd4bb4a80a5348404c7ccd5b1c54ab433772f4a1f99da9c1b550d989d"
@@ -97,7 +97,7 @@
   "harnessFiles": [
     {
       "path": "prepare.py",
-      "sha256": "e79de93f6dd778944067f0abce83b8146d6c3f8de7e8b713c34963cb47bbe44e"
+      "sha256": "4c473cd3fddc9fa8f319c01423d127ccd24bdc5b155bb7b7871982339d88e353"
     },
     {
       "path": "scaffold.dm",
