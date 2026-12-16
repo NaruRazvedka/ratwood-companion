@@ -41,13 +41,31 @@ const guides={
       {title:'Preparing soil',steps:[
         'Use a hoe on dirt to make soil, or on existing soil to till it again. Tilling takes 3 seconds; from Journeyman Farming it takes 2 seconds, half a second less per level after that, down to half a second at Legendary.',
         'Plant seed in the soil. Making a mound for ordinary crop seed on bare dirt needs Journeyman Farming; herb seed makes its own mound.',
-        'Water the soil with any filled container and feed it: ash adds 80 nutrition, manure or compost 150. Middle-click a composter to collect all its ready compost at your feet.',
+        'Water the soil with any filled container and feed it: ash adds 80 nutrition, nightsoil or compost 150. Use a bag on the soil to tip in every fertilizer it holds.',
         'Pull weeds by hand or with a hoe.'],
         facts:[
           {label:'Faster growth',value:'Freshly tilled soil ×1.6, fertilizer ×2, pollinated soil ×1.75. They multiply together.'},
           {label:'Fertilizer',value:'Lasts 60 minutes. It also kills weeds and cuts how much nutrition the plant uses to 40%.'},
           {label:'Feeding limit',value:'Soil holds up to 300 nutrition; ash, manure and compost are refused once it is 80% full.'}],
-        links:['Hoe','Shovel','Ash','Compost','Composter','Bucket','Fertilizer']},
+        links:['Hoe','Shovel','Ash','Compost','Composter','Bucket','Fertilizer','Nightsoil']},
+      {title:'Irrigation',text:'Select the hoe action on a shovel and use it on bare dirt to dig an irrigation channel (3 seconds). Channels join up with each other, and a network that touches clean open water fills up. Soil next to a wet channel, diagonals included, gains water instead of drying out. You cannot till over a channel; fill one back in with a shovel full of dirt, and soil placed on a channel fills it.',
+        facts:[
+          {label:'Watering hole',value:'Dig a pit to its full depth, then splash it with a bucket holding 100 drams of clean water. It feeds channels like open water.'},
+          {label:'Keeping it full',value:'A watering hole dries back into a pit after 30 minutes. Each extra 100 drams adds 30 minutes, up to 60 minutes banked.'}],
+        links:['Shovel','Bucket']},
+      {title:'Compost and fertilizer',steps:[
+        'Build a composter from 1 small log (crafting menu).',
+        'Fill it with any food or chaff (each worth 150) or apple cores (50). You can empty a whole bag into it at once. It holds 2000.',
+        'When it says it needs flipping, right-click it: 4 seconds with a pitchfork or shovel, 7 by hand. Flipped compost turns into ready compost; a quarter goes back to unflipped, so flip it again now and then.',
+        'Take out a compost by hand (100 ready compost each), or middle-click to collect it all at your feet.',
+        'Fertilizer: 1 compost, 1 bone and 1 nightsoil, crafted from the menu with Journeyman Farming. It keeps a plot fertilized for 60 minutes.'],
+        links:['Composter','Compost','Fertilizer','Nightsoil','Bone']},
+      {title:'Nightsoil and livestock',text:'Nightsoil only comes from animals: a fed animal drops it as it digests. Cows leave cow pies and the rest leave droppings; any of them counts as nightsoil. An animal drops one after digesting 100 food. It digests one unit every 2 seconds while a player is near, a third as fast with nobody around, and not at all when no player is on that level: about 3½ minutes per drop with someone nearby. Hand-feeding also heals a little and is how you tame wild animals.',
+        facts:[
+          {label:'Hand-feeding',value:'Each item adds 30 to a belly of 100, so four fill it.'},
+          {label:'Food on the ground',value:'A wandering animal at half a belly or less eats food it can reach on a tile next to it, and one item fills it to 100. Drop feed beside it rather than hand-feeding.'},
+          {label:'Cows and bulls',value:'Wheat grain or oat grain. Thresh stalks first (right-click with an empty hand); the stockpile also sells Grain and Oats.'}],
+        links:['Cow','Wheat','Oat']},
       {title:'Harvesting',text:'Harvest a ripe crop with a sickle. A scythe on the Reap intent harvests every ripe plant in a 3×2 area in front of you. A shovel uproots a plant or flattens the soil. Base wheat harvest is 3 to 5 stalks; Farming skill and conditions change it. With Master Farming or better, a crop that would be pulled up by harvesting stays planted and grows again.',links:['Sickle','Shovel']},
       {title:'Seed',text:'Put whole produce on the ground and strike it with a blunt attack. You get one seed, a second 90% of the time, a third 23% and a fourth 6%. The produce is used up, and one try in twenty fails and gives nothing, so keep spare crops. Grind harvested herbs in an alchemical mortar to get matching herb seed.',links:['Wheat Seeds','Alchemical Mortar','Pestle']},
       {title:'Grain',steps:[
@@ -58,7 +76,7 @@ const guides={
       {title:'Herbs',text:'Pick named herb bushes by hand. They grow back after five minutes. Planted herb seedlings grow in five minutes too, using up water and nutrition as they do.'},
       {title:'Fishing',text:'Fishing rods are crafted from the crafting menu. Chop fish on a table with a knife, cleaver or dagger to make mince for stews and other recipes.',links:['Fishing Rod','Knife']}
     ],
-    sources:['code/modules/farming/soil.dm','code/modules/farming/tools.dm','code/modules/farming/seeds.dm','code/modules/roguetown/roguejobs/alchemist/herb_flora.dm','code/modules/roguetown/roguejobs/alchemist/herb_seeds.dm']
+    sources:['code/modules/farming/soil.dm','code/modules/farming/tools.dm','code/modules/farming/seeds.dm','code/modules/farming/irrigation.dm','code/modules/farming/watering_hole.dm','code/modules/farming/composter.dm','code/modules/roguetown/roguecrafting/farming.dm','code/modules/mob/living/simple_animal/simple_animal.dm','code/modules/mob/living/simple_animal/rogue/rogueanimals.dm','code/modules/roguetown/roguejobs/alchemist/herb_flora.dm','code/modules/roguetown/roguejobs/alchemist/herb_seeds.dm']
   },
   'guide-cooking':{
     summary:'Slicing, dough, pots, pans, ovens and keeping food fresh.',
@@ -69,9 +87,10 @@ const guides={
         'Fill a pot with water and left-click a lit hearth to place it.',
         'Wait for it to boil. Right-click the pot to fan the flames and speed this up.',
         'Left-click the pot with ingredients to drop them in. Larger pots take more at once.',
-        'The pot turns them into a brew over about a minute. Dried rosa petals make tea and coffee beans make coffee.'],
+        'The pot turns them into a brew over about a minute. Dried rosa petals make tea, roasted coffee beans make coffee, and each tea blend brews its own tea; every drink entry lists what goes in.'],
         links:['Pot','Hearth']},
-      {title:'Frying and baking',text:'Place a frying pan on a hearth and left-click it with an ingredient while the hearth is lit. Meat, cackleberries and sliced vegetables fry well; other recipes need an oven. Take food off when it is done: left on the pan, it burns away. You can also roast raw meat over a fire by clicking the fire while holding a knife, dagger or stake in your off hand; it is quicker but fails more often.',links:['Frypan','Oven','Hearth']},
+      {title:'Juice and lemonade',text:'Crush fruit into a pot of cold water, off the fire or on an unlit hearth: each fruit uses 30 drams of water and gives 30 drams of its juice. Stir sugar into a pot with 30 drams each of lemon juice and water to make 60 drams of lemonade.',links:['Pot','Sugar']},
+      {title:'Frying and baking',text:'A frying pan holds up to four items and fries them all at once. Place it on a hearth and left-click it with ingredients while the hearth is lit. Use a loaded pan in hand to flip its food onto the tile in front of you, filling a tray there first. Meat, cackleberries and sliced vegetables fry well; other recipes need an oven. Take food off when it is done: left on the pan, it burns away. Baking an empty pie bottom gives a tart crust. You can also roast raw meat over a fire by clicking the fire while holding a knife, dagger or stake in your off hand; it is quicker but fails more often.',links:['Frypan','Oven','Hearth']},
       {title:'Keeping food',text:'Most food rots if left out. Ration wrapping paper also protects it; use a wrapped package in hand to open it. Cheese wheels age into a better cheese if left alone.',
         facts:[
           {label:'Does not rot',value:'Inside a chest, on a platter, on a cooling table, in a vendor or in a cooling backpack.'},
@@ -171,6 +190,64 @@ const guides={
     ],
     sources:['code/modules/roguetown/roguecrafting/leather','code/modules/roguetown/roguecrafting/sewing']
   },
+  'guide-building':{
+    title:'Building & workshop',category:'Crafts & equipment',
+    summary:'Walls, floors, roofs, stairs, stone blocks, glass, locks and cogs.',
+    sections:[
+      {title:'Walls',text:'Walls come from the crafting menu. There is no way to take one apart: to remove a wall, break it.',facts:[
+        {label:'Wooden wall',value:'1100 integrity. Chopping and smashing deal 1.5× damage, cuts and blunt blows 1×, and a pick scales with your Mining.'},
+        {label:'Stone wall',value:'1800 integrity. Only blunt damage works: smashing and picks deal 1.5×, blades do nothing.'}],
+        links:['Stone Wall','Brick Wall','Stone Block']},
+      {title:'Floors',text:'A plain floor cannot be removed, only built over. A platform built over open air breaks apart back into open air.',facts:[
+        {label:'Polished wood floor',value:'“floor (wood) (1 wooden plank)”, Carpentry 2. It replaces the crude-plank floor recipe of the same name, so planks always give the polished floor.'},
+        {label:'Masonic floors',value:'Dark moon, black and white moon and sun tiles: 2 stone blocks each, Masonry 3.'}],
+        links:['Floor (Wood)']},
+      {title:'Upper floors and roofs',steps:[
+        'Build the walls. A finished wall turns the open air directly above it into floor.',
+        'Climb up by clicking a wall. Wooden walls need no Climbing skill; stone walls need Journeyman Climbing.',
+        'A wall ladder (1 small log, Carpentry 2, built against the wall) adds 8 to your climbing; a rope adds 5. A table, chair, a helper with empty hands or a large tame animal under you adds 1.',
+        'On top, build platforms over the open air: wood takes 2 planks (Carpentry 2), stone takes 2 stone blocks (Masonry 2).'],
+        text:'Architects, Guild Engineers, Pioneers and Campwrights get a blueprint planner whose “Wood Rooftop” costs 1 plank per tile.',links:['Wall Ladder']},
+      {title:'Stairs',text:'Only downward stairs can be built. Stand on the upper floor facing the drop and build them; the tile below must be open floor with nothing solid on it. Curved and fancy stairs only exist where the map places them.',facts:[
+        {label:'Wooden stairs (down)',value:'2 small logs, Carpentry 2.'},
+        {label:'Stone stairs (down)',value:'2 stones, Masonry 2.'}]},
+      {title:'Stone blocks',steps:[
+        'Smith a chisel at an anvil (iron, bronze or blacksteel).',
+        'Hit the chisel with a hammer to make a chisel set. A stone or stone block also works as the striker.',
+        'Hold the set in both hands and pick its chisel action.',
+        'Use it on a stone for 1 block, or on a boulder for 3. Loose stones on the same tile are worked one after another until you stop.'],
+        facts:[
+          {label:'Time',value:'3.5 seconds, half a second less per Masonry level, down to half a second at Legendary. Each block trains Masonry.'},
+          {label:'Double yield',value:'Stoneworking roles (“I’ve been trained to make the most of stone”) get twice the blocks: Guildmaster, Guildsman, Builder, Campwright, Pioneer and some Homesteaders.'},
+          {label:'Buying',value:'The steward can import a crate of 20 Stoneblocks for 40.'}],
+        links:['Chisel','Chisel Set','Stone Block','Stone']},
+      {title:'Glass',steps:[
+        'Make a glass batch: grind 2 clay, 2 ash and 1 stone dust with a mortar and pestle, or knead ash and then stone dust into clay on a table (Journeyman Pottery). Grind a stone in a mortar for stone dust.',
+        'Smelt the batch. It comes out as heated glass. Bare hands without fireproof gloves take 15 burn damage.',
+        'Pick the heated glass up with tongs and use the tongs on a blowing rod.',
+        'Right-click the rod in hand to choose a shape, then right-click again to blow; it takes 3 blows. A glass pane needs Novice Pottery.'],
+        facts:[
+          {label:'Shattering',value:'Each blow can fail: 90% with no skill, 50% Novice, 40% Apprentice, 30% Journeyman, 20% Expert, never from Master.'},
+          {label:'Other shapes',value:'Bottles, alchemical vials (2 at once) and glass statues (Journeyman).'},
+          {label:'Buying',value:'The steward can import a Glass Crate of 5 panes for 150. The stockpile sells glass batches.'},
+          {label:'Scrap',value:'Glass shards smelt back into heated glass.'}],
+        links:['Glass Batch','Glass','Heated Glass','Blowing Rod','Tongs']},
+      {title:'Locks and keys',steps:[
+        'At an artificer’s table, “Locks 3x” turns 1 iron ingot into 3 unfinished locks and “Keys 3x” makes 3 blank keys (Engineering 1).',
+        'Give the lock a number by hitting it with a hammer, or right-click it while holding a key to match that key.',
+        'Right-click it while holding a hammer to finish it. Hit the finished lock with a hammer to name it.',
+        'Use the lock on a door, chest or closet that has none.',
+        'For each key, hammer in the same number or right-click the blank while holding the lock, then right-click it while holding a hammer.'],
+        text:'Made locks use numbers above the town’s own, so they never open existing town doors.',links:['Unfinished Lock','Lock','Blank Custom Key','Artificer Table']},
+      {title:'Cogs',facts:[
+        {label:'Bronze cog',value:'Artificer’s table: 1 bronze bar makes 2 (Engineering 1), or 3 bars make 6 (Engineering 2). Most contraptions and artificer recipes ask for these. A wood metalizer also turns a wooden cog into one.'},
+        {label:'Wooden cog',value:'Artificer’s table: 1 plank (Engineering 1), or 3 planks for 3 (Engineering 2). Reliable (plus Essence of Lumber, Engineering 2) and unstable (plus Essence of Wilderness, Engineering 3) versions carry more in a cart.'},
+        {label:'Cogwheels',value:'For waterwheels and gearboxes, from the crafting menu with a hunting knife and Engineering 3: 6 cogwheels from 1 small log, 2 wooden cogs and 2 planks; 3 large cogwheels from 1 small log, 2 wooden cogs and 4 planks.'},
+        {label:'Buying',value:'The steward can import a Rotational Network crate for 362: 10 large cogwheels, 16 cogwheels, gearboxes and shafts.'}],
+        links:['Cog','Wooden Cog','Cogwheel','Large Cogwheel']}
+    ],
+    sources:['code/game/turfs/closed/wall/roguewalls.dm','code/game/turfs/closed/_closed.dm','code/modules/roguetown/roguecrafting/turfs.dm','code/modules/roguetown/roguecrafting/structure.dm','code/game/objects/items/rogueitems/natural/stones.dm','code/modules/roguetown/roguejobs/artificer/handsaw_chisel.dm','code/modules/roguetown/roguejobs/ceramicist/items.dm','code/modules/roguetown/roguejobs/ceramicist/clay.dm','code/game/objects/items/rogueitems/keys.dm','code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm','code/modules/roguetown/roguecrafting/engineering.dm','code/modules/roguetown/roguestock/crown_imports.dm']
+  },
   'guide-combat':{
     summary:'Intents, defence, armour and ranged weapons.',
     sections:[
@@ -216,7 +293,7 @@ const guides={
   'guide-magic':{
     summary:'Spellbooks, cantrips, runes and devotion.',
     sections:[
-      {title:'Spellbooks',text:'Open and read your spellbook to bind spells through the aspect menu. Your training decides how many major aspects, minor aspects and utility choices you have; some are locked. Rebinding has a limited number of resets. Each spell entry lists its cost, range and cooldown.',links:['Lesser Tome of the Arcyne']},
+      {title:'Spellbooks',text:'Open and read your spellbook to bind spells through the aspect menu. Your training decides how many major aspects, minor aspects and utility choices you have; some are locked. Rebinding has a limited number of resets. Some aspects rule each other out: Armigery, which stops armour slowing your casting or raising spell costs, cannot be held with Autowardry or Ferramancy. With Mage’s Dexterity, each disliked armour piece on your body, shirt or trousers makes spells 20% slower to charge and 20% costlier; one disliked piece on your head, neck, hands, wrists or feet is free, and each one past that counts too. Examining armour tells you which it is. Each spell entry lists its cost, range and cooldown.',links:['Lesser Tome of the Arcyne']},
       {title:'Prestidigitation',text:'This cantrip readies a hand with four modes. Clean washes things and gathers mana crystals from fountains or obsidian from lava. Spark lights flammable things. Light controls a floating light. Sense finds leylines and reports their direction, level and how drained they are. Each use costs stamina.'},
       {title:'Runes',steps:[
         'Use a stick of chalk in hand and pick a tier 1 or 2 rune.',
@@ -231,7 +308,7 @@ const guides={
       {title:'Devotion',text:'Use Check Devotion to see your devotion and Give Prayer to build it. Miracles spend it.',links:['Psycross']},
       {title:'Orison',text:'The praying hand has four actions. Fill makes blessed water. Touch strengthens your next spoken phrase or flickers lights. Use gives an adjacent living target five minutes of light, more on each repeat; middle-click the hand to remove your own. Shove heals a living target while you stay still and next to them, spending devotion.',links:['Blessed Water']}
     ],
-    sources:['code/modules/spells/spell_types/wizard/magic_aspect.dm','code/modules/spells/spell_types/wizard/utility/prestidigitation.dm','code/game/objects/items/rogueitems/magic/mageitems.dm','code/modules/roguetown/roguejobs/mages/ritualrunes.dm','code/controllers/subsystem/rogue/miscprocs.dm']
+    sources:['code/modules/spells/spell_types/wizard/magic_aspect.dm','code/modules/spells/spell_types/wizard/minor_aspects.dm','code/modules/spells/spell_types/wizard/utility/prestidigitation.dm','code/game/objects/items/rogueitems/magic/mageitems.dm','code/modules/roguetown/roguejobs/mages/ritualrunes.dm','code/controllers/subsystem/rogue/miscprocs.dm']
   },
   'guide-heartbeasts':{
     summary:'Answering questions, research and flesh crafting.',
@@ -247,6 +324,7 @@ const guides={
 };
 
 function apply(data){
+  for(const [id,g] of Object.entries(guides))if(g.title&&!data.topics.some(t=>t.id===id))data.topics.push({id,title:g.title,kind:'guide',section:'guides',category:g.category,aliases:[],related:[]});
   for(const t of data.topics){
     const g=guides[t.id];if(!g)continue;
     Object.assign(t,{summary:g.summary,sections:g.sections,status:'source',sourceRevision:revision,sources:g.sources.map(src),steps:[],facts:[],requirements:[],gaps:[],pitfalls:[]});

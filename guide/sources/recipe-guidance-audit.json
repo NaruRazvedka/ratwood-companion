@@ -3546,6 +3546,22 @@
       "note": "Recipe from the game source."
     },
     {
+      "id": "item-wheat",
+      "title": "Wheat",
+      "type": null,
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "item-oat",
+      "title": "Oat",
+      "type": null,
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
       "id": "item-rice",
       "title": "Rice",
       "type": "/obj/item/reagent_containers/food/snacks/grown/rice",

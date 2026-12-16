@@ -47,6 +47,7 @@ const NOTES={
   'charflaw/mind_broken':'You see hallucinations for the whole round.',
   'charflaw/hemophage':'Only blood feeds you: ordinary food deals toxin damage. You gain a biting attack to drink blood.',
   'charflaw/weak':'−4 STR.',
+  'charflaw/weak_heart':'Once you are half worn out (a third when stressed) your chest may tighten, blurring your sight and slowing you briefly. Once you are three-quarters worn out (60% when stressed) you can collapse for a few seconds. Not available to constructs or bloodless races.',
   'charflaw/frail':'−4 CON.',
   'charflaw/slow':'−4 SPD.',
   'charflaw/dull':'−4 INT.',
