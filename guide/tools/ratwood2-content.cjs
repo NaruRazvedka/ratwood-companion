@@ -27,9 +27,9 @@ t={id:uid(type),title,kind:'recipe',category:/raw|uncooked|dough|base/i.test(row
     const variants=rows.map(row=>{
       const base=input({type:row.base,name:row.baseName,amount:null},row);
       const ingredients=row.ingredients.map(i=>input(i,row));
-      const steps=[`Place ${base.name} on a table.`,...ingredients.map(i=>i.tool?`Use a ${i.name} on it; the tool is not used up.`:`Use ${i.amount?i.amount+' units of ':''}${i.name} on it${ingredients.length>1?' next':''}; wait for the preparation action to finish.`)];
-      if(row.needsCooking)steps.push(`The assembled base is now ready to cook; it has not yet become ${row.resultName}. Cook it in a pan over a lit hearth or bake it in an oven to produce ${row.resultName}.`);
-      else {steps.push(`This assembly produces ${row.resultAmount>1?row.resultAmount+' × ':''}${row.resultName}.`);for(const heat of row.heatResults||[])if(heat.name)steps.push(`Optional next preparation: ${heat.method.toLowerCase()} the assembled item produces ${heat.name}.`);}
+      const steps=[`Place ${base.name} on a table.`,...ingredients.map(i=>i.tool?`Use a ${i.name} on it (it isn't used up).`:`Use ${i.amount?i.amount+' units of ':''}${i.name} on it.`)];
+      if(row.needsCooking)steps.push('Bake it in an oven, or cook it in a pan on a lit hearth, to finish it.');
+      else {if(row.resultAmount>1)steps.push(`Makes ${row.resultAmount}.`);for(const heat of row.heatResults||[])if(heat.name)steps.push(`You can then ${heat.method==='Frying'?'fry':'bake'} it into ${heat.name}.`);}
       return {...row,base,ingredients,steps};
     });
     t.sourceRecipeVariants=variants;t.status='source';t.summary='Table assembly from Ratwood 2.0. Follow the ingredient order shown.';
@@ -68,7 +68,7 @@ function applyStews(topics,rows){
       types.set(i.type,target);
       return {...i,name:target.title,id:target.id};
     });
-    const steps=['Fill a cooking pot with water; allow 30 drams for each ingredient you plan to convert.','Place the pot on a lit hearth and let it come to a boil. Right-click the hearthbound pot to fan the flames if needed.',`Left-click the boiling pot with one of the listed inputs. This variant simmers for about ${row.seconds} seconds per ingredient.`,`Serve the resulting ${row.name} into a bowl or suitable container.`];
+    const steps=['Fill a cooking pot with 30 drams of water per ingredient.','Bring it to a boil on a lit hearth. Right-click the pot to fan the flames if needed.',`Add one of the listed ingredients. Each takes about ${row.seconds} seconds to cook.`,`Serve the ${row.name} into a bowl or other container.`];
     t.potRecipes.push({...row,inputs,steps});
     t.status='source';t.category=/\/caffeine\/|\/water\/|\/consumable\/(?:spiced_chocolate|chocolate|poppy_milk)$/.test(row.output)?'Drinks':'Soups & stews';
     t.summary='Boiling-pot recipe from Ratwood 2.0. Listed food inputs are alternatives.';
@@ -86,9 +86,29 @@ function applyStews(topics,rows){
   }
   return ledger;
 }
-function applyHeating(topics,routes){
+function applyHeating(topics,routes,createMissing){
   const byType=new Map(topics.filter(t=>t.sourceObjectType).sort((a,b)=>a.steps.length-b.steps.length).map(t=>[t.sourceObjectType,t]));
   const byName=new Map(topics.filter(t=>t.section==='items').map(t=>[key(t.title),t]));
+  // a baked or fried result with no page of its own (chocolate bun); raw and cooked often share a game name
+  if(createMissing)for(const row of routes){
+    if(byType.has(row.outputType))continue;
+    const clash=byName.get(key(row.outputName));
+    if(clash?.sourceObjectType===row.inputType&&key(row.inputName)!==key(row.outputName)&&!byName.has(key(row.inputName))){
+      byName.delete(key(clash.title));clash.title=row.inputName;byName.set(key(clash.title),clash); // the page was the raw item under the cooked name
+    }
+    const food=row.outputType.includes('/food/');
+    if(byName.has(key(row.outputName))&&!food)continue;
+    const plain=w=>w.normalize('NFD').replace(/[^a-z]/gi,'').toLowerCase();
+    // what sets it apart from a same-named dish: its path words the name lacks (durum_mince_cabbage -> mince, cabbage)
+    const extra=row.outputType.split('/').pop().split('_').filter(w=>!plain(row.outputName).includes(plain(w))).join(', ');
+    const raw=byName.get(key(row.outputName))?.sourceObjectType===row.inputType;
+    const shared=routes.some(r=>r.outputType!==row.outputType&&key(r.outputName)===key(row.outputName)&&r.outputType.split('/').length===row.outputType.split('/').length); // two dishes the game names alike
+    if(shared&&!food)continue; // the "classic" clay bottle is another look of the same fired bottle
+    const title=[shared?'':row.outputName,raw?row.outputName+' (cooked)':'',extra?row.outputName+' ('+extra+')':'',row.outputName+' ('+row.outputType.split('/').slice(-2).join(' ').replace(/_/g,' ')+')'].find(n=>n&&!byName.has(key(n)));
+    if(!title)continue;
+    const t={id:uid(row.outputType),title,kind:'item',section:'items',category:row.outputType.includes('/food/')?'Dishes':byType.get(row.inputType)?.category||'Materials',status:'unverified',summary:'',aliases:[],requirements:[],steps:[],facts:[],related:[],sources:[],gaps:[],sourceObjectType:row.outputType};
+    topics.push(t);byType.set(row.outputType,t);byName.set(key(title),t);
+  }
   for(const t of [...topics]){
     if(t.section!=='items'||t.sourceRecipeVariants||t.potRecipes||t.heatingRoutes||!t.sourceObjectType)continue;
     const possible=routes.filter(r=>r.outputType===t.sourceObjectType);
@@ -105,7 +125,7 @@ function applyHeating(topics,routes){
     t.status='source';t.kind='recipe';t.recipe=true;t.heatingRoutes=inputs;
     t.summary='Choose one of the listed heating routes; they are alternatives.';
     t.ingredients=[{label:'Raw input — choose one heating route',tool:false,options:inputs.map(i=>({name:i.inputName,id:i.id}))}];
-    t.steps=[...new Set(inputs.map(i=>`${i.method} ${i.inputName}${i.method==='Bake'?' in a lit oven':' in a pan over a lit hearth'} to produce ${i.outputName}.`))];
+    t.steps=[...new Set(inputs.map(i=>i.method==='Bake'?`Bake the ${i.inputName} in a lit oven.`:`Fry the ${i.inputName} in a pan on a lit hearth.`))];
     t.requirements=inputs.map(i=>i.inputName);t.gaps=['Heating transformations are source-defined; cooking times, fuel requirements and live deployment have not been checked for each item.'];
     t.sources=[...inputs.map(i=>({title:'Ratwood 2.0 · '+i.method+' '+i.inputName,url:i.source})),...t.sources];
     t.related=[...new Set([...t.related,...inputs.map(i=>i.id)])];

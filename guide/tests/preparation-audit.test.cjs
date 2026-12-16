@@ -25,7 +25,7 @@ test('each catalogue item has an explicit procedure audit result',()=>{
 
 test('hardtack chain includes table rolling, sharp-tool scoring, two slabs, and final baking',()=>{
   const hardtack=data.topics.find(t=>t.title==='Hardtack');
-  assert.match(hardtack.steps.join(' '),/Bake crackerdough.*oven/);
+  assert.match(hardtack.steps.join(' '),/Bake (the )?crackerdough.*oven/);
   const slab=data.topics.find(t=>t.sourceObjectType==='/obj/item/reagent_containers/food/snacks/rogue/foodbase/hardtack_raw');
   assert.ok(slab.aliases.includes('Slab of dough'));
   assert.equal(slab.preparationRoutes[0].outputQuantity,2);

@@ -1731,7 +1731,7 @@
     },
     {
       "id": "sheet-7-r143",
-      "title": "Honey Muffin",
+      "title": "Raw Honey Muffin",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/muffin/honey",
       "state": "source-procedure",
       "procedures": 1,
@@ -1739,7 +1739,7 @@
     },
     {
       "id": "sheet-7-r144",
-      "title": "Cheese Muffin",
+      "title": "Raw Cheese Muffin",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/muffin/cheese",
       "state": "source-procedure",
       "procedures": 1,
@@ -3478,7 +3478,7 @@
       "title": "Ash",
       "type": "/obj/item/ash",
       "state": "source-procedure",
-      "procedures": 905,
+      "procedures": 930,
       "note": "Recipe from the game source."
     },
     {
@@ -28594,6 +28594,830 @@
       "note": "No recipe is listed for this item yet."
     },
     {
+      "id": "r2-food-7bfa59bb0d7f",
+      "title": "Porcelain Cameo",
+      "type": "/obj/item/carvedgem/porcelain/cameo",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-e2e0c384e504",
+      "title": "Porcelain Figurine",
+      "type": "/obj/item/carvedgem/porcelain/figurine",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-e42da539f164",
+      "title": "Porcelain Fish Figurine",
+      "type": "/obj/item/carvedgem/porcelain/fish",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-dae57da3e7c8",
+      "title": "Porcelain Tablet",
+      "type": "/obj/item/carvedgem/porcelain/tablet",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-27c6f66ff1ff",
+      "title": "Porcelain Vase",
+      "type": "/obj/item/carvedgem/porcelain/vase",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-6571316c6cd4",
+      "title": "Porcelain Bust",
+      "type": "/obj/item/carvedgem/porcelain/bust",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-5be510e33c3b",
+      "title": "Fancy Porcelain Vase",
+      "type": "/obj/item/carvedgem/porcelain/fancyvase",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-cac11b810b73",
+      "title": "Porcelain Comb",
+      "type": "/obj/item/carvedgem/porcelain/comb",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-23fd3ff46ae4",
+      "title": "Porcelain Duck",
+      "type": "/obj/item/carvedgem/porcelain/duck",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-a2ffd23248b5",
+      "title": "Porcelain Mask",
+      "type": "/obj/item/clothing/mask/rogue/facemask/carved/porcelainmask",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-f9ffde0edd3e",
+      "title": "Porcelain Urn",
+      "type": "/obj/item/carvedgem/porcelain/urn",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-8fceaf5839e1",
+      "title": "Porcelain Statue",
+      "type": "/obj/item/carvedgem/porcelain/statue",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-3a977744dd8c",
+      "title": "Porcelain Obelisk",
+      "type": "/obj/item/carvedgem/porcelain/obelisk",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-d6f36f0046bb",
+      "title": "Porcelain Turtle Carving",
+      "type": "/obj/item/carvedgem/porcelain/turtle",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9d355629da3f",
+      "title": "Porcelain Rungu",
+      "type": "/obj/item/rogueweapon/mace/cudgel/porcelainrungu",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-81ee7b1446e5",
+      "title": "Porcelain Bauble",
+      "type": "/obj/item/carvedgem/porcelain/bauble",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-da471b532331",
+      "title": "Porcelain Fork",
+      "type": "/obj/item/kitchen/fork/carved/porcelain",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-5808810bb1d2",
+      "title": "Porcelain Spoon",
+      "type": "/obj/item/kitchen/spoon/carved/porcelain",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-4b9273ea7942",
+      "title": "Porcelain Bowl",
+      "type": "/obj/item/reagent_containers/glass/bowl/carved/porcelain",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-1e8ef5781c3e",
+      "title": "Porcelain Teacup",
+      "type": "/obj/item/reagent_containers/glass/cup/porcelain",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-2c854dd4a59e",
+      "title": "Fancy Porcelain Teacup",
+      "type": "/obj/item/reagent_containers/glass/cup/porcelain/fancy",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-24446c7d40be",
+      "title": "Porcelain Platter",
+      "type": "/obj/item/cooking/platter/carved/porcelain",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-4d62b50799b0",
+      "title": "Porcelain Teapot",
+      "type": "/obj/item/reagent_containers/glass/bucket/pot/teapot/porcelain",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-72c6eeff2097",
+      "title": "Decorative Porcelain Teapot",
+      "type": "/obj/item/reagent_containers/glass/bucket/pot/teapot/porcelain/decorative",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-dd3b0f72729d",
+      "title": "Roasted Sunflower Seeds",
+      "type": "/obj/item/reagent_containers/food/snacks/roastseeds/sunflower",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-499f3ebd91d0",
+      "title": "Truffles (Cooked)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/truffles/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-2ef208967946",
+      "title": "Truffles (Toxicshrooms Cooked)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/toxicshrooms/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9d974490066b",
+      "title": "Apple Handpie",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/handpie/apple",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-18cdae98ffa1",
+      "title": "Cheese Muffin",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/muffin/cheese/baked",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-cffc47ff1272",
+      "title": "Honey Muffin",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/muffin/honey/baked",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-31831cbbadd9",
+      "title": "Estrella",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/estrella",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-3b2c2485dbe1",
+      "title": "Corn Fritter",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/corn_ball_cooked",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-0513498deacb",
+      "title": "Grilled Saigaita",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/saigaita_cooked",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-52f7b73452b6",
+      "title": "Huskbun",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/huskbun",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-03c0ab30d82e",
+      "title": "Lasagna",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/lasagna",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-f1c032ef3d84",
+      "title": "White Lasagna",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/lasagna_white",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-85bfea8e889f",
+      "title": "Cheesy Lasagna",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/lasagna_redwhite",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-643cf3e10a9a",
+      "title": "Pesto Lasagna",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/lasagna_pesto",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-750b75c6d970",
+      "title": "Markook",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/markook",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-d9814ec8b87a",
+      "title": "Bulgur-stuffed Dürüm",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_bulgur",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-779b2d650f15",
+      "title": "Poultry-stuffed Dürüm",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_poultry_bulgur",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-251d73eafac2",
+      "title": "Meat-stuffed Dürüm (Mince, Cabbage)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_mince_cabbage",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-dba1765d03c3",
+      "title": "Meat-stuffed Dürüm (Beans, Mince)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_beans_mince",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-31b401b8b5f9",
+      "title": "Cheese-and-beans Dürüm",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_cheese_beans",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9fb0509efc1e",
+      "title": "Plain Scone",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/scone",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-f64ca71ca5f0",
+      "title": "Plum Scone",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/scone_plum",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9d673a06ae76",
+      "title": "Tangerine Scone",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/scone_tangerine",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-731e1792e7ef",
+      "title": "Chocolate Scone",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/scone_choco",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-af0d43cda3c3",
+      "title": "Chocolate Pastry",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/choco_pastry",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-3dc8548cfe2a",
+      "title": "Chocolate Bun",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/choco_bun",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-a3ad9b28a659",
+      "title": "Apple Fritter",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fritter",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-8cde89f39e04",
+      "title": "Xylixbun",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/xylixbun",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-8251c0a10c50",
+      "title": "Lemon Dot Tart",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/dot_tart/lemon",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-f630265112a0",
+      "title": "Lime Dot Tart",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/dot_tart/lime",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-e6f77312a41b",
+      "title": "Grilled Corn",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/grilledcorn",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-22d9769bbd12",
+      "title": "Cooked Swordfish",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/swordfish",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-acc414e0858a",
+      "title": "T-bone Bear Steak",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/bear/fried",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-fd0804220ae7",
+      "title": "Seared Gnoll",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/gnoll/seared",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-dda1c8d748ba",
+      "title": "Sugarglass Statue",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-41b5a517c318",
+      "title": "Ducal Sugarglass Mark",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/dmark",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-87ca64923526",
+      "title": "Skulled Sugarglass Mark",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/smark",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-2ad8975bbeb0",
+      "title": "Holy Sugarglass Mark",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/amark",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-54e2ddf3c352",
+      "title": "Zizonic Sugarglass Mark",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/zmark",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-264797a8659f",
+      "title": "Psydonic Sugarglass Mark",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/pmark",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-ac3719f0d522",
+      "title": "Hearted Sugarglass Mark",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/hmark",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-4ed783070e43",
+      "title": "Royal Sugarglass Statue",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/statuer",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-ccc3eb3acfa4",
+      "title": "Knightly Sugarglass Statue",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/statuek",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-c3ce59f0d70d",
+      "title": "Yeomannic Sugarglass Statue",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/statuey",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-28e5db283b2b",
+      "title": "Lordly Sugarglass Statue",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/statuel",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9de5d26229c2",
+      "title": "Sugarglass Arch",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/arch",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-b20bca6f8ed4",
+      "title": "Sugarglass Archway",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/archway",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-5ace5af55765",
+      "title": "Sugarglass Tower",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/tower",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-296f707c14fd",
+      "title": "Small Sugarglass Tower",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/towers",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-587d5eb46f31",
+      "title": "Sugarglass Castle",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/castle",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-bbb9d13946bd",
+      "title": "Sugarglass Flag",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/flag",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-2e96605c09ac",
+      "title": "Sugarglass House",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/house",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7338c806c7a8",
+      "title": "Sugarglass Tree",
+      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/tree",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-02b23dc224b0",
+      "title": "Cooked Mudskipper",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/mudskipper",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-86738d9a30c7",
+      "title": "Cooked Clownfish",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/clownfish",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-5b663813724f",
+      "title": "Cooked Anglerfish",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/angler",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-cf4360e3c63f",
+      "title": "Black-headed Salmon (Cooked)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/salmon/black_headed",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9ae008fd7438",
+      "title": "Flounder (Cooked)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/flounder",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-06fcf8d4f6ec",
+      "title": "Swamp Shrimp (Cooked)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/swamp_shrimp",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-eacce896a43c",
+      "title": "Swamp Mother (Cooked)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/swamp_mother",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-de3aff555652",
+      "title": "Black Bass (Cooked)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/black_bass",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-6278608cd1a2",
+      "title": "Sturgeon (Cooked)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/sturgeon",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7ac5ac401813",
+      "title": "Mackerel (Cooked)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/mackerel",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-245662a94f33",
+      "title": "Beaksnapper (Cooked)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/beaksnapper",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-93025592e876",
+      "title": "Fried Rous",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/rat/fried",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-d8ad8cb070d0",
+      "title": "Fried Spidermeatball",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/spider/meatball/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-3c9e925f4da0",
+      "title": "Spider Surprise",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/spider/surprise/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-856ff7078152",
+      "title": "Venison Steak",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-6b793c1c5d94",
+      "title": "Succulent Venison Ribs",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7e0db823c15d",
+      "title": "Tender Venison Loins",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-c241306d213e",
+      "title": "Venison Prime Steak",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-717456b74112",
+      "title": "Vile Venison Steak",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_z/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-5de22e6a7bc9",
+      "title": "Putrid Venison Ribs",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_z/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-4704e97ba148",
+      "title": "Decomposing Venison Loins",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins_z/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-814726489352",
+      "title": "Odorous Venison Prime Steak",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime_z/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7b0cf5d588a1",
+      "title": "Royal Venison Steak",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_w/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-6fa068037795",
+      "title": "Royal Venison Ribs",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_w/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-e75e0db1d77f",
+      "title": "Royal Venison Loins",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins_w/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-d332447c3e42",
+      "title": "Royal Venison Prime Steak",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime_w/cooked",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
       "id": "item-216efe008d1060",
       "title": "Dust",
       "type": "/obj/item/alch",
@@ -31450,14 +32274,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-f9ffde0edd3e76",
-      "title": "Porcelain Urn",
-      "type": "/obj/item/carvedgem/porcelain/urn",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-c13cdd7e3e9bac",
       "title": "Sealed Rare Card Packet",
       "type": "/obj/item/ccg_card_generator/rare",
@@ -31770,46 +32586,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-6571316c6cd482",
-      "title": "Porcelain Bust",
-      "type": "/obj/item/carvedgem/porcelain/bust",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-cac11b810b730d",
-      "title": "Porcelain Comb",
-      "type": "/obj/item/carvedgem/porcelain/comb",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-23fd3ff46ae4d7",
-      "title": "Porcelain Duck",
-      "type": "/obj/item/carvedgem/porcelain/duck",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-e42da539f164cb",
-      "title": "Porcelain Fish Figurine",
-      "type": "/obj/item/carvedgem/porcelain/fish",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-27c6f66ff1ff46",
-      "title": "Porcelain Vase",
-      "type": "/obj/item/carvedgem/porcelain/vase",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-4b6d0587af434b",
       "title": "Premium Sealed Card Booster",
       "type": "/obj/item/ccg_card_booster/premium",
@@ -32050,14 +32826,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-7bfa59bb0d7fb3",
-      "title": "Porcelain Cameo",
-      "type": "/obj/item/carvedgem/porcelain/cameo",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-50bbddadd24653",
       "title": "Creased Common Card Packet",
       "type": "/obj/item/ccg_card_generator/common",
@@ -32245,38 +33013,6 @@
       "id": "item-488d052adcd73b",
       "title": "Stielhandgranate",
       "type": "/obj/item/timesoldier/grenade/stick",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-81ee7b1446e57b",
-      "title": "Porcelain Bauble",
-      "type": "/obj/item/carvedgem/porcelain/bauble",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-8fceaf5839e169",
-      "title": "Porcelain Statue",
-      "type": "/obj/item/carvedgem/porcelain/statue",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-dae57da3e7c83b",
-      "title": "Porcelain Tablet",
-      "type": "/obj/item/carvedgem/porcelain/tablet",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-d6f36f0046bb72",
-      "title": "Porcelain Turtle Carving",
-      "type": "/obj/item/carvedgem/porcelain/turtle",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
@@ -32522,14 +33258,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-3a977744dd8c1a",
-      "title": "Porcelain Obelisk",
-      "type": "/obj/item/carvedgem/porcelain/obelisk",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-c94c6e35b76872",
       "title": "Leopard Cloak",
       "type": "/obj/item/clothing/cloak/lepoardcloak",
@@ -32709,14 +33437,6 @@
       "id": "item-563acdcf628b86",
       "title": "Oathmarked Tome",
       "type": "/obj/item/book/rogue/secret/oathmarked",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-e2e0c384e5041f",
-      "title": "Porcelain Figurine",
-      "type": "/obj/item/carvedgem/porcelain/figurine",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
@@ -32949,14 +33669,6 @@
       "id": "item-3e4c62d480984d",
       "title": "Vial of Lyfestruth",
       "type": "/obj/item/alchserum/matthios_lyfestruth",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-5be510e33c3b0b",
-      "title": "Fancy Porcelain Vase",
-      "type": "/obj/item/carvedgem/porcelain/fancyvase",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
@@ -33312,14 +34024,6 @@
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-5808810bb1d24b",
-      "title": "Porcelain Spoon",
-      "type": "/obj/item/kitchen/spoon/carved/porcelain",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
       "id": "item-d7c9e8a29ee022",
@@ -33840,14 +34544,6 @@
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-24446c7d40be92",
-      "title": "Porcelain Platter",
-      "type": "/obj/item/cooking/platter/carved/porcelain",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
       "id": "item-fb3d0e57451645",
@@ -35402,14 +36098,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-1e8ef5781c3ebc",
-      "title": "Porcelain Teacup",
-      "type": "/obj/item/reagent_containers/glass/cup/porcelain",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-1328dc20a4d657",
       "title": "Votive Thorns",
       "type": "/obj/item/rogueweapon/greatsword/zwei/inverserun",
@@ -35429,14 +36117,6 @@
       "id": "handler-2689d7538d8d10",
       "title": "Sharpened Stake",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/stake",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-9d355629da3f99",
-      "title": "Porcelain Rungu",
-      "type": "/obj/item/rogueweapon/mace/cudgel/porcelainrungu",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
@@ -36466,14 +37146,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-dda1c8d748bad5",
-      "title": "Sugarglass Statue",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-38ff4f76dc786b",
       "title": "Clay Bottle",
       "type": "/obj/item/reagent_containers/glass/bottle/claybottle",
@@ -36994,44 +37666,12 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-52f7b73452b64e",
-      "title": "Huskbun",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/huskbun",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-03c0ab30d82eb6",
-      "title": "Lasagna",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/lasagna",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-750b75c6d970f3",
-      "title": "Markook",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/markook",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "item-08a66f0dfe026b",
       "title": "Bottle of Elven Red",
       "type": "/obj/item/reagent_containers/glass/bottle/rogue/elfred",
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-2c854dd4a59e4a",
-      "title": "Fancy Porcelain Teacup",
-      "type": "/obj/item/reagent_containers/glass/cup/porcelain/fancy",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
       "id": "item-8328e468ef401e",
@@ -37306,25 +37946,9 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-31831cbbadd9b7",
-      "title": "Estrella",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/estrella",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-63d00a638bc400",
       "title": "Uncooked Tart",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-8cde89f39e0409",
-      "title": "Xylixbun",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/xylixbun",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -37584,14 +38208,6 @@
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-4b9273ea7942cc",
-      "title": "Porcelain Bowl",
-      "type": "/obj/item/reagent_containers/glass/bowl/carved/porcelain",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
       "id": "handler-f44b8f31eaa06c",
@@ -37882,30 +38498,6 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-9de5d26229c29c",
-      "title": "Sugarglass Arch",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/arch",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-bbb9d13946bdbe",
-      "title": "Sugarglass Flag",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/flag",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-7338c806c7a84d",
-      "title": "Sugarglass Tree",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/tree",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-950715dd74a1bc",
       "title": "Bottle of Norwandine Ale",
       "type": "/obj/item/reagent_containers/glass/bottle/rogue/beer/nred",
@@ -38154,14 +38746,6 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-e6f77312a41b9f",
-      "title": "Grilled Corn",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/grilledcorn",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-564a86d3e05c64",
       "title": "Strange Honey",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/honey/toxic",
@@ -38184,70 +38768,6 @@
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-2ad8975bbeb0cf",
-      "title": "Holy Sugarglass Mark",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/amark",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-41b5a517c318b9",
-      "title": "Ducal Sugarglass Mark",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/dmark",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-ac3719f0d5224b",
-      "title": "Hearted Sugarglass Mark",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/hmark",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-2e96605c09ac5f",
-      "title": "Sugarglass House",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/house",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-264797a8659fcd",
-      "title": "Psydonic Sugarglass Mark",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/pmark",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-87ca64923526e8",
-      "title": "Skulled Sugarglass Mark",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/smark",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-5ace5af557651f",
-      "title": "Sugarglass Tower",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/tower",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-54e2ddf3c35204",
-      "title": "Zizonic Sugarglass Mark",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/zmark",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-bbc0dd294ddf85",
@@ -38320,14 +38840,6 @@
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "item-a2ffd23248b595",
-      "title": "Porcelain Mask",
-      "type": "/obj/item/clothing/mask/rogue/facemask/carved/porcelainmask",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-de24e8d05e2d22",
@@ -38434,14 +38946,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-d9814ec8b87aad",
-      "title": "Bulgur-stuffed Dürüm",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_bulgur",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-146ba86c0dde69",
       "title": "Sheet Noodles",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/sheetnoodles",
@@ -38456,22 +38960,6 @@
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-587d5eb46f31dc",
-      "title": "Sugarglass Castle",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/castle",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-296f707c14fd65",
-      "title": "Small Sugarglass Tower",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/towers",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-a02360dd119009",
@@ -38712,46 +39200,6 @@
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-b20bca6f8ed44b",
-      "title": "Sugarglass Archway",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/archway",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-ccc3eb3acfa4dd",
-      "title": "Knightly Sugarglass Statue",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/statuek",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-28e5db283b2b5a",
-      "title": "Lordly Sugarglass Statue",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/statuel",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-4ed783070e4358",
-      "title": "Royal Sugarglass Statue",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/statuer",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-c3ce59f0d70d8f",
-      "title": "Yeomannic Sugarglass Statue",
-      "type": "/obj/item/reagent_containers/food/snacks/sugarstatue/statuey",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
     },
     {
       "id": "item-11702ef2cf1c57",
@@ -39010,22 +39458,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-dd3b0f72729deb",
-      "title": "Roasted Sunflower Seeds",
-      "type": "/obj/item/reagent_containers/food/snacks/roastseeds/sunflower",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-5b663813724fa7",
-      "title": "Cooked Anglerfish",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/angler",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-004e5eeb178466",
       "title": "Relaxing Honey",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/honey/ambrosia",
@@ -39258,14 +39690,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-0513498deacb17",
-      "title": "Grilled Saigaita",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/saigaita_cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "item-29f3298a814ba9",
       "title": "Bottle of Blackgoat",
       "type": "/obj/item/reagent_containers/glass/bottle/rogue/beer/blackgoat",
@@ -39304,14 +39728,6 @@
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "item-4d62b50799b02b",
-      "title": "Porcelain Teapot",
-      "type": "/obj/item/reagent_containers/glass/bucket/pot/teapot/porcelain",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
       "id": "handler-758dfdcb5c3887",
@@ -39458,25 +39874,9 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-3b2c2485dbe174",
-      "title": "Corn Fritter",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/corn_ball_cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-e0abd5d8bd7492",
       "title": "Mushroom Handpie",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/handpie/mushroom",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-85bfea8e889fde",
-      "title": "Cheesy Lasagna",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/lasagna_redwhite",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -39634,41 +40034,9 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-dba1765d03c3c6",
-      "title": "Meat-stuffed Dürüm",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_beans_mince",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-86738d9a30c769",
-      "title": "Cooked Clownfish",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/clownfish",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-22d9769bbd12c9",
-      "title": "Cooked Swordfish",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/swordfish",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-9ade7c36d2b0c2",
       "title": "Glowing Honey",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/honey/luminescent",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-856ff707815232",
-      "title": "Venison Steak",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga/cooked",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -39882,22 +40250,6 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-31b401b8b5f993",
-      "title": "Cheese-and-beans Dürüm",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_cheese_beans",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-02b23dc224b063",
-      "title": "Cooked Mudskipper",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/mudskipper",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-7d80a2edd52975",
       "title": "Sail Dagger",
       "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/parrying/vaquero",
@@ -39978,22 +40330,6 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-7b0cf5d588a1b0",
-      "title": "Royal Venison Steak",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_w/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-717456b74112f6",
-      "title": "Vile Venison Steak",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_z/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "item-295298126d5fac",
       "title": "Bottle of Apfelweinheim Cider",
       "type": "/obj/item/reagent_containers/glass/bottle/rogue/beer/apfelweinheim",
@@ -40064,22 +40400,6 @@
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-779b2d650f15b9",
-      "title": "Poultry-stuffed Dürüm",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_poultry_bulgur",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-93025592e8769c",
-      "title": "Fried Rous",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/rat/fried",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
       "id": "item-3d18bc9ffabae0",
@@ -40160,14 +40480,6 @@
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-acc414e0858a56",
-      "title": "T-bone Bear Steak",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/bear/fried",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
       "id": "handler-6ef5682ca11ae1",
@@ -40258,14 +40570,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-6b793c1c5d941f",
-      "title": "Succulent Venison Ribs",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "item-1bcbec9b8d6ea8",
       "title": "Sapper's Jacket",
       "type": "/obj/item/clothing/suit/roguetown/armor/leather/jacket/artijacket/lich",
@@ -40317,30 +40621,6 @@
       "id": "item-a82d8387581664",
       "title": "Shepherd's Pants",
       "type": "/obj/item/clothing/under/roguetown/heavy_leather_pants/otavan/shepherd",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-7e0db823c15dbc",
-      "title": "Tender Venison Loins",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-c241306d213e82",
-      "title": "Venison Prime Steak",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-fd0804220ae7c4",
-      "title": "Seared Gnoll",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/gnoll/seared",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -40410,57 +40690,9 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-6fa068037795a2",
-      "title": "Royal Venison Ribs",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_w/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-5de22e6a7bc90f",
-      "title": "Putrid Venison Ribs",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_z/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-e86af2b589bb46",
       "title": "Lemony Sweetglass",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins/sweetglass/lemon",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-e75e0db1d77f91",
-      "title": "Royal Venison Loins",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins_w/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-4704e97ba148bb",
-      "title": "Decomposing Venison Loins",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_loins_z/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-d332447c3e4218",
-      "title": "Royal Venison Prime Steak",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime_w/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-8147264893526a",
-      "title": "Odorous Venison Prime Steak",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_prime_z/cooked",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -40493,14 +40725,6 @@
       "id": "handler-5aabc583ca1f23",
       "title": "Gilded Drow Crossbow",
       "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow/slurbow/stalker",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "item-72c6eeff2097eb",
-      "title": "Decorative Porcelain Teapot",
-      "type": "/obj/item/reagent_containers/glass/bucket/pot/teapot/porcelain/decorative",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -40544,22 +40768,6 @@
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-d8ad8cb070d048",
-      "title": "Fried Spidermeatball",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/spider/meatball/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-3c9e925f4da073",
-      "title": "Spider Surprise",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/spider/surprise/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
       "id": "handler-f94f8f5228eaa7",

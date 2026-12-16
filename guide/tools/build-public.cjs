@@ -92,7 +92,7 @@ function main(){
   const current=path.join(root,'sources/current-content.json');
   if(fs.existsSync(current))require('./current-content.cjs').apply(data,JSON.parse(fs.readFileSync(current)));
   // pages the current catalogue just added (expansion foods) still need their bake/fry routes
-  if(fs.existsSync(path.join(root,'sources/ratwood-current/manifest.json')))require('./ratwood2-content.cjs').applyHeating(data.topics,load('ratwood2-heating.json'));
+  if(fs.existsSync(path.join(root,'sources/ratwood-current/manifest.json')))require('./ratwood2-content.cjs').applyHeating(data.topics,load('ratwood2-heating.json'),true);
   // after the recipe catalogue, so its pages keep their ids, and before the modules that attach acquisition by type
   const mapItems=path.join(root,'../map/data/items.json');
   const placed=new Set(fs.existsSync(mapItems)?JSON.parse(fs.readFileSync(mapItems,'utf8')).items.map(i=>i[1]).filter(p=>p.startsWith('/obj/item/')):[]);

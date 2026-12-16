@@ -73,6 +73,10 @@ function text(s){
   s=s.replace(/^(\d+) internal reagent units \(3 units per ounce\)$/,'$1 units (3 units make an ounce)').replace(/ +, +/g,', ').replace(/(\S) {2,}/g,'$1 ');
   // a lone code identifier ("improvised_hemostat") reads as words
   if(/^[a-z]+(?:_[a-z]+)+$/.test(s))s=s.replace(/_/g,' ');
+  // recipe steps: the numbered list already says "then", and every use of an item in the game is a timed action
+  s=s.replace(/^Use the appropriate cutting\/chopping tool and complete the cutting action\.$/,'Cut it with a cutting or chopping tool.')
+    .replace(/,? (?:and )?(?:complete|completing|finish|finishing) (?:the|each) (?:[\w-]+ )?(?:action|recipe step)(?: in that order)?(?=[.,;]| to )/g,'')
+    .replace(/ or supported cutting surface\b/g,' or other cutting surface').replace(/^This consumes the filling and pie dough and creates one /,'This makes one ');
   return s.replace(/; wait for the preparation action to finish\./,'.').replace(/^The workbook specifies an empty pot on a hearth: add /,'Put an empty pot on a hearth and add ').replace(/^"([^"]*)"$/,'$1');
 }
 const keep=s=>!DROP.has(s)&&!MAINTAINER.test(s)&&!/^This assembly produces .*\.$/.test(s);

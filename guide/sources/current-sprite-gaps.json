@@ -1,10 +1,10 @@
 {
   "revision": "f57cb2a5675411685652ca452fe12f610271378d",
-  "items": 5138,
-  "typedCandidates": 5339,
-  "matched": 5212,
-  "newlyMatched": 532,
-  "downloadedSheets": 45,
+  "items": 5164,
+  "typedCandidates": 5365,
+  "matched": 5237,
+  "newlyMatched": 41,
+  "downloadedSheets": 1,
   "downloadErrors": [],
   "gaps": [
     {
@@ -2596,6 +2596,13 @@
       "type": "/datum/action/cooldown/spell/lesser_knock",
       "sheet": "icons/mob/actions/roguespells.dmi",
       "state": "knock",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "r2-food-2ef208967946",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/toxicshrooms/cooked",
+      "sheet": "icons/obj/hydroponics/harvest.dmi",
+      "state": "mushroom1_full",
       "reason": "The referenced state is absent from its sheet."
     },
     {
