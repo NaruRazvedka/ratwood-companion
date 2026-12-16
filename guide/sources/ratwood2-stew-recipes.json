@@ -1,5 +1,635 @@
 [
   {
+    "type": "/datum/stew_recipe/minttea",
+    "output": "/datum/reagent/consumable/brew/minttea",
+    "name": "mint tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/mentha",
+        "name": "mentha"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L1"
+  },
+  {
+    "type": "/datum/stew_recipe/wormwoodtea",
+    "output": "/datum/reagent/consumable/brew/wormwoodtea",
+    "name": "wormwood tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/artemisia",
+        "name": "artemisia"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L6"
+  },
+  {
+    "type": "/datum/stew_recipe/sagetea",
+    "output": "/datum/reagent/consumable/brew/sagetea",
+    "name": "sage tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/salvia",
+        "name": "salvia"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L11"
+  },
+  {
+    "type": "/datum/stew_recipe/valeriantea",
+    "output": "/datum/reagent/consumable/brew/valeriantea",
+    "name": "valerian tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/valeriana",
+        "name": "valeriana"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L16"
+  },
+  {
+    "type": "/datum/stew_recipe/baothatea",
+    "output": "/datum/reagent/consumable/brew/baothatea",
+    "name": "tea of Baotha",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/atropa",
+        "name": "atropa"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L21"
+  },
+  {
+    "type": "/datum/stew_recipe/eyebrighttea",
+    "output": "/datum/reagent/consumable/brew/eyebrighttea",
+    "name": "euphrasia tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/euphrasia",
+        "name": "euphrasia"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L26"
+  },
+  {
+    "type": "/datum/stew_recipe/eorantea",
+    "output": "/datum/reagent/consumable/brew/eorantea",
+    "name": "tea of Eora",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/calendula",
+        "name": "calendula"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L31"
+  },
+  {
+    "type": "/datum/stew_recipe/psytea",
+    "output": "/datum/reagent/consumable/brew/psytea",
+    "name": "pilgrim's tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/benedictus",
+        "name": "benedictus"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L36"
+  },
+  {
+    "type": "/datum/stew_recipe/dandelioncoffee",
+    "output": "/datum/reagent/consumable/brew/dandelioncoffee",
+    "name": "dandelion coffee",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/taraxacum",
+        "name": "taraxacum"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L41"
+  },
+  {
+    "type": "/datum/stew_recipe/nettletea",
+    "output": "/datum/reagent/consumable/brew/nettletea",
+    "name": "nettle tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/urtica",
+        "name": "urtica"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L46"
+  },
+  {
+    "type": "/datum/stew_recipe/chamomiletea",
+    "output": "/datum/reagent/consumable/brew/chamomiletea",
+    "name": "chamomile tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/matricaria",
+        "name": "matricaria"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L51"
+  },
+  {
+    "type": "/datum/stew_recipe/bloomtea",
+    "output": "/datum/reagent/consumable/caffeine/bloomtea",
+    "name": "bloom tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/manabloompowder",
+        "name": "manabloom powder"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L56"
+  },
+  {
+    "type": "/datum/stew_recipe/fyretea",
+    "output": "/datum/reagent/consumable/caffeine/fyretea",
+    "name": "t\u00ec teine",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/fyritius",
+        "name": "fyritius flower"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L61"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_raneshenbitters",
+    "output": "/datum/reagent/consumable/caffeine/raneshenbitter",
+    "name": "Raneshen bitter tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/raneshenbitters",
+        "name": "blended Raneshen bitter"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L66"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_eoragrace",
+    "output": "/datum/reagent/consumable/brew/eorasgracetea",
+    "name": "brew of Eora's grace",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoragrace",
+        "name": "blended Eora's grace"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L71"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_eoralovefake",
+    "output": "/datum/reagent/consumable/brew/eorasloveteafake",
+    "name": "faked brew of Eora's love",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoralovefake",
+        "name": "blended Eora's love"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L76"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_eoralove",
+    "output": "/datum/reagent/consumable/brew/eorasloveteatrue",
+    "name": "brew of Eora's love",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoralove",
+        "name": "blended Eora's love"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L81"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_ravoxcalm",
+    "output": "/datum/reagent/consumable/caffeine/ravoxtea",
+    "name": "brew of Ravox's calm",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/ravoxcalm",
+        "name": "blended Ravox's calm"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L86"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_mocha",
+    "output": "/datum/reagent/consumable/caffeine/mocha",
+    "name": "veranda coffee",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/mocha",
+        "name": "veranda coffee blend"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L91"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_gerevine",
+    "output": "/datum/reagent/consumable/brew/gerevine",
+    "name": "gerevine brew",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/gerevine",
+        "name": "blended gerevine"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L96"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_schorle",
+    "output": "/datum/reagent/consumable/caffeine/schorle",
+    "name": "apfelschorle",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/schorle",
+        "name": "precursor of apfelschorle"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L101"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_baothablend",
+    "output": "/datum/reagent/consumable/brew/baothablend",
+    "name": "void's embrace",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/baothablend",
+        "name": "void blend"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L106"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_forgottenlove",
+    "output": "/datum/reagent/consumable/brew/forgottenlove",
+    "name": "tea of sisters",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/forgottenlove",
+        "name": "the sisters' blend"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L111"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_chai",
+    "output": "/datum/reagent/consumable/caffeine/chai",
+    "name": "chai",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/chai",
+        "name": "chai blend"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L116"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_volfmilk",
+    "output": "/datum/reagent/consumable/brew/volfmilk",
+    "name": "vargmj\u00f6lk",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/volfmilk",
+        "name": "vargmj\u00f6lk syrup"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L121"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_frukkte",
+    "output": "/datum/reagent/consumable/brew/icetea",
+    "name": "fruktte",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/frukkte",
+        "name": "fruktte grains"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L126"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_barleytea",
+    "output": "/datum/reagent/consumable/brew/barleytea",
+    "name": "barley tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/barleytea",
+        "name": "precursor of barley"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L131"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_kvass",
+    "output": "/datum/reagent/consumable/brew/kvass",
+    "name": "kvass",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/kvass",
+        "name": "kvass mixture"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L136"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_avantare",
+    "output": "/datum/reagent/consumable/brew/avantare",
+    "name": "avantare",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/avantare",
+        "name": "avantare blend"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L141"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_fyrebloom",
+    "output": "/datum/reagent/consumable/caffeine/fyrebloom",
+    "name": "fyrebloom fizz",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/fyrebloom",
+        "name": "fyrebloom blend"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L146"
+  },
+  {
+    "type": "/datum/stew_recipe/taraxamint",
+    "output": "/datum/reagent/consumable/tea/taraxamint",
+    "name": "taraxacum-mentha tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/mix_taraxamint",
+        "name": "taraxacum-mentha tea mix"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L151"
+  },
+  {
+    "type": "/datum/stew_recipe/urticasalvia",
+    "output": "/datum/reagent/consumable/tea/utricasalvia",
+    "name": "urtica-salvia tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/mix_utricasalvia",
+        "name": "urtica-salvia tea mix"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L156"
+  },
+  {
+    "type": "/datum/stew_recipe/sbiten",
+    "output": "/datum/reagent/consumable/tea/sbiten",
+    "name": "sbiten",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/mix_sbiten",
+        "name": "sbiten honey mix"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L161"
+  },
+  {
+    "type": "/datum/stew_recipe/tar_tea",
+    "output": "/datum/reagent/consumable/tea/badidea",
+    "name": "westleach tar tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/pipeweed",
+        "name": "westleach leaf"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/pipeweeddry",
+        "name": "westleach leaf"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L166"
+  },
+  {
+    "type": "/datum/stew_recipe/swampweed_tea",
+    "output": "/datum/reagent/consumable/tea/fourtwenty",
+    "name": "swampweed brew",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/swampweed",
+        "name": "swampweed"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/swampweeddry",
+        "name": "swampweed"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L171"
+  },
+  {
+    "type": "/datum/stew_recipe/manabloom_tea",
+    "output": "/datum/reagent/consumable/tea/manabloom",
+    "name": "manabloom tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/manabloom",
+        "name": "mana bloom"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L176"
+  },
+  {
+    "type": "/datum/stew_recipe/compot",
+    "output": "/datum/reagent/consumable/tea/compot",
+    "name": "compot",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins",
+        "name": "raisins"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L181"
+  },
+  {
+    "type": "/datum/stew_recipe/waddle_tea",
+    "output": "/datum/reagent/consumable/tea/waddle",
+    "name": "waddle tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/waddle_dried",
+        "name": "dried waddle"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L186"
+  },
+  {
+    "type": "/datum/stew_recipe/solyanka",
+    "output": "/datum/reagent/consumable/soup/stew/solyanka",
+    "name": "solyanka",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/solyanka_fixings",
+        "name": "solyanka fixings"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L191"
+  },
+  {
+    "type": "/datum/stew_recipe/truffle_stew",
+    "output": "/datum/reagent/consumable/soup/stew/truffle",
+    "name": "truffle stew",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/truffles",
+        "name": "truffles"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L196"
+  },
+  {
+    "type": "/datum/stew_recipe/mushroom_stew",
+    "output": "/datum/reagent/consumable/soup/stew/borowiki",
+    "name": "mushroom stew",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/borowiki",
+        "name": "borowiki"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/waddle",
+        "name": "waddle"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/merkel",
+        "name": "merkel"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/caveweep",
+        "name": "caveweep"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L201"
+  },
+  {
+    "type": "/datum/stew_recipe/bean_stew",
+    "output": "/datum/reagent/consumable/soup/stew/bean",
+    "name": "bean stew",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/beans",
+        "name": "beans"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/lentils",
+        "name": "lentils"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L206"
+  },
+  {
+    "type": "/datum/stew_recipe/corn_porridge",
+    "output": "/datum/reagent/consumable/soup/porridge/corn",
+    "name": "corn porridge",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/powder/cornmeal",
+        "name": "cornmeal"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/maize",
+        "name": "maize"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L211"
+  },
+  {
     "type": "/datum/stew_recipe/porridge",
     "output": "/datum/reagent/consumable/soup/porridge",
     "name": "porridge",

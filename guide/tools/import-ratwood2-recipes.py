@@ -10,6 +10,24 @@ SOURCE=ROOT/'sources/ratwood-2'
 helpers=runpy.run_path(str(ROOT/'tools/extract-sprites.py'))
 
 
+def balanced(text,start):
+    """The text inside the parentheses that open at text[start]."""
+    depth=0
+    for i in range(start,len(text)):
+        depth+={'(':1,')':-1}.get(text[i],0)
+        if depth==0:return text[start+1:i]
+    raise ValueError('Unbalanced list')
+
+
+def split_top(text):
+    parts,depth,cur=[],0,''
+    for ch in text:
+        depth+={'(':1,')':-1}.get(ch,0)
+        if ch==',' and depth==0:parts.append(cur);cur=''
+        else:cur+=ch
+    return parts+[cur]
+
+
 def recipe_blocks(text):
     starts=list(re.finditer(r'^(/datum/food_recipe/[\w/]+)\s*$',text,re.M))
     for i,match in enumerate(starts):
@@ -18,18 +36,28 @@ def recipe_blocks(text):
             found=re.search(r'^\t'+key+r' = (/[\w/]+)\s*$',block,re.M)
             return found[1] if found else None
         name=re.search(r'^\tname = "([^"\n]+)"',block,re.M)
-        ingredients=re.search(r'^\tingredients = list\((.*?)\)',block,re.S|re.M)
-        if not (name and ingredients and path('base_item') and path('result_type')):continue
-        entries=[]
-        for entry in ingredients[1].split(','):
-            entry=re.sub(r'//[^\n]*','',entry).strip()
+        opening=re.search(r'^\tingredients = list\(',block,re.M)
+        if not (name and opening and path('base_item') and path('result_type')):continue
+        steps=[]
+        for entry in split_top(re.sub(r'//[^\n]*','',balanced(block,opening.end()-1))):
+            entry=entry.strip()
             if not entry:continue
-            parsed=re.fullmatch(r'(/[\w/]+)(?:\s*=\s*(\d+(?:\.\d+)?))?',entry)
+            # a step that takes any one of several items: list(/a, /b)
+            options=re.fullmatch(r'list\((.*)\)',entry,re.S)
+            if options:
+                steps.append([{'type':o.strip(),'amount':None} for o in options[1].split(',') if o.strip()]);continue
+            parsed=re.fullmatch(r'(/[\w/]+)(?:\s*=\s*(\d+(?:\.\d+)?|COOKSTEP_TOOL))?',entry)
             if not parsed:raise ValueError('Unparsed ingredient: '+entry)
-            entries.append({'type':parsed[1],'amount':parsed[2]})
-        yield {'type':match[1],'name':name[1],'base':path('base_item'),'result':path('result_type'),
-               'ingredients':entries,'needsCooking':bool(re.search(r'^\tneeds_cooking = TRUE\b',block,re.M)),
-               'line':text[:match.start()].count('\n')+1}
+            tool=parsed[2]=='COOKSTEP_TOOL'
+            steps.append([{'type':parsed[1],'amount':None if tool else parsed[2],**({'tool':True} if tool else {})}])
+        # one row per combination of "any one of" choices; the guide shows them as alternative routes
+        combos=[[]]
+        for options in steps:combos=[c+[o] for c in combos for o in options]
+        for n,entries in enumerate(combos):
+            yield {'type':match[1]+(f'#{n+1}' if n else ''),'name':name[1],'base':path('base_item'),'result':path('result_type'),
+                   'ingredients':[dict(e) for e in entries],'needsCooking':bool(re.search(r'^\tneeds_cooking = TRUE\b',block,re.M)),
+                   'resultAmount':int(re.search(r'^\tresult_amount = (\d+)',block,re.M)[1]) if re.search(r'^\tresult_amount = (\d+)',block,re.M) else 1,
+                   'line':text[:match.start()].count('\n')+1}
 
 
 def main():
@@ -49,10 +77,11 @@ def main():
     def label(path):return items.get(path,{}).get('name') or aliases.get(path)
     rows=[]
     dme=(SOURCE/'roguetown.dme').read_text(encoding='utf-8').replace('\\','/')
-    for file in sorted((SOURCE/'modular/Neu_Food/code/recipes').glob('*.dm')):
+    # recipes live in code/recipes and, since the food expansion, in code/expansion too
+    recipe_files=[f for f in sorted((SOURCE/'modular/Neu_Food/code').rglob('*.dm')) if f.relative_to(SOURCE).as_posix() in dme]
+    for file in recipe_files:
         relative=file.relative_to(SOURCE).as_posix()
-        if relative not in dme:continue
-        for row in recipe_blocks(file.read_text(encoding='utf-8')):
+        for row in recipe_blocks(file.read_text(encoding='utf-8-sig')):
             row['baseName']=label(row['base']);row['resultName']=label(row['result'])
             result=items.get(row['result'],{})
             row['heatResults']=[{'method':method,'type':result[field],'name':label(result[field])} for field,method in [('cooked_type','Baking'),('fried_type','Frying')] if result.get(field) and result[field]!=row['result']]
@@ -61,10 +90,12 @@ def main():
             row['source']=f'https://github.com/Rotwood-Vale/Ratwood-2.0/blob/{info["revision"]}/{relative}#L{row["line"]}'
             rows.append(row)
     (ROOT/'sources/ratwood2-food-recipes.json').write_text(json.dumps(rows,indent=2)+'\n')
-    text=(SOURCE/'modular/Neu_Food/code/recipes/stew_recipes.dm').read_text(encoding='utf-8')
     stews=[]
-    starts=list(re.finditer(r'^(/datum/stew_recipe/[\w/]+)\s*$',text,re.M))
-    for i,m in enumerate(starts):
+    for file in recipe_files:
+      relative=file.relative_to(SOURCE).as_posix()
+      text=file.read_text(encoding='utf-8-sig')
+      starts=list(re.finditer(r'^(/datum/stew_recipe/[\w/]+)\s*$',text,re.M))
+      for i,m in enumerate(starts):
         block=text[m.end():starts[i+1].start() if i+1<len(starts) else len(text)]
         inputs=re.search(r'^\tinputs = list\((.*?)\)',block,re.S|re.M)
         output=re.search(r'^\toutput = (/[\w/]+)',block,re.M)
@@ -76,7 +107,7 @@ def main():
         line=text[:m.start()].count('\n')+1
         stews.append({'type':m[1],'output':output[1],'name':label(output[1]),'inputs':[{'type':p,'name':label(p)} for p in ingredient_types],
                       'seconds':seconds,'unresolved':[p for p in [output[1],*ingredient_types] if not label(p)],
-                      'source':f'https://github.com/Rotwood-Vale/Ratwood-2.0/blob/{info["revision"]}/modular/Neu_Food/code/recipes/stew_recipes.dm#L{line}'})
+                      'source':f'https://github.com/Rotwood-Vale/Ratwood-2.0/blob/{info["revision"]}/{relative}#L{line}'})
     (ROOT/'sources/ratwood2-stew-recipes.json').write_text(json.dumps(stews,indent=2)+'\n')
     heating=[]
     for item in items.values():

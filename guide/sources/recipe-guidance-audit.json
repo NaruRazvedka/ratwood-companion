@@ -950,7 +950,7 @@
       "title": "Handpie (Poison Berry)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/handpie/poison",
       "state": "conflicting-route",
-      "procedures": 2,
+      "procedures": 0,
       "note": "The game has conflicting recipes for this. Read the warning before following it."
     },
     {
@@ -1950,7 +1950,7 @@
       "title": "Jackberry Bookbread (Poisoned)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/poisonberrybookbread",
       "state": "conflicting-route",
-      "procedures": 1,
+      "procedures": 0,
       "note": "The game has conflicting recipes for this. Read the warning before following it."
     },
     {
@@ -3478,7 +3478,7 @@
       "title": "Ash",
       "type": "/obj/item/ash",
       "state": "source-procedure",
-      "procedures": 914,
+      "procedures": 905,
       "note": "Recipe from the game source."
     },
     {
@@ -24314,6 +24314,1806 @@
       "note": "No recipe is listed for this item yet."
     },
     {
+      "id": "r2-food-1e94d1128d98",
+      "title": "Corn Dough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/corndough",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9dae2cb9d947",
+      "title": "Corn Dough Ball",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/corn_ball",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-470179b62492",
+      "title": "Corn Flatbread",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/corn_flatdough",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9601153e79da",
+      "title": "Honeyed Corn Dough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/corndough_honey",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-88066ac899d5",
+      "title": "Uncooked Corn Cake",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_uncooked",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-aa2cf41eca7a",
+      "title": "Uncooked Lemon Corn Cake",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_uncooked_lemon",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-a0b98c4ac599",
+      "title": "Uncooked Lime Corn Cake",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_uncooked_lime",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-026e676cd0f6",
+      "title": "Pesto Corn Frybread",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread_guac",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-8bf77442988d",
+      "title": "Salsa Corn Frybread",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread_salsa",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9f0ee9edbf21",
+      "title": "Eggdough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdough",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-5cb64d9ad00e",
+      "title": "Griddle Dough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle_uncooked",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-1a433fb3fcb1",
+      "title": "Uncooked Noodles",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughnoodles",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-46d04a43ec76",
+      "title": "Uncooked Sheet Noodles",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-49183c0d1bda",
+      "title": "Spaghetti",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/spaghetti",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9eff1197dbb4",
+      "title": "Pesto Spaghetti",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/spaghetti_pesto",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-f40b61d293c5",
+      "title": "Uncooked Red Lasagna",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles_red",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-ef04acfdc206",
+      "title": "Uncooked Pesto Lasagna",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles_pesto",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-3efc9cc256c8",
+      "title": "Uncooked White Lasagna",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles_white",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-f08b94f480c4",
+      "title": "Uncooked Red and White Lasagna",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles_redwhite",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-fe4fe1aed465",
+      "title": "Dürümdough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/durumdough",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7147ab81b9c0",
+      "title": "Bean-stuffed Dürümdough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_beans",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-927189809ec5",
+      "title": "Bulgur-stuffed Dürümdough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_bulgur",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-d990416fee56",
+      "title": "Cabbage-stuffed Dürümdough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_cabbage",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-ee0c0187b777",
+      "title": "Cheese-stuffed Dürümdough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_cheese",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-eca84d118339",
+      "title": "Mince-stuffed Dürümdough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_mince",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-d4a6d79a062d",
+      "title": "Poultry-stuffed Dürümdough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_poultry",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-db2135ee12e5",
+      "title": "Bean Mince-stuffed Dürümdough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_beans_mince",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-38d3c31ebfc4",
+      "title": "Mince Cabbage-stuffed Dürümdough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_mince_cabbage",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-e46c6e1aba7b",
+      "title": "Poultry Bulgur-stuffed Dürümdough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_poultry_bulgur",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-81386c6d8f31",
+      "title": "Cheese Bean-stuffed Dürümdough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_cheese_beans",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-a03ab630db06",
+      "title": "Carrot'd Bulgur",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur/carrot",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-03ce819a2eb4",
+      "title": "Onion'd Bulgur",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur/onion",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-55e056231e09",
+      "title": "Bulgur Meal",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur/meal",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-cac50e2135c6",
+      "title": "Applegriddles",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/apple",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-3e45b2a9ec0e",
+      "title": "Berrygriddles",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/berry",
+      "state": "source-procedure",
+      "procedures": 3,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-53c68a73081e",
+      "title": "Berrygriddles (Poisonberry)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/poisonberry",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-605f1613534c",
+      "title": "Lemongriddles",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/lemon",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-ea2d2ff3e80f",
+      "title": "Raw Holy See Bun",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/decabun_raw",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9b4f8ac8206e",
+      "title": "Raw Zun",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/zbun_raw",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-e985cdbeacfe",
+      "title": "Jamtallowed Holy See Bun",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/decabun_jamtallowed",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-95d9df387fa4",
+      "title": "Marmaladed Holy See Bun",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/decabun_marmaladed",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-f7a39caaf123",
+      "title": "Jamtallowed Zun",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/zbun_jamtallow",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7aedecce6874",
+      "title": "Marmaladed Zun",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/zbun_marmalade",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-1aab40ab8fb3",
+      "title": "Zyn",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/zbun_zyn",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-c2af7b5ea161",
+      "title": "Roast Ham Bread",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/sandwich/ham_smoked",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-62d86e9c8b9b",
+      "title": "Pesto",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/pesto",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-e4d516747200",
+      "title": "Etruscalad",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/etruscalad",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-19447a8952b5",
+      "title": "Dressed Etruscalad",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/dressed_etruscalad",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-d15b0c404610",
+      "title": "Royal Etruscalad",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/royal_etruscalad",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-3a60c2484700",
+      "title": "Salad",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/salad",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7956e8c13c38",
+      "title": "Mujadara",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/mujadara",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7563bb658a54",
+      "title": "Mujadara Meal",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/mujadara_meal",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-5e7358e049e8",
+      "title": "Raw Meat Omelette",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_raw_meat",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-4a480b4ee127",
+      "title": "Raw Onion Omelette",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_raw_onion",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-27d6b4118708",
+      "title": "Raw Vegetable Omelette",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_raw_veggie",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-d176051a08af",
+      "title": "Filet with Cucumber",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/cucumber",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-741d7e396eda",
+      "title": "Honeyed Filet",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/honey",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-d349444287ab",
+      "title": "Filet with Jacksberries",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/jacksberry",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-08f07dd818b2",
+      "title": "Filet with Onion",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/onion",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-3b30f7a8b77b",
+      "title": "Filet with Potatoes",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/potato",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-8fe2bbd7157e",
+      "title": "Filet with Tomato",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/tomato",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-49aa6766347b",
+      "title": "Ducal Filet",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/ducal",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-43fa10b45438",
+      "title": "Peppered Plaice",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/plaicepepper",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-c01aaf42abf8",
+      "title": "Ducal Plaice",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/plaicepepper/ducal",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-178ccc7d7348",
+      "title": "Peppered Sunny",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/sunnypepper",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-a92b9bf95e48",
+      "title": "Ducal Sunny",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/sunnypepper/ducal",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-ed6313e6494e",
+      "title": "Sunny with Onion",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/sunnyonion",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-292f6cf14dde",
+      "title": "Sunny with Potatoes",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/sunnypotato",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-a3fab7c3cd0e",
+      "title": "Le Carp Au Chocolat",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/chocolate_carp",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-8d0c35744d72",
+      "title": "Wiener on a Stick",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/wienerstick",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-6b533b27251c",
+      "title": "Raw Griddlewiener",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/griddlewiener_raw",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-f18754dd8002",
+      "title": "Drowsbane Jam",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/drowsbanejam",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-ca9b097978c8",
+      "title": "Raw Saigaita",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/saigaita",
+      "state": "source-procedure",
+      "procedures": 5,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-02b13e434971",
+      "title": "Maize Husk",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/huskbunbase",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-3615c2663943",
+      "title": "Raw Huskbun",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/huskbunraw",
+      "state": "source-procedure",
+      "procedures": 4,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-8264da91cadf",
+      "title": "Steak Plato",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-d364b52aeb4e",
+      "title": "Frybird Plato",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat/chicken",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-b1bebdfa0638",
+      "title": "Fish Plato",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat/fish",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-41729bebfd98",
+      "title": "Egg Plato",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat/egg",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9e2cd19b4106",
+      "title": "Sun-crackers",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/chippile",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-e3bc0e21f9da",
+      "title": "Cocaumole Smothered Sun-crackers",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/chippile/cocaumole",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-741b9b25351d",
+      "title": "Cocaumole Dipped Sun-cracker",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/chip_cocaumole",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-bbd2a88147b3",
+      "title": "Drowsbane Smothered Sun-crackers",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/chippile/drowsbane",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-6100e91bce2e",
+      "title": "Drowsbane Dipped Sun-cracker",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/chip_drowsbane",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-4b53ce7e71de",
+      "title": "Grenzel Mett",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/mett",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-df5f8347f29a",
+      "title": "Glazed Rib Rack",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/ribrack/honey",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-94a55902a471",
+      "title": "Herbsteak",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/herbsteak",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-aa9e7fe076d3",
+      "title": "Herbird",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/herbbird",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-997a2064fc24",
+      "title": "Frysteak and Drowsbane",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/frysteak_drowsbane",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-a99142b6ac25",
+      "title": "Wiener with Cocaumole",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/sausage_cocaumole",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-a5f2c705de3b",
+      "title": "Grenzelbun with Cocaumole",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/bun_grenz_cocaumole",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-6e6479690bbe",
+      "title": "Royal Truffles",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/royal_truffle",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-4748b5a968f6",
+      "title": "Unbaked Scone",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9295231195fb",
+      "title": "Unbaked Plum Scone",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw_plum",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-e11540afc4cb",
+      "title": "Unbaked Tangerine Scone",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw_tangerine",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-853191747689",
+      "title": "Unbaked Chocolate Scone",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw_choco",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-e67788aa3263",
+      "title": "Unbaked Chocolate Pastry",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/choco_butterdough_slice",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-5e16646c8210",
+      "title": "Unbaked Chocolate Bun",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/choco_bun_raw",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-5f4912df4aa8",
+      "title": "Uncooked Apple Fritter",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/fritter_raw",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-084795a34269",
+      "title": "Mysterious Dough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/xylixbun_raw",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-365918bb0e7a",
+      "title": "Uncooked Dot Tart with Lemons",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tartdough_lemon",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-25b84bd2f290",
+      "title": "Uncooked Dot Tart with Limes",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tartdough_lime",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-534e3fdd3482",
+      "title": "Crimson Pine Cake Base",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/crimsoncake",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-72cc295e0c9b",
+      "title": "Unbaked Crimson Pine Cake",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/crimsoncake_ready",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-0b74e3da7fd4",
+      "title": "Tomato Silk Cake Base",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/tamtocake",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-4970731e3b59",
+      "title": "Unbaked Tomato Silk Cake",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/tamtocake_ready",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-0fe52d2ce938",
+      "title": "Apple Gelatine Cake",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_apple",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-18a6d1538f4c",
+      "title": "Lime Gelatine Cake",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_lime",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-c09dfdaa136c",
+      "title": "Pear Gelatine Cake",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_pear",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-c9a8dca48264",
+      "title": "Plum Gelatine Cake",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_plum",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-38b5d179cb2b",
+      "title": "Tangerine Gelatine Cake",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_tangerine",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-0aeccf7342ad",
+      "title": "Uncooked Avocado Tart",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/avocado",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-2742941231dc",
+      "title": "Uncooked Chocolate Tart",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/chocolate",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-ab38c806a416",
+      "title": "Uncooked Piyata Tart",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/dragonfruit",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-366a86ec4b6e",
+      "title": "Uncooked Mangga Tart",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/mango",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-1b9f0dec89b8",
+      "title": "Uncooked Mangosteen Tart",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/mangosteen",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-cfa6b8a17ce9",
+      "title": "Uncooked Ananas Tart",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/pineapple",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-a6270340f8a9",
+      "title": "Open Borowiki Pie",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/borowiki_pie_open",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-41e344468f31",
+      "title": "Uncooked Borowiki Pie",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_pie/borowiki",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-740eb81d65fa",
+      "title": "Solyanka Fixings",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/solyanka_fixings",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9f6c1392e5f4",
+      "title": "Unfinished Corn Dough",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/corndough_base",
+      "state": "mechanics-only",
+      "procedures": 0,
+      "note": "No recipe is listed yet, only the game’s usage hints."
+    },
+    {
+      "id": "r2-food-be167bb81084",
+      "title": "Cornmeal",
+      "type": "/obj/item/reagent_containers/powder/cornmeal",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-393c83e2bfe9",
+      "title": "Corn Frybread",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-8ee598753d7c",
+      "title": "Eggdough Piece",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughslice",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-34537a351ad2",
+      "title": "Noodles",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/noodles",
+      "state": "mechanics-only",
+      "procedures": 0,
+      "note": "No recipe is listed yet, only the game’s usage hints."
+    },
+    {
+      "id": "r2-food-e7e978876427",
+      "title": "Tomato Sauce",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/fruit/tomato_sauce",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7ea31f8e5da0",
+      "title": "Beans",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/beans",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "r2-food-5f522feae7d3",
+      "title": "Raw Bulgur",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur_raw",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-17c7046c7678",
+      "title": "Mince",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince",
+      "state": "mechanics-only",
+      "procedures": 0,
+      "note": "No recipe is listed yet, only the game’s usage hints."
+    },
+    {
+      "id": "r2-food-d2d9574a097e",
+      "title": "Bulgur",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9f7f92979991",
+      "title": "Griddles",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-076a6e899a92",
+      "title": "See Amulet",
+      "type": "/obj/item/clothing/neck/roguetown/psicross/undivided",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "r2-food-69945982fdf3",
+      "title": "Holy See Bun",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/decabun",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-271d8da99a00",
+      "title": "Zun",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/zbun",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-f8cf272a933d",
+      "title": "Sliced Smoked Ham",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/smoked_ham_slice",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-6fab5d35339e",
+      "title": "Vinaigrette",
+      "type": "/datum/reagent/consumable/vinaigrette",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "r2-food-6ea0f2161dfc",
+      "title": "Lentils",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/lentils",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "r2-food-6eb405d1c726",
+      "title": "Raw Omelette",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_raw",
+      "state": "mechanics-only",
+      "procedures": 0,
+      "note": "No recipe is listed yet, only the game’s usage hints."
+    },
+    {
+      "id": "r2-food-adefa5df1b0a",
+      "title": "Cooked Sunny",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/sunny",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-f7b3cbf23505",
+      "title": "Cooked Carp",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/carp",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-a72ef4d00699",
+      "title": "Drowsbane",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/drowsbane",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "r2-food-1bccc65c0f0c",
+      "title": "Maize Plato",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-97ab4194df36",
+      "title": "Base Fried Egg",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/friedegg",
+      "state": "mechanics-only",
+      "procedures": 0,
+      "note": "No recipe is listed yet, only the game’s usage hints."
+    },
+    {
+      "id": "r2-food-4a8d6f56ef84",
+      "title": "Cocaumole",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/cocaumole",
+      "state": "mechanics-only",
+      "procedures": 0,
+      "note": "No recipe is listed yet, only the game’s usage hints."
+    },
+    {
+      "id": "r2-food-706db4bf4e5e",
+      "title": "Cocaumole Slice",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/cocaumole/slice",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-77fb4d4ad504",
+      "title": "Drowsbane Jam Slice",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/drowsbanejam/slice",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-b0916b5388fe",
+      "title": "Cooked Rib Rack",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/ribrack",
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-091f621601c1",
+      "title": "Herbs and Spices",
+      "type": "/obj/item/reagent_containers/powder/herbs",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-0624f9d4a486",
+      "title": "Plain Gelatine Cake",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_base",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-d69c12d6e36b",
+      "title": "Tart Crust",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tartcrust",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-c4fef867eb0f",
+      "title": "Avocado",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/avocado_half",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9a8e58f018e9",
+      "title": "Piyata",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/dragonfruit_half",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-9aab9df10662",
+      "title": "Mangga",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/mango_half",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-a73cf61aac39",
+      "title": "Mangosteen",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/mangosteen_opened",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-4fff15c247f5",
+      "title": "Ananas Slice",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/pineapple_slice",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-dee7373c164d",
+      "title": "Borowiki",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/borowiki",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "r2-food-067013fa3ca8",
+      "title": "Cured Ollie",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/cured_ollie",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-c8dcca202bf8",
+      "title": "Mint Tea",
+      "type": "/datum/reagent/consumable/brew/minttea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-8ccf7e2e84af",
+      "title": "Wormwood Tea",
+      "type": "/datum/reagent/consumable/brew/wormwoodtea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-1326183b0a28",
+      "title": "Sage Tea",
+      "type": "/datum/reagent/consumable/brew/sagetea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-e940d0238399",
+      "title": "Valerian Tea",
+      "type": "/datum/reagent/consumable/brew/valeriantea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-dc6bf328e97c",
+      "title": "Tea of Baotha",
+      "type": "/datum/reagent/consumable/brew/baothatea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-e28615c36841",
+      "title": "Euphrasia Tea",
+      "type": "/datum/reagent/consumable/brew/eyebrighttea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-028417f37a9a",
+      "title": "Tea of Eora",
+      "type": "/datum/reagent/consumable/brew/eorantea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-116859d33ea3",
+      "title": "Pilgrim's Tea",
+      "type": "/datum/reagent/consumable/brew/psytea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-bd871aae9790",
+      "title": "Dandelion Coffee",
+      "type": "/datum/reagent/consumable/brew/dandelioncoffee",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-ec92957fa308",
+      "title": "Nettle Tea",
+      "type": "/datum/reagent/consumable/brew/nettletea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-306cfaa6ad86",
+      "title": "Chamomile Tea",
+      "type": "/datum/reagent/consumable/brew/chamomiletea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-2956934cbe52",
+      "title": "Bloom Tea",
+      "type": "/datum/reagent/consumable/caffeine/bloomtea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-27bace3dc64b",
+      "title": "Tì Teine",
+      "type": "/datum/reagent/consumable/caffeine/fyretea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-6f88b349809f",
+      "title": "Raneshen Bitter Tea",
+      "type": "/datum/reagent/consumable/caffeine/raneshenbitter",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-21c3d9b1e95c",
+      "title": "Blended Raneshen Bitter",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/raneshenbitters",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-cd9195d98ee3",
+      "title": "Brew of Eora's Grace",
+      "type": "/datum/reagent/consumable/brew/eorasgracetea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-d3059457ef45",
+      "title": "Blended Eora's Grace",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoragrace",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-bda8063691c9",
+      "title": "Faked Brew of Eora's Love",
+      "type": "/datum/reagent/consumable/brew/eorasloveteafake",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-29cbb898186b",
+      "title": "Blended Eora's Love",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoralovefake",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-c6b92ba6f8b9",
+      "title": "Brew of Eora's Love",
+      "type": "/datum/reagent/consumable/brew/eorasloveteatrue",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-c687b8e8b617",
+      "title": "Blended Eora's Love (Solid Ingredient)",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoralove",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-0157698a39b9",
+      "title": "Brew of Ravox's Calm",
+      "type": "/datum/reagent/consumable/caffeine/ravoxtea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7bc50c9d96cd",
+      "title": "Blended Ravox's Calm",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/ravoxcalm",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-37f70e0e69bc",
+      "title": "Veranda Coffee",
+      "type": "/datum/reagent/consumable/caffeine/mocha",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-874b631f8ebe",
+      "title": "Veranda Coffee Blend",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/mocha",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-a2cb151f8d63",
+      "title": "Gerevine Brew",
+      "type": "/datum/reagent/consumable/brew/gerevine",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-344211da8c67",
+      "title": "Blended Gerevine",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/gerevine",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7f43c83ad311",
+      "title": "Apfelschorle",
+      "type": "/datum/reagent/consumable/caffeine/schorle",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-1df8862d600d",
+      "title": "Precursor of Apfelschorle",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/schorle",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-3103c46ef99a",
+      "title": "Void's Embrace",
+      "type": "/datum/reagent/consumable/brew/baothablend",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-dd04910db59e",
+      "title": "Void Blend",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/baothablend",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-72a71bff490c",
+      "title": "Tea of Sisters",
+      "type": "/datum/reagent/consumable/brew/forgottenlove",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-054f1b40fccb",
+      "title": "The Sisters' Blend",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/forgottenlove",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-454070cb8fe7",
+      "title": "Chai",
+      "type": "/datum/reagent/consumable/caffeine/chai",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-27d9b4d52212",
+      "title": "Chai Blend",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/chai",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-84bffc2d7088",
+      "title": "Vargmjölk",
+      "type": "/datum/reagent/consumable/brew/volfmilk",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-e47f6d3b60f7",
+      "title": "Vargmjölk Syrup",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/volfmilk",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-284215c0d11a",
+      "title": "Fruktte",
+      "type": "/datum/reagent/consumable/brew/icetea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-36793f5ad453",
+      "title": "Fruktte Grains",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/frukkte",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-218ae7e0c9ed",
+      "title": "Barley Tea",
+      "type": "/datum/reagent/consumable/brew/barleytea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-b791e2429224",
+      "title": "Precursor of Barley",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/barleytea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7a9dc2a69b17",
+      "title": "Kvass",
+      "type": "/datum/reagent/consumable/brew/kvass",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-688721409ff8",
+      "title": "Kvass Mixture",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/kvass",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-baae89ce11e7",
+      "title": "Avantare",
+      "type": "/datum/reagent/consumable/brew/avantare",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-ec3bbe676798",
+      "title": "Avantare Blend",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/avantare",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-288085d27821",
+      "title": "Fyrebloom Fizz",
+      "type": "/datum/reagent/consumable/caffeine/fyrebloom",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-fec3ba372c9e",
+      "title": "Fyrebloom Blend",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/fyrebloom",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-8f273f7c0f01",
+      "title": "Taraxacum-mentha Tea",
+      "type": "/datum/reagent/consumable/tea/taraxamint",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-8b7af7b94ccd",
+      "title": "Taraxacum-mentha Tea Mix",
+      "type": "/obj/item/reagent_containers/food/snacks/mix_taraxamint",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-3b1a31512b7c",
+      "title": "Urtica-salvia Tea",
+      "type": "/datum/reagent/consumable/tea/utricasalvia",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7a4dcd7cadf9",
+      "title": "Urtica-salvia Tea Mix",
+      "type": "/obj/item/reagent_containers/food/snacks/mix_utricasalvia",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-f9df570cb32f",
+      "title": "Sbiten",
+      "type": "/datum/reagent/consumable/tea/sbiten",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-a7ff548f9fba",
+      "title": "Sbiten Honey Mix",
+      "type": "/obj/item/reagent_containers/food/snacks/mix_sbiten",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-1c5f96d69f01",
+      "title": "Westleach Tar Tea",
+      "type": "/datum/reagent/consumable/tea/badidea",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-df7d3b9dc560",
+      "title": "Swampweed Brew",
+      "type": "/datum/reagent/consumable/tea/fourtwenty",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-e222a6e0a789",
+      "title": "Manabloom Tea",
+      "type": "/datum/reagent/consumable/tea/manabloom",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7aa0c7277a54",
+      "title": "Compot",
+      "type": "/datum/reagent/consumable/tea/compot",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-2705d8e9e81a",
+      "title": "Waddle Tea",
+      "type": "/datum/reagent/consumable/tea/waddle",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-f985d17a8c82",
+      "title": "Dried Waddle",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/waddle_dried",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-11c75ee98f7f",
+      "title": "Solyanka",
+      "type": "/datum/reagent/consumable/soup/stew/solyanka",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-5c21b4c6d60d",
+      "title": "Truffle Stew",
+      "type": "/datum/reagent/consumable/soup/stew/truffle",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7a583af107fd",
+      "title": "Mushroom Stew",
+      "type": "/datum/reagent/consumable/soup/stew/borowiki",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-7c6b2a643635",
+      "title": "Waddle",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/waddle",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "r2-food-e39e33add11d",
+      "title": "Merkel",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/merkel",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "r2-food-29c6f59a886d",
+      "title": "Caveweep",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/caveweep",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "r2-food-c4c550716d90",
+      "title": "Bean Stew",
+      "type": "/datum/reagent/consumable/soup/stew/bean",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-0d7ce53a0c8a",
+      "title": "Corn Porridge",
+      "type": "/datum/reagent/consumable/soup/porridge/corn",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-d985ff8779a1",
+      "title": "Maize",
+      "type": "/obj/item/reagent_containers/food/snacks/grown/maize",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
       "id": "r2-food-451e1d2e49f8",
       "title": "Juice of Orange",
       "type": "/datum/reagent/consumable/juice/orange",
@@ -24360,6 +26160,22 @@
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
+    },
+    {
+      "id": "r2-food-3363a4aa1d9c",
+      "title": "Washed Bulgur",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur_wet",
+      "state": "mechanics-only",
+      "procedures": 0,
+      "note": "No recipe is listed yet, only the game’s usage hints."
+    },
+    {
+      "id": "r2-food-5224e6775aeb",
+      "title": "Raw Ribs",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw",
+      "state": "source-procedure",
+      "procedures": 12,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-4859babddf5f",
@@ -25306,150 +27122,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "prep-e7e978876427",
-      "title": "Tomato Sauce",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/fruit/tomato_sauce",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-ec3bbe676798",
-      "title": "Avantare Blend",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/avantare",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-dd04910db59e",
-      "title": "Void Blend",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/baothablend",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-b791e2429224",
-      "title": "Precursor of Barley",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/barleytea",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-27d9b4d52212",
-      "title": "Chai Blend",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/chai",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-d3059457ef45",
-      "title": "Blended Eora's Grace",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoragrace",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-c687b8e8b617",
-      "title": "Blended Eora's Love",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoralove",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-29cbb898186b",
-      "title": "Eora's Love Blend (Fake)",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoralovefake",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-054f1b40fccb",
-      "title": "The Sisters' Blend",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/forgottenlove",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-36793f5ad453",
-      "title": "Fruktte Grains",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/frukkte",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-fec3ba372c9e",
-      "title": "Fyrebloom Blend",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/fyrebloom",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-344211da8c67",
-      "title": "Blended Gerevine",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/gerevine",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-688721409ff8",
-      "title": "Kvass Mixture",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/kvass",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-874b631f8ebe",
-      "title": "Veranda Coffee Blend",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/mocha",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-21c3d9b1e95c",
-      "title": "Blended Raneshen Bitter",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/raneshenbitters",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-7bc50c9d96cd",
-      "title": "Blended Ravox's Calm",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/ravoxcalm",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-1df8862d600d",
-      "title": "Precursor of Apfelschorle",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/schorle",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-e47f6d3b60f7",
-      "title": "Vargmjölk Syrup",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/volfmilk",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
       "id": "prep-6b382462491d",
       "title": "Fresh Azurosa Petals",
       "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/rosa_petals/azurosa",
@@ -25474,38 +27146,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "prep-a7ff548f9fba",
-      "title": "Sbiten Honey Mix",
-      "type": "/obj/item/reagent_containers/food/snacks/mix_sbiten",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-8b7af7b94ccd",
-      "title": "Taraxacum-mentha Tea Mix",
-      "type": "/obj/item/reagent_containers/food/snacks/mix_taraxamint",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-7a4dcd7cadf9",
-      "title": "Urtica-salvia Tea Mix",
-      "type": "/obj/item/reagent_containers/food/snacks/mix_utricasalvia",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-5f522feae7d3",
-      "title": "Raw Bulgur",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur_raw",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
       "id": "prep-27c63b52392b",
       "title": "Sliced Challah",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/challah_slice",
@@ -25515,32 +27155,8 @@
     },
     {
       "id": "prep-ce247d093cb2",
-      "title": "Sun-crackers",
+      "title": "Sun-crackers (Chip)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/chip",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-741b9b25351d",
-      "title": "Cocaumole Dipped Sun-cracker",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/chip_cocaumole",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-6100e91bce2e",
-      "title": "Drowsbane Dipped Sun-cracker",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/chip_drowsbane",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-706db4bf4e5e",
-      "title": "Cocaumole Slice",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/cocaumole/slice",
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
@@ -25618,78 +27234,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "prep-77fb4d4ad504",
-      "title": "Drowsbane Jam Slice",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/drowsbanejam/slice",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-8ee598753d7c",
-      "title": "Eggdough Piece",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughslice",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-c4fef867eb0f",
-      "title": "Avocado",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/avocado_half",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-067013fa3ca8",
-      "title": "Cured Ollie",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/cured_ollie",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-9a8e58f018e9",
-      "title": "Piyata",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/dragonfruit_half",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-9aab9df10662",
-      "title": "Mangga",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/mango_half",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-a73cf61aac39",
-      "title": "Mangosteen",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/mangosteen_opened",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-4fff15c247f5",
-      "title": "Ananas Slice",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/pineapple_slice",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-0624f9d4a486",
-      "title": "Plain Gelatine Cake",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_base",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
       "id": "prep-685557d5dbda",
       "title": "Apple Gelatine Slice",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_apple",
@@ -25739,7 +27283,7 @@
     },
     {
       "id": "prep-63f864e29beb",
-      "title": "Grenzel Mett",
+      "title": "Grenzel Mett (Slice)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/mett/slice",
       "state": "source-procedure",
       "procedures": 1,
@@ -25810,14 +27354,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "prep-f8cf272a933d",
-      "title": "Sliced Smoked Ham",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/smoked_ham_slice",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
       "id": "prep-680c630da932",
       "title": "Tomato Silk Cake Slice",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/tamtocake_slice",
@@ -25869,30 +27405,6 @@
       "id": "prep-38ad9779588f",
       "title": "Ananas Tart Slice",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/tartslice/pineapple",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-f985d17a8c82",
-      "title": "Dried Waddle",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/waddle_dried",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-be167bb81084",
-      "title": "Cornmeal",
-      "type": "/obj/item/reagent_containers/powder/cornmeal",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-091f621601c1",
-      "title": "Herbs and Spices",
-      "type": "/obj/item/reagent_containers/powder/herbs",
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
@@ -26866,148 +28378,60 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "prep-1c5f96d69f01",
-      "title": "Westleach Tar Tea",
-      "type": "/datum/reagent/consumable/tea/badidea",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "prep-ab06b415f91a",
       "title": "Challah Loaf",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/challah",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-9e2cd19b4106",
-      "title": "Sun-crackers (Chippile)",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/chippile",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-e3bc0e21f9da",
-      "title": "Cocaumole Smothered Sun-crackers",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/chippile/cocaumole",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-bbd2a88147b3",
-      "title": "Drowsbane Smothered Sun-crackers",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/chippile/drowsbane",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-4a8d6f56ef84",
-      "title": "Cocaumole",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/cocaumole",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-271a55e81ca8",
       "title": "Honey Cornbread",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/cornbread_honey",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-b7fe165ce076",
       "title": "Cornbread",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/cornbread",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-d358ac257f39",
       "title": "Lemon Corn Cake",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_lemon",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-a5d59fe8031a",
       "title": "Lime Corn Cake",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_lime",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-0a777c80a049",
       "title": "Corn Cake",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-026e676cd0f6",
-      "title": "Pesto Corn Frybread",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread_guac",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-8bf77442988d",
-      "title": "Salsa Corn Frybread",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread_salsa",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-393c83e2bfe9",
-      "title": "Corn Frybread",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-0e216f7841ed",
       "title": "Crimson Pine Cake",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/crimsoncake_cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-f18754dd8002",
-      "title": "Drowsbane Jam",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/drowsbanejam",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-9f0ee9edbf21",
-      "title": "Eggdough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdough",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-17c7046c7678",
-      "title": "Mince",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-bae7318d7cd5",
@@ -27050,46 +28474,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "prep-0fe52d2ce938",
-      "title": "Apple Gelatine Cake",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_apple",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-18a6d1538f4c",
-      "title": "Lime Gelatine Cake",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_lime",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-c09dfdaa136c",
-      "title": "Pear Gelatine Cake",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_pear",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-c9a8dca48264",
-      "title": "Plum Gelatine Cake",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_plum",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-38b5d179cb2b",
-      "title": "Tangerine Gelatine Cake",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_tangerine",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "prep-5b635249af6f",
       "title": "Swordfish",
       "type": "/obj/item/reagent_containers/food/snacks/fish/swordfish",
@@ -27098,68 +28482,36 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "prep-5224e6775aeb",
-      "title": "Raw Ribs",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw",
-      "state": "source-procedure",
-      "procedures": 12,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "prep-4b53ce7e71de",
-      "title": "Grenzel Mett (Rogue Mett)",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/mett",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "prep-2ace6e7ec0a4",
       "title": "Meat Omelette",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_meat",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-d73a292b0bba",
       "title": "Omelette",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-b0763ea4070b",
       "title": "Vegetable Omelette",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_veggie",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-85c364c6cff5",
       "title": "Borowiki Pie",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/borowiki",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-b0916b5388fe",
-      "title": "Cooked Rib Rack",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/ribrack",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-df5f8347f29a",
-      "title": "Glazed Rib Rack",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/ribrack/honey",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-6aac9c220c4b",
@@ -27173,73 +28525,57 @@
       "id": "prep-55eb0d5ede9f",
       "title": "Tomato Silk Cake",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/tamtocake_cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-95f82f2d2ff7",
       "title": "Avocado Tart",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked/avocado",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-5d5487587633",
       "title": "Chocolate Tart",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked/chocolate",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-9e0f434dcce9",
-      "title": "Piyata Tart",
+      "title": "Piyata Tart (Dragonfruit)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked/dragonfruit",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-8c2cf498c6d7",
-      "title": "Mangga Tart",
+      "title": "Mangga Tart (Mango)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked/mango",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-49fb787b8883",
       "title": "Mangosteen Tart",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked/mangosteen",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-4d64cd8ff749",
-      "title": "Ananas Tart",
+      "title": "Ananas Tart (Pineapple)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked/pineapple",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "prep-7c6b2a643635",
-      "title": "Waddle",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/waddle",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "prep-d985ff8779a1",
-      "title": "Maize",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/maize",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-f57356bf39c0",
@@ -34826,14 +36162,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-271d8da99a0081",
-      "title": "Zun",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/zbun",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-debc1992cf2e0e",
       "title": "Inquisitorial Tallow",
       "type": "/obj/item/reagent_containers/food/snacks/tallow/red",
@@ -35010,14 +36338,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "item-076a6e899a925f",
-      "title": "See Amulet",
-      "type": "/obj/item/clothing/neck/roguetown/psicross/undivided",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "handler-4d9938d099aff6",
       "title": "Woad Elven Boots",
       "type": "/obj/item/clothing/shoes/roguetown/boots/elven_boots",
@@ -35144,38 +36464,6 @@
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-7ea31f8e5da0a9",
-      "title": "Beans",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/beans",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-62d86e9c8b9bd5",
-      "title": "Pesto",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/pesto",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-3a60c2484700fa",
-      "title": "Salad",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/salad",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-9fb0509efc1eba",
-      "title": "Plain Scone",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/scone",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
       "id": "handler-dda1c8d748bad5",
@@ -35706,38 +36994,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-6ea0f2161dfc6d",
-      "title": "Lentils",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/lentils",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-69945982fdf308",
-      "title": "Holy See Bun",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/decabun",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-a3ad9b28a6590f",
-      "title": "Apple Fritter",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/fritter",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-9f7f9297999117",
-      "title": "Griddles",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-52f7b73452b64e",
       "title": "Huskbun",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/huskbun",
@@ -35757,22 +37013,6 @@
       "id": "handler-750b75c6d970f3",
       "title": "Markook",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/markook",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-34537a351ad24f",
-      "title": "Noodles",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/noodles",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-1bccc65c0f0c60",
-      "title": "Maize Plato",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -36074,30 +37314,6 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-97ab4194df36dc",
-      "title": "Base Fried Egg",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/friedegg",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-aa9e7fe076d3f2",
-      "title": "Herbird",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/herbbird",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-7956e8c13c383c",
-      "title": "Mujadara",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/mujadara",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-63d00a638bc400",
       "title": "Uncooked Tart",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart",
@@ -36109,14 +37325,6 @@
       "id": "handler-8cde89f39e0409",
       "title": "Xylixbun",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/xylixbun",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-1aab40ab8fb32e",
-      "title": "Zyn",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/zbun_zyn",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -36362,57 +37570,9 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-3dc8548cfe2a3d",
-      "title": "Chocolate Bun",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/choco_bun",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-9dae2cb9d947bb",
-      "title": "Corn Dough Ball",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/corn_ball",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-1e94d1128d98ec",
-      "title": "Corn Dough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/corndough",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-94a55902a47189",
-      "title": "Herbsteak",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/herbsteak",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-afc132d9562aff",
       "title": "Smoked Fish",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/smokefish",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-49183c0d1bdae1",
-      "title": "Spaghetti",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/spaghetti",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-0b74e3da7fd489",
-      "title": "Tomato Silk Cake Base",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/tamtocake",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -36714,49 +37874,9 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-3363a4aa1d9c6d",
-      "title": "Washed Bulgur",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur_wet",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-fe4fe1aed465aa",
-      "title": "Dürümdough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/durumdough",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-e4d51674720038",
-      "title": "Etruscalad",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/etruscalad",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-f6bac1315d57fb",
       "title": "Wild Honey",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/honey/wild",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-f64ca71ca5f0bb",
-      "title": "Plum Scone",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/scone_plum",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-ed6313e6494e41",
-      "title": "Sunny with Onion",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/sunnyonion",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -37034,22 +38154,6 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-55e056231e09ea",
-      "title": "Bulgur Meal",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur/meal",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-534e3fdd34826a",
-      "title": "Crimson Pine Cake Base",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/crimsoncake",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-e6f77312a41b9f",
       "title": "Grilled Corn",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/grilledcorn",
@@ -37066,14 +38170,6 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-731e1792e7ef79",
-      "title": "Chocolate Scone",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/scone_choco",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-ec24d95c1357f6",
       "title": "Smoked Bear Slab",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/smoked_bear",
@@ -37082,33 +38178,9 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-178ccc7d7348c2",
-      "title": "Peppered Sunny",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/sunnypepper",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-292f6cf14dde57",
-      "title": "Sunny with Potatoes",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/sunnypotato",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-5b5f9a276fe5c0",
       "title": "Tart",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-8d0c35744d726c",
-      "title": "Wiener on a Stick",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/wienerstick",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -37362,49 +38434,9 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-03ce819a2eb4d8",
-      "title": "Onion'd Bulgur",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur/onion",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-af0d43cda3c330",
-      "title": "Chocolate Pastry",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/choco_pastry",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-d9814ec8b87aad",
       "title": "Bulgur-stuffed Dürüm",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_bulgur",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-f7b3cbf2350569",
-      "title": "Cooked Carp",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/carp",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-6eb405d1c7263b",
-      "title": "Raw Omelette",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_raw",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-43fa10b4543872",
-      "title": "Peppered Plaice",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/plaicepepper",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -37421,14 +38453,6 @@
       "id": "handler-300206df4bf072",
       "title": "Jerky Bundle",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/smoked_jerky",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-8264da91cadf6b",
-      "title": "Steak Plato",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -37666,41 +38690,9 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-a03ab630db06a1",
-      "title": "Carrot'd Bulgur",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur/carrot",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-5e16646c8210be",
-      "title": "Unbaked Chocolate Bun",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/choco_bun_raw",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-2afcd525b2693a",
       "title": "Cookie of Smiles",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/cookie_unused",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-f630265112a09c",
-      "title": "Lime Dot Tart",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/dot_tart/lime",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-adefa5df1b0afb",
-      "title": "Cooked Sunny",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/sunny",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -37717,38 +38709,6 @@
       "id": "handler-581dd106c1f725",
       "title": "Medicinal Honey",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/honey/healing",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-643cf3e10a9afa",
-      "title": "Pesto Lasagna",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/lasagna_pesto",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-f1c032ef3d8488",
-      "title": "White Lasagna",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/lasagna_white",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-7563bb658a54e8",
-      "title": "Mujadara Meal",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/mujadara_meal",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-6e6479690bbe5d",
-      "title": "Royal Truffles",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/royal_truffle",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -38058,38 +39018,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-a3fab7c3cd0eb4",
-      "title": "Le Carp Au Chocolat",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/chocolate_carp",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-470179b624921e",
-      "title": "Corn Flatbread",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/corn_flatdough",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-9f6c1392e5f47c",
-      "title": "Unfinished Corn Dough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/corndough_base",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-8251c0a10c50df",
-      "title": "Lemon Dot Tart",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/dot_tart/lemon",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-5b663813724fa7",
       "title": "Cooked Anglerfish",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/angler",
@@ -38101,30 +39029,6 @@
       "id": "handler-004e5eeb178466",
       "title": "Relaxing Honey",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/honey/ambrosia",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-366a86ec4b6e6e",
-      "title": "Uncooked Mangga Tart",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/mango",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-f7a39caaf123dc",
-      "title": "Jamtallowed Zun",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/zbun_jamtallow",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-7aedecce6874b5",
-      "title": "Marmaladed Zun",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/zbun_marmalade",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -38354,81 +39258,9 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-e39e33add11d1a",
-      "title": "Merkel",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/merkel",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-9601153e79da71",
-      "title": "Honeyed Corn Dough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/corndough_honey",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-1a433fb3fcb181",
-      "title": "Uncooked Noodles",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughnoodles",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-49aa6766347b7b",
-      "title": "Ducal Filet",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/ducal",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-741d7e396edacf",
-      "title": "Honeyed Filet",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/honey",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-08f07dd818b285",
-      "title": "Filet with Onion",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/onion",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-0513498deacb17",
       "title": "Grilled Saigaita",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/saigaita_cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-9d673a06ae7646",
-      "title": "Tangerine Scone",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/scone_tangerine",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-9eff1197dbb4d2",
-      "title": "Pesto Spaghetti",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/spaghetti_pesto",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-4970731e3b598c",
-      "title": "Unbaked Tomato Silk Cake",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/tamtocake_ready",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -38634,30 +39466,6 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-3b30f7a8b77bb3",
-      "title": "Filet with Potatoes",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/potato",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-8fe2bbd7157eb8",
-      "title": "Filet with Tomato",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/tomato",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-5cb64d9ad00e39",
-      "title": "Griddle Dough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle_uncooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-e0abd5d8bd7492",
       "title": "Mushroom Handpie",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/handpie/mushroom",
@@ -38669,46 +39477,6 @@
       "id": "handler-85bfea8e889fde",
       "title": "Cheesy Lasagna",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/lasagna_redwhite",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-41e344468f3122",
-      "title": "Uncooked Borowiki Pie",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_pie/borowiki",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-0aeccf7342ade0",
-      "title": "Uncooked Avocado Tart",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/avocado",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-d15b0c40461054",
-      "title": "Royal Etruscalad",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/royal_etruscalad",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-740eb81d65fa5d",
-      "title": "Solyanka Fixings",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/solyanka_fixings",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-41729bebfd98c4",
-      "title": "Egg Plato",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat/egg",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -38866,57 +39634,9 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-dee7373c164ddd",
-      "title": "Borowiki",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/borowiki",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-29c6f59a886d64",
-      "title": "Caveweep",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/caveweep",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-88066ac899d56d",
-      "title": "Uncooked Corn Cake",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_uncooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-72cc295e0c9b47",
-      "title": "Unbaked Crimson Pine Cake",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/crimsoncake_ready",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-dba1765d03c3c6",
       "title": "Meat-stuffed Dürüm",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_beans_mince",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-ca9b097978c8ea",
-      "title": "Raw Saigaita",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/saigaita",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-9b4f8ac8206eff",
-      "title": "Raw Zun",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/zbun_raw",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -38949,38 +39669,6 @@
       "id": "handler-856ff707815232",
       "title": "Venison Steak",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-5e7358e049e8b8",
-      "title": "Raw Meat Omelette",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_raw_meat",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-a99142b6ac2574",
-      "title": "Wiener with Cocaumole",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/sausage_cocaumole",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-a92b9bf95e48fb",
-      "title": "Ducal Sunny",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/sunnypepper/ducal",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-b1bebdfa06380e",
-      "title": "Fish Plato",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat/fish",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -39194,30 +39882,6 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-a72ef4d006991a",
-      "title": "Drowsbane",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/drowsbane",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-95d9df387fa44c",
-      "title": "Marmaladed Holy See Bun",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/decabun_marmaladed",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-19447a8952b5ea",
-      "title": "Dressed Etruscalad",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/dressed_etruscalad",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-31b401b8b5f993",
       "title": "Cheese-and-beans Dürüm",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_cheese_beans",
@@ -39226,73 +39890,9 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-d176051a08af41",
-      "title": "Filet with Cucumber",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/cucumber",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-4748b5a968f642",
-      "title": "Unbaked Scone",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-d69c12d6e36b27",
-      "title": "Tart Crust",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tartcrust",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-02b23dc224b063",
       "title": "Cooked Mudskipper",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/mudskipper",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-997a2064fc24d9",
-      "title": "Frysteak and Drowsbane",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/frysteak_drowsbane",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-4a480b4ee12703",
-      "title": "Raw Onion Omelette",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_raw_onion",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-c01aaf42abf835",
-      "title": "Ducal Plaice",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/plaicepepper/ducal",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-2742941231dc92",
-      "title": "Uncooked Chocolate Tart",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/chocolate",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-cfa6b8a17ce90a",
-      "title": "Uncooked Ananas Tart",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/pineapple",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -39378,54 +39978,6 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-a5f2c705de3b5e",
-      "title": "Grenzelbun with Cocaumole",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/bun_grenz_cocaumole",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-e985cdbeacfee1",
-      "title": "Jamtallowed Holy See Bun",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/decabun_jamtallowed",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-3615c266394334",
-      "title": "Raw Huskbun",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/huskbunraw",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-cac50e2135c630",
-      "title": "Applegriddles",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/apple",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-3e45b2a9ec0e82",
-      "title": "Berrygriddles",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/berry",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-605f1613534c96",
-      "title": "Lemongriddles",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/lemon",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-7b0cf5d588a1b0",
       "title": "Royal Venison Steak",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_w/cooked",
@@ -39437,30 +39989,6 @@
       "id": "handler-717456b74112f6",
       "title": "Vile Venison Steak",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_z/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-27d6b41187087d",
-      "title": "Raw Vegetable Omelette",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_raw_veggie",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-1b9f0dec89b8e8",
-      "title": "Uncooked Mangosteen Tart",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/mangosteen",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-c2af7b5ea16155",
-      "title": "Roast Ham Bread",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/sandwich/ham_smoked",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -39546,81 +40074,9 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-46d04a43ec769d",
-      "title": "Uncooked Sheet Noodles",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-d349444287abbe",
-      "title": "Filet with Jacksberries",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/jacksberry",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-ea2d2ff3e80f36",
-      "title": "Raw Holy See Bun",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/decabun_raw",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-7147ab81b9c0d6",
-      "title": "Bean-stuffed Dürümdough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_beans",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-eca84d118339e2",
-      "title": "Mince-stuffed Dürümdough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_mince",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-5f4912df4aa83b",
-      "title": "Uncooked Apple Fritter",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/fritter_raw",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-02b13e43497101",
-      "title": "Maize Husk",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/huskbunbase",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-93025592e8769c",
       "title": "Fried Rous",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/rat/fried",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-ab38c806a41665",
-      "title": "Uncooked Piyata Tart",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/dragonfruit",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-d364b52aeb4e15",
-      "title": "Frybird Plato",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat/chicken",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -39704,30 +40160,6 @@
       "state": "acquisition-gap",
       "procedures": 0,
       "note": "No recipe is listed for this item yet."
-    },
-    {
-      "id": "handler-927189809ec503",
-      "title": "Bulgur-stuffed Dürümdough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_bulgur",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-ee0c0187b777da",
-      "title": "Cheese-stuffed Dürümdough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_cheese",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-084795a34269c7",
-      "title": "Mysterious Dough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/xylixbun_raw",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
       "id": "handler-acc414e0858a56",
@@ -39826,30 +40258,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-a0b98c4ac59986",
-      "title": "Uncooked Lime Corn Cake",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_uncooked_lime",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-d990416fee56a4",
-      "title": "Cabbage-stuffed Dürümdough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_cabbage",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-d4a6d79a062d99",
-      "title": "Poultry-stuffed Dürümdough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_poultry",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-6b793c1c5d941f",
       "title": "Succulent Venison Ribs",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs/cooked",
@@ -39909,38 +40317,6 @@
       "id": "item-a82d8387581664",
       "title": "Shepherd's Pants",
       "type": "/obj/item/clothing/under/roguetown/heavy_leather_pants/otavan/shepherd",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-e67788aa32635a",
-      "title": "Unbaked Chocolate Pastry",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/choco_butterdough_slice",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-aa2cf41eca7aeb",
-      "title": "Uncooked Lemon Corn Cake",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_uncooked_lemon",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-9295231195fb7f",
-      "title": "Unbaked Plum Scone",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw_plum",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-25b84bd2f29022",
-      "title": "Uncooked Dot Tart with Limes",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tartdough_lime",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -40034,30 +40410,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-f40b61d293c5f5",
-      "title": "Uncooked Red Lasagna",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles_red",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-8531917476893e",
-      "title": "Unbaked Chocolate Scone",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw_choco",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-365918bb0e7a98",
-      "title": "Uncooked Dot Tart with Lemons",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tartdough_lemon",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-6fa068037795a2",
       "title": "Royal Venison Ribs",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/saiga_ribs_w/cooked",
@@ -40146,46 +40498,6 @@
       "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
-      "id": "handler-ef04acfdc20675",
-      "title": "Uncooked Pesto Lasagna",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles_pesto",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-3efc9cc256c801",
-      "title": "Uncooked White Lasagna",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles_white",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-a6270340f8a92d",
-      "title": "Open Borowiki Pie",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/borowiki_pie_open",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-db2135ee12e50a",
-      "title": "Bean Mince-stuffed Dürümdough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_beans_mince",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-6b533b27251cd3",
-      "title": "Raw Griddlewiener",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/griddlewiener_raw",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "item-72c6eeff2097eb",
       "title": "Decorative Porcelain Teapot",
       "type": "/obj/item/reagent_containers/glass/bucket/pot/teapot/porcelain/decorative",
@@ -40234,14 +40546,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-81386c6d8f31ec",
-      "title": "Cheese Bean-stuffed Dürümdough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_cheese_beans",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-d8ad8cb070d048",
       "title": "Fried Spidermeatball",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/spider/meatball/cooked",
@@ -40253,22 +40557,6 @@
       "id": "handler-3c9e925f4da073",
       "title": "Spider Surprise",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/spider/surprise/cooked",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-38d3c31ebfc4e5",
-      "title": "Mince Cabbage-stuffed Dürümdough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_mince_cabbage",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-e11540afc4cb84",
-      "title": "Unbaked Tangerine Scone",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw_tangerine",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -40301,22 +40589,6 @@
       "id": "item-9b37a20e4ae355",
       "title": "Bouhoi Bujeog Tattoos (Harmonious)",
       "type": "/obj/item/clothing/suit/roguetown/armor/manual/meditation/body/easttats/ruma",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-f08b94f480c458",
-      "title": "Uncooked Red and White Lasagna",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles_redwhite",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-e46c6e1aba7bcd",
-      "title": "Poultry Bulgur-stuffed Dürümdough",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_poultry_bulgur",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."
@@ -40714,6 +40986,70 @@
       "note": "Recipe from the game source."
     },
     {
+      "id": "handler-a576b00cca0891",
+      "title": "Bean Seeds",
+      "type": "/obj/item/seeds/beans",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-3fef34333cb21c",
+      "title": "Lentil Seeds",
+      "type": "/obj/item/seeds/lentils",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-a43f6893126f70",
+      "title": "Drowsbane Spores",
+      "type": "/obj/item/seeds/spore/drowsbane",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-ba47513d1024d8",
+      "title": "Borowiki Spores",
+      "type": "/obj/item/seeds/spore/borowiki",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-c56fd11821e960",
+      "title": "Waddle Spores",
+      "type": "/obj/item/seeds/spore/waddle",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-bf92acd3d046a9",
+      "title": "Merkel Spores",
+      "type": "/obj/item/seeds/spore/merkel",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-96aad228a4a59f",
+      "title": "Caveweep Spores",
+      "type": "/obj/item/seeds/spore/caveweep",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "handler-d50361e924c88f",
+      "title": "Maize Seeds",
+      "type": "/obj/item/seeds/maize",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
       "id": "handler-f62d724bd62e05",
       "title": "Ollie Seeds",
       "type": "/obj/item/seeds/ollie",
@@ -40765,70 +41101,6 @@
       "id": "handler-23c44f7b1f612e",
       "title": "Ananas Seeds",
       "type": "/obj/item/seeds/pineapple",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "handler-c56fd11821e960",
-      "title": "Waddle Spores",
-      "type": "/obj/item/seeds/spore/waddle",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "handler-d50361e924c88f",
-      "title": "Maize Seeds",
-      "type": "/obj/item/seeds/maize",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "handler-a576b00cca0891",
-      "title": "Bean Seeds",
-      "type": "/obj/item/seeds/beans",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "handler-3fef34333cb21c",
-      "title": "Lentil Seeds",
-      "type": "/obj/item/seeds/lentils",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "handler-bf92acd3d046a9",
-      "title": "Merkel Spores",
-      "type": "/obj/item/seeds/spore/merkel",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "handler-ba47513d1024d8",
-      "title": "Borowiki Spores",
-      "type": "/obj/item/seeds/spore/borowiki",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "handler-96aad228a4a59f",
-      "title": "Caveweep Spores",
-      "type": "/obj/item/seeds/spore/caveweep",
-      "state": "source-procedure",
-      "procedures": 1,
-      "note": "Recipe from the game source."
-    },
-    {
-      "id": "handler-a43f6893126f70",
-      "title": "Drowsbane Spores",
-      "type": "/obj/item/seeds/spore/drowsbane",
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
@@ -53904,7 +54176,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/grown/fruit/tomato",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/farming/produce.dm#L426",
       "evidence": "source",
-      "topicId": "prep-e7e978876427",
+      "topicId": "r2-food-e7e978876427",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -53936,7 +54208,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/avantare",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L129",
       "evidence": "source",
-      "topicId": "prep-ec3bbe676798",
+      "topicId": "r2-food-ec3bbe676798",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -53944,7 +54216,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/baothablend",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L73",
       "evidence": "source",
-      "topicId": "prep-dd04910db59e",
+      "topicId": "r2-food-dd04910db59e",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -53952,7 +54224,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/barleytea",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L113",
       "evidence": "source",
-      "topicId": "prep-b791e2429224",
+      "topicId": "r2-food-b791e2429224",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -53960,7 +54232,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/chai",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L89",
       "evidence": "source",
-      "topicId": "prep-27d9b4d52212",
+      "topicId": "r2-food-27d9b4d52212",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -53968,7 +54240,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/eoragrace",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L17",
       "evidence": "source",
-      "topicId": "prep-d3059457ef45",
+      "topicId": "r2-food-d3059457ef45",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -53976,7 +54248,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/eoralove",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L33",
       "evidence": "source",
-      "topicId": "prep-c687b8e8b617",
+      "topicId": "r2-food-c687b8e8b617",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -53984,7 +54256,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/eoralovefake",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L25",
       "evidence": "source",
-      "topicId": "prep-29cbb898186b",
+      "topicId": "r2-food-29cbb898186b",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -53992,7 +54264,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/forgottenlove",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L81",
       "evidence": "source",
-      "topicId": "prep-054f1b40fccb",
+      "topicId": "r2-food-054f1b40fccb",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54000,7 +54272,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/frukkte",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L105",
       "evidence": "source",
-      "topicId": "prep-36793f5ad453",
+      "topicId": "r2-food-36793f5ad453",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54008,7 +54280,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/fyrebloom",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L137",
       "evidence": "source",
-      "topicId": "prep-fec3ba372c9e",
+      "topicId": "r2-food-fec3ba372c9e",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54016,7 +54288,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/gerevine",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L57",
       "evidence": "source",
-      "topicId": "prep-344211da8c67",
+      "topicId": "r2-food-344211da8c67",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54024,7 +54296,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/kvass",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L121",
       "evidence": "source",
-      "topicId": "prep-688721409ff8",
+      "topicId": "r2-food-688721409ff8",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54032,7 +54304,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/mocha",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L49",
       "evidence": "source",
-      "topicId": "prep-874b631f8ebe",
+      "topicId": "r2-food-874b631f8ebe",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54040,7 +54312,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/raneshenbitters",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L9",
       "evidence": "source",
-      "topicId": "prep-21c3d9b1e95c",
+      "topicId": "r2-food-21c3d9b1e95c",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54048,7 +54320,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/ravoxcalm",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L41",
       "evidence": "source",
-      "topicId": "prep-7bc50c9d96cd",
+      "topicId": "r2-food-7bc50c9d96cd",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54056,7 +54328,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/schorle",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L65",
       "evidence": "source",
-      "topicId": "prep-1df8862d600d",
+      "topicId": "r2-food-1df8862d600d",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54064,7 +54336,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/blend/volfmilk",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L97",
       "evidence": "source",
-      "topicId": "prep-e47f6d3b60f7",
+      "topicId": "r2-food-e47f6d3b60f7",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54392,7 +54664,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/mix_sbiten",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L167",
       "evidence": "source",
-      "topicId": "prep-a7ff548f9fba",
+      "topicId": "r2-food-a7ff548f9fba",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54400,7 +54672,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/mix_taraxamint",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L145",
       "evidence": "source",
-      "topicId": "prep-8b7af7b94ccd",
+      "topicId": "r2-food-8b7af7b94ccd",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54408,7 +54680,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/mix_utricasalvia",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L156",
       "evidence": "source",
-      "topicId": "prep-7a4dcd7cadf9",
+      "topicId": "r2-food-7a4dcd7cadf9",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54528,7 +54800,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/grown/wheat",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/farming/produce.dm#L82",
       "evidence": "source",
-      "topicId": "prep-5f522feae7d3",
+      "topicId": "r2-food-5f522feae7d3",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54664,7 +54936,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/chippile/cocaumole",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/interactions.dm#L202",
       "evidence": "source",
-      "topicId": "prep-741b9b25351d",
+      "topicId": "r2-food-741b9b25351d",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54672,7 +54944,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/chippile/drowsbane",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/interactions.dm#L205",
       "evidence": "source",
-      "topicId": "prep-6100e91bce2e",
+      "topicId": "r2-food-6100e91bce2e",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54704,7 +54976,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/veg/cocaudo_half",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/interactions.dm#L333",
       "evidence": "needs-review",
-      "topicId": "prep-4a8d6f56ef84",
+      "topicId": "r2-food-4a8d6f56ef84",
       "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted."
     },
     {
@@ -54712,7 +54984,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/cocaumole",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/spreads.dm#L1",
       "evidence": "source",
-      "topicId": "prep-706db4bf4e5e",
+      "topicId": "r2-food-706db4bf4e5e",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54856,7 +55128,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/drowsbanejam",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/spreads.dm#L28",
       "evidence": "source",
-      "topicId": "prep-77fb4d4ad504",
+      "topicId": "r2-food-77fb4d4ad504",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -54864,7 +55136,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/eggdough",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/pasta_durum.dm#L171",
       "evidence": "source",
-      "topicId": "prep-8ee598753d7c",
+      "topicId": "r2-food-8ee598753d7c",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -55328,7 +55600,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/grown/fruit/avocado",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/produce_fruit_mushroom.dm#L1",
       "evidence": "source",
-      "topicId": "prep-c4fef867eb0f",
+      "topicId": "r2-food-c4fef867eb0f",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -55336,7 +55608,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/cured_ollie",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L208",
       "evidence": "source",
-      "topicId": "prep-067013fa3ca8",
+      "topicId": "r2-food-067013fa3ca8",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -55344,7 +55616,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/grown/fruit/dragonfruit",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/produce_fruit_mushroom.dm#L15",
       "evidence": "source",
-      "topicId": "prep-9a8e58f018e9",
+      "topicId": "r2-food-9a8e58f018e9",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -55352,7 +55624,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/grown/fruit/mango",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/produce_fruit_mushroom.dm#L29",
       "evidence": "source",
-      "topicId": "prep-9aab9df10662",
+      "topicId": "r2-food-9aab9df10662",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -55360,7 +55632,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/grown/fruit/mangosteen",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/produce_fruit_mushroom.dm#L43",
       "evidence": "source",
-      "topicId": "prep-a73cf61aac39",
+      "topicId": "r2-food-a73cf61aac39",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -55368,7 +55640,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/grown/fruit/pineapple",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/produce_fruit_mushroom.dm#L68",
       "evidence": "source",
-      "topicId": "prep-4fff15c247f5",
+      "topicId": "r2-food-4fff15c247f5",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -55424,7 +55696,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/jellycake_base",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L228",
       "evidence": "source",
-      "topicId": "prep-0624f9d4a486",
+      "topicId": "r2-food-0624f9d4a486",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -56624,7 +56896,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/smoked_ham",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/smoked.dm#L1",
       "evidence": "source",
-      "topicId": "prep-f8cf272a933d",
+      "topicId": "r2-food-f8cf272a933d",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -56872,7 +57144,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/waddle_dried",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L189",
       "evidence": "source",
-      "topicId": "prep-f985d17a8c82",
+      "topicId": "r2-food-f985d17a8c82",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -57728,7 +58000,7 @@
       "recipeType": "/obj/item/reagent_containers/food/snacks/grown/maize",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/produce_grain.dm#L31",
       "evidence": "source",
-      "topicId": "prep-be167bb81084",
+      "topicId": "r2-food-be167bb81084",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
@@ -57768,7 +58040,7 @@
       "recipeType": "/datum/crafting_recipe/roguetown/cooking/herbs_and_spices",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_crafting.dm#L248",
       "evidence": "source",
-      "topicId": "prep-091f621601c1",
+      "topicId": "r2-food-091f621601c1",
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
