@@ -2,8 +2,8 @@
   "revision": "f57cb2a5675411685652ca452fe12f610271378d",
   "reviewed": "2026-12-16",
   "files": 2067,
-  "routeCount": 3046,
-  "actionableRoutes": 2973,
+  "routeCount": 3048,
+  "actionableRoutes": 3015,
   "methods": {
     "Alchemy cauldron": 23,
     "Brewing": 38,
@@ -11,7 +11,7 @@
     "Crafting menu": 1785,
     "Alchemical grinding": 70,
     "Smithing": 791,
-    "Direct food preparation": 75,
+    "Direct food preparation": 77,
     "Cutting": 175,
     "Milling": 44
   },
@@ -26835,51 +26835,46 @@
       "type": "/obj/item/reagent_containers/food/snacks/rogue/doughslice",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L378",
       "field": "attackby",
-      "state": "needs-review",
+      "state": "indexed",
       "routeIds": [
         "prep-77463a8fef3a3e"
-      ],
-      "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted."
+      ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/doughslice",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L390",
       "field": "attackby",
-      "state": "needs-review",
+      "state": "indexed",
       "routeIds": [
         "prep-53412b2bbd1357"
-      ],
-      "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted."
+      ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/doughslice",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L402",
       "field": "attackby",
-      "state": "needs-review",
+      "state": "indexed",
       "routeIds": [
         "prep-a17f523a9a565d"
-      ],
-      "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted."
+      ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/doughslice",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L413",
       "field": "attackby",
-      "state": "needs-review",
+      "state": "indexed",
       "routeIds": [
         "prep-c927b31cb3ff59"
-      ],
-      "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted."
+      ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/doughslice",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L424",
       "field": "attackby",
-      "state": "needs-review",
+      "state": "indexed",
       "routeIds": [
         "prep-efe88f7a1d9d7a"
-      ],
-      "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted."
+      ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/butterdough",
@@ -26997,51 +26992,48 @@
       "type": "/obj/item/reagent_containers/food/snacks/rogue/butterdoughslice",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L723",
       "field": "attackby",
-      "state": "needs-review",
+      "state": "indexed",
       "routeIds": [
         "prep-44b485155ee52d"
-      ],
-      "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted."
+      ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/butterdoughslice",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L734",
       "field": "attackby",
-      "state": "needs-review",
+      "state": "indexed",
       "routeIds": [
         "prep-e7af1afb341606"
-      ],
-      "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted."
+      ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/butterdoughslice",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L745",
       "field": "attackby",
-      "state": "needs-review",
+      "state": "indexed",
       "routeIds": [
-        "prep-4280c321702304"
-      ],
-      "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted."
+        "prep-4280c321702304",
+        "prep-586cd5560355c2",
+        "prep-ab5fc79a2f9588"
+      ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/butterdoughslice",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L757",
       "field": "attackby",
-      "state": "needs-review",
+      "state": "indexed",
       "routeIds": [
         "prep-317159727434d0"
-      ],
-      "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted."
+      ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/butterdoughslice",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L774",
       "field": "attackby",
-      "state": "needs-review",
+      "state": "indexed",
       "routeIds": [
         "prep-22392b07b0d685"
-      ],
-      "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted."
+      ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/tartdough",
@@ -27208,11 +27200,11 @@
     },
     {
       "type": "/obj/item/reagent_containers/powder/flour",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/NeuFood.dm#L288",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/NeuFood.dm#L293",
       "field": "reviewed processing",
       "state": "indexed",
       "routeIds": [
-        "prep-a2105694cf4b4b"
+        "prep-d26168d1084180"
       ]
     },
     {
@@ -27244,255 +27236,255 @@
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L842",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L806",
       "field": "prepare_handpie runtime type argument",
       "state": "indexed",
       "routeIds": [
-        "prep-0f056b6f0aa100"
+        "prep-96b52464d02cd3"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L844",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L808",
       "field": "prepare_handpie runtime type argument",
       "state": "indexed",
       "routeIds": [
-        "prep-d47f1ebc39f3f6"
+        "prep-76d2883dac56c2"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L846",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L810",
       "field": "prepare_handpie runtime type argument",
       "state": "indexed",
       "routeIds": [
-        "prep-f2ab3db9509935"
+        "prep-f5823fcbab45e9"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L848",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L812",
       "field": "prepare_handpie runtime type argument",
       "state": "indexed",
       "routeIds": [
-        "prep-23929e9e68902d"
+        "prep-760a372268f98b"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L852",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L816",
       "field": "prepare_handpie runtime type argument",
       "state": "indexed",
       "routeIds": [
-        "prep-b724be7641dab0"
+        "prep-1752ec22644e8d"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L854",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L818",
       "field": "prepare_handpie runtime type argument",
       "state": "indexed",
       "routeIds": [
-        "prep-3cb27d810256c4"
+        "prep-10be2182e08599"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L856",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L820",
       "field": "prepare_handpie runtime type argument",
       "state": "indexed",
       "routeIds": [
-        "prep-2ab21c3de722c9"
+        "prep-d2e141529dab2a"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L858",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L822",
       "field": "prepare_handpie runtime type argument",
       "state": "indexed",
       "routeIds": [
-        "prep-871930502dac63"
+        "prep-e9f3737e9f3a09"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L850",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L814",
       "field": "prepare_handpie runtime type argument",
       "state": "needs-review",
       "routeIds": [
-        "prep-b1b995765b6251"
+        "prep-4f12189c6f2d64"
       ],
       "reason": "The caller does not select the dedicated poison variant."
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L135",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L139",
       "field": "reviewed pie process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-d0cc177e906a5f"
+        "prep-8a00b394d68713"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L162",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L166",
       "field": "reviewed pie process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-b136c53335a9b6"
+        "prep-df8d3836bd0016"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L191",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L195",
       "field": "reviewed pie process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-4606c6ac31c01b"
+        "prep-a083a1121aa403"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L377",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L381",
       "field": "reviewed pie process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-05e12529729500"
+        "prep-8991ca663d09e4"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L428",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L432",
       "field": "reviewed pie process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-6f91c78770d439"
+        "prep-4eda6b5f70f5ae"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L475",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L479",
       "field": "reviewed pie process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-0929693b33a805"
+        "prep-14e109dcc478b3"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L455",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L459",
       "field": "reviewed pie process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-8e3ad284b5f5eb"
+        "prep-70ae6e156f7854"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267",
       "field": "reviewed pie process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-a6630944fc9939"
+        "prep-cd290aba14cf37"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267",
       "field": "reviewed pie process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-67a6811299d5c3"
+        "prep-fe48bb5562c205"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267",
       "field": "reviewed pie process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-820350e1e6f8f6"
+        "prep-0b57ff9dbc5a19"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267",
       "field": "reviewed pie process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-eca60a94068cca"
+        "prep-d57087884bc605"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267",
       "field": "reviewed pie process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-818665d3bf86e2"
+        "prep-ff58dc873fef03"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267",
       "field": "reviewed pie process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-72821fffa2fe4d"
+        "prep-53d3010e0beb5f"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267",
       "field": "reviewed pie process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-b24eb9230590bf"
+        "prep-e5e81d43ba5018"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L404",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L408",
       "field": "reviewed pie substitute",
       "state": "indexed",
       "routeIds": [
-        "prep-d1a79e377981ca"
+        "prep-8c4fc11b601c26"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L217",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L221",
       "field": "reviewed pumpkin pie stages",
       "state": "indexed",
       "routeIds": [
-        "prep-bfc94543219df7"
+        "prep-d0e43e63ef9b5f"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L217",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L221",
       "field": "reviewed pumpkin pie stages",
       "state": "indexed",
       "routeIds": [
-        "prep-d6bc8adb905ff7"
+        "prep-4cd5c002f261a1"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/rogue/strudeldough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L884",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L848",
       "field": "reviewed strudel process stages",
       "state": "indexed",
       "routeIds": [
-        "prep-6279232bd9117a"
+        "prep-9a634b52a3673e"
       ]
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/grown/rice",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/NeuFood.dm#L348",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/NeuFood.dm#L353",
       "field": "reviewed stateful preparation",
       "state": "indexed",
       "routeIds": [
-        "prep-c1913826bb8e0b"
+        "prep-bd50df9e593f3d"
       ]
     },
     {
@@ -27587,11 +27579,11 @@
     },
     {
       "type": "/obj/item/reagent_containers/food/snacks/fat",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/game/objects/lighting/rogue_fires.dm#L633",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/game/objects/lighting/rogue_fires.dm#L628",
       "field": "reviewed stateful preparation",
       "state": "indexed",
       "routeIds": [
-        "prep-7881f2ee158a3f"
+        "prep-2d0b2a8bc8c910"
       ]
     },
     {

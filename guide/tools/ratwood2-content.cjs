@@ -46,10 +46,12 @@ function applyStews(topics,rows){
   const types=new Map(topics.filter(t=>t.sourceObjectType).sort((a,b)=>a.steps.length-b.steps.length).map(t=>[t.sourceObjectType,t]));
   const ledger=[];
   const renamed={oatmeal:'oatmeal porridge',congee:'congee porridge'};
+  const outputs=new Set(rows.map(r=>r.output));
   for(const row of rows){
     if(row.unresolved.length){ledger.push({type:row.type,source:row.source,unresolved:row.unresolved});continue;}
     let t=types.get(row.output)||names.get(key(renamed[row.name]||row.name));
-    if(t?.sourceObjectType&&t.sourceObjectType!==row.output)t=null;
+    // a same-named page whose type no recipe makes any more was renamed upstream (soup/lemon became juice/lemon): keep its id
+    if(t?.sourceObjectType&&t.sourceObjectType!==row.output&&outputs.has(t.sourceObjectType))t=null;
     if(!t){t={id:uid(row.output),title:row.name,kind:'recipe',section:'items',summary:'',requirements:[],steps:[],facts:[],related:[],sources:[],gaps:[],aliases:[]};topics.push(t);names.set(key(row.name),t);}
     t.sourceObjectType=row.output;types.set(row.output,t);
     if(!t.potRecipes){t.previousPreparation={steps:t.steps,requirements:t.requirements,facts:t.facts};t.potRecipes=[];t.ingredients=[];t.steps=[];t.sources=[...t.sources];}

@@ -2246,7 +2246,7 @@
     "outputUnit": "source reagent units"
   },
   {
-    "id": "prep-7881f2ee158a3f",
+    "id": "prep-2d0b2a8bc8c910",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/fat",
     "inputType": "/obj/item/reagent_containers/food/snacks/fat",
@@ -2265,23 +2265,24 @@
       "No water in the pot"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/game/objects/lighting/rogue_fires.dm#L633",
+    "steps": [
+      "Put an empty pot on a lit hearth; ensure it contains no water.",
+      "Use a lump of animal fat on the hearth pot and complete rendering. The fat is consumed and adds 20 source reagent units of liquid tallow."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/game/objects/lighting/rogue_fires.dm#L628",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/game/objects/lighting/rogue_fires.dm#L633"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/game/objects/lighting/rogue_fires.dm#L628"
       },
       {
         "title": "Animal fat rendering yield",
         "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/others/fat.dm#L10"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 20,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0,
     "outputUnit": "source reagent units"
   },
@@ -87583,13 +87584,22 @@
         "type": "/obj/item/reagent_containers/food/snacks/rogue/doughslice",
         "amount": 1,
         "name": "smalldough"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/doughslice",
+        "amount": 1,
+        "name": "smalldough"
       }
     ],
     "requirements": [
       "Table"
     ],
     "toolTypes": [],
-    "steps": [],
+    "steps": [
+      "Place smalldough on a table.",
+      "Apply smalldough to it and complete the preparation action.",
+      "The source creates 1 \u00d7 dough."
+    ],
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L390",
     "sources": [
       {
@@ -87597,21 +87607,18 @@
         "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L390"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "Conditional/direct interaction requires manual verification; no complete preparation is asserted.",
-      "if(istype(attacking_item, /obj/item/reagent_containers/food/snacks/rogue/doughslice))"
-    ],
-    "priority": 99,
+    "gaps": [],
+    "priority": 1,
     "conditions": [
-      "if(istype(attacking_item, /obj/item/reagent_containers/food/snacks/rogue/doughslice))",
+      "if(istype(I, /obj/item/reagent_containers/food/snacks/rogue/doughslice))",
       "if(isturf(loc)&& (found_table))",
       "if(do_after(user,short_cooktime, target = src))"
     ]
   },
   {
-    "id": "prep-a2105694cf4b4b",
+    "id": "prep-d26168d1084180",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/powder/flour",
     "inputType": "/obj/item/reagent_containers/powder/flour",
@@ -87636,19 +87643,20 @@
       "Water container"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/NeuFood.dm#L288",
+    "steps": [
+      "Put flour on a table and apply a container holding at least 10 source units of water.",
+      "Wait for the wetting action. Use an empty hand on the wet flour and complete kneading to obtain unfinished dough."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/NeuFood.dm#L293",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/NeuFood.dm#L288"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/NeuFood.dm#L293"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0,
     "outputUnit": "items"
   },
@@ -87893,13 +87901,22 @@
         "type": "/obj/item/reagent_containers/food/snacks/rogue/butterdoughslice",
         "amount": 1,
         "name": "butterdough piece"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins",
+        "amount": 1,
+        "name": "raisins"
       }
     ],
     "requirements": [
       "Table"
     ],
     "toolTypes": [],
-    "steps": [],
+    "steps": [
+      "Place butterdough piece on a table.",
+      "Apply raisins to it and complete the preparation action.",
+      "The source creates 2 \u00d7 uncooked raisin biscuit."
+    ],
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L757",
     "sources": [
       {
@@ -87907,15 +87924,12 @@
         "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L757"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 2,
-    "gaps": [
-      "Conditional/direct interaction requires manual verification; no complete preparation is asserted.",
-      "if(istype(attacking_item, /obj/item/reagent_containers/food/snacks/rogue/raisins))"
-    ],
-    "priority": 99,
+    "gaps": [],
+    "priority": 1,
     "conditions": [
-      "if(istype(attacking_item, /obj/item/reagent_containers/food/snacks/rogue/raisins))",
+      "if(istype(I, /obj/item/reagent_containers/food/snacks/rogue/raisins))",
       "if(isturf(loc)&& (found_table))",
       "if(do_after(user,short_cooktime, target = src))"
     ]
@@ -87933,13 +87947,22 @@
         "type": "/obj/item/reagent_containers/food/snacks/rogue/doughslice",
         "amount": 1,
         "name": "smalldough"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/cheese",
+        "amount": 1,
+        "name": "fresh cheese"
       }
     ],
     "requirements": [
       "Table"
     ],
     "toolTypes": [],
-    "steps": [],
+    "steps": [
+      "Place smalldough on a table.",
+      "Apply fresh cheese to it and complete the preparation action.",
+      "The source creates 1 \u00d7 raw cheese bun."
+    ],
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L378",
     "sources": [
       {
@@ -87947,15 +87970,12 @@
         "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L378"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "Conditional/direct interaction requires manual verification; no complete preparation is asserted.",
-      "if(istype(attacking_item, /obj/item/reagent_containers/food/snacks/rogue/cheese))"
-    ],
-    "priority": 99,
+    "gaps": [],
+    "priority": 1,
     "conditions": [
-      "if(istype(attacking_item, /obj/item/reagent_containers/food/snacks/rogue/cheese))",
+      "if(istype(I, /obj/item/reagent_containers/food/snacks/rogue/cheese))",
       "if(isturf(loc)&& (found_table))",
       "if(do_after(user,short_cooktime, target = src))"
     ]
@@ -88162,10 +88182,21 @@
       }
     ],
     "requirements": [
-      "Table"
+      "Table",
+      "amulet of Astrata"
     ],
-    "toolTypes": [],
-    "steps": [],
+    "toolTypes": [
+      {
+        "type": "/obj/item/clothing/neck/roguetown/psicross/astrata",
+        "amount": 1,
+        "name": "amulet of Astrata"
+      }
+    ],
+    "steps": [
+      "Place smalldough on a table.",
+      "Apply amulet of Astrata to it and complete the preparation action.",
+      "The source creates 1 \u00d7 raw crossbun."
+    ],
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L402",
     "sources": [
       {
@@ -88173,21 +88204,18 @@
         "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L402"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "Conditional/direct interaction requires manual verification; no complete preparation is asserted.",
-      "if(istype(attacking_item, /obj/item/clothing/neck/roguetown/psicross/astrata))"
-    ],
-    "priority": 99,
+    "gaps": [],
+    "priority": 1,
     "conditions": [
-      "if(istype(attacking_item, /obj/item/clothing/neck/roguetown/psicross/astrata))",
+      "if(istype(I, /obj/item/clothing/neck/roguetown/psicross/astrata))",
       "if(isturf(loc)&& (found_table))",
       "if(do_after(user,short_cooktime, target = src))"
     ]
   },
   {
-    "id": "prep-3cb27d810256c4",
+    "id": "prep-10be2182e08599",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
@@ -88208,23 +88236,25 @@
     ],
     "requirements": [],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L854",
+    "steps": [
+      "Use one apple on one pie dough and finish the preparation action.",
+      "This consumes the filling and pie dough and creates one raw apple handpie.",
+      "The raw handpie is now ready for its separate baking or frying route."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L818",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L854"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L818"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0
   },
   {
-    "id": "prep-b724be7641dab0",
+    "id": "prep-1752ec22644e8d",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
@@ -88245,23 +88275,25 @@
     ],
     "requirements": [],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L852",
+    "steps": [
+      "Use one jacksberries on one pie dough and finish the preparation action.",
+      "This consumes the filling and pie dough and creates one raw berry handpie.",
+      "The raw handpie is now ready for its separate baking or frying route."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L816",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L852"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L816"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0
   },
   {
-    "id": "prep-871930502dac63",
+    "id": "prep-e9f3737e9f3a09",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
@@ -88282,23 +88314,25 @@
     ],
     "requirements": [],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L858",
+    "steps": [
+      "Use one cabbage on one pie dough and finish the preparation action.",
+      "This consumes the filling and pie dough and creates one raw cabbage handpie.",
+      "The raw handpie is now ready for its separate baking or frying route."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L822",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L858"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L822"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0
   },
   {
-    "id": "prep-23929e9e68902d",
+    "id": "prep-760a372268f98b",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
@@ -88319,23 +88353,25 @@
     ],
     "requirements": [],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L848",
+    "steps": [
+      "Use one crab meat on one pie dough and finish the preparation action.",
+      "This consumes the filling and pie dough and creates one raw crab handpie.",
+      "The raw handpie is now ready for its separate baking or frying route."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L812",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L848"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L812"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0
   },
   {
-    "id": "prep-d47f1ebc39f3f6",
+    "id": "prep-76d2883dac56c2",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
@@ -88356,23 +88392,25 @@
     ],
     "requirements": [],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L844",
+    "steps": [
+      "Use one minced fish on one pie dough and finish the preparation action.",
+      "This consumes the filling and pie dough and creates one raw fish handpie.",
+      "The raw handpie is now ready for its separate baking or frying route."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L808",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L844"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L808"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0
   },
   {
-    "id": "prep-f2ab3db9509935",
+    "id": "prep-f5823fcbab45e9",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
@@ -88393,23 +88431,25 @@
     ],
     "requirements": [],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L846",
+    "steps": [
+      "Use one mince on one pie dough and finish the preparation action.",
+      "This consumes the filling and pie dough and creates one raw meat handpie.",
+      "The raw handpie is now ready for its separate baking or frying route."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L810",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L846"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L810"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0
   },
   {
-    "id": "prep-0f056b6f0aa100",
+    "id": "prep-96b52464d02cd3",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
@@ -88430,23 +88470,25 @@
     ],
     "requirements": [],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L842",
+    "steps": [
+      "Use one truffles on one pie dough and finish the preparation action.",
+      "This consumes the filling and pie dough and creates one raw mushroom handpie.",
+      "The raw handpie is now ready for its separate baking or frying route."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L806",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L842"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L806"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0
   },
   {
-    "id": "prep-b1b995765b6251",
+    "id": "prep-4f12189c6f2d64",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
@@ -88468,23 +88510,22 @@
     "requirements": [],
     "toolTypes": [],
     "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L850",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L814",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L850"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L814"
       }
     ],
     "evidence": "needs-review",
     "outputQuantity": null,
     "gaps": [
-      "The poison-berry branch calls the ordinary raw berry handpie type, not the separately defined raw poison handpie. No preparation route for the dedicated poison variant is confirmed.",
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "The poison-berry branch calls the ordinary raw berry handpie type, not the separately defined raw poison handpie. No preparation route for the dedicated poison variant is confirmed."
     ],
     "priority": 99
   },
   {
-    "id": "prep-2ab21c3de722c9",
+    "id": "prep-d2e141529dab2a",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
@@ -88505,19 +88546,21 @@
     ],
     "requirements": [],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L856",
+    "steps": [
+      "Use one potato cuts on one pie dough and finish the preparation action.",
+      "This consumes the filling and pie dough and creates one raw potato handpie.",
+      "The raw handpie is now ready for its separate baking or frying route."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L820",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L856"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L820"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0
   },
   {
@@ -88631,10 +88674,15 @@
     ],
     "requirements": [
       "Table",
+      "Sharp tool",
       "Dwarf or Dwarven Chef trait"
     ],
     "toolTypes": [],
-    "steps": [],
+    "steps": [
+      "Place butterdough piece on a table.",
+      "Apply a sharp tool to it and complete the preparation action.",
+      "The source creates 1 \u00d7 uncooked prezzel."
+    ],
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L774",
     "sources": [
       {
@@ -88642,15 +88690,12 @@
         "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L774"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "Conditional/direct interaction requires manual verification; no complete preparation is asserted.",
-      "if(attacking_item.get_sharpness())"
-    ],
-    "priority": 99,
+    "gaps": [],
+    "priority": 1,
     "conditions": [
-      "if(attacking_item.get_sharpness())",
+      "if(I.get_sharpness())",
       "if(isturf(loc)&& (found_table))",
       "if(do_after(user,short_cooktime, target = src))"
     ]
@@ -88671,10 +88716,21 @@
       }
     ],
     "requirements": [
-      "Table"
+      "Table",
+      "psycross"
     ],
-    "toolTypes": [],
-    "steps": [],
+    "toolTypes": [
+      {
+        "type": "/obj/item/clothing/neck/roguetown/psicross",
+        "amount": 1,
+        "name": "psycross"
+      }
+    ],
+    "steps": [
+      "Place smalldough on a table.",
+      "Apply psycross to it and complete the preparation action.",
+      "The source creates 1 \u00d7 raw psycrossbun."
+    ],
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L413",
     "sources": [
       {
@@ -88682,15 +88738,12 @@
         "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L413"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "Conditional/direct interaction requires manual verification; no complete preparation is asserted.",
-      "if(istype(attacking_item, /obj/item/clothing/neck/roguetown/psicross))"
-    ],
-    "priority": 99,
+    "gaps": [],
+    "priority": 1,
     "conditions": [
-      "if(istype(attacking_item, /obj/item/clothing/neck/roguetown/psicross))",
+      "if(istype(I, /obj/item/clothing/neck/roguetown/psicross))",
       "if(isturf(loc)&& (found_table))",
       "if(do_after(user,short_cooktime, target = src))"
     ]
@@ -88708,13 +88761,22 @@
         "type": "/obj/item/reagent_containers/food/snacks/rogue/butterdoughslice",
         "amount": 1,
         "name": "butterdough piece"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/pumpkin_sliced",
+        "amount": 1,
+        "name": "pumpkin slice"
       }
     ],
     "requirements": [
       "Table"
     ],
     "toolTypes": [],
-    "steps": [],
+    "steps": [
+      "Place butterdough piece on a table.",
+      "Apply pumpkin slice to it and complete the preparation action.",
+      "The source creates 1 \u00d7 uncooked pumpkin ball."
+    ],
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L745",
     "sources": [
       {
@@ -88722,18 +88784,109 @@
         "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L745"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "Conditional/direct interaction requires manual verification; no complete preparation is asserted.",
-      "if(istype(attacking_item, /obj/item/reagent_containers/food/snacks/rogue/fruit/pumpkin_sliced) || istype(attacking_item, /obj/item/reagent_containers/food/snacks/rogue/preserved/pumpkin_mashed) || istype(attacking_item, /obj/item/reagent_containers/food/snacks/pumpkinspice))"
-    ],
-    "priority": 99,
+    "gaps": [],
+    "priority": 1,
     "conditions": [
-      "if(istype(attacking_item, /obj/item/reagent_containers/food/snacks/rogue/fruit/pumpkin_sliced) || istype(attacking_item, /obj/item/reagent_containers/food/snacks/rogue/preserved/pumpkin_mashed) || istype(attacking_item, /obj/item/reagent_containers/food/snacks/pumpkinspice))",
+      "if(istype(I, /obj/item/reagent_containers/food/snacks/rogue/fruit/pumpkin_sliced) || istype(I, /obj/item/reagent_containers/food/snacks/rogue/preserved/pumpkin_mashed) || istype(I, /obj/item/reagent_containers/food/snacks/pumpkinspice))",
       "if(isturf(loc)&& (found_table))",
       "if(do_after(user,short_cooktime, target = src))"
     ]
+  },
+  {
+    "id": "prep-586cd5560355c2",
+    "method": "Direct food preparation",
+    "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/butterdoughslice",
+    "inputType": "/obj/item/reagent_containers/food/snacks/rogue/butterdoughslice",
+    "inputName": "butterdough piece",
+    "outputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/pumpkinball_raw",
+    "outputName": "uncooked pumpkin ball",
+    "ingredients": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/butterdoughslice",
+        "amount": 1,
+        "name": "butterdough piece"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/preserved/pumpkin_mashed",
+        "amount": 1,
+        "name": "cooked pumpkin mash"
+      }
+    ],
+    "requirements": [
+      "Table"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Place butterdough piece on a table.",
+      "Apply cooked pumpkin mash and complete the preparation action.",
+      "The source creates 1 x uncooked pumpkin ball."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L745",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L745"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 1,
+    "conditions": [
+      "if(istype(I, /obj/item/reagent_containers/food/snacks/rogue/fruit/pumpkin_sliced) || istype(I, /obj/item/reagent_containers/food/snacks/rogue/preserved/pumpkin_mashed) || istype(I, /obj/item/reagent_containers/food/snacks/pumpkinspice))",
+      "if(isturf(loc)&& (found_table))",
+      "if(do_after(user,short_cooktime, target = src))"
+    ],
+    "variant": "/obj/item/reagent_containers/food/snacks/rogue/preserved/pumpkin_mashed"
+  },
+  {
+    "id": "prep-ab5fc79a2f9588",
+    "method": "Direct food preparation",
+    "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/butterdoughslice",
+    "inputType": "/obj/item/reagent_containers/food/snacks/rogue/butterdoughslice",
+    "inputName": "butterdough piece",
+    "outputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/pumpkinball_raw",
+    "outputName": "uncooked pumpkin ball",
+    "ingredients": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/butterdoughslice",
+        "amount": 1,
+        "name": "butterdough piece"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/pumpkinspice",
+        "amount": 1,
+        "name": "pumpkin spice"
+      }
+    ],
+    "requirements": [
+      "Table"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Place butterdough piece on a table.",
+      "Apply pumpkin spice and complete the preparation action.",
+      "The source creates 1 x uncooked pumpkin ball."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L745",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L745"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 1,
+    "conditions": [
+      "if(istype(I, /obj/item/reagent_containers/food/snacks/rogue/fruit/pumpkin_sliced) || istype(I, /obj/item/reagent_containers/food/snacks/rogue/preserved/pumpkin_mashed) || istype(I, /obj/item/reagent_containers/food/snacks/pumpkinspice))",
+      "if(isturf(loc)&& (found_table))",
+      "if(do_after(user,short_cooktime, target = src))"
+    ],
+    "variant": "/obj/item/reagent_containers/food/snacks/pumpkinspice"
   },
   {
     "id": "prep-6372468bd9d833",
@@ -89954,7 +90107,11 @@
       "Lit hearth"
     ],
     "toolTypes": [],
-    "steps": [],
+    "steps": [
+      "Place a frying pan on a lit hearth.",
+      "Use an egg on the pan/hearth to crack it into the pan and allow it to fry.",
+      "Retrieve the fried egg when cooking completes."
+    ],
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Farming/code/eggs.dm#L1",
     "sources": [
       {
@@ -89962,11 +90119,9 @@
         "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Farming/code/eggs.dm#L1"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0
   },
   {
@@ -94288,7 +94443,7 @@
     "difficulty": "1"
   },
   {
-    "id": "prep-6f91c78770d439",
+    "id": "prep-4eda6b5f70f5ae",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -94316,24 +94471,27 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L428",
+    "steps": [
+      "Start with a pie bottom, made by baking a separate pie dough.",
+      "Add apple three times, completing each timed action.",
+      "Apply another pie dough as the roof after all three filling stages.",
+      "Bake the assembled, uncooked pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L432",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L428"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L432"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0,
     "variant": "/obj/item/reagent_containers/food/snacks/grown/apple"
   },
   {
-    "id": "prep-0929693b33a805",
+    "id": "prep-14e109dcc478b3",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -94361,24 +94519,27 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L475",
+    "steps": [
+      "Start with a pie bottom, made by baking a separate pie dough.",
+      "Add jacksberries three times, completing each timed action.",
+      "Apply another pie dough as the roof after all three filling stages.",
+      "Bake the assembled, uncooked pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L479",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L475"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L479"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0,
     "variant": "/obj/item/reagent_containers/food/snacks/grown/berries/rogue"
   },
   {
-    "id": "prep-05e12529729500",
+    "id": "prep-8991ca663d09e4",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -94406,24 +94567,27 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L377",
+    "steps": [
+      "Start with a pie bottom, made by baking a separate pie dough.",
+      "Add crab meat three times, completing each timed action.",
+      "Apply another pie dough as the roof after all three filling stages.",
+      "Bake the assembled, uncooked pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L381",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L377"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L381"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0,
     "variant": "/obj/item/reagent_containers/food/snacks/rogue/meat/crab"
   },
   {
-    "id": "prep-d1a79e377981ca",
+    "id": "prep-8c4fc11b601c26",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -94456,24 +94620,26 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L404",
+    "steps": [
+      "Start with a baked pie bottom and add crab meat first.",
+      "Use crab meat for one further filling stage and shredded cabbage for the other; cabbage can replace only one later filling.",
+      "Add pie dough as the roof and bake the assembled pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L408",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L404"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L408"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0,
     "variant": "cabbage substitute"
   },
   {
-    "id": "prep-b136c53335a9b6",
+    "id": "prep-df8d3836bd0016",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -94501,24 +94667,27 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L162",
+    "steps": [
+      "Start with a pie bottom, made by baking a separate pie dough.",
+      "Add minced meat three times, completing each timed action.",
+      "Apply another pie dough as the roof after all three filling stages.",
+      "Bake the assembled, uncooked pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L166",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L162"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L166"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0,
     "variant": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince/beef"
   },
   {
-    "id": "prep-d0cc177e906a5f",
+    "id": "prep-8a00b394d68713",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -94546,24 +94715,27 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L135",
+    "steps": [
+      "Start with a pie bottom, made by baking a separate pie dough.",
+      "Add minced fish three times, completing each timed action.",
+      "Apply another pie dough as the roof after all three filling stages.",
+      "Bake the assembled, uncooked pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L139",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L135"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L139"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0,
     "variant": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince/fish"
   },
   {
-    "id": "prep-4606c6ac31c01b",
+    "id": "prep-a083a1121aa403",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -94592,24 +94764,27 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L191",
+    "steps": [
+      "Start with a pie bottom, made by baking a separate pie dough.",
+      "Add minced spidermeat three times, completing each timed action.",
+      "Apply another pie dough as the roof after all three filling stages.",
+      "Bake the assembled, uncooked pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L195",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L191"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L195"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0,
     "variant": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince/spider"
   },
   {
-    "id": "prep-8e3ad284b5f5eb",
+    "id": "prep-70ae6e156f7854",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -94637,24 +94812,27 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L455",
+    "steps": [
+      "Start with a pie bottom, made by baking a separate pie dough.",
+      "Add jacksberries three times, completing each timed action.",
+      "Apply another pie dough as the roof after all three filling stages.",
+      "Bake the assembled, uncooked pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L459",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L455"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L459"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0,
     "variant": "/obj/item/reagent_containers/food/snacks/grown/berries/rogue/poison"
   },
   {
-    "id": "prep-67a6811299d5c3",
+    "id": "prep-0b57ff9dbc5a19",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -94668,9 +94846,9 @@
         "name": "pie bottom"
       },
       {
-        "type": "/obj/item/reagent_containers/food/snacks/rogue/veg/potato_sliced",
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/cheese",
         "amount": 3,
-        "name": "potato cuts"
+        "name": "fresh cheese"
       },
       {
         "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
@@ -94682,25 +94860,29 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263",
+    "steps": [
+      "Start with a pie bottom, made by baking a separate pie dough.",
+      "Add fresh cheese three times, completing each timed action.",
+      "Apply another pie dough as the roof after all three filling stages.",
+      "Bake the assembled, uncooked pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
     "gaps": [
-      "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option.",
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option."
     ],
     "priority": 0,
-    "variant": "/obj/item/reagent_containers/food/snacks/rogue/veg/potato_sliced"
+    "variant": "/obj/item/reagent_containers/food/snacks/rogue/cheese"
   },
   {
-    "id": "prep-72821fffa2fe4d",
+    "id": "prep-53d3010e0beb5f",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -94728,117 +94910,29 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263",
+    "steps": [
+      "Start with a pie bottom, made by baking a separate pie dough.",
+      "Add minced poultry three times, completing each timed action.",
+      "Apply another pie dough as the roof after all three filling stages.",
+      "Bake the assembled, uncooked pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
     "gaps": [
-      "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option.",
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option."
     ],
     "priority": 0,
     "variant": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince/poultry"
   },
   {
-    "id": "prep-818665d3bf86e2",
-    "method": "Reviewed preparation",
-    "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-    "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-    "inputName": "pie bottom",
-    "outputType": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/pot",
-    "outputName": "pot pie",
-    "ingredients": [
-      {
-        "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-        "amount": 1,
-        "name": "pie bottom"
-      },
-      {
-        "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/bacon",
-        "amount": 3,
-        "name": "raw bacon"
-      },
-      {
-        "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-        "amount": 1,
-        "name": "piedough"
-      }
-    ],
-    "requirements": [
-      "Oven"
-    ],
-    "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263",
-    "sources": [
-      {
-        "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263"
-      }
-    ],
-    "evidence": "needs-review",
-    "outputQuantity": 1,
-    "gaps": [
-      "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option.",
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
-    "priority": 0,
-    "variant": "/obj/item/reagent_containers/food/snacks/rogue/meat/bacon"
-  },
-  {
-    "id": "prep-820350e1e6f8f6",
-    "method": "Reviewed preparation",
-    "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-    "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-    "inputName": "pie bottom",
-    "outputType": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/pot",
-    "outputName": "pot pie",
-    "ingredients": [
-      {
-        "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-        "amount": 1,
-        "name": "pie bottom"
-      },
-      {
-        "type": "/obj/item/reagent_containers/food/snacks/rogue/cheese",
-        "amount": 3,
-        "name": "fresh cheese"
-      },
-      {
-        "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-        "amount": 1,
-        "name": "piedough"
-      }
-    ],
-    "requirements": [
-      "Oven"
-    ],
-    "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263",
-    "sources": [
-      {
-        "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263"
-      }
-    ],
-    "evidence": "needs-review",
-    "outputQuantity": 1,
-    "gaps": [
-      "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option.",
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
-    "priority": 0,
-    "variant": "/obj/item/reagent_containers/food/snacks/rogue/cheese"
-  },
-  {
-    "id": "prep-a6630944fc9939",
+    "id": "prep-cd290aba14cf37",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -94866,25 +94960,79 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263",
+    "steps": [
+      "Start with a pie bottom, made by baking a separate pie dough.",
+      "Add wedge of cheese three times, completing each timed action.",
+      "Apply another pie dough as the roof after all three filling stages.",
+      "Bake the assembled, uncooked pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
     "gaps": [
-      "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option.",
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option."
     ],
     "priority": 0,
     "variant": "/obj/item/reagent_containers/food/snacks/rogue/cheddarwedge"
   },
   {
-    "id": "prep-b24eb9230590bf",
+    "id": "prep-d57087884bc605",
+    "method": "Reviewed preparation",
+    "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
+    "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
+    "inputName": "pie bottom",
+    "outputType": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/pot",
+    "outputName": "pot pie",
+    "ingredients": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
+        "amount": 1,
+        "name": "pie bottom"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/egg",
+        "amount": 3,
+        "name": "egg"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
+        "amount": 1,
+        "name": "piedough"
+      }
+    ],
+    "requirements": [
+      "Oven"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Start with a pie bottom, made by baking a separate pie dough.",
+      "Add egg three times, completing each timed action.",
+      "Apply another pie dough as the roof after all three filling stages.",
+      "Bake the assembled, uncooked pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [
+      "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option."
+    ],
+    "priority": 0,
+    "variant": "/obj/item/reagent_containers/food/snacks/egg"
+  },
+  {
+    "id": "prep-e5e81d43ba5018",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -94912,25 +95060,29 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263",
+    "steps": [
+      "Start with a pie bottom, made by baking a separate pie dough.",
+      "Add fat three times, completing each timed action.",
+      "Apply another pie dough as the roof after all three filling stages.",
+      "Bake the assembled, uncooked pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
     "gaps": [
-      "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option.",
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option."
     ],
     "priority": 0,
     "variant": "/obj/item/reagent_containers/food/snacks/fat"
   },
   {
-    "id": "prep-eca60a94068cca",
+    "id": "prep-fe48bb5562c205",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -94944,9 +95096,9 @@
         "name": "pie bottom"
       },
       {
-        "type": "/obj/item/reagent_containers/food/snacks/egg",
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/veg/potato_sliced",
         "amount": 3,
-        "name": "egg"
+        "name": "potato cuts"
       },
       {
         "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
@@ -94958,31 +95110,35 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263",
+    "steps": [
+      "Start with a pie bottom, made by baking a separate pie dough.",
+      "Add potato cuts three times, completing each timed action.",
+      "Apply another pie dough as the roof after all three filling stages.",
+      "Bake the assembled, uncooked pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L263"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
     "gaps": [
-      "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option.",
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option."
     ],
     "priority": 0,
-    "variant": "/obj/item/reagent_containers/food/snacks/egg"
+    "variant": "/obj/item/reagent_containers/food/snacks/rogue/veg/potato_sliced"
   },
   {
-    "id": "prep-bfc94543219df7",
+    "id": "prep-ff58dc873fef03",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputName": "pie bottom",
-    "outputType": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/pumpkin",
-    "outputName": "pumpkin pie",
+    "outputType": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/pot",
+    "outputName": "pot pie",
     "ingredients": [
       {
         "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -94990,48 +95146,43 @@
         "name": "pie bottom"
       },
       {
-        "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/pumpkin_sliced",
-        "amount": 1,
-        "name": "pumpkin slice"
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/bacon",
+        "amount": 3,
+        "name": "raw bacon"
       },
       {
-        "type": "/obj/item/reagent_containers/food/snacks/rogue/cheese",
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
         "amount": 1,
-        "name": "fresh cheese"
-      },
-      {
-        "type": "/obj/item/reagent_containers/food/snacks/egg",
-        "amount": 1,
-        "name": "egg"
-      },
-      {
-        "type": "/obj/item/reagent_containers/food/snacks/sugar",
-        "amount": 1,
-        "name": "sugar"
+        "name": "piedough"
       }
     ],
     "requirements": [
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L217",
+    "steps": [
+      "Start with a pie bottom, made by baking a separate pie dough.",
+      "Add raw bacon three times, completing each timed action.",
+      "Apply another pie dough as the roof after all three filling stages.",
+      "Bake the assembled, uncooked pie."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L217"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L267"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
     "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option."
     ],
     "priority": 0,
-    "variant": "/obj/item/reagent_containers/food/snacks/rogue/fruit/pumpkin_sliced"
+    "variant": "/obj/item/reagent_containers/food/snacks/rogue/meat/bacon"
   },
   {
-    "id": "prep-d6bc8adb905ff7",
+    "id": "prep-4cd5c002f261a1",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
@@ -95069,21 +95220,80 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L217",
+    "steps": [
+      "Start with a baked pie bottom.",
+      "Add pumpkin slice or pumpkin mash, then fresh cheese, then an egg, then sugar, completing each action in that order.",
+      "Bake the assembled pumpkin pie; this branch does not require a pie-dough roof."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L221",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L217"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L221"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0,
     "variant": "/obj/item/reagent_containers/food/snacks/rogue/preserved/pumpkin_mashed"
+  },
+  {
+    "id": "prep-d0e43e63ef9b5f",
+    "method": "Reviewed preparation",
+    "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
+    "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
+    "inputName": "pie bottom",
+    "outputType": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/pumpkin",
+    "outputName": "pumpkin pie",
+    "ingredients": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
+        "amount": 1,
+        "name": "pie bottom"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/pumpkin_sliced",
+        "amount": 1,
+        "name": "pumpkin slice"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/cheese",
+        "amount": 1,
+        "name": "fresh cheese"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/egg",
+        "amount": 1,
+        "name": "egg"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/sugar",
+        "amount": 1,
+        "name": "sugar"
+      }
+    ],
+    "requirements": [
+      "Oven"
+    ],
+    "toolTypes": [],
+    "steps": [
+      "Start with a baked pie bottom.",
+      "Add pumpkin slice or pumpkin mash, then fresh cheese, then an egg, then sugar, completing each action in that order.",
+      "Bake the assembled pumpkin pie; this branch does not require a pie-dough roof."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L221",
+    "sources": [
+      {
+        "title": "Ratwood 2.0 source",
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_pies.dm#L221"
+      }
+    ],
+    "evidence": "source",
+    "outputQuantity": 1,
+    "gaps": [],
+    "priority": 0,
+    "variant": "/obj/item/reagent_containers/food/snacks/rogue/fruit/pumpkin_sliced"
   },
   {
     "id": "prep-44b485155ee52d",
@@ -95101,10 +95311,21 @@
       }
     ],
     "requirements": [
-      "Table"
+      "Table",
+      "rolling pin"
     ],
-    "toolTypes": [],
-    "steps": [],
+    "toolTypes": [
+      {
+        "type": "/obj/item/kitchen/rollingpin",
+        "amount": 1,
+        "name": "rolling pin"
+      }
+    ],
+    "steps": [
+      "Place butterdough piece on a table.",
+      "Apply rolling pin to it and complete the preparation action.",
+      "The source creates 1 \u00d7 piedough."
+    ],
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L723",
     "sources": [
       {
@@ -95112,15 +95333,12 @@
         "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L723"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "Conditional/direct interaction requires manual verification; no complete preparation is asserted.",
-      "if(istype(attacking_item, /obj/item/kitchen/rollingpin))"
-    ],
-    "priority": 99,
+    "gaps": [],
+    "priority": 1,
     "conditions": [
-      "if(istype(attacking_item, /obj/item/kitchen/rollingpin))",
+      "if(istype(I, /obj/item/kitchen/rollingpin))",
       "if(isturf(loc)&& (found_table))",
       "if(do_after(user,short_cooktime, target = src))"
     ]
@@ -96397,7 +96615,7 @@
     "priority": 3
   },
   {
-    "id": "prep-c1913826bb8e0b",
+    "id": "prep-bd50df9e593f3d",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/grown/rice",
     "inputType": "/obj/item/reagent_containers/food/snacks/grown/rice",
@@ -96422,19 +96640,20 @@
       "Water container"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/NeuFood.dm#L348",
+    "steps": [
+      "Put rice grain on a table. Apply a container with at least 10 source units of water and finish wetting it.",
+      "Use an empty hand on the wet rice and complete the washing action to obtain washed rice."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/NeuFood.dm#L353",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/NeuFood.dm#L348"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/NeuFood.dm#L353"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0
   },
   {
@@ -96638,7 +96857,7 @@
     "priority": 3
   },
   {
-    "id": "prep-6279232bd9117a",
+    "id": "prep-9a634b52a3673e",
     "method": "Reviewed preparation",
     "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/strudeldough",
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/strudeldough",
@@ -96666,19 +96885,21 @@
       "Oven"
     ],
     "toolTypes": [],
-    "steps": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L884",
+    "steps": [
+      "Use an apple on strudel dough and complete the filling action.",
+      "Add rocknut after the apple stage and complete the second action.",
+      "Bake the filled strudel."
+    ],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L848",
     "sources": [
       {
         "title": "Ratwood 2.0 source",
-        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L884"
+        "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L848"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    ],
+    "gaps": [],
     "priority": 0
   },
   {
@@ -96740,13 +96961,22 @@
         "type": "/obj/item/reagent_containers/food/snacks/rogue/doughslice",
         "amount": 1,
         "name": "smalldough"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/dough",
+        "amount": 1,
+        "name": "dough"
       }
     ],
     "requirements": [
       "Table"
     ],
     "toolTypes": [],
-    "steps": [],
+    "steps": [
+      "Place smalldough on a table.",
+      "Apply dough to it and complete the preparation action.",
+      "The source creates 1 \u00d7 strudeldough."
+    ],
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L424",
     "sources": [
       {
@@ -96754,15 +96984,12 @@
         "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L424"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "Conditional/direct interaction requires manual verification; no complete preparation is asserted.",
-      "if(istype(attacking_item, /obj/item/reagent_containers/food/snacks/rogue/dough))"
-    ],
-    "priority": 99,
+    "gaps": [],
+    "priority": 1,
     "conditions": [
-      "if(istype(attacking_item, /obj/item/reagent_containers/food/snacks/rogue/dough))",
+      "if(istype(I, /obj/item/reagent_containers/food/snacks/rogue/dough))",
       "if(isturf(loc)&& (found_table))",
       "if(do_after(user,short_cooktime, target = src))"
     ]
@@ -97055,10 +97282,21 @@
       }
     ],
     "requirements": [
-      "Table"
+      "Table",
+      "wooden spoon"
     ],
-    "toolTypes": [],
-    "steps": [],
+    "toolTypes": [
+      {
+        "type": "/obj/item/kitchen/spoon",
+        "amount": 1,
+        "name": "wooden spoon"
+      }
+    ],
+    "steps": [
+      "Place butterdough piece on a table.",
+      "Apply wooden spoon to it and complete the preparation action.",
+      "The source creates 1 \u00d7 dotted tartdough."
+    ],
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L734",
     "sources": [
       {
@@ -97066,15 +97304,12 @@
         "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/raw/raw_dough.dm#L734"
       }
     ],
-    "evidence": "needs-review",
+    "evidence": "source",
     "outputQuantity": 1,
-    "gaps": [
-      "Conditional/direct interaction requires manual verification; no complete preparation is asserted.",
-      "if(istype(attacking_item, /obj/item/kitchen/spoon))"
-    ],
-    "priority": 99,
+    "gaps": [],
+    "priority": 1,
     "conditions": [
-      "if(istype(attacking_item, /obj/item/kitchen/spoon))",
+      "if(istype(I, /obj/item/kitchen/spoon))",
       "if(isturf(loc)&& (found_table))",
       "if(do_after(user,short_cooktime, target = src))"
     ]

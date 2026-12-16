@@ -5028,8 +5028,8 @@
   {
     "id": "r2-food-70dede39fdc1",
     "title": "Juice of Lemon",
-    "type": "/datum/reagent/consumable/soup/lemon",
-    "status": "unmatched",
+    "type": "/datum/reagent/consumable/juice/lemon",
+    "status": "description",
     "mechanics": 0
   },
   {
@@ -5042,22 +5042,22 @@
   {
     "id": "r2-food-416133260457",
     "title": "Juice of Lime",
-    "type": "/datum/reagent/consumable/soup/lime",
-    "status": "unmatched",
+    "type": "/datum/reagent/consumable/juice/lime",
+    "status": "description",
     "mechanics": 0
   },
   {
     "id": "r2-food-dec3e5862252",
     "title": "Juice of Pear",
-    "type": "/datum/reagent/consumable/soup/pear",
-    "status": "unmatched",
+    "type": "/datum/reagent/consumable/juice/pear",
+    "status": "description",
     "mechanics": 0
   },
   {
     "id": "r2-food-176a471e34ba",
     "title": "Juice of Apple",
-    "type": "/datum/reagent/consumable/soup/apple",
-    "status": "unmatched",
+    "type": "/datum/reagent/consumable/juice/apple",
+    "status": "description",
     "mechanics": 0
   },
   {
@@ -21259,34 +21259,6 @@
     "mechanics": 0
   },
   {
-    "id": "r2-food-baf25a7bff16",
-    "title": "Juice of Lemon",
-    "type": "/datum/reagent/consumable/juice/lemon",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "r2-food-069330544b75",
-    "title": "Juice of Lime",
-    "type": "/datum/reagent/consumable/juice/lime",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "r2-food-e857a640e64e",
-    "title": "Juice of Pear",
-    "type": "/datum/reagent/consumable/juice/pear",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "r2-food-13a84ec06dc8",
-    "title": "Juice of Apple",
-    "type": "/datum/reagent/consumable/juice/apple",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "r2-food-451e1d2e49f8",
     "title": "Juice of Orange",
     "type": "/datum/reagent/consumable/juice/orange",
@@ -23639,6 +23611,13 @@
     "mechanics": 6
   },
   {
+    "id": "prep-17c7046c7678",
+    "title": "Mince",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
     "id": "prep-bae7318d7cd5",
     "title": "Avocado (Fruit)",
     "type": "/obj/item/reagent_containers/food/snacks/grown/fruit/avocado",
@@ -23720,13 +23699,6 @@
     "title": "Raw Ribs",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw",
     "status": "empty",
-    "mechanics": 6
-  },
-  {
-    "id": "prep-17c7046c7678",
-    "title": "Mince",
-    "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince",
-    "status": "description",
     "mechanics": 6
   },
   {
@@ -28413,7 +28385,7 @@
     "mechanics": 1
   },
   {
-    "id": "item-ac9d5382b1fb41",
+    "id": "equipment-ac9d5382b1fb41",
     "title": "Psycross",
     "type": "/obj/item/clothing/neck/roguetown/psicross",
     "status": "description",
@@ -30268,7 +30240,7 @@
     "mechanics": 0
   },
   {
-    "id": "item-feccc404eb618a",
+    "id": "equipment-feccc404eb618a",
     "title": "Amulet of Astrata",
     "type": "/obj/item/clothing/neck/roguetown/psicross/astrata",
     "status": "description",

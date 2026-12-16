@@ -279,11 +279,14 @@ def main():
         for number,line in enumerate(lines,1):
             if line.startswith('/'):
                 flush()
-                match=re.match(r'('+PATH+r')/attackby\(',line)
+                match=re.match(r'('+PATH+r')/attackby\((?:obj/item/)?(\w+)?',line)
                 owner=match[1] if match else None
+                held=(match[2] if match else None) or 'I'
                 stack=[];spawns=[];method_lines=[]
                 continue
             if not owner:continue
+            # the conditions below are written against `I`; upstream also names the held item attacking_item or W
+            if held!='I':line=re.sub(r'\b'+held+r'\b','I',line)
             method_lines.append(line)
             indent=len(line)-len(line.lstrip('\t'))
             if not line.strip():continue
@@ -298,7 +301,7 @@ def main():
     dairy='modular/Neu_Food/code/others/dairy.dm'
     neu='modular/Neu_Food/code/NeuFood.dm'
     reviewed=[
-        ({'type':flour,'source':neu,'line':288},flour,dough,[{'type':flour,'amount':1},{'type':'/datum/reagent/water','amount':10,'unit':'source reagent units'}],['Table','Water container'],
+        ({'type':flour,'source':neu,'line':293},flour,dough,[{'type':flour,'amount':1},{'type':'/datum/reagent/water','amount':10,'unit':'source reagent units'}],['Table','Water container'],
          ['Put flour on a table and apply a container holding at least 10 source units of water.','Wait for the wetting action. Use an empty hand on the wet flour and complete kneading to obtain unfinished dough.'],[]),
         ({'type':'/obj/item/reagent_containers','source':dairy,'line':13},None,'/datum/reagent/consumable/milk/salted',[{'type':'/datum/reagent/consumable/milk','amount':15,'unit':'source reagent units'},{'type':'/obj/item/reagent_containers/powder/salt','amount':1}],['Container'],
          ['Put at least 15 source units of milk in a container.','Apply one salt item and finish the timed action; 15 milk units become salted milk.'],[]),
@@ -316,11 +319,11 @@ def main():
     piedough=prefix+'piedough'
     # These calls choose a runtime type argument; the target is explicit at each call site.
     handpie_calls=[
-        ('/obj/item/reagent_containers/food/snacks/rogue/truffles','mushroom',842),
-        (prefix+'meat/mince/fish','fish',844),(prefix+'meat/mince','meat',846),(prefix+'meat/crab','crab',848),
-        ('/obj/item/reagent_containers/food/snacks/grown/berries/rogue','berry',852),
-        ('/obj/item/reagent_containers/food/snacks/grown/apple','apple',854),
-        (prefix+'veg/potato_sliced','potato',856),('/obj/item/reagent_containers/food/snacks/grown/cabbage/rogue','cabbage',858)]
+        ('/obj/item/reagent_containers/food/snacks/rogue/truffles','mushroom',806),
+        (prefix+'meat/mince/fish','fish',808),(prefix+'meat/mince','meat',810),(prefix+'meat/crab','crab',812),
+        ('/obj/item/reagent_containers/food/snacks/grown/berries/rogue','berry',816),
+        ('/obj/item/reagent_containers/food/snacks/grown/apple','apple',818),
+        (prefix+'veg/potato_sliced','potato',820),('/obj/item/reagent_containers/food/snacks/grown/cabbage/rogue','cabbage',822)]
     for filling,suffix,line in handpie_calls:
         output=prefix+'foodbase/handpieraw/'+suffix
         definition={'type':piedough,'source':raw_dough,'line':line}
@@ -328,20 +331,20 @@ def main():
         steps=[f'Use one {label(filling) or "source-listed filling"} on one pie dough and finish the preparation action.',f'This consumes the filling and pie dough and creates one {label(output)}.','The raw handpie is now ready for its separate baking or frying route.']
         route=add('Reviewed preparation',definition,piedough,output,[{'type':piedough,'amount':1},{'type':filling,'amount':1}],requirements,steps,quantity=1)
         coverage.append({'type':piedough,'source':URL+raw_dough+f'#L{line}','field':'prepare_handpie runtime type argument','state':'indexed','routeIds':[route]})
-    definition={'type':piedough,'source':raw_dough,'line':850}
+    definition={'type':piedough,'source':raw_dough,'line':814}
     route=add('Reviewed preparation',definition,piedough,prefix+'foodbase/handpieraw/poison',[{'type':piedough,'amount':1},{'type':'/obj/item/reagent_containers/food/snacks/grown/berries/rogue/poison','amount':1}],[],[],evidence='needs-review',
         gaps=['The poison-berry branch calls the ordinary raw berry handpie type, not the separately defined raw poison handpie. No preparation route for the dedicated poison variant is confirmed.'])
-    coverage.append({'type':piedough,'source':URL+raw_dough+'#L850','field':'prepare_handpie runtime type argument','state':'needs-review','routeIds':[route],'reason':'The caller does not select the dedicated poison variant.'})
+    coverage.append({'type':piedough,'source':URL+raw_dough+'#L814','field':'prepare_handpie runtime type argument','state':'needs-review','routeIds':[route],'reason':'The caller does not select the dedicated poison variant.'})
     # Filled large pies retain one runtime object while cooked_type changes; no new raw subtype is spawned.
     piebottom=prefix+'foodbase/piebottom'
     pie_variants=[
-        (prefix+'meat/mince/fish','meat/fish',135,[]),(prefix+'meat/mince/beef','meat',162,[]),
-        (prefix+'meat/mince/spider','meat/spider',191,['Dark elf or Underdark Chef trait']),
-        (prefix+'meat/crab','crab',377,[]),('/obj/item/reagent_containers/food/snacks/grown/apple','apple',428,[]),
-        ('/obj/item/reagent_containers/food/snacks/grown/berries/rogue','berry',475,[]),
-        ('/obj/item/reagent_containers/food/snacks/grown/berries/rogue/poison','poison',455,[])]
+        (prefix+'meat/mince/fish','meat/fish',139,[]),(prefix+'meat/mince/beef','meat',166,[]),
+        (prefix+'meat/mince/spider','meat/spider',195,['Dark elf or Underdark Chef trait']),
+        (prefix+'meat/crab','crab',381,[]),('/obj/item/reagent_containers/food/snacks/grown/apple','apple',432,[]),
+        ('/obj/item/reagent_containers/food/snacks/grown/berries/rogue','berry',479,[]),
+        ('/obj/item/reagent_containers/food/snacks/grown/berries/rogue/poison','poison',459,[])]
     pot_fillings=[prefix+'cheddarwedge',prefix+'veg/potato_sliced',prefix+'cheese','/obj/item/reagent_containers/food/snacks/egg',prefix+'meat/bacon',prefix+'meat/mince/poultry','/obj/item/reagent_containers/food/snacks/fat']
-    pie_variants.extend((f,'pot',263,[]) for f in pot_fillings)
+    pie_variants.extend((f,'pot',267,[]) for f in pot_fillings)
     for filling,suffix,line,requirements in pie_variants:
         output=prefix+'pie/cooked/'+suffix
         inputs=[{'type':piebottom,'amount':1},{'type':filling,'amount':3},{'type':piedough,'amount':1}]
@@ -351,26 +354,26 @@ def main():
         route=add('Reviewed preparation',definition,piebottom,output,inputs,[*requirements,'Oven'],steps,quantity=1,variant=filling,gaps=gaps)
         coverage.append({'type':piebottom,'source':URL+raw_pies+f'#L{line}','field':'reviewed pie process stages','state':'indexed','routeIds':[route]})
     # Crab pie may replace only one later crab filling with shredded cabbage.
-    definition={'type':piebottom,'source':raw_pies,'line':404}
+    definition={'type':piebottom,'source':raw_pies,'line':408}
     route=add('Reviewed preparation',definition,piebottom,prefix+'pie/cooked/crab',[{'type':piebottom,'amount':1},{'type':prefix+'meat/crab','amount':2},{'type':prefix+'veg/cabbage_sliced','amount':1},{'type':piedough,'amount':1}],['Oven'],
         ['Start with a baked pie bottom and add crab meat first.','Use crab meat for one further filling stage and shredded cabbage for the other; cabbage can replace only one later filling.','Add pie dough as the roof and bake the assembled pie.'],quantity=1,variant='cabbage substitute')
-    coverage.append({'type':piebottom,'source':URL+raw_pies+'#L404','field':'reviewed pie substitute','state':'indexed','routeIds':[route]})
+    coverage.append({'type':piebottom,'source':URL+raw_pies+'#L408','field':'reviewed pie substitute','state':'indexed','routeIds':[route]})
     for filling in [prefix+'fruit/pumpkin_sliced',prefix+'preserved/pumpkin_mashed']:
-        definition={'type':piebottom,'source':raw_pies,'line':217}
+        definition={'type':piebottom,'source':raw_pies,'line':221}
         route=add('Reviewed preparation',definition,piebottom,prefix+'pie/cooked/pumpkin',[{'type':piebottom,'amount':1},{'type':filling,'amount':1},{'type':prefix+'cheese','amount':1},{'type':'/obj/item/reagent_containers/food/snacks/egg','amount':1},{'type':'/obj/item/reagent_containers/food/snacks/sugar','amount':1}],['Oven'],
             ['Start with a baked pie bottom.','Add pumpkin slice or pumpkin mash, then fresh cheese, then an egg, then sugar, completing each action in that order.','Bake the assembled pumpkin pie; this branch does not require a pie-dough roof.'],quantity=1,variant=filling)
-        coverage.append({'type':piebottom,'source':URL+raw_pies+'#L217','field':'reviewed pumpkin pie stages','state':'indexed','routeIds':[route]})
+        coverage.append({'type':piebottom,'source':URL+raw_pies+'#L221','field':'reviewed pumpkin pie stages','state':'indexed','routeIds':[route]})
     strudel=prefix+'strudeldough'
-    definition={'type':strudel,'source':raw_dough,'line':884}
+    definition={'type':strudel,'source':raw_dough,'line':848}
     route=add('Reviewed preparation',definition,strudel,prefix+'strudel',[{'type':strudel,'amount':1},{'type':'/obj/item/reagent_containers/food/snacks/grown/apple','amount':1},{'type':'/obj/item/reagent_containers/food/snacks/grown/nut','amount':1}],['Oven'],
         ['Use an apple on strudel dough and complete the filling action.','Add rocknut after the apple stage and complete the second action.','Bake the filled strudel.'],quantity=1)
-    coverage.append({'type':strudel,'source':URL+raw_dough+'#L884','field':'reviewed strudel process stages','state':'indexed','routeIds':[route]})
+    coverage.append({'type':strudel,'source':URL+raw_dough+'#L848','field':'reviewed strudel process stages','state':'indexed','routeIds':[route]})
     def reviewed_route(definition,input_type,output,inputs,requirements,steps,**extra):
         route=add('Reviewed preparation',definition,input_type,output,inputs,requirements,steps,quantity=extra.pop('quantity',1),**extra)
         coverage.append({'type':definition['type'],'source':URL+definition['source']+f'#L{definition["line"]}','field':'reviewed stateful preparation','state':'indexed','routeIds':[route]})
     # Washing and maturation mutate state or schedule a callback instead of creating an immediate new output.
     rice='/obj/item/reagent_containers/food/snacks/grown/rice'
-    reviewed_route({'type':rice,'source':neu,'line':348},rice,prefix+'ricewet',[{'type':rice,'amount':1},{'type':'/datum/reagent/water','amount':10,'unit':'source reagent units'}],['Table','Water container'],
+    reviewed_route({'type':rice,'source':neu,'line':353},rice,prefix+'ricewet',[{'type':rice,'amount':1},{'type':'/datum/reagent/water','amount':10,'unit':'source reagent units'}],['Table','Water container'],
         ['Put rice grain on a table. Apply a container with at least 10 source units of water and finish wetting it.','Use an empty hand on the wet rice and complete the washing action to obtain washed rice.'])
     wheel=prefix+'cheddar'
     reviewed_route({'type':prefix+'foodbase/cheesewheel','source':dairy,'line':133},None,wheel,[{'type':'/obj/item/natural/cloth','amount':1},{'type':prefix+'cheese','amount':4}],['Table'],
@@ -401,7 +404,7 @@ def main():
         ['Begin with the unfinished butter-and-egg base from its linked recipe.','Apply toast crumbs and complete the coating action.','Deep-fry the coated base in a hearth-mounted pot with at least 5 source units of tallow and no water.'])
     routes[-1]['sources'].append({'title':'Deep-frying hearth interaction','url':URL+'code/game/objects/lighting/rogue_fires.dm#L641'})
     fat='/obj/item/reagent_containers/food/snacks/fat'
-    reviewed_route({'type':fat,'source':'code/game/objects/lighting/rogue_fires.dm','line':633},fat,'/datum/reagent/consumable/oil/tallow',[{'type':fat,'amount':1}],['Pot on a lit hearth','No water in the pot'],
+    reviewed_route({'type':fat,'source':'code/game/objects/lighting/rogue_fires.dm','line':628},fat,'/datum/reagent/consumable/oil/tallow',[{'type':fat,'amount':1}],['Pot on a lit hearth','No water in the pot'],
         ['Put an empty pot on a lit hearth; ensure it contains no water.','Use a lump of animal fat on the hearth pot and complete rendering. The fat is consumed and adds 20 source reagent units of liquid tallow.'],quantity=20,outputUnit='source reagent units')
     routes[-1]['sources'].append({'title':'Animal fat rendering yield','url':URL+'modular/Neu_Food/code/others/fat.dm#L10'})
     # These two table recipes had unresolved display-name dependencies in the earlier index.
@@ -426,7 +429,7 @@ def main():
         for route in routes:
             if route['method'] != 'Reviewed preparation':continue
             relative=route['source'].split('/blob/'+REV+'/',1)[-1].split('#',1)[0]
-            old=next((ROOT/'sources'/folder/relative for folder in ['ratwood-2','ratwood-2-production','ratwood-2-system','ratwood-2-text','ratwood-2-preparation'] if (ROOT/'sources'/folder/relative).exists()),None)
+            old=next((ROOT/'sources'/folder/relative for folder in ['ratwood-2-preparation','ratwood-2','ratwood-2-production','ratwood-2-system','ratwood-2-text'] if (ROOT/'sources'/folder/relative).exists()),None)
             if not old or old.read_bytes() != files.get(relative,old).read_bytes():
                 route['evidence']='needs-review';route['steps']=[]
                 route['gaps'].append('The interaction source changed since its manual review. Recheck the current source before following the historical procedure.')
