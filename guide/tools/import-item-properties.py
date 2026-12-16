@@ -16,7 +16,7 @@ HELPERS = runpy.run_path(str(ROOT/'tools/extract-sprites.py'))
 USE = runpy.run_path(str(ROOT/'tools/item-use-properties.py'))
 FIELDS = USE['FIELDS'] | {'name','bottle_name','rotprocess','warming','become_rot_type','faretype','quality','sellprice','static_price',
           'sell_value','brew_time','brewed_amount','per_brew_amount','reagent_to_brew','parent_type',
-          'eat_effect','extra_eat_effect','effectedstats','duration','alert_type','list_reagents','nutriment_factor'}
+          'eat_effect','extra_eat_effect','effectedstats','duration','alert_type','list_reagents','nutriment_factor','tastes','taste_description'}
 FARE = {'FARE_IMPOVERISHED':'Fit for the desperate','FARE_POOR':'Fit for the poor',
         'FARE_NEUTRAL':'Decent','FARE_FINE':'Fine','FARE_LAVISH':'Lavish'}
 DRINK = {'DRINK_NICE':'Nice','DRINK_GOOD':'Good','DRINK_VERYGOOD':'Very good',
@@ -200,6 +200,22 @@ def meal_size(fields,objects,constants,macros):
             'conditions':'What the game says on examine (\u201cIt looks like ...\u201d), from the nutrition in its starting reagents. One full meal is 420 nutrition. Bites taken, slicing and anything added while cooking change it.'}
 
 
+TASTE_NOTE = 'From the game\u2019s flavour list for this item, strongest first. Anything else inside it (sugar, poison, a drink) adds its own taste.'
+
+
+def taste(path,fields,literal):
+    """What it tastes of, as \u201cI can taste ...\u201d would say; None when the source gives no flavour."""
+    if path.startswith('/datum/reagent/'):
+        text=literal(fields,'taste_description')
+        return {'label':text,'source':fields['taste_description']['source']} if text else None
+    field=fields.get('tastes')
+    flavours=re.findall(r'"([^"]+)"\s*=\s*(\d+(?:\.\d+)?)',field['expression']) if field else []
+    if not flavours:return None
+    names=[n for n,_ in sorted(flavours,key=lambda f:-float(f[1]))]  # stable: equal weights keep source order
+    label=names[0] if len(names)==1 else ', '.join(names[:-1])+' and '+names[-1]
+    return {'label':label,'source':field['source'],'conditions':TASTE_NOTE}
+
+
 def main():
     global REV, URL
     current='--current' in sys.argv
@@ -274,6 +290,8 @@ def main():
                 shelf['conditions']+=' The replacement has no further food rot timer.' if next_shelf.get('seconds')==0 else ' The replacement starts its own food timer.'
             row['sources'].append(outcome['source'])
         if shelf:row['shelfLife']=shelf
+        if (path.startswith('/obj/item/reagent_containers/food/') or path.startswith('/datum/reagent/consumable')) and (flavour:=taste(path,fields,literal)):
+            row['taste']=flavour;row['sources'].append(flavour['source'])
         if path.startswith('/obj/item/reagent_containers/food/'):
             if path.startswith('/obj/item/reagent_containers/food/snacks') and (size:=meal_size(fields,objects,constants,macros)):
                 row['portion']=size;row['sources'].append(size['source'])
@@ -311,6 +329,7 @@ def main():
                             'bottles':bottles,'batchVolume':portion*bottles if portion is not None and bottles else None,
                             'brewSeconds':brewtime/10 if brewtime is not None else None,'source':fields['_definition']['source'],
                             'conditions':'Recipe quote excludes the empty keg. An untapped finished keg adds its 15-mammon base; tapping sets the keg price to zero. Sealed bottle value is recipe quote divided by bottle count, rounded down (BYOND single-argument round). Unsealing a brewer bottle sets its sellprice to zero. Aging changes the reagent, not this price formula. These are source values, not guaranteed buyer payouts.'}
+            if reagent in objects and (flavour:=taste(reagent,objects[reagent],literal)):row['taste']=flavour  # the brewed liquid's taste
             stages=aging.get(path,[])
             row['brewing']['ageTimes']=[{**stage,'name':literal(objects.get(stage['type'],{}),'name') or stage['type']} for stage in stages]
             if stages:
