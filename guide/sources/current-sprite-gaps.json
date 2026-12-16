@@ -1,10 +1,10 @@
 {
-  "revision": "ee681cdd4fc6c8fb451cee892d0885e37a47e97d",
-  "items": 4565,
-  "typedCandidates": 4830,
-  "matched": 4700,
-  "newlyMatched": 63,
-  "downloadedSheets": 12,
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "items": 5138,
+  "typedCandidates": 5339,
+  "matched": 5212,
+  "newlyMatched": 532,
+  "downloadedSheets": 45,
   "downloadErrors": [],
   "gaps": [
     {
@@ -448,6 +448,16 @@
       "reason": "No exact object definition in the current snapshot."
     },
     {
+      "id": "item-wheat",
+      "type": null,
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "item-oat",
+      "type": null,
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
       "id": "item-table",
       "type": null,
       "reason": "No exact object definition in the current snapshot."
@@ -804,22 +814,22 @@
     },
     {
       "id": "r2-food-70dede39fdc1",
-      "type": "/datum/reagent/consumable/soup/lemon",
+      "type": "/datum/reagent/consumable/juice/lemon",
       "reason": "No exact object definition in the current snapshot."
     },
     {
       "id": "r2-food-416133260457",
-      "type": "/datum/reagent/consumable/soup/lime",
+      "type": "/datum/reagent/consumable/juice/lime",
       "reason": "No exact object definition in the current snapshot."
     },
     {
       "id": "r2-food-dec3e5862252",
-      "type": "/datum/reagent/consumable/soup/pear",
+      "type": "/datum/reagent/consumable/juice/pear",
       "reason": "No exact object definition in the current snapshot."
     },
     {
       "id": "r2-food-176a471e34ba",
-      "type": "/datum/reagent/consumable/soup/apple",
+      "type": "/datum/reagent/consumable/juice/apple",
       "reason": "No exact object definition in the current snapshot."
     },
     {
@@ -1045,6 +1055,21 @@
     {
       "id": "prep-14abbb75ccca",
       "type": "/obj/item/paper/scroll",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-57f3bf56d93e",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/chocolatebiscuit_raw",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-4ad514a18a61",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/plumbiscuit_raw",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-28013dbbbe2c",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tangerinebiscuit_raw",
       "reason": "No exact object definition in the current snapshot."
     },
     {
@@ -1363,6 +1388,296 @@
       "reason": "No exact object definition in the current snapshot."
     },
     {
+      "id": "r2-food-6fab5d35339e",
+      "type": "/datum/reagent/consumable/vinaigrette",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-c8dcca202bf8",
+      "type": "/datum/reagent/consumable/brew/minttea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-8ccf7e2e84af",
+      "type": "/datum/reagent/consumable/brew/wormwoodtea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-1326183b0a28",
+      "type": "/datum/reagent/consumable/brew/sagetea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-e940d0238399",
+      "type": "/datum/reagent/consumable/brew/valeriantea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-dc6bf328e97c",
+      "type": "/datum/reagent/consumable/brew/baothatea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-e28615c36841",
+      "type": "/datum/reagent/consumable/brew/eyebrighttea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-028417f37a9a",
+      "type": "/datum/reagent/consumable/brew/eorantea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-116859d33ea3",
+      "type": "/datum/reagent/consumable/brew/psytea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-bd871aae9790",
+      "type": "/datum/reagent/consumable/brew/dandelioncoffee",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-ec92957fa308",
+      "type": "/datum/reagent/consumable/brew/nettletea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-306cfaa6ad86",
+      "type": "/datum/reagent/consumable/brew/chamomiletea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-2956934cbe52",
+      "type": "/datum/reagent/consumable/caffeine/bloomtea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-27bace3dc64b",
+      "type": "/datum/reagent/consumable/caffeine/fyretea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-6f88b349809f",
+      "type": "/datum/reagent/consumable/caffeine/raneshenbitter",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-cd9195d98ee3",
+      "type": "/datum/reagent/consumable/brew/eorasgracetea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-bda8063691c9",
+      "type": "/datum/reagent/consumable/brew/eorasloveteafake",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-c6b92ba6f8b9",
+      "type": "/datum/reagent/consumable/brew/eorasloveteatrue",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-0157698a39b9",
+      "type": "/datum/reagent/consumable/caffeine/ravoxtea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-37f70e0e69bc",
+      "type": "/datum/reagent/consumable/caffeine/mocha",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-a2cb151f8d63",
+      "type": "/datum/reagent/consumable/brew/gerevine",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-7f43c83ad311",
+      "type": "/datum/reagent/consumable/caffeine/schorle",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-3103c46ef99a",
+      "type": "/datum/reagent/consumable/brew/baothablend",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-72a71bff490c",
+      "type": "/datum/reagent/consumable/brew/forgottenlove",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-454070cb8fe7",
+      "type": "/datum/reagent/consumable/caffeine/chai",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-84bffc2d7088",
+      "type": "/datum/reagent/consumable/brew/volfmilk",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-284215c0d11a",
+      "type": "/datum/reagent/consumable/brew/icetea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-218ae7e0c9ed",
+      "type": "/datum/reagent/consumable/brew/barleytea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-7a9dc2a69b17",
+      "type": "/datum/reagent/consumable/brew/kvass",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-baae89ce11e7",
+      "type": "/datum/reagent/consumable/brew/avantare",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-288085d27821",
+      "type": "/datum/reagent/consumable/caffeine/fyrebloom",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-8f273f7c0f01",
+      "type": "/datum/reagent/consumable/tea/taraxamint",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-3b1a31512b7c",
+      "type": "/datum/reagent/consumable/tea/utricasalvia",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-f9df570cb32f",
+      "type": "/datum/reagent/consumable/tea/sbiten",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-1c5f96d69f01",
+      "type": "/datum/reagent/consumable/tea/badidea",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-df7d3b9dc560",
+      "type": "/datum/reagent/consumable/tea/fourtwenty",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-e222a6e0a789",
+      "type": "/datum/reagent/consumable/tea/manabloom",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-7aa0c7277a54",
+      "type": "/datum/reagent/consumable/tea/compot",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-2705d8e9e81a",
+      "type": "/datum/reagent/consumable/tea/waddle",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-11c75ee98f7f",
+      "type": "/datum/reagent/consumable/soup/stew/solyanka",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-5c21b4c6d60d",
+      "type": "/datum/reagent/consumable/soup/stew/truffle",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-7a583af107fd",
+      "type": "/datum/reagent/consumable/soup/stew/borowiki",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-c4c550716d90",
+      "type": "/datum/reagent/consumable/soup/stew/bean",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-0d7ce53a0c8a",
+      "type": "/datum/reagent/consumable/soup/porridge/corn",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-451e1d2e49f8",
+      "type": "/datum/reagent/consumable/juice/orange",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "r2-food-aa6d486c213e",
+      "type": "/datum/reagent/water/rosewater/azurosa",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-4859babddf5f",
+      "type": "/datum/reagent/consumable/ethanol/cider/ambrosia",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-289e713f0c95",
+      "type": "/datum/reagent/consumable/ethanol/fyreball",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-2988350db2c4",
+      "type": "/datum/reagent/consumable/ethanol/fyrmenty",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-e47cf9eca1e5",
+      "type": "/datum/reagent/consumable/ethanol/nocmash",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-fa73435bc209",
+      "type": "/datum/reagent/consumable/ethanol/nocshine",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-2a5b00e27564",
+      "type": "/datum/reagent/consumable/ethanol/spicedwine",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-71f67f99ee0a",
+      "type": "/datum/reagent/consumable/maizewash",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-092a9acb11ef",
+      "type": "/datum/reagent/consumable/ollie_oil",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-b809874cdf93",
+      "type": "/datum/reagent/fermented_crab",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-f8298a95f3f1",
+      "type": "/datum/reagent/medicine/zarum",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-6c0936fb0b86",
+      "type": "/datum/reagent/medicine/zarum/bog",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
+      "id": "prep-f120640b81cd",
+      "type": "/datum/reagent/toxin/fyritiusnectar",
+      "reason": "No exact object definition in the current snapshot."
+    },
+    {
       "id": "prep-1f7f6e5fb2ad",
       "type": "/obj/structure/handcart/bronze",
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
@@ -1468,7 +1783,7 @@
       "reason": "Excluded artwork license directory."
     },
     {
-      "id": "item-4aef8c92d8bca2",
+      "id": "handler-4aef8c92d8bca2",
       "type": "/obj/item/reagent_containers/food/snacks",
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
@@ -1548,7 +1863,7 @@
       "reason": "Excluded artwork license directory."
     },
     {
-      "id": "item-088ed6051dd084",
+      "id": "handler-088ed6051dd084",
       "type": "/obj/item/reagent_containers/food/snacks/clothing",
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
@@ -1558,7 +1873,7 @@
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
-      "id": "item-a6022071ad02cc",
+      "id": "handler-a6022071ad02cc",
       "type": "/obj/item/clothing/head/roguetown/helmet/janissaryhelm",
       "reason": "Excluded artwork license directory."
     },
@@ -1573,7 +1888,7 @@
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
-      "id": "item-a32b69debf2e42",
+      "id": "handler-a32b69debf2e42",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/cataphract",
       "reason": "Excluded artwork license directory."
     },
@@ -1588,7 +1903,7 @@
       "reason": "Excluded artwork license directory."
     },
     {
-      "id": "item-6e306a1791c09c",
+      "id": "handler-6e306a1791c09c",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/cataphract",
       "reason": "Excluded artwork license directory."
     },
@@ -1618,17 +1933,22 @@
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
+      "id": "handler-5b5f9a276fe5c0",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked",
+      "reason": "No inherited static icon and state; runtime artwork is not guessed."
+    },
+    {
       "id": "item-39daa2278719f4",
       "type": "/obj/item/clothing/suit/roguetown/armor/skin_armor/stag_hide",
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
-      "id": "item-373a23c5f5b1ae",
+      "id": "handler-373a23c5f5b1ae",
       "type": "/obj/item/clothing/suit/roguetown/armor/plate/cataphract/sultan",
       "reason": "Excluded artwork license directory."
     },
     {
-      "id": "item-bd244583d363ca",
+      "id": "handler-bd244583d363ca",
       "type": "/obj/item/clothing/head/roguetown/helmet/heavy/cataphract/sultan",
       "reason": "Excluded artwork license directory."
     },
@@ -1653,7 +1973,7 @@
       "reason": "No inherited static icon and state; runtime artwork is not guessed."
     },
     {
-      "id": "item-543401be0f3d15",
+      "id": "handler-543401be0f3d15",
       "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/janissary",
       "reason": "Excluded artwork license directory."
     },
@@ -1779,13 +2099,6 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "r2-food-8ace7ab551d1",
-      "type": "/obj/item/reagent_containers/food/snacks/grown/fruit/tomato_sliced",
-      "sheet": "icons/roguetown/items/produce.dmi",
-      "state": "tomato_split",
-      "reason": "The referenced state is absent from its sheet."
-    },
-    {
       "id": "prep-e354affc89f6",
       "type": "/obj/item/carvedgem/rose/bust",
       "sheet": "icons/roguetown/gems/gem_amber.dmi",
@@ -1881,13 +2194,6 @@
       "type": "/obj/item/carvedgem/rose/vase",
       "sheet": "icons/roguetown/gems/gem_amber.dmi",
       "state": "vase_rose",
-      "reason": "The referenced state is absent from its sheet."
-    },
-    {
-      "id": "prep-cf3aa709a050",
-      "type": "/obj/item/clothing/mask/cigarette/rollie/zigar/cheroot",
-      "sheet": "icons/roguetown/items/lighting.dmi",
-      "state": "stogieoff",
       "reason": "The referenced state is absent from its sheet."
     },
     {
@@ -2370,7 +2676,7 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "equipment-b520a9c70a2cb6",
+      "id": "handler-b520a9c70a2cb6",
       "type": "/obj/item/rogueweapon/hammer",
       "sheet": "icons/roguetown/weapons/tools.dmi",
       "state": "hammer",
@@ -2475,7 +2781,7 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "item-283329fbb17694",
+      "id": "handler-283329fbb17694",
       "type": "/obj/item/rogueweapon/stoneaxe/oath",
       "sheet": "icons/roguetown/weapons/axes32.dmi",
       "state": "oath",
@@ -2496,7 +2802,7 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "item-e542547e3a66b5",
+      "id": "handler-e542547e3a66b5",
       "type": "/obj/item/rogueweapon/sword/falx/stalker",
       "sheet": "icons/roguetown/weapons/swords32.dmi",
       "state": "spiderfalx",
@@ -2510,7 +2816,7 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "item-87d8266893f1ea",
+      "id": "handler-87d8266893f1ea",
       "type": "/obj/item/rogueweapon/greataxe/steel/necran",
       "sheet": "icons/roguetown/weapons/axes64.dmi",
       "state": "necroberd",
@@ -2531,14 +2837,21 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "item-2dafefd6d5cbdc",
+      "id": "handler-2dafefd6d5cbdc",
       "type": "/obj/item/rogueweapon/flail/peasantwarflail/stalker",
       "sheet": "icons/roguetown/weapons/blunt64.dmi",
       "state": "drowgreatflail",
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "item-62efba363c0ad8",
+      "id": "item-ce120781434e81",
+      "type": "/obj/item/clothing/head/roguetown/helmet/heavy/see_alt",
+      "sheet": "icons/roguetown/clothing/head.dmi",
+      "state": "crusader_bucket",
+      "reason": "The referenced state is absent from its sheet."
+    },
+    {
+      "id": "handler-62efba363c0ad8",
       "type": "/obj/item/rogueweapon/flail/peasantwarflail/stalker/alt",
       "sheet": "icons/roguetown/weapons/blunt64.dmi",
       "state": "drowgreatflailb",
@@ -2566,7 +2879,7 @@
       "reason": "The referenced state is absent from its sheet."
     },
     {
-      "id": "item-2afcd525b2693a",
+      "id": "handler-2afcd525b2693a",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/cookie_unused",
       "sheet": "modular/Neu_Food/icons/cooked/cooked_pastry.dmi",
       "state": "cookie",
@@ -2591,13 +2904,6 @@
       "type": "/obj/item/clothing/mask/rogue/spectacles/onyxa_lesser_summoned",
       "sheet": "icons/roguetown/clothing/masks.dmi",
       "state": "sglasses",
-      "reason": "The referenced state is absent from its sheet."
-    },
-    {
-      "id": "item-4d62b50799b02b",
-      "type": "/obj/item/reagent_containers/glass/bucket/pot/teapot/porcelain",
-      "sheet": "modular/Neu_Food/icons/cookware/pot.dmi",
-      "state": "teapot_porcelain",
       "reason": "The referenced state is absent from its sheet."
     },
     {
@@ -2626,13 +2932,6 @@
       "type": "/obj/item/clothing/suit/roguetown/armor/leather/newkeep/councillor",
       "sheet": "icons/roguetown/clothing/armor.dmi",
       "state": "councillor",
-      "reason": "The referenced state is absent from its sheet."
-    },
-    {
-      "id": "item-72c6eeff2097eb",
-      "type": "/obj/item/reagent_containers/glass/bucket/pot/teapot/porcelain/decorative",
-      "sheet": "modular/Neu_Food/icons/cookware/pot.dmi",
-      "state": "teapot_porcelain",
       "reason": "The referenced state is absent from its sheet."
     },
     {

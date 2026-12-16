@@ -141,6 +141,342 @@
  },
  {
   "names": [
+   "Avantare"
+  ],
+  "topicIds": [
+   "r2-food-baae89ce11e7"
+  ],
+  "type": "/datum/reagent/consumable/brew/avantare",
+  "path": "assets/sprites/liquids/3d0f0d0efa504ea9c474.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L189",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Void's Embrace"
+  ],
+  "topicIds": [
+   "r2-food-3103c46ef99a"
+  ],
+  "type": "/datum/reagent/consumable/brew/baothablend",
+  "path": "assets/sprites/liquids/be1e3ab89f500ce4f611.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L109",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Tea of Baotha"
+  ],
+  "topicIds": [
+   "r2-food-dc6bf328e97c"
+  ],
+  "type": "/datum/reagent/consumable/brew/baothatea",
+  "path": "assets/sprites/liquids/997a6ba73c0612aaac36.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L231",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Barley Tea"
+  ],
+  "topicIds": [
+   "r2-food-218ae7e0c9ed"
+  ],
+  "type": "/datum/reagent/consumable/brew/barleytea",
+  "path": "assets/sprites/liquids/e46f0f607ac8daf06b71.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L175",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Chamomile Tea"
+  ],
+  "topicIds": [
+   "r2-food-306cfaa6ad86"
+  ],
+  "type": "/datum/reagent/consumable/brew/chamomiletea",
+  "path": "assets/sprites/liquids/574b9e1f538606210f15.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L314",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Dandelion Coffee"
+  ],
+  "topicIds": [
+   "r2-food-bd871aae9790"
+  ],
+  "type": "/datum/reagent/consumable/brew/dandelioncoffee",
+  "path": "assets/sprites/liquids/494972c59b3f11730011.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L300",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Tea of Eora"
+  ],
+  "topicIds": [
+   "r2-food-028417f37a9a"
+  ],
+  "type": "/datum/reagent/consumable/brew/eorantea",
+  "path": "assets/sprites/liquids/256456dabff3c5584007.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L281",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Brew of Eora's Grace"
+  ],
+  "topicIds": [
+   "r2-food-cd9195d98ee3"
+  ],
+  "type": "/datum/reagent/consumable/brew/eorasgracetea",
+  "path": "assets/sprites/liquids/4be5686b67bb9b1796ad.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L29",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Faked Brew of Eora's Love"
+  ],
+  "topicIds": [
+   "r2-food-bda8063691c9"
+  ],
+  "type": "/datum/reagent/consumable/brew/eorasloveteafake",
+  "path": "assets/sprites/liquids/c67b1a1740b98e8e50e5.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L39",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Brew of Eora's Love"
+  ],
+  "topicIds": [
+   "r2-food-c6b92ba6f8b9"
+  ],
+  "type": "/datum/reagent/consumable/brew/eorasloveteatrue",
+  "path": "assets/sprites/liquids/c67b1a1740b98e8e50e5.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L50",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Euphrasia Tea"
+  ],
+  "topicIds": [
+   "r2-food-e28615c36841"
+  ],
+  "type": "/datum/reagent/consumable/brew/eyebrighttea",
+  "path": "assets/sprites/liquids/b2d9cf58ebe28177cf13.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L247",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Tea of Sisters"
+  ],
+  "topicIds": [
+   "r2-food-72a71bff490c"
+  ],
+  "type": "/datum/reagent/consumable/brew/forgottenlove",
+  "path": "assets/sprites/liquids/c7597c0264f065fb262e.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L133",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Gerevine Brew"
+  ],
+  "topicIds": [
+   "r2-food-a2cb151f8d63"
+  ],
+  "type": "/datum/reagent/consumable/brew/gerevine",
+  "path": "assets/sprites/liquids/df8dd8e2179942ab48f5.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L82",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fruktte"
+  ],
+  "topicIds": [
+   "r2-food-284215c0d11a"
+  ],
+  "type": "/datum/reagent/consumable/brew/icetea",
+  "path": "assets/sprites/liquids/6cdd9068248ec14ed48f.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L168",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Kvass"
+  ],
+  "topicIds": [
+   "r2-food-7a9dc2a69b17"
+  ],
+  "type": "/datum/reagent/consumable/brew/kvass",
+  "path": "assets/sprites/liquids/126e36fe29da60f9c27e.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L182",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Mint Tea"
+  ],
+  "topicIds": [
+   "r2-food-c8dcca202bf8"
+  ],
+  "type": "/datum/reagent/consumable/brew/minttea",
+  "path": "assets/sprites/liquids/7d9a671a48009d978fb8.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L196",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Nettle Tea"
+  ],
+  "topicIds": [
+   "r2-food-ec92957fa308"
+  ],
+  "type": "/datum/reagent/consumable/brew/nettletea",
+  "path": "assets/sprites/liquids/ac4e1f4b5639d6b1b727.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L307",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Pilgrim's Tea"
+  ],
+  "topicIds": [
+   "r2-food-116859d33ea3"
+  ],
+  "type": "/datum/reagent/consumable/brew/psytea",
+  "path": "assets/sprites/liquids/ac4e1f4b5639d6b1b727.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L292",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Sage Tea"
+  ],
+  "topicIds": [
+   "r2-food-1326183b0a28"
+  ],
+  "type": "/datum/reagent/consumable/brew/sagetea",
+  "path": "assets/sprites/liquids/1bbdbcc20365cc5b93fb.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L217",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Valerian Tea"
+  ],
+  "topicIds": [
+   "r2-food-e940d0238399"
+  ],
+  "type": "/datum/reagent/consumable/brew/valeriantea",
+  "path": "assets/sprites/liquids/c483df0889b3045df947.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L224",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Vargmj\u00f6lk"
+  ],
+  "topicIds": [
+   "r2-food-84bffc2d7088"
+  ],
+  "type": "/datum/reagent/consumable/brew/volfmilk",
+  "path": "assets/sprites/liquids/c24ea153fbbfed9415c4.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L161",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Wormwood Tea"
+  ],
+  "topicIds": [
+   "r2-food-8ccf7e2e84af"
+  ],
+  "type": "/datum/reagent/consumable/brew/wormwoodtea",
+  "path": "assets/sprites/liquids/d1573c75e932e9d52cdd.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L204",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Bloom Tea"
+  ],
+  "topicIds": [
+   "r2-food-2956934cbe52"
+  ],
+  "type": "/datum/reagent/consumable/caffeine/bloomtea",
+  "path": "assets/sprites/liquids/09a01d11042da991442a.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L255",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Chai"
+  ],
+  "topicIds": [
+   "r2-food-454070cb8fe7"
+  ],
+  "type": "/datum/reagent/consumable/caffeine/chai",
+  "path": "assets/sprites/liquids/e719d775377fabe222d8.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L149",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Bottle: drink quality good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
    "Coffee"
   ],
   "topicIds": [
@@ -164,6 +500,90 @@
   "path": "assets/sprites/liquids/6c1ed8fc71209daf413a.png",
   "revision": "f57cb2a5675411685652ca452fe12f610271378d",
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/drinks/drinks_reagents.dm#L118",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Bottle: drink quality good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fyrebloom Fizz"
+  ],
+  "topicIds": [
+   "r2-food-288085d27821"
+  ],
+  "type": "/datum/reagent/consumable/caffeine/fyrebloom",
+  "path": "assets/sprites/liquids/d2658bf47cfd386e8cd5.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L274",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Bottle: drink quality good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "T\u00ec Teine"
+  ],
+  "topicIds": [
+   "r2-food-27bace3dc64b"
+  ],
+  "type": "/datum/reagent/consumable/caffeine/fyretea",
+  "path": "assets/sprites/liquids/b45029d561dfa60187ec.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L265",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Veranda Coffee"
+  ],
+  "topicIds": [
+   "r2-food-37f70e0e69bc"
+  ],
+  "type": "/datum/reagent/consumable/caffeine/mocha",
+  "path": "assets/sprites/liquids/07f7d83c742f50e12061.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L70",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Bottle: drink quality good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Raneshen Bitter Tea"
+  ],
+  "topicIds": [
+   "r2-food-6f88b349809f"
+  ],
+  "type": "/datum/reagent/consumable/caffeine/raneshenbitter",
+  "path": "assets/sprites/liquids/6435f0551a2417625919.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L21",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Bottle: drink quality good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Brew of Ravox's Calm"
+  ],
+  "topicIds": [
+   "r2-food-0157698a39b9"
+  ],
+  "type": "/datum/reagent/consumable/caffeine/ravoxtea",
+  "path": "assets/sprites/liquids/07f7d83c742f50e12061.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L61",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Bottle: drink quality good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Apfelschorle"
+  ],
+  "topicIds": [
+   "r2-food-7f43c83ad311"
+  ],
+  "type": "/datum/reagent/consumable/caffeine/schorle",
+  "path": "assets/sprites/liquids/9420506c3926afa2aa0c.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L96",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "Bottle: drink quality good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },
@@ -225,6 +645,20 @@
  },
  {
   "names": [
+   "Ale"
+  ],
+  "topicIds": [
+   "prep-67d9b3262203"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/ale",
+  "path": "assets/sprites/liquids/cdd1075523e4b577728e.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L119",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
    "Aqua Vitae"
   ],
   "topicIds": [
@@ -243,6 +677,34 @@
   ],
   "topicIds": [
    "sheet-8-r11"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/beer",
+  "path": "assets/sprites/liquids/d44bd8fb8603c09051b9.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L2",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Its own bottle: Bottle of beer. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Wheat Beer"
+  ],
+  "topicIds": [
+   "item-wheat-beer"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/beer",
+  "path": "assets/sprites/liquids/d44bd8fb8603c09051b9.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L2",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Its own bottle: Bottle of beer. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Beer"
+  ],
+  "topicIds": [
+   "r2-food-84725c348f36"
   ],
   "type": "/datum/reagent/consumable/ethanol/beer",
   "path": "assets/sprites/liquids/d44bd8fb8603c09051b9.png",
@@ -337,6 +799,20 @@
  },
  {
   "names": [
+   "Butterhairs"
+  ],
+  "topicIds": [
+   "prep-644d044c004d"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/butterhairs",
+  "path": "assets/sprites/liquids/20b38f381e9986543976.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L194",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Its own bottle: Bottle of Butterhairs. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
    "Cider-Apple"
   ],
   "topicIds": [
@@ -348,6 +824,34 @@
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L19",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Apple Cider"
+  ],
+  "topicIds": [
+   "item-apple-cider"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/cider",
+  "path": "assets/sprites/liquids/2ce1973aafc7fb4bf6c9.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L19",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Cider, Ambrosia"
+  ],
+  "topicIds": [
+   "prep-4859babddf5f"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/cider/ambrosia",
+  "path": "assets/sprites/liquids/367729784a1c100aed69.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/brews.dm#L80",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Golden goblet: drink quality fantastic. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },
  {
   "names": [
@@ -365,6 +869,20 @@
  },
  {
   "names": [
+   "Pear Cider"
+  ],
+  "topicIds": [
+   "item-pear-cider"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/cider/pear",
+  "path": "assets/sprites/liquids/0e6d4bb0edae0de48d42.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L27",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
    "Cider- Strawberry"
   ],
   "topicIds": [
@@ -379,6 +897,20 @@
  },
  {
   "names": [
+   "Strawberry Cider"
+  ],
+  "topicIds": [
+   "item-strawberry-cider"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/cider/strawberry",
+  "path": "assets/sprites/liquids/3bc92c893e1402256d11.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L35",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
    "Fireleaf"
   ],
   "topicIds": [
@@ -390,6 +922,34 @@
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L185",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "Its own bottle: Bottle of Fireleaf. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fyreball"
+  ],
+  "topicIds": [
+   "prep-289e713f0c95"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/fyreball",
+  "path": "assets/sprites/liquids/492b96c04e19f6a83db2.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/brews.dm#L13",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Silver goblet: drink quality very good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fyrmenty"
+  ],
+  "topicIds": [
+   "prep-2988350db2c4"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/fyrmenty",
+  "path": "assets/sprites/liquids/127d3c953bd2cb969f3d.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/brews.dm#L33",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Silver goblet: drink quality very good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },
  {
   "names": [
@@ -421,6 +981,20 @@
  },
  {
   "names": [
+   "Jackberry Wine"
+  ],
+  "topicIds": [
+   "prep-416e3db1bef3"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/jackberrywine",
+  "path": "assets/sprites/liquids/8bbba01e7f14a29e01e8.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L267",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
    "Limoncello"
   ],
   "topicIds": [
@@ -432,6 +1006,20 @@
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L222",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "Bottle: drink quality good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Luxintenebre"
+  ],
+  "topicIds": [
+   "prep-3f3587cd3665"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/luxwine",
+  "path": "assets/sprites/liquids/79ed831ac16d1327b34c.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L555",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Its own bottle: Bottle of Luxintenebre. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },
  {
   "names": [
@@ -460,6 +1048,20 @@
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L516",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "Metal cup: drink quality nice. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Noc Mash"
+  ],
+  "topicIds": [
+   "prep-e47cf9eca1e5"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/nocmash",
+  "path": "assets/sprites/liquids/2e133628352e24f484b1.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/brews.dm#L103",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Wooden cup: drink quality plain. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },
  {
   "names": [
@@ -505,6 +1107,20 @@
  },
  {
   "names": [
+   "Red Wine"
+  ],
+  "topicIds": [
+   "r2-food-1cab69d75d49"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/redwine",
+  "path": "assets/sprites/liquids/5909e6888b37b5214efe.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L260",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Its own bottle: Bottle of Otavan Red. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
    "Rice Spirits"
   ],
   "topicIds": [
@@ -533,6 +1149,20 @@
  },
  {
   "names": [
+   "Rice Wine"
+  ],
+  "topicIds": [
+   "item-rice-wine"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/ricewine",
+  "path": "assets/sprites/liquids/8ce3ea778046648e5f9a.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L230",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
    "Rum"
   ],
   "topicIds": [
@@ -544,6 +1174,34 @@
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L12",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "Wooden cup: drink quality plain. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Spiced Wine"
+  ],
+  "topicIds": [
+   "prep-2a5b00e27564"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/spicedwine",
+  "path": "assets/sprites/liquids/d7f1a84d3063e3597fb2.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/brews.dm#L41",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Bottle: drink quality good. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Stonebeard Reserve"
+  ],
+  "topicIds": [
+   "prep-08f82a8ee68c"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/stonebeards",
+  "path": "assets/sprites/liquids/20b38f381e9986543976.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L201",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Its own bottle: Bottle of Stonebeards Reserve. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },
  {
   "names": [
@@ -561,6 +1219,20 @@
  },
  {
   "names": [
+   "Tangerine Wine"
+  ],
+  "topicIds": [
+   "item-tangerine-wine"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/tangerine",
+  "path": "assets/sprites/liquids/b45be3aa084a892eb904.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L309",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
    "Voddena"
   ],
   "topicIds": [
@@ -570,6 +1242,20 @@
   "path": "assets/sprites/liquids/d44bd8fb8603c09051b9.png",
   "revision": "f57cb2a5675411685652ca452fe12f610271378d",
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L208",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "Its own bottle: Bottle of beer. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Magickal Whip Wine"
+  ],
+  "topicIds": [
+   "prep-1aabb737b42b"
+  ],
+  "type": "/datum/reagent/consumable/ethanol/whipwine",
+  "path": "assets/sprites/liquids/d44bd8fb8603c09051b9.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/rt_alcohol_reagents.dm#L569",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "Its own bottle: Bottle of beer. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },
@@ -592,7 +1278,7 @@
    "Juice of Apple"
   ],
   "topicIds": [
-   "r2-food-13a84ec06dc8"
+   "r2-food-176a471e34ba"
   ],
   "type": "/datum/reagent/consumable/juice/apple",
   "path": "assets/sprites/liquids/7a9c586ae09ee1b81a9f.png",
@@ -606,7 +1292,7 @@
    "Juice of Lemon"
   ],
   "topicIds": [
-   "r2-food-baf25a7bff16"
+   "r2-food-70dede39fdc1"
   ],
   "type": "/datum/reagent/consumable/juice/lemon",
   "path": "assets/sprites/liquids/0f35638958b5bc4cee97.png",
@@ -620,7 +1306,7 @@
    "Juice of Lime"
   ],
   "topicIds": [
-   "r2-food-069330544b75"
+   "r2-food-416133260457"
   ],
   "type": "/datum/reagent/consumable/juice/lime",
   "path": "assets/sprites/liquids/9b32fffd06922d7a4a83.png",
@@ -648,7 +1334,7 @@
    "Juice of Pear"
   ],
   "topicIds": [
-   "r2-food-e857a640e64e"
+   "r2-food-dec3e5862252"
   ],
   "type": "/datum/reagent/consumable/juice/pear",
   "path": "assets/sprites/liquids/81a6e8532fea765941cd.png",
@@ -656,6 +1342,34 @@
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/mixed_drinks.dm#L43",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Maize Wash"
+  ],
+  "topicIds": [
+   "prep-71f67f99ee0a"
+  ],
+  "type": "/datum/reagent/consumable/maizewash",
+  "path": "assets/sprites/liquids/6b0ceb501141a497f52e.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/brews.dm#L1",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Milk (Consumable Milk)"
+  ],
+  "topicIds": [
+   "prep-6faeeac50a94"
+  ],
+  "type": "/datum/reagent/consumable/milk",
+  "path": "assets/sprites/liquids/a6f341af6fd03f0bb110.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/drink_reagents.dm#L85",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },
  {
   "names": [
@@ -668,6 +1382,34 @@
   "path": "assets/sprites/liquids/a6f341af6fd03f0bb110.png",
   "revision": "f57cb2a5675411685652ca452fe12f610271378d",
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/others/dairy.dm#L9",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Tallow (Oil)"
+  ],
+  "topicIds": [
+   "prep-21b471d53d66"
+  ],
+  "type": "/datum/reagent/consumable/oil/tallow",
+  "path": "assets/sprites/liquids/982d528f6f2bd4694acd.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/food_reagents.dm#L223",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Ollie Oil"
+  ],
+  "topicIds": [
+   "prep-092a9acb11ef"
+  ],
+  "type": "/datum/reagent/consumable/ollie_oil",
+  "path": "assets/sprites/liquids/19fdbaa05ed2a88562d9.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/mixed_drinks.dm#L332",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },
@@ -738,6 +1480,20 @@
   "path": "assets/sprites/liquids/51f6d0323d7aad3adfdb.png",
   "revision": "f57cb2a5675411685652ca452fe12f610271378d",
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/drinks/stew.dm#L124",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Corn Porridge"
+  ],
+  "topicIds": [
+   "r2-food-0d7ce53a0c8a"
+  ],
+  "type": "/datum/reagent/consumable/soup/porridge/corn",
+  "path": "assets/sprites/liquids/038bd989b286da6c7ca8.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L237",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },
@@ -925,6 +1681,20 @@
  },
  {
   "names": [
+   "Bean Stew"
+  ],
+  "topicIds": [
+   "r2-food-c4c550716d90"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/bean",
+  "path": "assets/sprites/liquids/d414772f19f8c634b778.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L232",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
    "Berry Stew"
   ],
   "topicIds": [
@@ -962,6 +1732,20 @@
   "path": "assets/sprites/liquids/866281ab4a0afea2782d.png",
   "revision": "f57cb2a5675411685652ca452fe12f610271378d",
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/drinks/stew.dm#L571",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Mushroom Stew"
+  ],
+  "topicIds": [
+   "r2-food-7a583af107fd"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/borowiki",
+  "path": "assets/sprites/liquids/d134636d73c36505f316.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L227",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },
@@ -1597,6 +2381,20 @@
  },
  {
   "names": [
+   "Solyanka"
+  ],
+  "topicIds": [
+   "r2-food-11c75ee98f7f"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/solyanka",
+  "path": "assets/sprites/liquids/bfc6e6db60609e5d8e80.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L216",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
    "Squash Soup"
   ],
   "topicIds": [
@@ -1760,6 +2558,20 @@
   "path": "assets/sprites/liquids/f73feba7f51272e48406.png",
   "revision": "f57cb2a5675411685652ca452fe12f610271378d",
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/drinks/stew.dm#L742",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Truffle Stew"
+  ],
+  "topicIds": [
+   "r2-food-5c21b4c6d60d"
+  ],
+  "type": "/datum/reagent/consumable/soup/stew/truffle",
+  "path": "assets/sprites/liquids/c24808bee7b02fe5b9f6.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L222",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },
@@ -2045,6 +2857,132 @@
  },
  {
   "names": [
+   "Westleach Tar Tea"
+  ],
+  "topicIds": [
+   "r2-food-1c5f96d69f01"
+  ],
+  "type": "/datum/reagent/consumable/tea/badidea",
+  "path": "assets/sprites/liquids/4074e8ac9d22dc65901c.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L382",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Compot"
+  ],
+  "topicIds": [
+   "r2-food-7aa0c7277a54"
+  ],
+  "type": "/datum/reagent/consumable/tea/compot",
+  "path": "assets/sprites/liquids/92c0119e7e9d2be3cf53.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L447",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Swampweed Brew"
+  ],
+  "topicIds": [
+   "r2-food-df7d3b9dc560"
+  ],
+  "type": "/datum/reagent/consumable/tea/fourtwenty",
+  "path": "assets/sprites/liquids/9b10bd1ab2c83aed4b93.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L407",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Manabloom Tea"
+  ],
+  "topicIds": [
+   "r2-food-e222a6e0a789"
+  ],
+  "type": "/datum/reagent/consumable/tea/manabloom",
+  "path": "assets/sprites/liquids/4a80fe805a3ba16b6c13.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L424",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Sbiten"
+  ],
+  "topicIds": [
+   "r2-food-f9df570cb32f"
+  ],
+  "type": "/datum/reagent/consumable/tea/sbiten",
+  "path": "assets/sprites/liquids/82e899a935ff1b16eeec.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L463",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Taraxacum-mentha Tea"
+  ],
+  "topicIds": [
+   "r2-food-8f273f7c0f01"
+  ],
+  "type": "/datum/reagent/consumable/tea/taraxamint",
+  "path": "assets/sprites/liquids/13bb3cef98cdb3c7b17d.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L340",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Urtica-salvia Tea"
+  ],
+  "topicIds": [
+   "r2-food-3b1a31512b7c"
+  ],
+  "type": "/datum/reagent/consumable/tea/utricasalvia",
+  "path": "assets/sprites/liquids/98f27bff3e71ef2fcaa4.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L362",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Waddle Tea"
+  ],
+  "topicIds": [
+   "r2-food-2705d8e9e81a"
+  ],
+  "type": "/datum/reagent/consumable/tea/waddle",
+  "path": "assets/sprites/liquids/586b1f2deea62bb9463d.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/tea_reagents.dm#L481",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A wooden bowl, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Vinaigrette"
+  ],
+  "topicIds": [
+   "r2-food-6fab5d35339e"
+  ],
+  "type": "/datum/reagent/consumable/vinaigrette",
+  "path": "assets/sprites/liquids/911bac5119eb44f6c8d8.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/mixed_drinks.dm#L161",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
    "Concentrated Rot"
   ],
   "topicIds": [
@@ -2054,6 +2992,20 @@
   "path": "assets/sprites/liquids/06a08fbdbd0f30da2a06.png",
   "revision": "f57cb2a5675411685652ca452fe12f610271378d",
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L308",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Fermented Crab"
+  ],
+  "topicIds": [
+   "prep-b809874cdf93"
+  ],
+  "type": "/datum/reagent/fermented_crab",
+  "path": "assets/sprites/liquids/c5a8c54843a612613eb3.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L567",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },
@@ -2082,6 +3034,34 @@
   "path": "assets/sprites/liquids/87e47ab118af98bb068d.png",
   "revision": "f57cb2a5675411685652ca452fe12f610271378d",
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/surgery/revive_chair.dm#L181",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Gold"
+  ],
+  "topicIds": [
+   "item-gold"
+  ],
+  "type": "/datum/reagent/gold",
+  "path": "assets/sprites/liquids/c6d3b1ce231b831cfbb7.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/other_reagents.dm#L800",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Iron"
+  ],
+  "topicIds": [
+   "item-iron"
+  ],
+  "type": "/datum/reagent/iron",
+  "path": "assets/sprites/liquids/f962801cb68bf21ade4b.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/other_reagents.dm#L787",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },
@@ -2213,6 +3193,48 @@
  },
  {
   "names": [
+   "Zarum"
+  ],
+  "topicIds": [
+   "prep-f8298a95f3f1"
+  ],
+  "type": "/datum/reagent/medicine/zarum",
+  "path": "assets/sprites/liquids/597228414e0a14df553b.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/brews.dm#L117",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Honeyed Zarum"
+  ],
+  "topicIds": [
+   "prep-6c0936fb0b86"
+  ],
+  "type": "/datum/reagent/medicine/zarum/bog",
+  "path": "assets/sprites/liquids/2d565dd7f27429b074d9.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/brews.dm#L110",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Sleep Powder"
+  ],
+  "topicIds": [
+   "sheet-5-r37"
+  ],
+  "type": "/datum/reagent/sleep_powder",
+  "path": "assets/sprites/liquids/8833c43aacc1682b6daa.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/reagent_containers/powderspice.dm#L527",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
    "Stamina Poison"
   ],
   "topicIds": [
@@ -2255,6 +3277,20 @@
  },
  {
   "names": [
+   "Fyritius Nectar"
+  ],
+  "topicIds": [
+   "prep-f120640b81cd"
+  ],
+  "type": "/datum/reagent/toxin/fyritiusnectar",
+  "path": "assets/sprites/liquids/4632f063140cb428747f.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/roguetown/roguecrafting/alchemy/reagents.dm#L484",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
    "Water"
   ],
   "topicIds": [
@@ -2264,6 +3300,34 @@
   "path": "assets/sprites/liquids/9b3c45768a5034717026.png",
   "revision": "f57cb2a5675411685652ca452fe12f610271378d",
   "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/reagents/chemistry/reagents/other_reagents.dm#L105",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Blessed Water"
+  ],
+  "topicIds": [
+   "prep-4e3cedcc0b34"
+  ],
+  "type": "/datum/reagent/water/blessed",
+  "path": "assets/sprites/liquids/9b3c45768a5034717026.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular_azurepeak/code/modules/spells/orison.dm#L229",
+  "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
+  "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
+ },
+ {
+  "names": [
+   "Cursed Water"
+  ],
+  "topicIds": [
+   "prep-47d931e3a9aa"
+  ],
+  "type": "/datum/reagent/water/cursed",
+  "path": "assets/sprites/liquids/9b3c45768a5034717026.png",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular_azurepeak/code/modules/spells/orison.dm#L267",
   "license": "CC-BY-SA-3.0 unless otherwise indicated in upstream notices",
   "note": "A plain bottle, filled with its colour. Drawn from the game's container and filling sprites, tinted with the liquid's colour."
  },

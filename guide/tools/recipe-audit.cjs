@@ -24,7 +24,7 @@ function applyPreparation(topics,routes){
     let t=match(type,name);
     if(!t&&create){
       if(byName.has(key(name)))name=`${name} (${type.split('/').slice(-2).join(' / ')})`;
-      const category=type.startsWith('/turf/')||type.startsWith('/obj/structure/')||type.startsWith('/obj/machinery/')?'Construction':/\/clothing\//.test(type)?'Armor':/\/rogueweapon\//.test(type)?'Weapons':/\/grown\//.test(type)?'Plants & crops':/\/food\/|\/powder\//.test(type)?'Prepared ingredients':'Materials';
+      const category=type.startsWith('/turf/')||type.startsWith('/obj/structure/')||type.startsWith('/obj/machinery/')?'Construction':/\/clothing\//.test(type)?'Armor':/\/rogueweapon\//.test(type)?'Weapons':/\/grown\//.test(type)?'Plants & crops':/\/food\/|\/powder\//.test(type)?'Prepared ingredients':/^\/datum\/reagent\/consumable\/soup\//.test(type)?'Soups & stews':/^\/datum\/reagent\/medicine\//.test(type)?'Potions':/^\/datum\/reagent\/consumable\/(ethanol|brew|tea|caffeine|juice|virgin_drink)\b/.test(type)?'Drinks':type.startsWith('/datum/reagent/')?'Liquids':'Materials';
       t={id:uid(type),title:name,sourceObjectType:type,kind:'item',section:'items',category,status:'unverified',summary:'',steps:[],requirements:[],ingredients:[],facts:[],related:[],sources:[],gaps:['The source names this input; its acquisition has not yet been traced.'],aliases:[]};
       topics.push(t);byName.set(key(name),t);
     }
