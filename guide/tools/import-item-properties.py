@@ -16,7 +16,7 @@ HELPERS = runpy.run_path(str(ROOT/'tools/extract-sprites.py'))
 USE = runpy.run_path(str(ROOT/'tools/item-use-properties.py'))
 FIELDS = USE['FIELDS'] | {'name','bottle_name','rotprocess','warming','become_rot_type','faretype','quality','sellprice','static_price',
           'sell_value','brew_time','brewed_amount','per_brew_amount','reagent_to_brew','parent_type',
-          'eat_effect','extra_eat_effect','effectedstats','duration','alert_type'}
+          'eat_effect','extra_eat_effect','effectedstats','duration','alert_type','list_reagents','nutriment_factor'}
 FARE = {'FARE_IMPOVERISHED':'Fit for the desperate','FARE_POOR':'Fit for the poor',
         'FARE_NEUTRAL':'Decent','FARE_FINE':'Fine','FARE_LAVISH':'Lavish'}
 DRINK = {'DRINK_NICE':'Nice','DRINK_GOOD':'Good','DRINK_VERYGOOD':'Very good',
@@ -158,6 +158,48 @@ def eat_effect(path,objects,constants,literal):
     return ' · '.join(parts)
 
 
+# get_nutrition_to_text() in code/modules/food_and_drinks/food/snacks.dm: inclusive ranges in units of BASE_NUTRIMENT_NUTRITION, first match wins
+PORTIONS = [(3,'a quarter of a meal'),(6,'half a meal'),(9,'three-quarters of a meal'),(12,'a full meal'),(15,'a meal and a quarter'),
+            (18,'a meal and a half'),(24,'two meals'),(30,'two-and-a-half meals'),(42,'three-and-a-half meals')]
+
+
+def expand(expression,macros,depth=0):
+    """DM #define is textual: BUTTERDOUGH_NUTRITION/2 is DOUGH_NUTRITION+BUTTERSLICE_NUTRITION/2, not (a+b)/2."""
+    if depth>12:return expression
+    return re.sub(r'\b[A-Z_][A-Z0-9_]*\b',lambda m:expand(macros[m[0]],macros,depth+1) if m[0] in macros else m[0],expression)
+
+
+def split_list(expression):
+    inner=re.fullmatch(r'\s*list\((.*)\)\s*',expression,re.S)
+    if not inner:return None
+    parts,depth,start=[],0,0
+    for i,c in enumerate(inner[1]):
+        depth+=c=='(';depth-=c==')'
+        if c==',' and depth==0:parts.append(inner[1][start:i]);start=i+1
+    parts.append(inner[1][start:])
+    return [p.strip() for p in parts if p.strip()]
+
+
+def meal_size(fields,objects,constants,macros):
+    """How much of a meal a food is, as its examine text says; None when its reagents are not static numbers."""
+    field=fields.get('list_reagents')
+    entries=split_list(field['expression']) if field else None
+    if entries is None:return None
+    total=0
+    for entry in entries:
+        found=re.fullmatch(r'(/datum/reagent/[\w/]+)\s*=\s*(.+)',entry,re.S)
+        if not found:return None
+        if not found[1].startswith('/datum/reagent/consumable'):continue
+        amount=number(expand(found[2],macros),constants)
+        factor=number(expand(objects.get(found[1],{}).get('nutriment_factor',{}).get('expression','1'),macros),constants)
+        if amount is None or factor is None:return None
+        total+=amount*factor
+    base=constants.get('BASE_NUTRIMENT_NUTRITION',35)
+    label='an inedible item' if total==0 else next((text for limit,text in PORTIONS if 1<=total<=base*limit),'five meals or more')
+    return {'label':label[0].upper()+label[1:],'nutrition':total,'source':field['source'],
+            'conditions':'What the game says on examine (\u201cIt looks like ...\u201d), from the nutrition in its starting reagents. One full meal is 420 nutrition. Bites taken, slicing and anything added while cooking change it.'}
+
+
 def main():
     global REV, URL
     current='--current' in sys.argv
@@ -233,6 +275,8 @@ def main():
             row['sources'].append(outcome['source'])
         if shelf:row['shelfLife']=shelf
         if path.startswith('/obj/item/reagent_containers/food/'):
+            if path.startswith('/obj/item/reagent_containers/food/snacks') and (size:=meal_size(fields,objects,constants,macros)):
+                row['portion']=size;row['sources'].append(size['source'])
             effects=[(f,fields[f]) for f in ('eat_effect','extra_eat_effect') if fields.get(f,{}).get('expression','').startswith('/datum/status_effect/')]
             labels=[eat_effect(f['expression'],objects,constants,literal) for _,f in effects]
             if any(labels):
