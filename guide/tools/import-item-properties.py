@@ -15,7 +15,8 @@ URL = f'https://github.com/Rotwood-Vale/Ratwood-2.0/blob/{REV}/'
 HELPERS = runpy.run_path(str(ROOT/'tools/extract-sprites.py'))
 USE = runpy.run_path(str(ROOT/'tools/item-use-properties.py'))
 FIELDS = USE['FIELDS'] | {'name','bottle_name','rotprocess','warming','become_rot_type','faretype','quality','sellprice','static_price',
-          'sell_value','brew_time','brewed_amount','per_brew_amount','reagent_to_brew','parent_type'}
+          'sell_value','brew_time','brewed_amount','per_brew_amount','reagent_to_brew','parent_type',
+          'eat_effect','extra_eat_effect','effectedstats','duration','alert_type'}
 FARE = {'FARE_IMPOVERISHED':'Fit for the desperate','FARE_POOR':'Fit for the poor',
         'FARE_NEUTRAL':'Decent','FARE_FINE':'Fine','FARE_LAVISH':'Lavish'}
 DRINK = {'DRINK_NICE':'Nice','DRINK_GOOD':'Good','DRINK_VERYGOOD':'Very good',
@@ -131,6 +132,32 @@ def shelf_life(fields,constants):
     return result
 
 
+STATS = {'STR':'Strength','PER':'Perception','INT':'Intelligence','CON':'Constitution','WIL':'Willpower','SPD':'Speed','LCK':'Fortune'}
+# food debuffs carry no stats; what they do is in their on_apply (code/datums/status_effects/rogue/debuff.dm)
+FOOD_DEBUFFS = {'uncookedfood':'Raw: nausea, unless you can stomach raw food',
+                'burnedfood':'Burnt: stress and nausea',
+                'rotfood':'Rotten: stress and strong nausea, unless you can stomach rot',
+                'badmeal':'Bad meal: stress',
+                'knockout':'Drowsy: slows you, then puts you to sleep for 20 seconds after 12 seconds'}
+EAT_NOTE = ('A snack and a great snack do not stack (the great one wins), nor do a meal and a great meal; a snack, a meal and Sweet embrace can be active together. '
+            'Each buff also lifts your mood. Nobles get no buff from food below Fine fare, and yeomen and courtiers none from the poorest fare.')
+
+
+def eat_effect(path,objects,constants,literal):
+    """Plain description of a food's status effect on eating, from its datum; None when it has none."""
+    effect=objects.get(path)
+    if not effect:return None
+    short=path.rsplit('/',1)[1]
+    if short in FOOD_DEBUFFS:return FOOD_DEBUFFS[short]
+    name=literal(objects.get(effect.get('alert_type',{}).get('expression',''),{}),'name') or short
+    parts=[name.rstrip('!').capitalize()]
+    ticks=number(effect.get('duration',{}).get('expression'),constants)
+    if ticks and ticks>0:parts.append(duration(ticks/10).replace(' minutes',' min'))
+    stats=re.findall(r'STATKEY_(\w+)\s*=\s*(-?\d+)',effect.get('effectedstats',{}).get('expression',''))
+    if stats:parts.append(', '.join(f"{int(v):+d} {STATS.get(k,k.title())}" for k,v in stats))
+    return ' · '.join(parts)
+
+
 def main():
     global REV, URL
     current='--current' in sys.argv
@@ -205,6 +232,12 @@ def main():
                 shelf['conditions']+=' The replacement has no further food rot timer.' if next_shelf.get('seconds')==0 else ' The replacement starts its own food timer.'
             row['sources'].append(outcome['source'])
         if shelf:row['shelfLife']=shelf
+        if path.startswith('/obj/item/reagent_containers/food/'):
+            effects=[(f,fields[f]) for f in ('eat_effect','extra_eat_effect') if fields.get(f,{}).get('expression','').startswith('/datum/status_effect/')]
+            labels=[eat_effect(f['expression'],objects,constants,literal) for _,f in effects]
+            if any(labels):
+                row['eatEffect']={'label':' + '.join(l for l in labels if l),'source':effects[0][1]['source'],'conditions':EAT_NOTE}
+                row['sources']+=[f['source'] for _,f in effects]
         if path.startswith('/datum/reagent/'):
             row['shelfLife']={'label':'No solid-food rot timer defined for this liquid','conditions':'Liquid definitions use different mechanics; aging is listed separately where the brewing recipe defines it.','source':fields['_definition']['source']}
         fare=fields.get('faretype') if path.startswith('/obj/') else fields.get('quality')
