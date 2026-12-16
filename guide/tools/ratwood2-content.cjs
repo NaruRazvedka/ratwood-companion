@@ -86,9 +86,29 @@ function applyStews(topics,rows){
   }
   return ledger;
 }
-function applyHeating(topics,routes){
+function applyHeating(topics,routes,createMissing){
   const byType=new Map(topics.filter(t=>t.sourceObjectType).sort((a,b)=>a.steps.length-b.steps.length).map(t=>[t.sourceObjectType,t]));
   const byName=new Map(topics.filter(t=>t.section==='items').map(t=>[key(t.title),t]));
+  // a baked or fried result with no page of its own (chocolate bun); raw and cooked often share a game name
+  if(createMissing)for(const row of routes){
+    if(byType.has(row.outputType))continue;
+    const clash=byName.get(key(row.outputName));
+    if(clash?.sourceObjectType===row.inputType&&key(row.inputName)!==key(row.outputName)&&!byName.has(key(row.inputName))){
+      byName.delete(key(clash.title));clash.title=row.inputName;byName.set(key(clash.title),clash); // the page was the raw item under the cooked name
+    }
+    const food=row.outputType.includes('/food/');
+    if(byName.has(key(row.outputName))&&!food)continue;
+    const plain=w=>w.normalize('NFD').replace(/[^a-z]/gi,'').toLowerCase();
+    // what sets it apart from a same-named dish: its path words the name lacks (durum_mince_cabbage -> mince, cabbage)
+    const extra=row.outputType.split('/').pop().split('_').filter(w=>!plain(row.outputName).includes(plain(w))).join(', ');
+    const raw=byName.get(key(row.outputName))?.sourceObjectType===row.inputType;
+    const shared=routes.some(r=>r.outputType!==row.outputType&&key(r.outputName)===key(row.outputName)&&r.outputType.split('/').length===row.outputType.split('/').length); // two dishes the game names alike
+    if(shared&&!food)continue; // the "classic" clay bottle is another look of the same fired bottle
+    const title=[shared?'':row.outputName,raw?row.outputName+' (cooked)':'',extra?row.outputName+' ('+extra+')':'',row.outputName+' ('+row.outputType.split('/').slice(-2).join(' ').replace(/_/g,' ')+')'].find(n=>n&&!byName.has(key(n)));
+    if(!title)continue;
+    const t={id:uid(row.outputType),title,kind:'item',section:'items',category:row.outputType.includes('/food/')?'Dishes':byType.get(row.inputType)?.category||'Materials',status:'unverified',summary:'',aliases:[],requirements:[],steps:[],facts:[],related:[],sources:[],gaps:[],sourceObjectType:row.outputType};
+    topics.push(t);byType.set(row.outputType,t);byName.set(key(title),t);
+  }
   for(const t of [...topics]){
     if(t.section!=='items'||t.sourceRecipeVariants||t.potRecipes||t.heatingRoutes||!t.sourceObjectType)continue;
     const possible=routes.filter(r=>r.outputType===t.sourceObjectType);
