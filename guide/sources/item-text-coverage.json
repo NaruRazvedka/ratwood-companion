@@ -25242,6 +25242,13 @@
     "mechanics": 6
   },
   {
+    "id": "r2-food-a15126365768",
+    "title": "Griddlewiener",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/griddlewiener",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
     "id": "r2-food-0513498deacb",
     "title": "Grilled Saigaita",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/saigaita_cooked",
@@ -25252,6 +25259,13 @@
     "id": "r2-food-52f7b73452b6",
     "title": "Huskbun",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/huskbun",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-146ba86c0dde",
+    "title": "Sheet Noodles",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/sheetnoodles",
     "status": "description",
     "mechanics": 6
   },
@@ -34076,13 +34090,6 @@
     "mechanics": 0
   },
   {
-    "id": "handler-146ba86c0dde69",
-    "title": "Sheet Noodles",
-    "type": "/obj/item/reagent_containers/food/snacks/rogue/sheetnoodles",
-    "status": "description",
-    "mechanics": 6
-  },
-  {
     "id": "handler-300206df4bf072",
     "title": "Jerky Bundle",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/smoked_jerky",
@@ -34282,13 +34289,6 @@
     "id": "handler-2afcd525b2693a",
     "title": "Cookie of Smiles",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/cookie_unused",
-    "status": "description",
-    "mechanics": 6
-  },
-  {
-    "id": "handler-a1512636576836",
-    "title": "Griddlewiener",
-    "type": "/obj/item/reagent_containers/food/snacks/rogue/griddlewiener",
     "status": "description",
     "mechanics": 6
   },

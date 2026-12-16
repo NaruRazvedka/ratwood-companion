@@ -352,6 +352,38 @@
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/game/objects/items/rogueitems/ceramics.dm#L703"
   },
   {
+    "inputType": "/obj/item/reagent_containers/food/snacks/grown/fruit/tangerine_sugared",
+    "inputName": "smothered tangerine",
+    "outputType": "/obj/item/reagent_containers/food/snacks/marmalade",
+    "outputName": "stick of marmalade",
+    "method": "Deep-fry",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/farming/produce.dm#L346"
+  },
+  {
+    "inputType": "/obj/item/reagent_containers/food/snacks/grown/fruit/blackberry_sugared",
+    "inputName": "smothered blackberry",
+    "outputType": "/obj/item/reagent_containers/food/snacks/jamtallow",
+    "outputName": "stick of jamtallow",
+    "method": "Deep-fry",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/farming/produce.dm#L406"
+  },
+  {
+    "inputType": "/obj/item/reagent_containers/food/snacks/grown/nut_sugared",
+    "inputName": "smothered rocknut",
+    "outputType": "/obj/item/reagent_containers/food/snacks/dragee",
+    "outputName": "drag\u00e9e",
+    "method": "Deep-fry",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/farming/produce.dm#L538"
+  },
+  {
+    "inputType": "/obj/item/reagent_containers/food/snacks/sugar",
+    "inputName": "sugar",
+    "outputType": "/obj/item/reagent_containers/food/snacks/caramel",
+    "outputName": "caramel giblets",
+    "method": "Deep-fry",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/farming/produce.dm#L564"
+  },
+  {
     "inputType": "/obj/item/reagent_containers/food/snacks/grown/potato/rogue",
     "inputName": "potato",
     "outputType": "/obj/item/reagent_containers/food/snacks/rogue/preserved/potato_baked",
@@ -366,6 +398,14 @@
     "outputName": "baked carrot",
     "method": "Bake",
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/farming/produce.dm#L877"
+  },
+  {
+    "inputType": "/obj/item/reagent_containers/food/snacks/grown/fruit/blackberry/skysugarbase",
+    "inputName": "panacea of skysugar",
+    "outputType": "/obj/item/reagent_containers/food/snacks/grown/skysugarslab",
+    "outputName": "skysugar slab",
+    "method": "Deep-fry",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/code/modules/farming/produce.dm#L900"
   },
   {
     "inputType": "/obj/item/seeds/berryrogue/poison",
@@ -968,6 +1008,14 @@
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/corn.dm#L281"
   },
   {
+    "inputType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/griddlewiener_raw",
+    "inputName": "raw griddlewiener",
+    "outputType": "/obj/item/reagent_containers/food/snacks/rogue/griddlewiener",
+    "outputName": "griddlewiener",
+    "method": "Deep-fry",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/interactions.dm#L148"
+  },
+  {
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/raw_pie/borowiki",
     "inputName": "uncooked borowiki pie",
     "outputType": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/borowiki",
@@ -1046,6 +1094,22 @@
     "outputName": "challah loaf",
     "method": "Bake",
     "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/pasta_durum.dm#L171"
+  },
+  {
+    "inputType": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughnoodles",
+    "inputName": "uncooked noodles",
+    "outputType": "/obj/item/reagent_containers/food/snacks/rogue/noodles",
+    "outputName": "noodles",
+    "method": "Boil",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/pasta_durum.dm#L195"
+  },
+  {
+    "inputType": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles",
+    "inputName": "uncooked sheet noodles",
+    "outputType": "/obj/item/reagent_containers/food/snacks/rogue/sheetnoodles",
+    "outputName": "sheet noodles",
+    "method": "Boil",
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/pasta_durum.dm#L205"
   },
   {
     "inputType": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles_red",

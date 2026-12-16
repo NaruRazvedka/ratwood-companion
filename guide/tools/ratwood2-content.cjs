@@ -86,6 +86,10 @@ function applyStews(topics,rows){
   }
   return ledger;
 }
+// one step per heating method (rogue_fires.dm: boiling uses VOLUME_PER_BOIL water; deep-frying needs tallow and no water)
+const HEAT={Bake:['Lit oven',n=>`Bake the ${n} in a lit oven.`],Fry:['Pan on a lit hearth',n=>`Fry the ${n} in a pan on a lit hearth.`],
+  Boil:['Pot of boiling water on a lit hearth',n=>`Boil the ${n} in a pot of boiling water on a lit hearth. Each one uses 10 drams of water.`],
+  'Deep-fry':['Pot of tallow on a lit hearth',n=>`Deep-fry the ${n} in a pot of tallow, with no water in it, on a lit hearth. Each one uses 5 drams of tallow.`]};
 function applyHeating(topics,routes,createMissing){
   const byType=new Map(topics.filter(t=>t.sourceObjectType).sort((a,b)=>a.steps.length-b.steps.length).map(t=>[t.sourceObjectType,t]));
   const byName=new Map(topics.filter(t=>t.section==='items').map(t=>[key(t.title),t]));
@@ -118,14 +122,14 @@ function applyHeating(topics,routes,createMissing){
       let raw=byType.get(row.inputType)||byName.get(key(row.inputName));
       if(raw?.id===t.id)continue;
       if(!raw){raw={id:uid(row.inputType),title:row.inputName,kind:'item',section:'items',category:/raw|dough|base/i.test(row.inputName)?'Prepared ingredients':'Ingredients',status:'unverified',summary:'',requirements:[],steps:[],facts:[],related:[],sources:[{title:'Ratwood 2.0 · heating input',url:row.source}],gaps:['The raw input is source-defined; its preceding preparation has not yet been traced.'],aliases:[],sourceObjectType:row.inputType};topics.push(raw);byType.set(row.inputType,raw);byName.set(key(raw.title),raw);}
-      if(!inputs.some(i=>i.id===raw.id&&i.method===row.method))inputs.push({...row,id:raw.id});
+      if(!inputs.some(i=>i.id===raw.id&&i.method===row.method))inputs.push({...row,id:raw.id,steps:[HEAT[row.method][1](row.inputName)],requirements:[HEAT[row.method][0]]});
     }
     if(!inputs.length)continue;
     if(t.steps.length)t.previousPreparation??={steps:t.steps,requirements:t.requirements,facts:t.facts};
     t.status='source';t.kind='recipe';t.recipe=true;t.heatingRoutes=inputs;
     t.summary='Choose one of the listed heating routes; they are alternatives.';
     t.ingredients=[{label:'Raw input — choose one heating route',tool:false,options:inputs.map(i=>({name:i.inputName,id:i.id}))}];
-    t.steps=[...new Set(inputs.map(i=>i.method==='Bake'?`Bake the ${i.inputName} in a lit oven.`:`Fry the ${i.inputName} in a pan on a lit hearth.`))];
+    t.steps=[...new Set(inputs.flatMap(i=>i.steps))];
     t.requirements=inputs.map(i=>i.inputName);t.gaps=['Heating transformations are source-defined; cooking times, fuel requirements and live deployment have not been checked for each item.'];
     t.sources=[...inputs.map(i=>({title:'Ratwood 2.0 · '+i.method+' '+i.inputName,url:i.source})),...t.sources];
     t.related=[...new Set([...t.related,...inputs.map(i=>i.id)])];
