@@ -4677,17 +4677,17 @@
       "id": "r2-food-98d764df19e4",
       "title": "Caramel Giblets",
       "type": "/obj/item/reagent_containers/food/snacks/caramel",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-e0057b0687d4",
       "title": "Dragée",
       "type": "/obj/item/reagent_containers/food/snacks/dragee",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-0217764682f6",
@@ -23605,17 +23605,17 @@
       "id": "prep-5c961a83bafe",
       "title": "Stick of Jamtallow",
       "type": "/obj/item/reagent_containers/food/snacks/jamtallow",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-6239cc8a6dab",
       "title": "Stick of Marmalade",
       "type": "/obj/item/reagent_containers/food/snacks/marmalade",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-e12af1726e1c",
@@ -23941,9 +23941,9 @@
       "id": "prep-d4fb35ac4a9b",
       "title": "Skysugar Slab",
       "type": "/obj/item/reagent_containers/food/snacks/grown/skysugarslab",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-47d931e3a9aa",
@@ -25309,9 +25309,9 @@
       "id": "r2-food-34537a351ad2",
       "title": "Noodles",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/noodles",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-e7e978876427",
@@ -28850,6 +28850,14 @@
       "note": "Recipe from the game source."
     },
     {
+      "id": "r2-food-a15126365768",
+      "title": "Griddlewiener",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/griddlewiener",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
       "id": "r2-food-0513498deacb",
       "title": "Grilled Saigaita",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/saigaita_cooked",
@@ -28861,6 +28869,14 @@
       "id": "r2-food-52f7b73452b6",
       "title": "Huskbun",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/huskbun",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "r2-food-146ba86c0dde",
+      "title": "Sheet Noodles",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/sheetnoodles",
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
@@ -38946,14 +38962,6 @@
       "note": "No recipe is listed for this item yet."
     },
     {
-      "id": "handler-146ba86c0dde69",
-      "title": "Sheet Noodles",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/sheetnoodles",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
       "id": "handler-300206df4bf072",
       "title": "Jerky Bundle",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/smoked_jerky",
@@ -39181,14 +39189,6 @@
       "id": "handler-2afcd525b2693a",
       "title": "Cookie of Smiles",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/cookie_unused",
-      "state": "mechanics-only",
-      "procedures": 0,
-      "note": "No recipe is listed yet, only the game’s usage hints."
-    },
-    {
-      "id": "handler-a1512636576836",
-      "title": "Griddlewiener",
-      "type": "/obj/item/reagent_containers/food/snacks/rogue/griddlewiener",
       "state": "mechanics-only",
       "procedures": 0,
       "note": "No recipe is listed yet, only the game’s usage hints."

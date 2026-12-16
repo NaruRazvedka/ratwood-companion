@@ -111,7 +111,7 @@ def main():
     (ROOT/'sources/ratwood2-stew-recipes.json').write_text(json.dumps(stews,indent=2)+'\n')
     heating=[]
     for item in items.values():
-        for field,method in [('cooked_type','Bake'),('fried_type','Fry')]:
+        for field,method in [('cooked_type','Bake'),('fried_type','Fry'),('boiled_type','Boil'),('deep_fried_type','Deep-fry')]:
             target=item.get(field)
             if target and target!=item['type'] and item.get('name') and label(target):
                 heating.append({'inputType':item['type'],'inputName':item['name'],'outputType':target,'outputName':label(target),'method':method,

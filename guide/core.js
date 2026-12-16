@@ -100,7 +100,7 @@
   }
   function recipeProfile(topic){
     const methods=new Set(),skills=new Set(),methodSkills={};
-    const methodNames={Bake:'Baking',Fry:'Frying',Cutting:'Cutting','Direct food preparation':'Direct preparation','Reviewed preparation':'Direct preparation'};
+    const methodNames={Bake:'Baking',Fry:'Frying',Boil:'Boiling','Deep-fry':'Deep-frying',Cutting:'Cutting','Direct food preparation':'Direct preparation','Reviewed preparation':'Direct preparation'};
     const skillName=value=>!value||value==='null'?null:({'/datum/skill/craft/cooking':'Cooking','/datum/skill/craft/masonry':'Masonry','/datum/skill/craft/tanning':'Skincraft'}[value]||String(value).replace(/^\/datum\/skill\/[^/]+\//,'').replaceAll('_',' ').replace(/^./,c=>c.toUpperCase()));
     const add=(method,skill)=>{if(!method)return;methods.add(method);methodSkills[method]??=[];const name=skillName(skill);if(name){skills.add(name);if(!methodSkills[method].includes(name))methodSkills[method].push(name);}};
     for(const r of topic.preparationRoutes||[])add(methodNames[r.method]||r.method,r.skill);
