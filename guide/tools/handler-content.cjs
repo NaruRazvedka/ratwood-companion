@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: AGPL-3.0-or-later */
 const {createHash}=require('node:crypto');
-const revision='03c31bd2c35293070601ae32dfa655350c20adbc';
+const revision='f57cb2a5675411685652ca452fe12f610271378d';
 const base=`https://github.com/Rotwood-Vale/Ratwood-2.0/blob/${revision}/`;
 const source=(file,line)=>({title:'Ratwood 2.0 handler',url:base+file+'#L'+line});
 const farming='code/modules/farming/',jobs='code/modules/roguetown/roguejobs/';
@@ -53,7 +53,7 @@ function apply(data){
     use(stalk,crop+' stalks','Shuck with an empty active hand (right-click), or strike with a wooden club to thresh. Each processed stalk gives one grain item and one fiber item; stalks are consumed. Nearby stalks have a skill- and Strength-dependent chance of being threshed.',[source(farming+'chaff.dm',10),source(farming+'chaff.dm',48)],[club]);
   }
   const wheatSeed=ensure('/obj/item/seeds/wheat','wheat seeds');
-  route('/obj/item/natural/chaff/wheat','wheat stalks',{id:uid('wheat harvest'),name:'Grow and harvest wheat',method:'Farming',ingredients:[item(wheatSeed.sourceObjectType,wheatSeed.title)],outputQuantity:null,requirements:['Planted wheat in watered, nourished soil','Ripe produce'],tools:[tool('/obj/item/rogueweapon/sickle','sickle')],steps:['Plant wheat seed in prepared soil; maintain water, nourishment and plant health.','Harvest the ripe crop with a sickle. Base wheat harvest is 3–5 stalk items; Farming skill, world conditions and harvest failure can change the result.'],sources:[source(farming+'plant_def.dm',65),source(farming+'soil.dm',61)],gaps:['Base harvest settings are not a guaranteed yield or fixed completion time.']});
+  route('/obj/item/natural/chaff/wheat','wheat stalks',{id:uid('wheat harvest'),name:'Grow and harvest wheat',method:'Farming',ingredients:[item(wheatSeed.sourceObjectType,wheatSeed.title)],outputQuantity:null,requirements:['Planted wheat in watered, nourished soil','Ripe produce'],tools:[tool('/obj/item/rogueweapon/sickle','sickle')],steps:['Plant wheat seed in prepared soil; maintain water, nourishment and plant health.','Harvest the ripe crop with a sickle. Base wheat harvest is 3–5 stalk items; Farming skill, world conditions and harvest failure can change the result.'],sources:[source(farming+'plant_def.dm',65),source(farming+'soil.dm',75)],gaps:['Base harvest settings are not a guaranteed yield or fixed completion time.']});
   const mill=tool('/obj/item/millstone','millstone','station');
   for(const [crop,line]of [['wheat',94],['oat',109],['rice',124]])route('/obj/item/reagent_containers/powder/flour','flour',{id:uid(grown+crop+'mill'),name:'Mill '+crop+' grain',method:'Millstone',ingredients:[item(grown+crop,crop+' grain')],outputQuantity:1,tools:[mill],steps:['Use the grain on a millstone and finish the grinding action. The base one-second action is shortened by Cooking skill.','Collect one flour item; the grain item is consumed.'],sources:[source(farming+'produce.dm',line),source(jobs+'cook/tools/grinding.dm',14)]});
   const furnace='/obj/machinery/light/rogue/smelter',smeltSource=source(jobs+'blacksmith/smelter.dm',204);

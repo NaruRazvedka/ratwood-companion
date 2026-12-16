@@ -1140,7 +1140,10 @@
     "/obj/item/alch/benedictus": 5,
     "/obj/item/alch/valeriana": 5,
     "/obj/item/alch/artemisia": 5,
-    "/obj/item/alch/rosa": 5
+    "/obj/item/alch/rosa": 5,
+    "/obj/item/alch/azurosa": 5,
+    "/obj/item/alch/azalea": 5,
+    "/obj/item/alch/azalea/pink": 5
    },
    "source": "code/game/objects/effects/spawners/roguemapgen.dm#L111"
   },
@@ -1154,7 +1157,7 @@
     "/obj/item/reagent_containers/glass/bottle/alchemical/spdpot": 10,
     "/obj/item/reagent_containers/glass/bottle/alchemical/lucpot": 10
    },
-   "source": "code/game/objects/effects/spawners/roguemapgen.dm#L131"
+   "source": "code/game/objects/effects/spawners/roguemapgen.dm#L134"
   },
   "/obj/effect/spawner/lootdrop/roguetown/dungeon_chest": {
    "loot": {
@@ -1213,6 +1216,15 @@
    "/obj/effect/spawner/lootdrop/potion_ingredient/herb"
   ],
   "/obj/item/alch/atropa": [
+   "/obj/effect/spawner/lootdrop/potion_ingredient/herb"
+  ],
+  "/obj/item/alch/azalea": [
+   "/obj/effect/spawner/lootdrop/potion_ingredient/herb"
+  ],
+  "/obj/item/alch/azalea/pink": [
+   "/obj/effect/spawner/lootdrop/potion_ingredient/herb"
+  ],
+  "/obj/item/alch/azurosa": [
    "/obj/effect/spawner/lootdrop/potion_ingredient/herb"
   ],
   "/obj/item/alch/benedictus": [

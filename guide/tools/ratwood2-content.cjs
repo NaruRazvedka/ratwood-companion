@@ -13,7 +13,8 @@ function apply(topics,recipes){
     const row=rows[0];const alias={poisonberrycake:'berrypoisoncake',riceandbirdmeal:'riceandfrybirdmeal'};
     let t=existingTypes.get(type)||names.get(alias[key(row.name)]||key(row.name))||names.get(key(row.resultName));
     if(t&&used.has(t.id))t=null;
-    if(!t){const title=names.has(key(row.resultName))?row.name:row.resultName;t={id:uid(type),title,kind:'recipe',category:/raw|uncooked|dough|base/i.test(row.resultName)?'Prepared ingredients':'Dishes',section:'items',summary:'',requirements:[],steps:[],facts:[],related:[],sources:[],gaps:[],aliases:[row.name]};topics.push(t);names.set(key(t.title),t);}
+    if(!t){let title=names.has(key(row.resultName))?row.name:row.resultName;if(names.has(key(title)))title+=' ('+type.split('/').pop()+')'; // two game items can share a name (berry and poison-berry griddlecakes)
+t={id:uid(type),title,kind:'recipe',category:/raw|uncooked|dough|base/i.test(row.resultName)?'Prepared ingredients':'Dishes',section:'items',summary:'',requirements:[],steps:[],facts:[],related:[],sources:[],gaps:[],aliases:[row.name]};topics.push(t);names.set(key(t.title),t);}
     used.add(t.id);byType.set(type,t);t.sourceObjectType=type;t.sourceRecipeVariants=rows;
   }
   function input(item,row){
@@ -26,14 +27,14 @@ function apply(topics,recipes){
     const variants=rows.map(row=>{
       const base=input({type:row.base,name:row.baseName,amount:null},row);
       const ingredients=row.ingredients.map(i=>input(i,row));
-      const steps=[`Place ${base.name} on a table.`,...ingredients.map(i=>`Use ${i.amount?i.amount+' units of ':''}${i.name} on it${ingredients.length>1?' next':''}; wait for the preparation action to finish.`)];
+      const steps=[`Place ${base.name} on a table.`,...ingredients.map(i=>i.tool?`Use a ${i.name} on it; the tool is not used up.`:`Use ${i.amount?i.amount+' units of ':''}${i.name} on it${ingredients.length>1?' next':''}; wait for the preparation action to finish.`)];
       if(row.needsCooking)steps.push(`The assembled base is now ready to cook; it has not yet become ${row.resultName}. Cook it in a pan over a lit hearth or bake it in an oven to produce ${row.resultName}.`);
-      else {steps.push(`This assembly produces ${row.resultName}.`);for(const heat of row.heatResults||[])if(heat.name)steps.push(`Optional next preparation: ${heat.method.toLowerCase()} the assembled item produces ${heat.name}.`);}
+      else {steps.push(`This assembly produces ${row.resultAmount>1?row.resultAmount+' × ':''}${row.resultName}.`);for(const heat of row.heatResults||[])if(heat.name)steps.push(`Optional next preparation: ${heat.method.toLowerCase()} the assembled item produces ${heat.name}.`);}
       return {...row,base,ingredients,steps};
     });
     t.sourceRecipeVariants=variants;t.status='source';t.summary='Table assembly from Ratwood 2.0. Follow the ingredient order shown.';
     t.steps=variants[0].steps;t.requirements=[variants[0].base.name,...variants[0].ingredients.map(i=>(i.amount?i.amount+' units ':'')+i.name),'Table'];
-    t.ingredients=[variants[0].base,...variants[0].ingredients].map(i=>({label:(i.amount?i.amount+' units ':'')+i.name,tool:false,options:[{name:i.name,id:i.id}]}));
+    t.ingredients=[variants[0].base,...variants[0].ingredients].map(i=>({label:(i.amount?i.amount+' units ':'')+i.name,tool:!!i.tool,options:[{name:i.name,id:i.id}]}));
     t.station='Table';t.recipe=true;t.facts=[];t.gaps=['Recipe definitions are verified in the pinned repository; deployment on the live server has not been checked.'];
     t.sources=[...rows.map(source),...t.sources];
     t.related=[...new Set([...t.ingredients.flatMap(g=>g.options.map(o=>o.id)),...t.related])].filter(id=>id!==t.id);
@@ -46,10 +47,12 @@ function applyStews(topics,rows){
   const types=new Map(topics.filter(t=>t.sourceObjectType).sort((a,b)=>a.steps.length-b.steps.length).map(t=>[t.sourceObjectType,t]));
   const ledger=[];
   const renamed={oatmeal:'oatmeal porridge',congee:'congee porridge'};
+  const outputs=new Set(rows.map(r=>r.output));
   for(const row of rows){
     if(row.unresolved.length){ledger.push({type:row.type,source:row.source,unresolved:row.unresolved});continue;}
     let t=types.get(row.output)||names.get(key(renamed[row.name]||row.name));
-    if(t?.sourceObjectType&&t.sourceObjectType!==row.output)t=null;
+    // a same-named page whose type no recipe makes any more was renamed upstream (soup/lemon became juice/lemon): keep its id
+    if(t?.sourceObjectType&&t.sourceObjectType!==row.output&&outputs.has(t.sourceObjectType))t=null;
     if(!t){t={id:uid(row.output),title:row.name,kind:'recipe',section:'items',summary:'',requirements:[],steps:[],facts:[],related:[],sources:[],gaps:[],aliases:[]};topics.push(t);names.set(key(row.name),t);}
     t.sourceObjectType=row.output;types.set(row.output,t);
     if(!t.potRecipes){t.previousPreparation={steps:t.steps,requirements:t.requirements,facts:t.facts};t.potRecipes=[];t.ingredients=[];t.steps=[];t.sources=[...t.sources];}
@@ -87,7 +90,7 @@ function applyHeating(topics,routes){
   const byType=new Map(topics.filter(t=>t.sourceObjectType).sort((a,b)=>a.steps.length-b.steps.length).map(t=>[t.sourceObjectType,t]));
   const byName=new Map(topics.filter(t=>t.section==='items').map(t=>[key(t.title),t]));
   for(const t of [...topics]){
-    if(t.section!=='items'||t.sourceRecipeVariants||t.potRecipes||!t.sourceObjectType)continue;
+    if(t.section!=='items'||t.sourceRecipeVariants||t.potRecipes||t.heatingRoutes||!t.sourceObjectType)continue;
     const possible=routes.filter(r=>r.outputType===t.sourceObjectType);
     if(!possible.length)continue;
     const inputs=[];

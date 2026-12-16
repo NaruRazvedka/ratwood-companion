@@ -11,7 +11,7 @@
   "traits": [
    "TRAIT_BAGGED"
   ],
-  "source": "code/game/objects/items/rogueitems/inquisitionrelics.dm#L1139"
+  "source": "code/game/objects/items/rogueitems/inquisitionrelics.dm#L1141"
  },
  "/obj/item/clothing/head/roguetown/headband/bloodied": {
   "stats": {},
@@ -26,14 +26,14 @@
   "traits": [
    "TRAIT_BITERHELM"
   ],
-  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1366"
+  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1360"
  },
  "/obj/item/clothing/head/roguetown/helmet/heavy/jar": {
   "stats": {},
   "traits": [
    "TRAIT_THROWINGARM"
   ],
-  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1595"
+  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1577"
  },
  "/obj/item/clothing/head/roguetown/helmet/heavy/mimic": {
   "stats": {
@@ -41,7 +41,7 @@
    "Constitution": -5
   },
   "traits": [],
-  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1561"
+  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1543"
  },
  "/obj/item/clothing/head/roguetown/helmet/heavy/pestran": {
   "stats": {},
@@ -55,7 +55,7 @@
   "traits": [
    "TRAIT_BITERHELM"
   ],
-  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1104"
+  "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1098"
  },
  "/obj/item/clothing/mask/rogue/facemask/prisoner": {
   "stats": {},
@@ -63,35 +63,35 @@
    "TRAIT_PACIFISM",
    "TRAIT_SPELLCOCKBLOCK"
   ],
-  "source": "code/modules/clothing/rogueclothes/mask.dm#L479"
+  "source": "code/modules/clothing/rogueclothes/mask.dm#L477"
  },
  "/obj/item/clothing/mask/rogue/facemask/steel/confessor/lensed": {
   "stats": {},
   "traits": [
    "TRAIT_NOCSHADES"
   ],
-  "source": "code/modules/clothing/rogueclothes/mask.dm#L281"
+  "source": "code/modules/clothing/rogueclothes/mask.dm#L279"
  },
  "/obj/item/clothing/mask/rogue/lordmask/naledi": {
   "stats": {},
   "traits": [
    "TRAIT_SANDSTORM_GOGGLES"
   ],
-  "source": "code/modules/clothing/rogueclothes/mask.dm#L676"
+  "source": "code/modules/clothing/rogueclothes/mask.dm#L670"
  },
  "/obj/item/clothing/mask/rogue/physician": {
   "stats": {},
   "traits": [
    "TRAIT_NOSTINK"
   ],
-  "source": "code/modules/clothing/rogueclothes/mask.dm#L604"
+  "source": "code/modules/clothing/rogueclothes/mask.dm#L600"
  },
  "/obj/item/clothing/mask/rogue/spectacles/goggles": {
   "stats": {},
   "traits": [
    "TRAIT_SANDSTORM_GOGGLES"
   ],
-  "source": "code/modules/clothing/rogueclothes/mask.dm#L166"
+  "source": "code/modules/clothing/rogueclothes/mask.dm#L164"
  },
  "/obj/item/clothing/mask/rogue/spectacles/golden": {
   "stats": {},
@@ -99,7 +99,7 @@
    "TRAIT_ENGINEERING_GOGGLES",
    "TRAIT_SANDSTORM_GOGGLES"
   ],
-  "source": "code/modules/clothing/rogueclothes/mask.dm#L116"
+  "source": "code/modules/clothing/rogueclothes/mask.dm#L117"
  },
  "/obj/item/clothing/mask/rogue/spectacles/inq": {
   "stats": {},
@@ -114,7 +114,7 @@
    "TRAIT_PACIFISM",
    "TRAIT_SPELLCOCKBLOCK"
   ],
-  "source": "code/modules/clothing/rogueclothes/neck.dm#L1196"
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L1158"
  },
  "/obj/item/clothing/neck/roguetown/dragon_scale": {
   "stats": {
@@ -126,14 +126,14 @@
    "TRAIT_IGNOREDAMAGESLOWDOWN",
    "TRAIT_PSYCHOSIS"
   ],
-  "source": "code/modules/clothing/rogueclothes/neck.dm#L1264"
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L1226"
  },
  "/obj/item/clothing/neck/roguetown/luckcharm": {
   "stats": {
    "Fortune": 1
   },
   "traits": [],
-  "source": "code/modules/clothing/rogueclothes/neck.dm#L1046"
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L1008"
  },
  "/obj/item/clothing/neck/roguetown/psicross/malum/secret": {
   "stats": {
@@ -145,14 +145,14 @@
    "TRAIT_FORGEBLESSED",
    "TRAIT_SMITHING_EXPERT"
   ],
-  "source": "code/modules/clothing/rogueclothes/neck.dm#L1086"
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L1048"
  },
  "/obj/item/clothing/neck/roguetown/psicross/silver": {
   "stats": {},
   "traits": [
    "TRAIT_WORN_SILVER_PSICROSS"
   ],
-  "source": "code/modules/clothing/rogueclothes/neck.dm#L780"
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L742"
  },
  "/obj/item/clothing/neck/roguetown/psicross/weeping": {
   "stats": {
@@ -167,7 +167,7 @@
    "TRAIT_STRENGTH_UNCAPPED",
    "TRAIT_STRONGKICK"
   ],
-  "source": "code/modules/clothing/rogueclothes/neck.dm#L1128"
+  "source": "code/modules/clothing/rogueclothes/neck.dm#L1090"
  },
  "/obj/item/clothing/ring/dragon_ring": {
   "stats": {
@@ -248,7 +248,7 @@
    "Speed": -1
   },
   "traits": [],
-  "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L779"
+  "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L771"
  },
  "/obj/item/clothing/suit/roguetown/shirt/robe/monk/holy": {
   "stats": {},

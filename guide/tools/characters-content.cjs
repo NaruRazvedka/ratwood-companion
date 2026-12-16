@@ -2,7 +2,7 @@
 // The Characters tab: roles, traits and skills, plus character creation split into Vices, Virtues, Quirks and Statpacks.
 // NOTES say in plain words what a choice does in play, read from the game code at REVIEWED; the game's own text often
 // says only how it feels. A new game version keeps them, and tools/carry-reviews.py flags the files to re-check.
-const REVIEWED='03c31bd2c35293070601ae32dfa655350c20adbc';
+const REVIEWED='f57cb2a5675411685652ca452fe12f610271378d';
 const MOVED=['Roles','Role traits','Traits','Skills'];
 const CREATION=[['/datum/charflaw/','Vices'],['/datum/virtue/','Virtues'],['/datum/quirk/','Quirks']];
 const STATS=['STR','PER','INT','CON','WIL','SPD','LCK'];
@@ -47,6 +47,7 @@ const NOTES={
   'charflaw/mind_broken':'You see hallucinations for the whole round.',
   'charflaw/hemophage':'Only blood feeds you: ordinary food deals toxin damage. You gain a biting attack to drink blood.',
   'charflaw/weak':'−4 STR.',
+  'charflaw/weak_heart':'Once you are half worn out (a third when stressed) your chest may tighten, blurring your sight and slowing you briefly. Once you are three-quarters worn out (60% when stressed) you can collapse for a few seconds. Not available to constructs or bloodless races.',
   'charflaw/frail':'−4 CON.',
   'charflaw/slow':'−4 SPD.',
   'charflaw/dull':'−4 INT.',

@@ -1,5 +1,635 @@
 [
   {
+    "type": "/datum/stew_recipe/minttea",
+    "output": "/datum/reagent/consumable/brew/minttea",
+    "name": "mint tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/mentha",
+        "name": "mentha"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L1"
+  },
+  {
+    "type": "/datum/stew_recipe/wormwoodtea",
+    "output": "/datum/reagent/consumable/brew/wormwoodtea",
+    "name": "wormwood tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/artemisia",
+        "name": "artemisia"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L6"
+  },
+  {
+    "type": "/datum/stew_recipe/sagetea",
+    "output": "/datum/reagent/consumable/brew/sagetea",
+    "name": "sage tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/salvia",
+        "name": "salvia"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L11"
+  },
+  {
+    "type": "/datum/stew_recipe/valeriantea",
+    "output": "/datum/reagent/consumable/brew/valeriantea",
+    "name": "valerian tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/valeriana",
+        "name": "valeriana"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L16"
+  },
+  {
+    "type": "/datum/stew_recipe/baothatea",
+    "output": "/datum/reagent/consumable/brew/baothatea",
+    "name": "tea of Baotha",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/atropa",
+        "name": "atropa"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L21"
+  },
+  {
+    "type": "/datum/stew_recipe/eyebrighttea",
+    "output": "/datum/reagent/consumable/brew/eyebrighttea",
+    "name": "euphrasia tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/euphrasia",
+        "name": "euphrasia"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L26"
+  },
+  {
+    "type": "/datum/stew_recipe/eorantea",
+    "output": "/datum/reagent/consumable/brew/eorantea",
+    "name": "tea of Eora",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/calendula",
+        "name": "calendula"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L31"
+  },
+  {
+    "type": "/datum/stew_recipe/psytea",
+    "output": "/datum/reagent/consumable/brew/psytea",
+    "name": "pilgrim's tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/benedictus",
+        "name": "benedictus"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L36"
+  },
+  {
+    "type": "/datum/stew_recipe/dandelioncoffee",
+    "output": "/datum/reagent/consumable/brew/dandelioncoffee",
+    "name": "dandelion coffee",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/taraxacum",
+        "name": "taraxacum"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L41"
+  },
+  {
+    "type": "/datum/stew_recipe/nettletea",
+    "output": "/datum/reagent/consumable/brew/nettletea",
+    "name": "nettle tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/urtica",
+        "name": "urtica"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L46"
+  },
+  {
+    "type": "/datum/stew_recipe/chamomiletea",
+    "output": "/datum/reagent/consumable/brew/chamomiletea",
+    "name": "chamomile tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/matricaria",
+        "name": "matricaria"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L51"
+  },
+  {
+    "type": "/datum/stew_recipe/bloomtea",
+    "output": "/datum/reagent/consumable/caffeine/bloomtea",
+    "name": "bloom tea",
+    "inputs": [
+      {
+        "type": "/obj/item/alch/manabloompowder",
+        "name": "manabloom powder"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L56"
+  },
+  {
+    "type": "/datum/stew_recipe/fyretea",
+    "output": "/datum/reagent/consumable/caffeine/fyretea",
+    "name": "t\u00ec teine",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/fyritius",
+        "name": "fyritius flower"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L61"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_raneshenbitters",
+    "output": "/datum/reagent/consumable/caffeine/raneshenbitter",
+    "name": "Raneshen bitter tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/raneshenbitters",
+        "name": "blended Raneshen bitter"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L66"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_eoragrace",
+    "output": "/datum/reagent/consumable/brew/eorasgracetea",
+    "name": "brew of Eora's grace",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoragrace",
+        "name": "blended Eora's grace"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L71"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_eoralovefake",
+    "output": "/datum/reagent/consumable/brew/eorasloveteafake",
+    "name": "faked brew of Eora's love",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoralovefake",
+        "name": "blended Eora's love"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L76"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_eoralove",
+    "output": "/datum/reagent/consumable/brew/eorasloveteatrue",
+    "name": "brew of Eora's love",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoralove",
+        "name": "blended Eora's love"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L81"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_ravoxcalm",
+    "output": "/datum/reagent/consumable/caffeine/ravoxtea",
+    "name": "brew of Ravox's calm",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/ravoxcalm",
+        "name": "blended Ravox's calm"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L86"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_mocha",
+    "output": "/datum/reagent/consumable/caffeine/mocha",
+    "name": "veranda coffee",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/mocha",
+        "name": "veranda coffee blend"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L91"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_gerevine",
+    "output": "/datum/reagent/consumable/brew/gerevine",
+    "name": "gerevine brew",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/gerevine",
+        "name": "blended gerevine"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L96"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_schorle",
+    "output": "/datum/reagent/consumable/caffeine/schorle",
+    "name": "apfelschorle",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/schorle",
+        "name": "precursor of apfelschorle"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L101"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_baothablend",
+    "output": "/datum/reagent/consumable/brew/baothablend",
+    "name": "void's embrace",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/baothablend",
+        "name": "void blend"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L106"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_forgottenlove",
+    "output": "/datum/reagent/consumable/brew/forgottenlove",
+    "name": "tea of sisters",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/forgottenlove",
+        "name": "the sisters' blend"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L111"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_chai",
+    "output": "/datum/reagent/consumable/caffeine/chai",
+    "name": "chai",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/chai",
+        "name": "chai blend"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L116"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_volfmilk",
+    "output": "/datum/reagent/consumable/brew/volfmilk",
+    "name": "vargmj\u00f6lk",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/volfmilk",
+        "name": "vargmj\u00f6lk syrup"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L121"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_frukkte",
+    "output": "/datum/reagent/consumable/brew/icetea",
+    "name": "fruktte",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/frukkte",
+        "name": "fruktte grains"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L126"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_barleytea",
+    "output": "/datum/reagent/consumable/brew/barleytea",
+    "name": "barley tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/barleytea",
+        "name": "precursor of barley"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L131"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_kvass",
+    "output": "/datum/reagent/consumable/brew/kvass",
+    "name": "kvass",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/kvass",
+        "name": "kvass mixture"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L136"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_avantare",
+    "output": "/datum/reagent/consumable/brew/avantare",
+    "name": "avantare",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/avantare",
+        "name": "avantare blend"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L141"
+  },
+  {
+    "type": "/datum/stew_recipe/blend_fyrebloom",
+    "output": "/datum/reagent/consumable/caffeine/fyrebloom",
+    "name": "fyrebloom fizz",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/fyrebloom",
+        "name": "fyrebloom blend"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L146"
+  },
+  {
+    "type": "/datum/stew_recipe/taraxamint",
+    "output": "/datum/reagent/consumable/tea/taraxamint",
+    "name": "taraxacum-mentha tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/mix_taraxamint",
+        "name": "taraxacum-mentha tea mix"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L151"
+  },
+  {
+    "type": "/datum/stew_recipe/urticasalvia",
+    "output": "/datum/reagent/consumable/tea/utricasalvia",
+    "name": "urtica-salvia tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/mix_utricasalvia",
+        "name": "urtica-salvia tea mix"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L156"
+  },
+  {
+    "type": "/datum/stew_recipe/sbiten",
+    "output": "/datum/reagent/consumable/tea/sbiten",
+    "name": "sbiten",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/mix_sbiten",
+        "name": "sbiten honey mix"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L161"
+  },
+  {
+    "type": "/datum/stew_recipe/tar_tea",
+    "output": "/datum/reagent/consumable/tea/badidea",
+    "name": "westleach tar tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/pipeweed",
+        "name": "westleach leaf"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/pipeweeddry",
+        "name": "westleach leaf"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L166"
+  },
+  {
+    "type": "/datum/stew_recipe/swampweed_tea",
+    "output": "/datum/reagent/consumable/tea/fourtwenty",
+    "name": "swampweed brew",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/swampweed",
+        "name": "swampweed"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/swampweeddry",
+        "name": "swampweed"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L171"
+  },
+  {
+    "type": "/datum/stew_recipe/manabloom_tea",
+    "output": "/datum/reagent/consumable/tea/manabloom",
+    "name": "manabloom tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/manabloom",
+        "name": "mana bloom"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L176"
+  },
+  {
+    "type": "/datum/stew_recipe/compot",
+    "output": "/datum/reagent/consumable/tea/compot",
+    "name": "compot",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins",
+        "name": "raisins"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L181"
+  },
+  {
+    "type": "/datum/stew_recipe/waddle_tea",
+    "output": "/datum/reagent/consumable/tea/waddle",
+    "name": "waddle tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/waddle_dried",
+        "name": "dried waddle"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L186"
+  },
+  {
+    "type": "/datum/stew_recipe/solyanka",
+    "output": "/datum/reagent/consumable/soup/stew/solyanka",
+    "name": "solyanka",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/solyanka_fixings",
+        "name": "solyanka fixings"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L191"
+  },
+  {
+    "type": "/datum/stew_recipe/truffle_stew",
+    "output": "/datum/reagent/consumable/soup/stew/truffle",
+    "name": "truffle stew",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/rogue/truffles",
+        "name": "truffles"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L196"
+  },
+  {
+    "type": "/datum/stew_recipe/mushroom_stew",
+    "output": "/datum/reagent/consumable/soup/stew/borowiki",
+    "name": "mushroom stew",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/borowiki",
+        "name": "borowiki"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/waddle",
+        "name": "waddle"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/merkel",
+        "name": "merkel"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/caveweep",
+        "name": "caveweep"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L201"
+  },
+  {
+    "type": "/datum/stew_recipe/bean_stew",
+    "output": "/datum/reagent/consumable/soup/stew/bean",
+    "name": "bean stew",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/beans",
+        "name": "beans"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/lentils",
+        "name": "lentils"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L206"
+  },
+  {
+    "type": "/datum/stew_recipe/corn_porridge",
+    "output": "/datum/reagent/consumable/soup/porridge/corn",
+    "name": "corn porridge",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/powder/cornmeal",
+        "name": "cornmeal"
+      },
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/maize",
+        "name": "maize"
+      }
+    ],
+    "seconds": 60,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/expansion/recipes_stew.dm#L211"
+  },
+  {
     "type": "/datum/stew_recipe/porridge",
     "output": "/datum/reagent/consumable/soup/porridge",
     "name": "porridge",
@@ -35,7 +665,7 @@
     ],
     "seconds": 30.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L36"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L36"
   },
   {
     "type": "/datum/stew_recipe/thickporridge",
@@ -57,7 +687,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L41"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L41"
   },
   {
     "type": "/datum/stew_recipe/allspice",
@@ -71,7 +701,7 @@
     ],
     "seconds": 180,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L46"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L46"
   },
   {
     "type": "/datum/stew_recipe/breadpudding",
@@ -113,7 +743,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L51"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L51"
   },
   {
     "type": "/datum/stew_recipe/thickbreadpudding",
@@ -143,7 +773,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L56"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L56"
   },
   {
     "type": "/datum/stew_recipe/frostedpudding",
@@ -209,7 +839,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L61"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L61"
   },
   {
     "type": "/datum/stew_recipe/thickfrostedpudding",
@@ -247,7 +877,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L66"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L66"
   },
   {
     "type": "/datum/stew_recipe/chocolatepudding",
@@ -277,7 +907,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L71"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L71"
   },
   {
     "type": "/datum/stew_recipe/thickchocolatepudding",
@@ -295,7 +925,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L76"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L76"
   },
   {
     "type": "/datum/stew_recipe/oatmeal",
@@ -309,7 +939,7 @@
     ],
     "seconds": 30.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L81"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L81"
   },
   {
     "type": "/datum/stew_recipe/hardtackstew",
@@ -323,7 +953,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L86"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L86"
   },
   {
     "type": "/datum/stew_recipe/thickbalefirestew",
@@ -337,7 +967,7 @@
     ],
     "seconds": 180,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L91"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L91"
   },
   {
     "type": "/datum/stew_recipe/balefirestew",
@@ -351,7 +981,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L96"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L96"
   },
   {
     "type": "/datum/stew_recipe/congee",
@@ -365,7 +995,7 @@
     ],
     "seconds": 30.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L101"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L101"
   },
   {
     "type": "/datum/stew_recipe/frycongee",
@@ -379,7 +1009,7 @@
     ],
     "seconds": 30.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L106"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L106"
   },
   {
     "type": "/datum/stew_recipe/purebutter",
@@ -393,7 +1023,7 @@
     ],
     "seconds": 20.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L111"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L111"
   },
   {
     "type": "/datum/stew_recipe/potato",
@@ -407,7 +1037,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L116"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L116"
   },
   {
     "type": "/datum/stew_recipe/thickpotato",
@@ -421,7 +1051,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L120"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L120"
   },
   {
     "type": "/datum/stew_recipe/thickfrypotato",
@@ -439,7 +1069,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L125"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L125"
   },
   {
     "type": "/datum/stew_recipe/onion",
@@ -453,7 +1083,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L130"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L130"
   },
   {
     "type": "/datum/stew_recipe/thickonion",
@@ -467,7 +1097,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L134"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L134"
   },
   {
     "type": "/datum/stew_recipe/thickfryonion",
@@ -481,7 +1111,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L139"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L139"
   },
   {
     "type": "/datum/stew_recipe/cabbage",
@@ -495,7 +1125,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L144"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L144"
   },
   {
     "type": "/datum/stew_recipe/thickcabbage",
@@ -509,7 +1139,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L148"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L148"
   },
   {
     "type": "/datum/stew_recipe/thickfrycabbage",
@@ -523,7 +1153,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L153"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L153"
   },
   {
     "type": "/datum/stew_recipe/thickturnip",
@@ -537,7 +1167,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L158"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L158"
   },
   {
     "type": "/datum/stew_recipe/turnip",
@@ -551,7 +1181,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L163"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L163"
   },
   {
     "type": "/datum/stew_recipe/veggiefryfish",
@@ -569,7 +1199,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L167"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L167"
   },
   {
     "type": "/datum/stew_recipe/evilfryfish",
@@ -583,7 +1213,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L171"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L171"
   },
   {
     "type": "/datum/stew_recipe/pepperfryfish",
@@ -597,7 +1227,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L175"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L175"
   },
   {
     "type": "/datum/stew_recipe/lavishfryfish",
@@ -627,7 +1257,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L179"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L179"
   },
   {
     "type": "/datum/stew_recipe/fryfish",
@@ -645,7 +1275,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L183"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L183"
   },
   {
     "type": "/datum/stew_recipe/fish",
@@ -663,7 +1293,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L187"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L187"
   },
   {
     "type": "/datum/stew_recipe/veggiefryrabbit",
@@ -681,7 +1311,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L191"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L191"
   },
   {
     "type": "/datum/stew_recipe/fryrabbit",
@@ -695,7 +1325,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L195"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L195"
   },
   {
     "type": "/datum/stew_recipe/rabbit",
@@ -713,7 +1343,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L199"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L199"
   },
   {
     "type": "/datum/stew_recipe/kingvolf",
@@ -727,7 +1357,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L203"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L203"
   },
   {
     "type": "/datum/stew_recipe/veggiefryvolf",
@@ -741,7 +1371,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L207"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L207"
   },
   {
     "type": "/datum/stew_recipe/fryvolf",
@@ -755,7 +1385,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L211"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L211"
   },
   {
     "type": "/datum/stew_recipe/volf",
@@ -769,7 +1399,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L215"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L215"
   },
   {
     "type": "/datum/stew_recipe/fryspider",
@@ -783,7 +1413,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L219"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L219"
   },
   {
     "type": "/datum/stew_recipe/spider",
@@ -797,7 +1427,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L223"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L223"
   },
   {
     "type": "/datum/stew_recipe/slop",
@@ -811,7 +1441,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L227"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L227"
   },
   {
     "type": "/datum/stew_recipe/veggiefrybird",
@@ -825,7 +1455,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L231"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L231"
   },
   {
     "type": "/datum/stew_recipe/lavishfrybird",
@@ -847,7 +1477,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L236"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L236"
   },
   {
     "type": "/datum/stew_recipe/pepperfrybird",
@@ -861,7 +1491,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L241"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L241"
   },
   {
     "type": "/datum/stew_recipe/thickfrybird",
@@ -879,7 +1509,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L246"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L246"
   },
   {
     "type": "/datum/stew_recipe/frybird",
@@ -893,7 +1523,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L251"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L251"
   },
   {
     "type": "/datum/stew_recipe/chicken",
@@ -911,7 +1541,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L255"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L255"
   },
   {
     "type": "/datum/stew_recipe/frymeat",
@@ -925,7 +1555,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L260"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L260"
   },
   {
     "type": "/datum/stew_recipe/veggiefrymeat",
@@ -959,7 +1589,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L264"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L264"
   },
   {
     "type": "/datum/stew_recipe/pepperfrymeat",
@@ -973,7 +1603,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L268"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L268"
   },
   {
     "type": "/datum/stew_recipe/thickpork",
@@ -987,7 +1617,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L272"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L272"
   },
   {
     "type": "/datum/stew_recipe/frypork",
@@ -1005,7 +1635,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L277"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L277"
   },
   {
     "type": "/datum/stew_recipe/pork",
@@ -1023,7 +1653,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L281"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L281"
   },
   {
     "type": "/datum/stew_recipe/thickfrypork",
@@ -1049,7 +1679,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L285"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L285"
   },
   {
     "type": "/datum/stew_recipe/frybisque",
@@ -1079,7 +1709,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L290"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L290"
   },
   {
     "type": "/datum/stew_recipe/lavishfrybisque",
@@ -1101,7 +1731,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L294"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L294"
   },
   {
     "type": "/datum/stew_recipe/seafoodbroil",
@@ -1123,7 +1753,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L298"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L298"
   },
   {
     "type": "/datum/stew_recipe/fryseafoodbroil",
@@ -1141,7 +1771,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L302"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L302"
   },
   {
     "type": "/datum/stew_recipe/lavishfryseafoodbroil",
@@ -1155,7 +1785,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L306"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L306"
   },
   {
     "type": "/datum/stew_recipe/bisque",
@@ -1181,7 +1811,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L310"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L310"
   },
   {
     "type": "/datum/stew_recipe/meatrice",
@@ -1203,7 +1833,7 @@
     ],
     "seconds": 30.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L314"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L314"
   },
   {
     "type": "/datum/stew_recipe/eggrice",
@@ -1217,7 +1847,7 @@
     ],
     "seconds": 30.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L319"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L319"
   },
   {
     "type": "/datum/stew_recipe/shrimprice",
@@ -1231,7 +1861,7 @@
     ],
     "seconds": 30.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L324"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L324"
   },
   {
     "type": "/datum/stew_recipe/cheeserice",
@@ -1245,7 +1875,7 @@
     ],
     "seconds": 30.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L329"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L329"
   },
   {
     "type": "/datum/stew_recipe/lavishfryrice",
@@ -1275,7 +1905,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L334"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L334"
   },
   {
     "type": "/datum/stew_recipe/bone",
@@ -1293,7 +1923,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L339"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L339"
   },
   {
     "type": "/datum/stew_recipe/viscera",
@@ -1335,7 +1965,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L344"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L344"
   },
   {
     "type": "/datum/stew_recipe/brothbrique",
@@ -1349,7 +1979,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L349"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L349"
   },
   {
     "type": "/datum/stew_recipe/thickbrothbrique",
@@ -1363,7 +1993,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L353"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L353"
   },
   {
     "type": "/datum/stew_recipe/saltmeat",
@@ -1389,7 +2019,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L357"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L357"
   },
   {
     "type": "/datum/stew_recipe/meat",
@@ -1403,7 +2033,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L362"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L362"
   },
   {
     "type": "/datum/stew_recipe/berry_poisoned",
@@ -1417,7 +2047,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L367"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L367"
   },
   {
     "type": "/datum/stew_recipe/berry",
@@ -1443,11 +2073,11 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L371"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L371"
   },
   {
     "type": "/datum/stew_recipe/lemon",
-    "output": "/datum/reagent/consumable/soup/lemon",
+    "output": "/datum/reagent/consumable/juice/lemon",
     "name": "juice of lemon",
     "inputs": [
       {
@@ -1461,11 +2091,11 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L375"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L375"
   },
   {
     "type": "/datum/stew_recipe/lime",
-    "output": "/datum/reagent/consumable/soup/lime",
+    "output": "/datum/reagent/consumable/juice/lime",
     "name": "juice of lime",
     "inputs": [
       {
@@ -1475,11 +2105,11 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L379"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L379"
   },
   {
     "type": "/datum/stew_recipe/pear",
-    "output": "/datum/reagent/consumable/soup/pear",
+    "output": "/datum/reagent/consumable/juice/pear",
     "name": "juice of pear",
     "inputs": [
       {
@@ -1489,11 +2119,11 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L383"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L383"
   },
   {
     "type": "/datum/stew_recipe/apple",
-    "output": "/datum/reagent/consumable/soup/apple",
+    "output": "/datum/reagent/consumable/juice/apple",
     "name": "juice of apple",
     "inputs": [
       {
@@ -1507,7 +2137,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L387"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L387"
   },
   {
     "type": "/datum/stew_recipe/parmesan",
@@ -1525,7 +2155,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L391"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L391"
   },
   {
     "type": "/datum/stew_recipe/thickparmesan",
@@ -1539,7 +2169,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L395"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L395"
   },
   {
     "type": "/datum/stew_recipe/cheese",
@@ -1557,7 +2187,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L400"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L400"
   },
   {
     "type": "/datum/stew_recipe/thickcheese",
@@ -1571,7 +2201,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L404"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L404"
   },
   {
     "type": "/datum/stew_recipe/lavishfryegg",
@@ -1589,7 +2219,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L409"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L409"
   },
   {
     "type": "/datum/stew_recipe/thickfryegg",
@@ -1611,7 +2241,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L413"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L413"
   },
   {
     "type": "/datum/stew_recipe/fryegg",
@@ -1633,7 +2263,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L418"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L418"
   },
   {
     "type": "/datum/stew_recipe/egg",
@@ -1651,7 +2281,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L422"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L422"
   },
   {
     "type": "/datum/stew_recipe/garlick_soup",
@@ -1669,7 +2299,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L426"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L426"
   },
   {
     "type": "/datum/stew_recipe/cucumber_soup",
@@ -1683,7 +2313,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L430"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L430"
   },
   {
     "type": "/datum/stew_recipe/thickcucumber_soup",
@@ -1697,7 +2327,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L434"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L434"
   },
   {
     "type": "/datum/stew_recipe/eggplant_soup",
@@ -1715,7 +2345,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L439"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L439"
   },
   {
     "type": "/datum/stew_recipe/aubergine_soup",
@@ -1737,7 +2367,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L443"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L443"
   },
   {
     "type": "/datum/stew_recipe/lavishaubergine_soup",
@@ -1751,7 +2381,7 @@
     ],
     "seconds": 120,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L448"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L448"
   },
   {
     "type": "/datum/stew_recipe/carrot_stew",
@@ -1765,7 +2395,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L453"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L453"
   },
   {
     "type": "/datum/stew_recipe/roastcarrot_stew",
@@ -1779,7 +2409,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L457"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L457"
   },
   {
     "type": "/datum/stew_recipe/nutty_stew",
@@ -1793,7 +2423,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L461"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L461"
   },
   {
     "type": "/datum/stew_recipe/tomato_soup",
@@ -1811,7 +2441,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L465"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L465"
   },
   {
     "type": "/datum/stew_recipe/plum_soup",
@@ -1825,12 +2455,12 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L469"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L469"
   },
   {
     "type": "/datum/stew_recipe/tangerine_marmalade",
-    "output": "/datum/reagent/consumable/soup/tangerine_marmalade",
-    "name": "juice of tangerine",
+    "output": "/datum/reagent/consumable/juice/orange",
+    "name": "juice of orange",
     "inputs": [
       {
         "type": "/obj/item/reagent_containers/food/snacks/grown/fruit/tangerine",
@@ -1839,7 +2469,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L473"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L473"
   },
   {
     "type": "/datum/stew_recipe/squash_soup",
@@ -1853,7 +2483,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L477"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L477"
   },
   {
     "type": "/datum/stew_recipe/frysquash_soup",
@@ -1867,7 +2497,21 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L481"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L481"
+  },
+  {
+    "type": "/datum/stew_recipe/azurosa_tea",
+    "output": "/datum/reagent/water/rosewater/azurosa",
+    "name": "azurosa tea",
+    "inputs": [
+      {
+        "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/rosa_petals_dried/azurosa",
+        "name": "dried azurosa petals"
+      }
+    ],
+    "seconds": 15.0,
+    "unresolved": [],
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L487"
   },
   {
     "type": "/datum/stew_recipe/rose_tea",
@@ -1881,7 +2525,7 @@
     ],
     "seconds": 15.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L486"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L492"
   },
   {
     "type": "/datum/stew_recipe/rose_tea_spiced",
@@ -1895,7 +2539,7 @@
     ],
     "seconds": 20.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L491"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L497"
   },
   {
     "type": "/datum/stew_recipe/coffee",
@@ -1909,7 +2553,7 @@
     ],
     "seconds": 15.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L496"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L502"
   },
   {
     "type": "/datum/stew_recipe/coffee_spiced",
@@ -1923,7 +2567,7 @@
     ],
     "seconds": 20.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L501"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L507"
   },
   {
     "type": "/datum/stew_recipe/tea",
@@ -1937,7 +2581,7 @@
     ],
     "seconds": 15.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L506"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L512"
   },
   {
     "type": "/datum/stew_recipe/tea_spiced",
@@ -1951,7 +2595,7 @@
     ],
     "seconds": 20.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L511"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L517"
   },
   {
     "type": "/datum/stew_recipe/chocolate_spiced",
@@ -1965,7 +2609,7 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L516"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L522"
   },
   {
     "type": "/datum/stew_recipe/chocolate",
@@ -1983,7 +2627,7 @@
     ],
     "seconds": 30.0,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L521"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L527"
   },
   {
     "type": "/datum/stew_recipe/poppy_milk",
@@ -1997,6 +2641,6 @@
     ],
     "seconds": 60,
     "unresolved": [],
-    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/03c31bd2c35293070601ae32dfa655350c20adbc/modular/Neu_Food/code/recipes/stew_recipes.dm#L526"
+    "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/f57cb2a5675411685652ca452fe12f610271378d/modular/Neu_Food/code/recipes/stew_recipes.dm#L532"
   }
 ]

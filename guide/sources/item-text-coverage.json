@@ -3098,6 +3098,20 @@
     "title": "Millstone",
     "type": "/obj/item/millstone",
     "status": "description",
+    "mechanics": 2
+  },
+  {
+    "id": "item-wheat",
+    "title": "Wheat",
+    "type": null,
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "item-oat",
+    "title": "Oat",
+    "type": null,
+    "status": "unmatched",
     "mechanics": 0
   },
   {
@@ -3161,7 +3175,7 @@
     "title": "Frypan",
     "type": "/obj/item/cooking/pan",
     "status": "description",
-    "mechanics": 3
+    "mechanics": 5
   },
   {
     "id": "item-hearth",
@@ -5028,8 +5042,8 @@
   {
     "id": "r2-food-70dede39fdc1",
     "title": "Juice of Lemon",
-    "type": "/datum/reagent/consumable/soup/lemon",
-    "status": "unmatched",
+    "type": "/datum/reagent/consumable/juice/lemon",
+    "status": "description",
     "mechanics": 0
   },
   {
@@ -5042,22 +5056,22 @@
   {
     "id": "r2-food-416133260457",
     "title": "Juice of Lime",
-    "type": "/datum/reagent/consumable/soup/lime",
-    "status": "unmatched",
+    "type": "/datum/reagent/consumable/juice/lime",
+    "status": "description",
     "mechanics": 0
   },
   {
     "id": "r2-food-dec3e5862252",
     "title": "Juice of Pear",
-    "type": "/datum/reagent/consumable/soup/pear",
-    "status": "unmatched",
+    "type": "/datum/reagent/consumable/juice/pear",
+    "status": "description",
     "mechanics": 0
   },
   {
     "id": "r2-food-176a471e34ba",
     "title": "Juice of Apple",
-    "type": "/datum/reagent/consumable/soup/apple",
-    "status": "unmatched",
+    "type": "/datum/reagent/consumable/juice/apple",
+    "status": "description",
     "mechanics": 0
   },
   {
@@ -12303,14 +12317,14 @@
     "title": "Bronze Pan",
     "type": "/obj/item/cooking/pan/bronze",
     "status": "description",
-    "mechanics": 3
+    "mechanics": 5
   },
   {
     "id": "prep-e534c8bef239",
     "title": "Decrepit Pan",
     "type": "/obj/item/cooking/pan/decrepit",
     "status": "description",
-    "mechanics": 3
+    "mechanics": 5
   },
   {
     "id": "prep-de6f0e25bcda",
@@ -21259,6 +21273,1602 @@
     "mechanics": 0
   },
   {
+    "id": "r2-food-1e94d1128d98",
+    "title": "Corn Dough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corndough",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-9dae2cb9d947",
+    "title": "Corn Dough Ball",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corn_ball",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-470179b62492",
+    "title": "Corn Flatbread",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corn_flatdough",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-9601153e79da",
+    "title": "Honeyed Corn Dough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corndough_honey",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-88066ac899d5",
+    "title": "Uncooked Corn Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_uncooked",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-aa2cf41eca7a",
+    "title": "Uncooked Lemon Corn Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_uncooked_lemon",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-a0b98c4ac599",
+    "title": "Uncooked Lime Corn Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_uncooked_lime",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-026e676cd0f6",
+    "title": "Pesto Corn Frybread",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread_guac",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-8bf77442988d",
+    "title": "Salsa Corn Frybread",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread_salsa",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-9f0ee9edbf21",
+    "title": "Eggdough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdough",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-5cb64d9ad00e",
+    "title": "Griddle Dough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle_uncooked",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-1a433fb3fcb1",
+    "title": "Uncooked Noodles",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughnoodles",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-46d04a43ec76",
+    "title": "Uncooked Sheet Noodles",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-49183c0d1bda",
+    "title": "Spaghetti",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/spaghetti",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-9eff1197dbb4",
+    "title": "Pesto Spaghetti",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/spaghetti_pesto",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-f40b61d293c5",
+    "title": "Uncooked Red Lasagna",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles_red",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-ef04acfdc206",
+    "title": "Uncooked Pesto Lasagna",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles_pesto",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-3efc9cc256c8",
+    "title": "Uncooked White Lasagna",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles_white",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-f08b94f480c4",
+    "title": "Uncooked Red and White Lasagna",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughsheetnoodles_redwhite",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-fe4fe1aed465",
+    "title": "Dürümdough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/durumdough",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-7147ab81b9c0",
+    "title": "Bean-stuffed Dürümdough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_beans",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-927189809ec5",
+    "title": "Bulgur-stuffed Dürümdough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_bulgur",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-d990416fee56",
+    "title": "Cabbage-stuffed Dürümdough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_cabbage",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-ee0c0187b777",
+    "title": "Cheese-stuffed Dürümdough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_cheese",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-eca84d118339",
+    "title": "Mince-stuffed Dürümdough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_mince",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-d4a6d79a062d",
+    "title": "Poultry-stuffed Dürümdough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_poultry",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-db2135ee12e5",
+    "title": "Bean Mince-stuffed Dürümdough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_beans_mince",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-38d3c31ebfc4",
+    "title": "Mince Cabbage-stuffed Dürümdough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_mince_cabbage",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-e46c6e1aba7b",
+    "title": "Poultry Bulgur-stuffed Dürümdough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_poultry_bulgur",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-81386c6d8f31",
+    "title": "Cheese Bean-stuffed Dürümdough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/durum_cheese_beans",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-a03ab630db06",
+    "title": "Carrot'd Bulgur",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur/carrot",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-03ce819a2eb4",
+    "title": "Onion'd Bulgur",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur/onion",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-55e056231e09",
+    "title": "Bulgur Meal",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur/meal",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-cac50e2135c6",
+    "title": "Applegriddles",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/apple",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-3e45b2a9ec0e",
+    "title": "Berrygriddles",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/berry",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-53c68a73081e",
+    "title": "Berrygriddles (Poisonberry)",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/poisonberry",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-605f1613534c",
+    "title": "Lemongriddles",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle/fruit/lemon",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-ea2d2ff3e80f",
+    "title": "Raw Holy See Bun",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/decabun_raw",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-9b4f8ac8206e",
+    "title": "Raw Zun",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/zbun_raw",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-e985cdbeacfe",
+    "title": "Jamtallowed Holy See Bun",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/decabun_jamtallowed",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-95d9df387fa4",
+    "title": "Marmaladed Holy See Bun",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/decabun_marmaladed",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-f7a39caaf123",
+    "title": "Jamtallowed Zun",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/zbun_jamtallow",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-7aedecce6874",
+    "title": "Marmaladed Zun",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/zbun_marmalade",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-1aab40ab8fb3",
+    "title": "Zyn",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/zbun_zyn",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-c2af7b5ea161",
+    "title": "Roast Ham Bread",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/sandwich/ham_smoked",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-62d86e9c8b9b",
+    "title": "Pesto",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/pesto",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-e4d516747200",
+    "title": "Etruscalad",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/etruscalad",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-19447a8952b5",
+    "title": "Dressed Etruscalad",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/dressed_etruscalad",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-d15b0c404610",
+    "title": "Royal Etruscalad",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/royal_etruscalad",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-3a60c2484700",
+    "title": "Salad",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/salad",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-7956e8c13c38",
+    "title": "Mujadara",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/mujadara",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-7563bb658a54",
+    "title": "Mujadara Meal",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/mujadara_meal",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-5e7358e049e8",
+    "title": "Raw Meat Omelette",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_raw_meat",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-4a480b4ee127",
+    "title": "Raw Onion Omelette",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_raw_onion",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-27d6b4118708",
+    "title": "Raw Vegetable Omelette",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_raw_veggie",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-d176051a08af",
+    "title": "Filet with Cucumber",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/cucumber",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-741d7e396eda",
+    "title": "Honeyed Filet",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/honey",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-d349444287ab",
+    "title": "Filet with Jacksberries",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/jacksberry",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-08f07dd818b2",
+    "title": "Filet with Onion",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/onion",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-3b30f7a8b77b",
+    "title": "Filet with Potatoes",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/potato",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-8fe2bbd7157e",
+    "title": "Filet with Tomato",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/tomato",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-49aa6766347b",
+    "title": "Ducal Filet",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/filetmeal/ducal",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-43fa10b45438",
+    "title": "Peppered Plaice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/plaicepepper",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-c01aaf42abf8",
+    "title": "Ducal Plaice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/plaicepepper/ducal",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-178ccc7d7348",
+    "title": "Peppered Sunny",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/sunnypepper",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-a92b9bf95e48",
+    "title": "Ducal Sunny",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/sunnypepper/ducal",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-ed6313e6494e",
+    "title": "Sunny with Onion",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/sunnyonion",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-292f6cf14dde",
+    "title": "Sunny with Potatoes",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/sunnypotato",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-a3fab7c3cd0e",
+    "title": "Le Carp Au Chocolat",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/chocolate_carp",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-8d0c35744d72",
+    "title": "Wiener on a Stick",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/wienerstick",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-6b533b27251c",
+    "title": "Raw Griddlewiener",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/griddlewiener_raw",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-f18754dd8002",
+    "title": "Drowsbane Jam",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/drowsbanejam",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-ca9b097978c8",
+    "title": "Raw Saigaita",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/saigaita",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-02b13e434971",
+    "title": "Maize Husk",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/huskbunbase",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-3615c2663943",
+    "title": "Raw Huskbun",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/huskbunraw",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-8264da91cadf",
+    "title": "Steak Plato",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-d364b52aeb4e",
+    "title": "Frybird Plato",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat/chicken",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-b1bebdfa0638",
+    "title": "Fish Plato",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat/fish",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-41729bebfd98",
+    "title": "Egg Plato",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada_meat/egg",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-9e2cd19b4106",
+    "title": "Sun-crackers",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/chippile",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-e3bc0e21f9da",
+    "title": "Cocaumole Smothered Sun-crackers",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/chippile/cocaumole",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-741b9b25351d",
+    "title": "Cocaumole Dipped Sun-cracker",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/chip_cocaumole",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-bbd2a88147b3",
+    "title": "Drowsbane Smothered Sun-crackers",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/chippile/drowsbane",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-6100e91bce2e",
+    "title": "Drowsbane Dipped Sun-cracker",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/chip_drowsbane",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-4b53ce7e71de",
+    "title": "Grenzel Mett",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/mett",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-df5f8347f29a",
+    "title": "Glazed Rib Rack",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/ribrack/honey",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-94a55902a471",
+    "title": "Herbsteak",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/herbsteak",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-aa9e7fe076d3",
+    "title": "Herbird",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/herbbird",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-997a2064fc24",
+    "title": "Frysteak and Drowsbane",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/frysteak_drowsbane",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-a99142b6ac25",
+    "title": "Wiener with Cocaumole",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/sausage_cocaumole",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-a5f2c705de3b",
+    "title": "Grenzelbun with Cocaumole",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/bun_grenz_cocaumole",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-6e6479690bbe",
+    "title": "Royal Truffles",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/royal_truffle",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-4748b5a968f6",
+    "title": "Unbaked Scone",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-9295231195fb",
+    "title": "Unbaked Plum Scone",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw_plum",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-e11540afc4cb",
+    "title": "Unbaked Tangerine Scone",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw_tangerine",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-853191747689",
+    "title": "Unbaked Chocolate Scone",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/scone_raw_choco",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-e67788aa3263",
+    "title": "Unbaked Chocolate Pastry",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/choco_butterdough_slice",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-5e16646c8210",
+    "title": "Unbaked Chocolate Bun",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/choco_bun_raw",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-5f4912df4aa8",
+    "title": "Uncooked Apple Fritter",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/fritter_raw",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-084795a34269",
+    "title": "Mysterious Dough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/xylixbun_raw",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-365918bb0e7a",
+    "title": "Uncooked Dot Tart with Lemons",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tartdough_lemon",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-25b84bd2f290",
+    "title": "Uncooked Dot Tart with Limes",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tartdough_lime",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-534e3fdd3482",
+    "title": "Crimson Pine Cake Base",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/crimsoncake",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-72cc295e0c9b",
+    "title": "Unbaked Crimson Pine Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/crimsoncake_ready",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-0b74e3da7fd4",
+    "title": "Tomato Silk Cake Base",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tamtocake",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-4970731e3b59",
+    "title": "Unbaked Tomato Silk Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tamtocake_ready",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-0fe52d2ce938",
+    "title": "Apple Gelatine Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_apple",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-18a6d1538f4c",
+    "title": "Lime Gelatine Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_lime",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-c09dfdaa136c",
+    "title": "Pear Gelatine Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_pear",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-c9a8dca48264",
+    "title": "Plum Gelatine Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_plum",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-38b5d179cb2b",
+    "title": "Tangerine Gelatine Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_tangerine",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-0aeccf7342ad",
+    "title": "Uncooked Avocado Tart",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/avocado",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-2742941231dc",
+    "title": "Uncooked Chocolate Tart",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/chocolate",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-ab38c806a416",
+    "title": "Uncooked Piyata Tart",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/dragonfruit",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-366a86ec4b6e",
+    "title": "Uncooked Mangga Tart",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/mango",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-1b9f0dec89b8",
+    "title": "Uncooked Mangosteen Tart",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/mangosteen",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-cfa6b8a17ce9",
+    "title": "Uncooked Ananas Tart",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart/pineapple",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-a6270340f8a9",
+    "title": "Open Borowiki Pie",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/borowiki_pie_open",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-41e344468f31",
+    "title": "Uncooked Borowiki Pie",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_pie/borowiki",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-740eb81d65fa",
+    "title": "Solyanka Fixings",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/solyanka_fixings",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-9f6c1392e5f4",
+    "title": "Unfinished Corn Dough",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corndough_base",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-be167bb81084",
+    "title": "Cornmeal",
+    "type": "/obj/item/reagent_containers/powder/cornmeal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-393c83e2bfe9",
+    "title": "Corn Frybread",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-8ee598753d7c",
+    "title": "Eggdough Piece",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/eggdoughslice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-34537a351ad2",
+    "title": "Noodles",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/noodles",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-e7e978876427",
+    "title": "Tomato Sauce",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/fruit/tomato_sauce",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-7ea31f8e5da0",
+    "title": "Beans",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/beans",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-5f522feae7d3",
+    "title": "Raw Bulgur",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur_raw",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-17c7046c7678",
+    "title": "Mince",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-d2d9574a097e",
+    "title": "Bulgur",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-9f7f92979991",
+    "title": "Griddles",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/griddle",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-076a6e899a92",
+    "title": "See Amulet",
+    "type": "/obj/item/clothing/neck/roguetown/psicross/undivided",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-69945982fdf3",
+    "title": "Holy See Bun",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/decabun",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-271d8da99a00",
+    "title": "Zun",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/zbun",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-f8cf272a933d",
+    "title": "Sliced Smoked Ham",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/smoked_ham_slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-6fab5d35339e",
+    "title": "Vinaigrette",
+    "type": "/datum/reagent/consumable/vinaigrette",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-6ea0f2161dfc",
+    "title": "Lentils",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/lentils",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-6eb405d1c726",
+    "title": "Raw Omelette",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_raw",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-adefa5df1b0a",
+    "title": "Cooked Sunny",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/sunny",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-f7b3cbf23505",
+    "title": "Cooked Carp",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/carp",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-a72ef4d00699",
+    "title": "Drowsbane",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/drowsbane",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-1bccc65c0f0c",
+    "title": "Maize Plato",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tostada",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-97ab4194df36",
+    "title": "Base Fried Egg",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/friedegg",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-4a8d6f56ef84",
+    "title": "Cocaumole",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/cocaumole",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-706db4bf4e5e",
+    "title": "Cocaumole Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/cocaumole/slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-77fb4d4ad504",
+    "title": "Drowsbane Jam Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/drowsbanejam/slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-b0916b5388fe",
+    "title": "Cooked Rib Rack",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/ribrack",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-091f621601c1",
+    "title": "Herbs and Spices",
+    "type": "/obj/item/reagent_containers/powder/herbs",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-0624f9d4a486",
+    "title": "Plain Gelatine Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/jellycake_base",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-d69c12d6e36b",
+    "title": "Tart Crust",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tartcrust",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-c4fef867eb0f",
+    "title": "Avocado",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/avocado_half",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-9a8e58f018e9",
+    "title": "Piyata",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/dragonfruit_half",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-9aab9df10662",
+    "title": "Mangga",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/mango_half",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-a73cf61aac39",
+    "title": "Mangosteen",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/mangosteen_opened",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-4fff15c247f5",
+    "title": "Ananas Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/pineapple_slice",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-dee7373c164d",
+    "title": "Borowiki",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/borowiki",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-067013fa3ca8",
+    "title": "Cured Ollie",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/cured_ollie",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-c8dcca202bf8",
+    "title": "Mint Tea",
+    "type": "/datum/reagent/consumable/brew/minttea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-8ccf7e2e84af",
+    "title": "Wormwood Tea",
+    "type": "/datum/reagent/consumable/brew/wormwoodtea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-1326183b0a28",
+    "title": "Sage Tea",
+    "type": "/datum/reagent/consumable/brew/sagetea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-e940d0238399",
+    "title": "Valerian Tea",
+    "type": "/datum/reagent/consumable/brew/valeriantea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-dc6bf328e97c",
+    "title": "Tea of Baotha",
+    "type": "/datum/reagent/consumable/brew/baothatea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-e28615c36841",
+    "title": "Euphrasia Tea",
+    "type": "/datum/reagent/consumable/brew/eyebrighttea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-028417f37a9a",
+    "title": "Tea of Eora",
+    "type": "/datum/reagent/consumable/brew/eorantea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-116859d33ea3",
+    "title": "Pilgrim's Tea",
+    "type": "/datum/reagent/consumable/brew/psytea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-bd871aae9790",
+    "title": "Dandelion Coffee",
+    "type": "/datum/reagent/consumable/brew/dandelioncoffee",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-ec92957fa308",
+    "title": "Nettle Tea",
+    "type": "/datum/reagent/consumable/brew/nettletea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-306cfaa6ad86",
+    "title": "Chamomile Tea",
+    "type": "/datum/reagent/consumable/brew/chamomiletea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-2956934cbe52",
+    "title": "Bloom Tea",
+    "type": "/datum/reagent/consumable/caffeine/bloomtea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-27bace3dc64b",
+    "title": "Tì Teine",
+    "type": "/datum/reagent/consumable/caffeine/fyretea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-6f88b349809f",
+    "title": "Raneshen Bitter Tea",
+    "type": "/datum/reagent/consumable/caffeine/raneshenbitter",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-21c3d9b1e95c",
+    "title": "Blended Raneshen Bitter",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/raneshenbitters",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-cd9195d98ee3",
+    "title": "Brew of Eora's Grace",
+    "type": "/datum/reagent/consumable/brew/eorasgracetea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-d3059457ef45",
+    "title": "Blended Eora's Grace",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoragrace",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-bda8063691c9",
+    "title": "Faked Brew of Eora's Love",
+    "type": "/datum/reagent/consumable/brew/eorasloveteafake",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-29cbb898186b",
+    "title": "Blended Eora's Love",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoralovefake",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-c6b92ba6f8b9",
+    "title": "Brew of Eora's Love",
+    "type": "/datum/reagent/consumable/brew/eorasloveteatrue",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-c687b8e8b617",
+    "title": "Blended Eora's Love (Solid Ingredient)",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/eoralove",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-0157698a39b9",
+    "title": "Brew of Ravox's Calm",
+    "type": "/datum/reagent/consumable/caffeine/ravoxtea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-7bc50c9d96cd",
+    "title": "Blended Ravox's Calm",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/ravoxcalm",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-37f70e0e69bc",
+    "title": "Veranda Coffee",
+    "type": "/datum/reagent/consumable/caffeine/mocha",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-874b631f8ebe",
+    "title": "Veranda Coffee Blend",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/mocha",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-a2cb151f8d63",
+    "title": "Gerevine Brew",
+    "type": "/datum/reagent/consumable/brew/gerevine",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-344211da8c67",
+    "title": "Blended Gerevine",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/gerevine",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-7f43c83ad311",
+    "title": "Apfelschorle",
+    "type": "/datum/reagent/consumable/caffeine/schorle",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-1df8862d600d",
+    "title": "Precursor of Apfelschorle",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/schorle",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-3103c46ef99a",
+    "title": "Void's Embrace",
+    "type": "/datum/reagent/consumable/brew/baothablend",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-dd04910db59e",
+    "title": "Void Blend",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/baothablend",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-72a71bff490c",
+    "title": "Tea of Sisters",
+    "type": "/datum/reagent/consumable/brew/forgottenlove",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-054f1b40fccb",
+    "title": "The Sisters' Blend",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/forgottenlove",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-454070cb8fe7",
+    "title": "Chai",
+    "type": "/datum/reagent/consumable/caffeine/chai",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-27d9b4d52212",
+    "title": "Chai Blend",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/chai",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-84bffc2d7088",
+    "title": "Vargmjölk",
+    "type": "/datum/reagent/consumable/brew/volfmilk",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-e47f6d3b60f7",
+    "title": "Vargmjölk Syrup",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/volfmilk",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-284215c0d11a",
+    "title": "Fruktte",
+    "type": "/datum/reagent/consumable/brew/icetea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-36793f5ad453",
+    "title": "Fruktte Grains",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/frukkte",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-218ae7e0c9ed",
+    "title": "Barley Tea",
+    "type": "/datum/reagent/consumable/brew/barleytea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-b791e2429224",
+    "title": "Precursor of Barley",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/barleytea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-7a9dc2a69b17",
+    "title": "Kvass",
+    "type": "/datum/reagent/consumable/brew/kvass",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-688721409ff8",
+    "title": "Kvass Mixture",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/kvass",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-baae89ce11e7",
+    "title": "Avantare",
+    "type": "/datum/reagent/consumable/brew/avantare",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-ec3bbe676798",
+    "title": "Avantare Blend",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/avantare",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-288085d27821",
+    "title": "Fyrebloom Fizz",
+    "type": "/datum/reagent/consumable/caffeine/fyrebloom",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-fec3ba372c9e",
+    "title": "Fyrebloom Blend",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/blend/fyrebloom",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-8f273f7c0f01",
+    "title": "Taraxacum-mentha Tea",
+    "type": "/datum/reagent/consumable/tea/taraxamint",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-8b7af7b94ccd",
+    "title": "Taraxacum-mentha Tea Mix",
+    "type": "/obj/item/reagent_containers/food/snacks/mix_taraxamint",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-3b1a31512b7c",
+    "title": "Urtica-salvia Tea",
+    "type": "/datum/reagent/consumable/tea/utricasalvia",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-7a4dcd7cadf9",
+    "title": "Urtica-salvia Tea Mix",
+    "type": "/obj/item/reagent_containers/food/snacks/mix_utricasalvia",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-f9df570cb32f",
+    "title": "Sbiten",
+    "type": "/datum/reagent/consumable/tea/sbiten",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-a7ff548f9fba",
+    "title": "Sbiten Honey Mix",
+    "type": "/obj/item/reagent_containers/food/snacks/mix_sbiten",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-1c5f96d69f01",
+    "title": "Westleach Tar Tea",
+    "type": "/datum/reagent/consumable/tea/badidea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-df7d3b9dc560",
+    "title": "Swampweed Brew",
+    "type": "/datum/reagent/consumable/tea/fourtwenty",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-e222a6e0a789",
+    "title": "Manabloom Tea",
+    "type": "/datum/reagent/consumable/tea/manabloom",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-7aa0c7277a54",
+    "title": "Compot",
+    "type": "/datum/reagent/consumable/tea/compot",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-2705d8e9e81a",
+    "title": "Waddle Tea",
+    "type": "/datum/reagent/consumable/tea/waddle",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-f985d17a8c82",
+    "title": "Dried Waddle",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/waddle_dried",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-11c75ee98f7f",
+    "title": "Solyanka",
+    "type": "/datum/reagent/consumable/soup/stew/solyanka",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-5c21b4c6d60d",
+    "title": "Truffle Stew",
+    "type": "/datum/reagent/consumable/soup/stew/truffle",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-7a583af107fd",
+    "title": "Mushroom Stew",
+    "type": "/datum/reagent/consumable/soup/stew/borowiki",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-7c6b2a643635",
+    "title": "Waddle",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/waddle",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-e39e33add11d",
+    "title": "Merkel",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/merkel",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-29c6f59a886d",
+    "title": "Caveweep",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/caveweep",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-c4c550716d90",
+    "title": "Bean Stew",
+    "type": "/datum/reagent/consumable/soup/stew/bean",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-0d7ce53a0c8a",
+    "title": "Corn Porridge",
+    "type": "/datum/reagent/consumable/soup/porridge/corn",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-d985ff8779a1",
+    "title": "Maize",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/maize",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-451e1d2e49f8",
+    "title": "Juice of Orange",
+    "type": "/datum/reagent/consumable/juice/orange",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-aa6d486c213e",
+    "title": "Azurosa Tea",
+    "type": "/datum/reagent/water/rosewater/azurosa",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "r2-food-91cbc7147f39",
+    "title": "Dried Azurosa Petals",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/rosa_petals_dried/azurosa",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "r2-food-cb3f4c30d4b9",
     "title": "Uncooked Large Jar",
     "type": "/obj/item/natural/clay/jarhelm",
@@ -21278,6 +22888,104 @@
     "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/ham",
     "status": "description",
     "mechanics": 6
+  },
+  {
+    "id": "r2-food-3363a4aa1d9c",
+    "title": "Washed Bulgur",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/bulgur_wet",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "r2-food-5224e6775aeb",
+    "title": "Raw Ribs",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/ribs_raw",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-4859babddf5f",
+    "title": "Cider, Ambrosia",
+    "type": "/datum/reagent/consumable/ethanol/cider/ambrosia",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-289e713f0c95",
+    "title": "Fyreball",
+    "type": "/datum/reagent/consumable/ethanol/fyreball",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-2988350db2c4",
+    "title": "Fyrmenty",
+    "type": "/datum/reagent/consumable/ethanol/fyrmenty",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-e47cf9eca1e5",
+    "title": "Noc Mash",
+    "type": "/datum/reagent/consumable/ethanol/nocmash",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-fa73435bc209",
+    "title": "Noc's Shine",
+    "type": "/datum/reagent/consumable/ethanol/nocshine",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-2a5b00e27564",
+    "title": "Spiced Wine",
+    "type": "/datum/reagent/consumable/ethanol/spicedwine",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-71f67f99ee0a",
+    "title": "Maize Wash",
+    "type": "/datum/reagent/consumable/maizewash",
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-092a9acb11ef",
+    "title": "Ollie Oil",
+    "type": "/datum/reagent/consumable/ollie_oil",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-b809874cdf93",
+    "title": "Fermented Crab",
+    "type": "/datum/reagent/fermented_crab",
+    "status": "empty",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-f8298a95f3f1",
+    "title": "Zarum",
+    "type": "/datum/reagent/medicine/zarum",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-6c0936fb0b86",
+    "title": "Honeyed Zarum",
+    "type": "/datum/reagent/medicine/zarum/bog",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-f120640b81cd",
+    "title": "Fyritius Nectar",
+    "type": "/datum/reagent/toxin/fyritiusnectar",
+    "status": "description",
+    "mechanics": 0
   },
   {
     "id": "prep-2b6294be0258",
@@ -21313,6 +23021,27 @@
     "type": "/obj/item/bodypart/r_leg",
     "status": "empty",
     "mechanics": 2
+  },
+  {
+    "id": "prep-60f24e42ee29",
+    "title": "Azurosa Bouquet",
+    "type": "/obj/item/bouquet/azurosa",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-a631fe79fd03",
+    "title": "Rosa Bouquet (Alternate)",
+    "type": "/obj/item/bouquet/rosa/alt",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-654516266639",
+    "title": "Azurosa Bouquet (Alternate)",
+    "type": "/obj/item/bouquet/rosa/blue",
+    "status": "description",
+    "mechanics": 0
   },
   {
     "id": "prep-c31353bed1db",
@@ -21749,6 +23478,34 @@
     "mechanics": 0
   },
   {
+    "id": "prep-0d041866d499",
+    "title": "Crown of Blue Azalea",
+    "type": "/obj/item/flowercrown/azalea_blue",
+    "status": "empty",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-e398efe7bbad",
+    "title": "Crown of Azaleas",
+    "type": "/obj/item/flowercrown/azalea_mixed",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-1bfa4c72d25e",
+    "title": "Crown of Pink Azalea",
+    "type": "/obj/item/flowercrown/azalea_pink",
+    "status": "empty",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-fe029cb58e1b",
+    "title": "Crown of Azurosa",
+    "type": "/obj/item/flowercrown/azurosa",
+    "status": "empty",
+    "mechanics": 0
+  },
+  {
     "id": "prep-87b8d00a1663",
     "title": "Gavel Block",
     "type": "/obj/item/gavelblock",
@@ -21768,6 +23525,461 @@
     "type": "/obj/item/gun/ballistic/revolver/rune/twilight_runelock/rifle/bayonet",
     "status": "description",
     "mechanics": 1
+  },
+  {
+    "id": "prep-99e5b57299a6",
+    "title": "Herb Seed (Blue Azalea)",
+    "type": "/obj/item/herbseed/azalea_blue",
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-d112f37584c6",
+    "title": "Herb Seed (Pink Azalea)",
+    "type": "/obj/item/herbseed/azalea_pink",
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-3907d2216ac7",
+    "title": "Herb Seed (Azurosa)",
+    "type": "/obj/item/herbseed/azurosa",
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-2549cd97d1db",
+    "title": "Small Pillow",
+    "type": "/obj/item/pillow",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-1754192fa03d",
+    "title": "Small Blue Pillow",
+    "type": "/obj/item/pillow/blue",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-3bd39a407a1a",
+    "title": "Small Regal Blue Pillow",
+    "type": "/obj/item/pillow/blue/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-4972904391d0",
+    "title": "Small Cyan Pillow",
+    "type": "/obj/item/pillow/cyan",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-43a3bbeb39dd",
+    "title": "Small Regal Cyan Pillow",
+    "type": "/obj/item/pillow/cyan/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-2efcc311a1e3",
+    "title": "Hefty Pillow",
+    "type": "/obj/item/pillow/medium",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-2e03c03aec99",
+    "title": "Hefty Blue Pillow",
+    "type": "/obj/item/pillow/medium/blue",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-30712640c5d4",
+    "title": "Hefty Regal Blue Pillow",
+    "type": "/obj/item/pillow/medium/blue/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-9c45fe328fa4",
+    "title": "Hefty Cyan Pillow",
+    "type": "/obj/item/pillow/medium/cyan",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-a5dc98eee070",
+    "title": "Hefty Regal Cyan Pillow",
+    "type": "/obj/item/pillow/medium/cyan/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-3d3db3404c0b",
+    "title": "Hefty Navy Pillow",
+    "type": "/obj/item/pillow/medium/navy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-3dd92ea1548f",
+    "title": "Hefty Regal Navy Pillow",
+    "type": "/obj/item/pillow/medium/navy/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-a047e5bf7b23",
+    "title": "Hefty Orange Pillow",
+    "type": "/obj/item/pillow/medium/orange",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-ffbe6f207b25",
+    "title": "Hefty Regal Orange Pillow",
+    "type": "/obj/item/pillow/medium/orange/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-8629266cc76f",
+    "title": "Hefty Purple Pillow",
+    "type": "/obj/item/pillow/medium/purple",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-8fd41f1cb6dc",
+    "title": "Hefty Regal Purple Pillow",
+    "type": "/obj/item/pillow/medium/purple/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-376fdf09dff0",
+    "title": "Hefty Red Pillow",
+    "type": "/obj/item/pillow/medium/red",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-e94f8c4bc129",
+    "title": "Hefty Regal Red Pillow",
+    "type": "/obj/item/pillow/medium/red/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-ada5cbaa997a",
+    "title": "Small Navy Pillow",
+    "type": "/obj/item/pillow/navy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-45bb48724640",
+    "title": "Small Regal Navy Pillow",
+    "type": "/obj/item/pillow/navy/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-641cdfd340b6",
+    "title": "Small Orange Pillow",
+    "type": "/obj/item/pillow/orange",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-ab4e0c2db254",
+    "title": "Small Regal Orange Pillow",
+    "type": "/obj/item/pillow/orange/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-b3c9da4f4cea",
+    "title": "Small Purple Pillow",
+    "type": "/obj/item/pillow/purple",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-2a175f208334",
+    "title": "Small Regal Purple Pillow",
+    "type": "/obj/item/pillow/purple/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-6288dd2566f5",
+    "title": "Small Red Pillow",
+    "type": "/obj/item/pillow/red",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-62a5e464e91a",
+    "title": "Small Regal Red Pillow",
+    "type": "/obj/item/pillow/red/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-6b382462491d",
+    "title": "Fresh Azurosa Petals",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/rogue/rosa_petals/azurosa",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-cae446ad80ae",
+    "title": "Westleach Tar Brick",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/tar_brick",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-9f180084161e",
+    "title": "Westleach Tar Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/tar_slice",
+    "status": "empty",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-27c63b52392b",
+    "title": "Sliced Challah",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/challah_slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-ce247d093cb2",
+    "title": "Sun-crackers (Chip)",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/chip",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-e6ce828bdc0c",
+    "title": "Honey Cornbread Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/cornbread_honey_slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-9ac8c1001fce",
+    "title": "Cornbread Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/cornbread_slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-78d318cda382",
+    "title": "Lemon Corn Cake Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_lemon_slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-c21cc4d3848b",
+    "title": "Lime Corn Cake Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_lime_slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-7fd98e17e458",
+    "title": "Corn Cake Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-75dc7f452080",
+    "title": "Pesto Corn Frybread Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread_guac_slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-2e41b06b9f0d",
+    "title": "Salsa Corn Frybread Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread_salsa_slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-3ae791c5d938",
+    "title": "Corn Frybread Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/cornfrybread_slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-76d8787b52b6",
+    "title": "Crimson Pine Cake Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/crimsoncake_slice",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-685557d5dbda",
+    "title": "Apple Gelatine Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_apple",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-cd4d60726e61",
+    "title": "Plain Gelatine Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_base",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-b2f6fc6c62fa",
+    "title": "Lime Gelatine Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_lime",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-f65bb307de54",
+    "title": "Pear Gelatine Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_pear",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-a5520e8c9ef2",
+    "title": "Plum Gelatine Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_plum",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-3c95431f892a",
+    "title": "Tangerine Gelatine Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_tangerine",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-63f864e29beb",
+    "title": "Grenzel Mett (Slice)",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/mett/slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-f1afca3d56ce",
+    "title": "Meat Omelette Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_meat_slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-50bbd6c43aff",
+    "title": "Omelette Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-97dc1b675989",
+    "title": "Vegetable Omelette Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_veggie_slice",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-2c2c68d3fe76",
+    "title": "Pestran Stick",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/pestranstick",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-0b6cd38921d8",
+    "title": "Rib",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/rib",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-e7234460021b",
+    "title": "Glazed Rib",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/rib/honey",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-3541ae643551",
+    "title": "Saltfish",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/saltfish",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-19dd1b5cb86b",
+    "title": "Salted Roasted Seeds",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/saltseeds",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-680c630da932",
+    "title": "Tomato Silk Cake Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tamtocake_slice",
+    "status": "empty",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-4ef03c807b4b",
+    "title": "Avocado Tart Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tartslice/avocado",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-ffbed8125839",
+    "title": "Chocolate Tart Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tartslice/chocolate",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-c8a46dcfb000",
+    "title": "Piyata Tart Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tartslice/dragonfruit",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-3e252a8f0247",
+    "title": "Mangga Tart Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tartslice/mango",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-90681dcb7637",
+    "title": "Mangosteen Tart Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tartslice/mangosteen",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-38ad9779588f",
+    "title": "Ananas Tart Slice",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tartslice/pineapple",
+    "status": "description",
+    "mechanics": 6
   },
   {
     "id": "prep-0abb08b6c800",
@@ -21861,6 +24073,412 @@
     "mechanics": 0
   },
   {
+    "id": "prep-05d8659e3abe",
+    "title": "Baker's Trough",
+    "type": "/obj/structure/bakers_trough",
+    "status": "description",
+    "mechanics": 3
+  },
+  {
+    "id": "prep-04739bd6341a",
+    "title": "Wooden Barrier",
+    "type": "/obj/structure/bars/wood",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-a0dbd2f09eef",
+    "title": "Large Floor Pillow",
+    "type": "/obj/structure/bed/rogue/pillow",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-0de5c266591b",
+    "title": "Large Blue Floor Pillow",
+    "type": "/obj/structure/bed/rogue/pillow/blue",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-264e33b4de93",
+    "title": "Large Regal Blue Floor Pillow",
+    "type": "/obj/structure/bed/rogue/pillow/blue/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-142f8ef7f46a",
+    "title": "Large Cyan Floor Pillow",
+    "type": "/obj/structure/bed/rogue/pillow/cyan",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-207e4b89d625",
+    "title": "Large Regal Cyan Floor Pillow",
+    "type": "/obj/structure/bed/rogue/pillow/cyan/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-de85647fb737",
+    "title": "Large Navy Floor Pillow",
+    "type": "/obj/structure/bed/rogue/pillow/navy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-cf6f0bbd4331",
+    "title": "Large Regal Navy Floor Pillow",
+    "type": "/obj/structure/bed/rogue/pillow/navy/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-326084f2bad8",
+    "title": "Large Orange Floor Pillow",
+    "type": "/obj/structure/bed/rogue/pillow/orange",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-bcd3fda1cf36",
+    "title": "Large Regal Orange Floor Pillow",
+    "type": "/obj/structure/bed/rogue/pillow/orange/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-1c1b9f9032c8",
+    "title": "Large Purple Floor Pillow",
+    "type": "/obj/structure/bed/rogue/pillow/purple",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-ad36632e3116",
+    "title": "Large Regal Purple Floor Pillow",
+    "type": "/obj/structure/bed/rogue/pillow/purple/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-7560a95fbc4f",
+    "title": "Large Red Floor Pillow",
+    "type": "/obj/structure/bed/rogue/pillow/red",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-7357c02c74fd",
+    "title": "Large Regal Red Floor Pillow",
+    "type": "/obj/structure/bed/rogue/pillow/red/regal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-bcb4f3c7f691",
+    "title": "Navy Carpet",
+    "type": "/obj/structure/carpet/navy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-50990a807372",
+    "title": "Shipping Crate",
+    "type": "/obj/structure/closet/crate/chest/shippingcrate",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-ef5b834c33b5",
+    "title": "Wicker Trunk",
+    "type": "/obj/structure/closet/crate/chest/wickertrunk",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-00f2479d18f3",
+    "title": "Decorated Wicker Trunk",
+    "type": "/obj/structure/closet/crate/chest/wickertrunk/blue",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-b814c3cffb14",
+    "title": "Wicker Trunk (Red Throw)",
+    "type": "/obj/structure/closet/crate/chest/wickertrunk/red",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-cccab540f541",
+    "title": "Fancy Blue Curtain",
+    "type": "/obj/structure/curtain/fancy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-7846a47d8483",
+    "title": "Fancy Brown Curtain",
+    "type": "/obj/structure/curtain/fancy/brown",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-eb1eda76f55c",
+    "title": "Fancy Cyan Curtain",
+    "type": "/obj/structure/curtain/fancy/cyan",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-e57d01bf6cdc",
+    "title": "Fancy Green Curtain",
+    "type": "/obj/structure/curtain/fancy/green",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-11fba4af8cd0",
+    "title": "Fancy Navy Curtain",
+    "type": "/obj/structure/curtain/fancy/noc",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-f0b7494ff489",
+    "title": "Old Brown Curtain",
+    "type": "/obj/structure/curtain/fancy/old",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-7751d7cbf9d8",
+    "title": "Old Beige Curtain",
+    "type": "/obj/structure/curtain/fancy/old/beige",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-bf6e0bf1419a",
+    "title": "Old Blue Curtain",
+    "type": "/obj/structure/curtain/fancy/old/blue",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-9a00727fa8e3",
+    "title": "Old Green Curtain",
+    "type": "/obj/structure/curtain/fancy/old/green",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-2f18d5de6c0a",
+    "title": "Old Purple Curtain",
+    "type": "/obj/structure/curtain/fancy/old/purple",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-1b7b6f8356b9",
+    "title": "Old Red Curtain",
+    "type": "/obj/structure/curtain/fancy/old/red",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-e07f70f09312",
+    "title": "Fancy Purple Curtain",
+    "type": "/obj/structure/curtain/fancy/purple",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-0936a9d7670a",
+    "title": "Fancy Red Curtain",
+    "type": "/obj/structure/curtain/fancy/red",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-5a93b9abb220",
+    "title": "Sun Curtain",
+    "type": "/obj/structure/curtain/fancy/sun",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-f3ebe614bb75",
+    "title": "Stack of Books and Inkpot",
+    "type": "/obj/structure/fluff/clutter/books",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-7888733ce076",
+    "title": "Clutter (Sewing Kit)",
+    "type": "/obj/structure/fluff/clutter/sewing",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-a2689fdb0f4c",
+    "title": "Potted Shrub",
+    "type": "/obj/structure/fluff/clutter/shrub",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-bc85ce3f1fc3",
+    "title": "Potted Shrub (Tundra)",
+    "type": "/obj/structure/fluff/clutter/shrub/tundra",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-56bab6d3c6b7",
+    "title": "Moon Tablecloth",
+    "type": "/obj/structure/fluff/clutter/tablecloth",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-61c291e051bf",
+    "title": "Sun Tablecloth",
+    "type": "/obj/structure/fluff/clutter/tablecloth/sun",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-c916fd93c6b4",
+    "title": "Teapot and Cups",
+    "type": "/obj/structure/fluff/clutter/teapot",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-fe37a8a9b3f9",
+    "title": "Wooden Rosa Tub",
+    "type": "/obj/structure/fluff/clutter/woodbucket_rosa",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-62bb95b79393",
+    "title": "Wooden Azurosa Tub",
+    "type": "/obj/structure/fluff/clutter/woodbucket_rosa/blue",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-93d213cd90c0",
+    "title": "Round Fiber Mat",
+    "type": "/obj/structure/fluff/floor_mat",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-d0f54a82c5ce",
+    "title": "Moon Rug",
+    "type": "/obj/structure/fluff/floor_mat/moon",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-9402c4f9be94",
+    "title": "Square Fiber Mat",
+    "type": "/obj/structure/fluff/floor_mat/square",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-5f9b44b4afe5",
+    "title": "Sun Rug",
+    "type": "/obj/structure/fluff/floor_mat/sun",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-4aa99350677e",
+    "title": "Reclining Noc Statue",
+    "type": "/obj/structure/fluff/statue/noc/reclining",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-93c0b36ccbe8",
+    "title": "Standing Noc Statue",
+    "type": "/obj/structure/fluff/statue/noc/standing",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-17ffb5a00df6",
+    "title": "Saiga Topiary",
+    "type": "/obj/structure/fluff/statue/topiary",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-eea18bf62c14",
+    "title": "Bunny Topiary",
+    "type": "/obj/structure/fluff/statue/topiary/bunny",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-c5f97f5a05c7",
+    "title": "Flowered Bunny Topiary",
+    "type": "/obj/structure/fluff/statue/topiary/bunny/flowers",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-8a152150b164",
+    "title": "Man Topiary",
+    "type": "/obj/structure/fluff/statue/topiary/man",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-fdffa039e329",
+    "title": "Flowered Man Topiary",
+    "type": "/obj/structure/fluff/statue/topiary/man/flowers",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-1cb947c45f69",
+    "title": "Spear Topiary",
+    "type": "/obj/structure/fluff/statue/topiary/spear",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-6e50748a55d7",
+    "title": "Sphere Topiary",
+    "type": "/obj/structure/fluff/statue/topiary/sphere",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-65a2649b07de",
+    "title": "Spiral Topiary",
+    "type": "/obj/structure/fluff/statue/topiary/spiral",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-4aa2c488f15c",
+    "title": "Stacked Topiary",
+    "type": "/obj/structure/fluff/statue/topiary/stack",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "prep-1f7f6e5fb2ad",
     "title": "Bronze Handcart",
     "type": "/obj/structure/handcart/bronze",
@@ -21882,9 +24500,317 @@
     "mechanics": 5
   },
   {
+    "id": "prep-0bab57d2d169",
+    "title": "Blue Tent Door",
+    "type": "/obj/structure/roguetent/colored",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-bbbb3e60a8c2",
+    "title": "Decorated Blue Tent Door",
+    "type": "/obj/structure/roguetent/colored/bluedeco",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-47a84138c998",
+    "title": "Brown Tent Door",
+    "type": "/obj/structure/roguetent/colored/brown",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-3ab8ff1f12ad",
+    "title": "Decorated Brown Tent Door",
+    "type": "/obj/structure/roguetent/colored/browndeco",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-89c5198e1385",
+    "title": "Cyan Tent Door",
+    "type": "/obj/structure/roguetent/colored/cyan",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-34e2490f3d9a",
+    "title": "Decorated Cyan Tent Door",
+    "type": "/obj/structure/roguetent/colored/cyandeco",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-82c6ba6ce56d",
+    "title": "Green Tent Door",
+    "type": "/obj/structure/roguetent/colored/green",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-19b1ef1b679b",
+    "title": "Decorated Green Tent Door",
+    "type": "/obj/structure/roguetent/colored/greendeco",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-c07b72f2e83f",
+    "title": "Decorated Navy Tent Door",
+    "type": "/obj/structure/roguetent/colored/noc",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-2c61f20e6fb6",
+    "title": "Purple Tent Door",
+    "type": "/obj/structure/roguetent/colored/purple",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-f0978c09fde6",
+    "title": "Decorated Purple Tent Door",
+    "type": "/obj/structure/roguetent/colored/purpledeco",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-bc1b76506bd2",
+    "title": "Red Tent Door",
+    "type": "/obj/structure/roguetent/colored/red",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-2c39c173e835",
+    "title": "Decorated Red Tent Door",
+    "type": "/obj/structure/roguetent/colored/reddeco",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-0ba919c642ec",
+    "title": "Smoker",
+    "type": "/obj/structure/smoker",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
+    "id": "prep-fa3a0e6ce5c5",
+    "title": "Wheeled Smoker",
+    "type": "/obj/structure/smoker/wheeled",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
+    "id": "prep-431f8f41b725",
+    "title": "Brown Draped Table",
+    "type": "/obj/structure/table/wood/cloth",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-927d915281b5",
+    "title": "Beige Draped Table",
+    "type": "/obj/structure/table/wood/cloth/beige",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-ed36e04989ce",
+    "title": "Blue Draped Table",
+    "type": "/obj/structure/table/wood/cloth/blue",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-c170090d364e",
+    "title": "Green Draped Table",
+    "type": "/obj/structure/table/wood/cloth/green",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-bfad8c067044",
+    "title": "Purple Draped Table",
+    "type": "/obj/structure/table/wood/cloth/purple",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-8df0895a96f7",
+    "title": "Red Draped Table",
+    "type": "/obj/structure/table/wood/cloth/red",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-2ba50b7269e3",
+    "title": "Fancy Wooden Table (Navy)",
+    "type": "/obj/structure/table/wood/fancy/navy",
+    "status": "empty",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-936b434aa7dc",
+    "title": "Round Wooden Table",
+    "type": "/obj/structure/table/wood/round",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-a6e5a930f64a",
+    "title": "Wooden Table (Joining)",
+    "type": "/obj/structure/table/wood/smooth",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-87da47109f8b",
+    "title": "Blue Tent Wall",
+    "type": "/turf/closed/wall/mineral/rogue/tent/blue",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-d2041b72d9f3",
+    "title": "Decorated Blue Tent Wall",
+    "type": "/turf/closed/wall/mineral/rogue/tent/bluedeco",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-ea9781a726f4",
+    "title": "Brown Tent Wall",
+    "type": "/turf/closed/wall/mineral/rogue/tent/brown",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-71c5d320d356",
+    "title": "Decorated Brown Tent Wall",
+    "type": "/turf/closed/wall/mineral/rogue/tent/browndeco",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-4512bc1cd7a4",
+    "title": "Cyan Tent Wall",
+    "type": "/turf/closed/wall/mineral/rogue/tent/cyan",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-2e8f6a9a055d",
+    "title": "Decorated Cyan Tent Wall",
+    "type": "/turf/closed/wall/mineral/rogue/tent/cyandeco",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-75cb6717f001",
+    "title": "Green Tent Wall",
+    "type": "/turf/closed/wall/mineral/rogue/tent/green",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-fe1e5aad7d19",
+    "title": "Decorated Green Tent Wall",
+    "type": "/turf/closed/wall/mineral/rogue/tent/greendeco",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-bf9bffe7a55a",
+    "title": "Decorated Navy Tent Wall",
+    "type": "/turf/closed/wall/mineral/rogue/tent/noc",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-7948ccba808a",
+    "title": "Purple Tent Wall",
+    "type": "/turf/closed/wall/mineral/rogue/tent/purple",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-bc8031e79361",
+    "title": "Decorated Purple Tent Wall",
+    "type": "/turf/closed/wall/mineral/rogue/tent/purpledeco",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-d880b78c0ac9",
+    "title": "Red Tent Wall",
+    "type": "/turf/closed/wall/mineral/rogue/tent/red",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-3897f224eea5",
+    "title": "Decorated Red Tent Wall",
+    "type": "/turf/closed/wall/mineral/rogue/tent/reddeco",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-7071c68978c1",
+    "title": "Masonic Black and White Moon Decorative Floor",
+    "type": "/turf/open/floor/rogue/tile/masonic/moonbw",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-a150a5ae6cd2",
+    "title": "Masonic Dark Moon Decorative Floor",
+    "type": "/turf/open/floor/rogue/tile/masonic/moondark",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-7f7f62f05a5c",
+    "title": "Masonic Sun Decorative Floor",
+    "type": "/turf/open/floor/rogue/tile/masonic/suntile",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-5a6ecf2e606c",
+    "title": "Ollie",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/fruit/ollie",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-d3763057719f",
+    "title": "Azurosa",
+    "type": "/obj/item/alch/azurosa",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "prep-b3a3f6e7f295",
     "title": "Metal Scrap Kit",
     "type": "/obj/item/repair_kit/metal/bad",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-9c1ccfdd8057",
+    "title": "Blue Azalea",
+    "type": "/obj/item/alch/azalea",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-11fd56816943",
+    "title": "Pink Azalea",
+    "type": "/obj/item/alch/azalea/pink",
     "status": "description",
     "mechanics": 0
   },
@@ -21896,9 +24822,184 @@
     "mechanics": 1
   },
   {
-    "id": "prep-17c7046c7678",
-    "title": "Mince",
-    "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/mince",
+    "id": "prep-70bf226141ec",
+    "title": "Capillus Mort",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/mushroom/capillus",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-ab06b415f91a",
+    "title": "Challah Loaf",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/challah",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-271a55e81ca8",
+    "title": "Honey Cornbread",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/cornbread_honey",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-b7fe165ce076",
+    "title": "Cornbread",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/cornbread",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-d358ac257f39",
+    "title": "Lemon Corn Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_lemon",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-a5d59fe8031a",
+    "title": "Lime Corn Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake_lime",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-0a777c80a049",
+    "title": "Corn Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corncake",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-0e216f7841ed",
+    "title": "Crimson Pine Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/crimsoncake_cooked",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-bae7318d7cd5",
+    "title": "Avocado (Fruit)",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/fruit/avocado",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-f5d867f10ca9",
+    "title": "Piyata (Dragonfruit)",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/fruit/dragonfruit",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-48ec178a73ef",
+    "title": "Mangga (Mango)",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/fruit/mango",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-611582c3479e",
+    "title": "Mangosteen (Fruit)",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/fruit/mangosteen",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-48327265e329",
+    "title": "Ananas",
+    "type": "/obj/item/reagent_containers/food/snacks/grown/fruit/pineapple",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-5b635249af6f",
+    "title": "Swordfish",
+    "type": "/obj/item/reagent_containers/food/snacks/fish/swordfish",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-2ace6e7ec0a4",
+    "title": "Meat Omelette",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_meat",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-d73a292b0bba",
+    "title": "Omelette",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-b0763ea4070b",
+    "title": "Vegetable Omelette",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/omelette_veggie",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-85c364c6cff5",
+    "title": "Borowiki Pie",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/borowiki",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-6aac9c220c4b",
+    "title": "Smoked Ham",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/smoked_ham",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-55eb0d5ede9f",
+    "title": "Tomato Silk Cake",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tamtocake_cooked",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-95f82f2d2ff7",
+    "title": "Avocado Tart",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked/avocado",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-5d5487587633",
+    "title": "Chocolate Tart",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked/chocolate",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-9e0f434dcce9",
+    "title": "Piyata Tart (Dragonfruit)",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked/dragonfruit",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-8c2cf498c6d7",
+    "title": "Mangga Tart (Mango)",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked/mango",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-49fb787b8883",
+    "title": "Mangosteen Tart",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked/mangosteen",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-4d64cd8ff749",
+    "title": "Ananas Tart (Pineapple)",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked/pineapple",
     "status": "description",
     "mechanics": 6
   },
@@ -22389,6 +25490,13 @@
     "id": "item-9d32688449fa9a",
     "title": "Accursed Eye",
     "type": "/obj/item/scrying/eye",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-f4377f9116b49b",
+    "title": "Spores",
+    "type": "/obj/item/seeds/spore",
     "status": "description",
     "mechanics": 0
   },
@@ -22890,6 +25998,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-968151e8d1be80",
+    "title": "Cocaudo",
+    "type": "/obj/item/natural/cocaudo",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-542e00e7e24b3b",
     "title": "Cow Pie",
     "type": "/obj/item/natural/poo/cow",
@@ -23366,6 +26481,20 @@
     "mechanics": 0
   },
   {
+    "id": "item-8df4ba96372cdb",
+    "title": "Gold Candleholder",
+    "type": "/obj/item/candle/gold/holder",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-e0cbeaac5c8e71",
+    "title": "Incense",
+    "type": "/obj/item/candle/incense/lit",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-7042ccac0061e5",
     "title": "Sealed Card Packet",
     "type": "/obj/item/ccg_card_generator",
@@ -23639,6 +26768,27 @@
     "mechanics": 0
   },
   {
+    "id": "item-e9b9354b6afdc9",
+    "title": "Radiant Dawn Painting",
+    "type": "/obj/item/rogue/painting/dawn",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-e009ddc7b4139a",
+    "title": "Moonlit Coast Painting",
+    "type": "/obj/item/rogue/painting/moon",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-02991dc8f2c0e7",
+    "title": "Painting of Vilhelm Dragowyla",
+    "type": "/obj/item/rogue/painting/vamp",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-318c321792456c",
     "title": "Psilen",
     "type": "/obj/item/roguecoin/gilbranze",
@@ -23740,6 +26890,13 @@
     "id": "item-63da75596ce9cf",
     "title": "Legend of the Nitebeast",
     "type": "/obj/item/book/rogue/nitebeast",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-215c307bb5b4ee",
+    "title": "Silver Candleholder",
+    "type": "/obj/item/candle/silver/holder",
     "status": "description",
     "mechanics": 0
   },
@@ -24059,6 +27216,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-5a084e11e22f2a",
+    "title": "Flower Vase Painting",
+    "type": "/obj/item/rogue/painting/flower",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-644dc3c0499926",
     "title": "Gold Statuette",
     "type": "/obj/item/roguestatue/gold/loot",
@@ -24090,6 +27254,13 @@
     "id": "item-4e712eaa40bdf0",
     "title": "Witch Pouch",
     "type": "/obj/item/storage/magebag/witch",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-e3fca6bf653acb",
+    "title": "Mangosteen Shell",
+    "type": "/obj/item/trash/mangosteenshell",
     "status": "description",
     "mechanics": 0
   },
@@ -24514,6 +27685,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-61588042c2e117",
+    "title": "Painting of Ion Dragowyla",
+    "type": "/obj/item/rogue/painting/vamp/two",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-dd0c65501cf9a6",
     "title": "Reliable Wooden Cog",
     "type": "/obj/item/roguegear/wood/reliable",
@@ -24801,6 +27979,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-9a5a609ea0affb",
+    "title": "Painting of Anton Dragowyla",
+    "type": "/obj/item/rogue/painting/vamp/four",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-0b3d860a264d2e",
     "title": "Steam Shield",
     "type": "/obj/item/rogueweapon/shield/steam",
@@ -24979,6 +28164,13 @@
     "id": "item-c76dedab9d31a8",
     "title": "Shamisen",
     "type": "/obj/item/rogue/instrument/shamisen",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-6a9ad777aad43b",
+    "title": "Painting of Ursula Dragowyla",
+    "type": "/obj/item/rogue/painting/vamp/three",
     "status": "description",
     "mechanics": 0
   },
@@ -27713,7 +30905,7 @@
     "mechanics": 0
   },
   {
-    "id": "item-d91a2c3d0aac76",
+    "id": "handler-d91a2c3d0aac76",
     "title": "Blacksteel Legs",
     "type": "/obj/item/clothing/under/roguetown/platelegs/blk",
     "status": "description",
@@ -28049,7 +31241,7 @@
     "mechanics": 0
   },
   {
-    "id": "item-f0ef9297d926d2",
+    "id": "handler-f0ef9297d926d2",
     "title": "Avantyne Garments",
     "type": "/obj/item/clothing/under/roguetown/platelegs/zizo",
     "status": "description",
@@ -28420,7 +31612,7 @@
     "mechanics": 0
   },
   {
-    "id": "item-f84367b0c7bddc",
+    "id": "handler-f84367b0c7bddc",
     "title": "Baothan Leg-plates",
     "type": "/obj/item/clothing/under/roguetown/platelegs/baotha",
     "status": "description",
@@ -28453,6 +31645,13 @@
     "type": "/obj/item/reagent_containers/food/snacks/tallow/red",
     "status": "description",
     "mechanics": 3
+  },
+  {
+    "id": "item-1e0de1d4dcf290",
+    "title": "Cocaudo Husk",
+    "type": "/obj/item/reagent_containers/glass/cup/cocaudo_husk",
+    "status": "description",
+    "mechanics": 2
   },
   {
     "id": "handler-2dafefd6d5cbdc",
@@ -28595,13 +31794,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-076a6e899a925f",
-    "title": "See Amulet",
-    "type": "/obj/item/clothing/neck/roguetown/psicross/undivided",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "handler-4d9938d099aff6",
     "title": "Woad Elven Boots",
     "type": "/obj/item/clothing/shoes/roguetown/boots/elven_boots",
@@ -28679,7 +31871,7 @@
     "mechanics": 3
   },
   {
-    "id": "item-2a053b3620d603",
+    "id": "handler-2a053b3620d603",
     "title": "Vicious Leggings",
     "type": "/obj/item/clothing/under/roguetown/platelegs/graggar",
     "status": "description",
@@ -28931,7 +32123,7 @@
     "mechanics": 0
   },
   {
-    "id": "item-d7425a18538386",
+    "id": "handler-d7425a18538386",
     "title": "Gilded Leggings",
     "type": "/obj/item/clothing/under/roguetown/platelegs/matthios",
     "status": "description",
@@ -29176,6 +32368,27 @@
     "mechanics": 0
   },
   {
+    "id": "handler-52f7b73452b64e",
+    "title": "Huskbun",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/huskbun",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "handler-03c0ab30d82eb6",
+    "title": "Lasagna",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/lasagna",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "handler-750b75c6d970f3",
+    "title": "Markook",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/markook",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
     "id": "item-08a66f0dfe026b",
     "title": "Bottle of Elven Red",
     "type": "/obj/item/reagent_containers/glass/bottle/rogue/elfred",
@@ -29407,7 +32620,7 @@
     "mechanics": 3
   },
   {
-    "id": "item-1134a262f653fa",
+    "id": "handler-1134a262f653fa",
     "title": "Oathmarked Chausses",
     "type": "/obj/item/clothing/under/roguetown/platelegs/oathmarked",
     "status": "description",
@@ -29428,9 +32641,23 @@
     "mechanics": 0
   },
   {
-    "id": "handler-97ab4194df36dc",
-    "title": "Base Fried Egg",
-    "type": "/obj/item/reagent_containers/food/snacks/rogue/friedegg",
+    "id": "handler-31831cbbadd9b7",
+    "title": "Estrella",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/estrella",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "handler-63d00a638bc400",
+    "title": "Uncooked Tart",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/raw_tart",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "handler-8cde89f39e0409",
+    "title": "Xylixbun",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/xylixbun",
     "status": "description",
     "mechanics": 6
   },
@@ -29624,7 +32851,7 @@
     "mechanics": 0
   },
   {
-    "id": "item-e611b1aa21be8e",
+    "id": "handler-e611b1aa21be8e",
     "title": "Avantyne Vestments",
     "type": "/obj/item/clothing/under/roguetown/platelegs/medium/zizo",
     "status": "description",
@@ -29643,6 +32870,13 @@
     "type": "/obj/item/clothing/wrists/roguetown/bracers/cloth/naledi",
     "status": "description",
     "mechanics": 3
+  },
+  {
+    "id": "handler-afc132d9562aff",
+    "title": "Smoked Fish",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/smokefish",
+    "status": "description",
+    "mechanics": 6
   },
   {
     "id": "item-09ea7f7a01ff09",
@@ -30149,9 +33383,30 @@
     "mechanics": 3
   },
   {
+    "id": "handler-e6f77312a41b9f",
+    "title": "Grilled Corn",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/grilledcorn",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
     "id": "handler-564a86d3e05c64",
     "title": "Strange Honey",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/honey/toxic",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "handler-ec24d95c1357f6",
+    "title": "Smoked Bear Slab",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/smoked_bear",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "handler-5b5f9a276fe5c0",
+    "title": "Tart",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/tart/cooked",
     "status": "description",
     "mechanics": 6
   },
@@ -30373,9 +33628,23 @@
     "mechanics": 0
   },
   {
-    "id": "handler-f7b3cbf2350569",
-    "title": "Cooked Carp",
-    "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/carp",
+    "id": "handler-d9814ec8b87aad",
+    "title": "Bulgur-stuffed Dürüm",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_bulgur",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "handler-146ba86c0dde69",
+    "title": "Sheet Noodles",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/sheetnoodles",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "handler-300206df4bf072",
+    "title": "Jerky Bundle",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/smoked_jerky",
     "status": "description",
     "mechanics": 6
   },
@@ -30520,13 +33789,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-d97708529145da",
-    "title": "Royal Gambeson",
-    "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/royal",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-5026ebb2aa8405",
     "title": "Ducal Uniform",
     "type": "/obj/item/clothing/suit/roguetown/armor/leather/newkeep/duke",
@@ -30597,9 +33859,9 @@
     "mechanics": 6
   },
   {
-    "id": "handler-adefa5df1b0afb",
-    "title": "Cooked Sunny",
-    "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/sunny",
+    "id": "handler-a1512636576836",
+    "title": "Griddlewiener",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/griddlewiener",
     "status": "description",
     "mechanics": 6
   },
@@ -31087,6 +34349,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-0513498deacb17",
+    "title": "Grilled Saigaita",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/saigaita_cooked",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
     "id": "item-29f3298a814ba9",
     "title": "Bottle of Blackgoat",
     "type": "/obj/item/reagent_containers/glass/bottle/rogue/beer/blackgoat",
@@ -31255,10 +34524,31 @@
     "mechanics": 0
   },
   {
+    "id": "handler-3b2c2485dbe174",
+    "title": "Corn Fritter",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/corn_ball_cooked",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
     "id": "handler-e0abd5d8bd7492",
     "title": "Mushroom Handpie",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/handpie/mushroom",
     "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "handler-85bfea8e889fde",
+    "title": "Cheesy Lasagna",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/lasagna_redwhite",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "handler-d76e50d3c6fc43",
+    "title": "Cocaudo Half",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/veg/cocaudo_half",
+    "status": "empty",
     "mechanics": 6
   },
   {
@@ -31388,9 +34678,23 @@
     "mechanics": 0
   },
   {
+    "id": "handler-dba1765d03c3c6",
+    "title": "Meat-stuffed Dürüm",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_beans_mince",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
     "id": "handler-86738d9a30c769",
     "title": "Cooked Clownfish",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/clownfish",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "handler-22d9769bbd12c9",
+    "title": "Cooked Swordfish",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/swordfish",
     "status": "description",
     "mechanics": 6
   },
@@ -31591,6 +34895,13 @@
     "mechanics": 2
   },
   {
+    "id": "handler-31b401b8b5f993",
+    "title": "Cheese-and-beans Dürüm",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_cheese_beans",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
     "id": "handler-02b23dc224b063",
     "title": "Cooked Mudskipper",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/fryfish/mudskipper",
@@ -31745,6 +35056,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-779b2d650f15b9",
+    "title": "Poultry-stuffed Dürüm",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/durum_poultry_bulgur",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
     "id": "handler-93025592e8769c",
     "title": "Fried Rous",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/steak/rat/fried",
@@ -31783,6 +35101,13 @@
     "id": "item-9c5ba4d85fa0a5",
     "title": "Oathmarked Amulet of Astrata",
     "type": "/obj/item/clothing/neck/roguetown/psicross/silver/astrata/oathmarked",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-3882a5fe6928ba",
+    "title": "House Gambeson",
+    "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/house_colored",
     "status": "description",
     "mechanics": 0
   },
@@ -32130,6 +35455,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-24b143efd4b4c3",
+    "title": "Royal Gambeson",
+    "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/house_colored/royal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-9959e48d8d1066",
     "title": "Arbalist's Skin",
     "type": "/obj/item/clothing/suit/roguetown/armor/manual/tool/needle/chest/confessor",
@@ -32198,6 +35530,13 @@
     "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins/sweetglass/strawberry",
     "status": "description",
     "mechanics": 6
+  },
+  {
+    "id": "item-5f3fc2dbdbc503",
+    "title": "Baronial Gambeson",
+    "type": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/house_colored/baronial",
+    "status": "description",
+    "mechanics": 0
   },
   {
     "id": "item-07d27622189fba",
@@ -32518,6 +35857,111 @@
     "id": "handler-32ae7fe42c472d",
     "title": "Sunflower Seeds",
     "type": "/obj/item/seeds/sunflower",
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-a576b00cca0891",
+    "title": "Bean Seeds",
+    "type": "/obj/item/seeds/beans",
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-3fef34333cb21c",
+    "title": "Lentil Seeds",
+    "type": "/obj/item/seeds/lentils",
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-a43f6893126f70",
+    "title": "Drowsbane Spores",
+    "type": "/obj/item/seeds/spore/drowsbane",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-ba47513d1024d8",
+    "title": "Borowiki Spores",
+    "type": "/obj/item/seeds/spore/borowiki",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-c56fd11821e960",
+    "title": "Waddle Spores",
+    "type": "/obj/item/seeds/spore/waddle",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-bf92acd3d046a9",
+    "title": "Merkel Spores",
+    "type": "/obj/item/seeds/spore/merkel",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-96aad228a4a59f",
+    "title": "Caveweep Spores",
+    "type": "/obj/item/seeds/spore/caveweep",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-d50361e924c88f",
+    "title": "Maize Seeds",
+    "type": "/obj/item/seeds/maize",
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-f62d724bd62e05",
+    "title": "Ollie Seeds",
+    "type": "/obj/item/seeds/ollie",
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-c9535a13c33ed5",
+    "title": "Capillus Mort Spores",
+    "type": "/obj/item/seeds/spore/capillus",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-56abbd36fccc99",
+    "title": "Avocado Seeds",
+    "type": "/obj/item/seeds/avocado",
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-16dd8b42313900",
+    "title": "Piyata Seeds",
+    "type": "/obj/item/seeds/dragonfruit",
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-08888c2befc1a5",
+    "title": "Mangga Seeds",
+    "type": "/obj/item/seeds/mango",
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-6eaa570c23a3e3",
+    "title": "Mangosteen Seeds",
+    "type": "/obj/item/seeds/mangosteen",
+    "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-23c44f7b1f612e",
+    "title": "Ananas Seeds",
+    "type": "/obj/item/seeds/pineapple",
     "status": "unmatched",
     "mechanics": 0
   }

@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "03c31bd2c35293070601ae32dfa655350c20adbc",
-  "reviewed": "2026-12-15",
+  "revision": "f57cb2a5675411685652ca452fe12f610271378d",
+  "reviewed": "2026-12-16",
   "files": [
     {
       "path": "LICENSE",
@@ -177,7 +177,7 @@
     },
     {
       "path": "code/__DEFINES/cooking.dm",
-      "sha256": "86caf20efad23a04b5f06a9d8e1100e7b8772ddbb8eb460f89358b8fa9452dc5"
+      "sha256": "743c9e6774a05aabc962b69a819d144186289fff9f049adee5684f7847990c98"
     },
     {
       "path": "code/__DEFINES/cooldowns.dm",
@@ -445,7 +445,7 @@
     },
     {
       "path": "code/__DEFINES/inventory.dm",
-      "sha256": "2256501fe1cb758a16b6b4b234d931cb528eddb5c262630aedf17189f730b8d4"
+      "sha256": "dd5e9eedce3c399dab527fef5f7ef66c658f91e59a3cd895d4ffebdea8561d5e"
     },
     {
       "path": "code/__DEFINES/is_helpers.dm",
@@ -473,7 +473,7 @@
     },
     {
       "path": "code/__DEFINES/layers.dm",
-      "sha256": "7a03257d79ae0b562f7b7229b320ff9ee0f9cbd37e1e7cc75d11bec00a9da053"
+      "sha256": "784f644b99b0a0fcfbb51cb1f47042b691de57eb79a871eb646512beb54bda0e"
     },
     {
       "path": "code/__DEFINES/lewd.dm",
@@ -697,7 +697,7 @@
     },
     {
       "path": "code/__DEFINES/roguetown/combat.dm",
-      "sha256": "c039d4067399fd557220e6d98cd5765e5cb389ed7035a4ae4726a7e80fed6a12"
+      "sha256": "d2cea5ef24a6ac7dd2249a837787fb7ade1625b2f4b1582b4eebc3c19149dd87"
     },
     {
       "path": "code/__DEFINES/roguetown/rebel.dm",
@@ -765,7 +765,7 @@
     },
     {
       "path": "code/__DEFINES/spell_defines.dm",
-      "sha256": "ee0e08f1cf153d748548879bb2715d575f8d9e192cf01fe40c64f5145b2d81c4"
+      "sha256": "de203f4de34ca561dfdecbcdf23c0d9108ba1ab2f69b18ec6054937398dc3c8c"
     },
     {
       "path": "code/__DEFINES/spirits.dm",
@@ -821,7 +821,7 @@
     },
     {
       "path": "code/__DEFINES/trade_goods.dm",
-      "sha256": "0480cc87aa149d200527a200a4ff84aa4b091f256b368c1b1d2cb2a8764d18c4"
+      "sha256": "3d20ab90a3dab2302fcbc8dcfc1812f01c77cde5263403d50694304f38638a3d"
     },
     {
       "path": "code/__DEFINES/trait_sources.dm",
@@ -846,6 +846,10 @@
     {
       "path": "code/__DEFINES/unit_tests.dm",
       "sha256": "daacdf66bb35e99d98d04504bf0156e44896bd53a98d859cbf2f9e2d9cdc6083"
+    },
+    {
+      "path": "code/__DEFINES/usurpation.dm",
+      "sha256": "58be658eb69b7a5f79a6654a6d650b206bfb8e386dc4d21c80aa6c4763a0d6ac"
     },
     {
       "path": "code/__DEFINES/vampires.dm",
@@ -881,7 +885,7 @@
     },
     {
       "path": "code/__HELPERS/fishing_hunting.dm",
-      "sha256": "237e231c4ab0032328ac0806f5f4346c4104bcb8b8c2a413a5df2c175396ce2b"
+      "sha256": "a07d03717dd4b63fd2291727de5815cd1d1bb4cf5af1d4693c7dc3ae40c75c74"
     },
     {
       "path": "code/__HELPERS/text.dm",
@@ -893,11 +897,11 @@
     },
     {
       "path": "code/controllers/subsystem/rogue/cooking/cooking_recipes.dm",
-      "sha256": "19d8b7d1abadf18c945e495a6b98262985c4ca72dc39f53fef8bfb290f0c9c1e"
+      "sha256": "20a187cb1be61ab6ff9e0f7b1a5c098df93f546c295a438f7e41dfe801c21c67"
     },
     {
       "path": "code/controllers/subsystem/rogue/cooking_subsystem.dm",
-      "sha256": "f42304fc4532704433833fb1a13f9c21ca596cb5534059b8c661ab0a574a6d8a"
+      "sha256": "9bde1514957d3fe919135e54b0f75463b8f89214198edcd11fe48ad04ee01105"
     },
     {
       "path": "code/controllers/subsystem/rogue/heart_tech_subsystem.dm",
@@ -1005,7 +1009,7 @@
     },
     {
       "path": "code/datums/components/storage/storage_types.dm",
-      "sha256": "a67c401eb7cfadaeb51b73bf46ad602f8706c8f25c6ff5f76bfbb06b1ac60597"
+      "sha256": "6ac4fafc5cc61d48be0ad22e1a16725a199377ecd53c5d3301b1bb9e7e11ce8c"
     },
     {
       "path": "code/datums/skill_holder.dm",
@@ -1401,7 +1405,7 @@
     },
     {
       "path": "code/game/objects/effects/spawners/roguemapgen.dm",
-      "sha256": "2ae4e0da63cf26012503e265682207bc2b443736dbef3829a80bc2a37187fcc6"
+      "sha256": "afcccdc5724448a134db8b3e39246c25ff9e47e1d20819c0c74b226ba269658a"
     },
     {
       "path": "code/game/objects/effects/spawners/structure.dm",
@@ -1497,7 +1501,7 @@
     },
     {
       "path": "code/game/objects/items/candle.dm",
-      "sha256": "8e1e4226249d26025a07ea5fcd2e72f39e012cfc1bd23215a786b486af19ecc1"
+      "sha256": "ebd566efe81f19c4f35e34641caa0fd40a10d257c95db84658ceb5d55f961470"
     },
     {
       "path": "code/game/objects/items/cigs_lighters.dm",
@@ -1605,7 +1609,7 @@
     },
     {
       "path": "code/game/objects/items/rogueitems/bouquet.dm",
-      "sha256": "32e6e8c6d106a78ce17df17a9fef488ded732354256a84d805fb82543b657ec1"
+      "sha256": "67fdc3073988c9ffb0d3ba7484b96ac68fbed5872e6c110f8f12c8dd9e6c6cc0"
     },
     {
       "path": "code/game/objects/items/rogueitems/broom.dm",
@@ -1617,11 +1621,11 @@
     },
     {
       "path": "code/game/objects/items/rogueitems/ceramics.dm",
-      "sha256": "a0c83620ca03ead8869fd437a785c5b371c3c45b5b67430923bdb960145fab7c"
+      "sha256": "a1f717788619eb7b6483d27b7e04cd05fcd0d0781c7dfecdcac2ec43b0c00ba6"
     },
     {
       "path": "code/game/objects/items/rogueitems/coins.dm",
-      "sha256": "e4816afc092d96a53c0f58b67a5fb1a2903ad144e61873a5ae22e44b10790101"
+      "sha256": "a0bfe359fa0dcdbf6e39c4e79ab28bfb2788a00ad5efa02e8dbbfeb59695267b"
     },
     {
       "path": "code/game/objects/items/rogueitems/construction.dm",
@@ -1661,7 +1665,7 @@
     },
     {
       "path": "code/game/objects/items/rogueitems/inquisitionrelics.dm",
-      "sha256": "4e76b5e41a613be9b3668b6ac642601b5dce4b771de6b991844560b4b28ff461"
+      "sha256": "85c64f45b9aa76a505610746abf46a4f13f38fa983cf9f50a467b2fea866783a"
     },
     {
       "path": "code/game/objects/items/rogueitems/instruments.dm",
@@ -1717,7 +1721,7 @@
     },
     {
       "path": "code/game/objects/items/rogueitems/natural/clothfibersthorn.dm",
-      "sha256": "7d4ce953473fdfb45fdd95578b44afdaec817b431db07083050a8d053caf14c7"
+      "sha256": "5b5f61c4fadf01ddd192fddfa1db4cc5821d721930c15f33cc31bd1aae2011e7"
     },
     {
       "path": "code/game/objects/items/rogueitems/natural/dirtclod.dm",
@@ -1761,7 +1765,7 @@
     },
     {
       "path": "code/game/objects/items/rogueitems/painting.dm",
-      "sha256": "c7ef42539b6f7ecd62c32349981a968006c2819f682bf59180d5a8c494933496"
+      "sha256": "c5a94660d1a69a68f2938ee18d3e4bc60911f9910ec95a5cd569a73b1bd9a673"
     },
     {
       "path": "code/game/objects/items/rogueitems/parasols.dm",
@@ -1770,6 +1774,10 @@
     {
       "path": "code/game/objects/items/rogueitems/perfume.dm",
       "sha256": "85a4a3b8df6e67a29f2dcdfb9483a147544b4f4c7b6c9a5bb271db0e245c89c8"
+    },
+    {
+      "path": "code/game/objects/items/rogueitems/pillow.dm",
+      "sha256": "a320fd381f5af7c661b82e26c120edf33c4400cfcc8e54b7b246df56e1b3ec42"
     },
     {
       "path": "code/game/objects/items/rogueitems/repair_kits.dm",
@@ -2081,7 +2089,7 @@
     },
     {
       "path": "code/game/objects/lighting/rogue_fires.dm",
-      "sha256": "87bd7017a160d73f0f7b2b5073583438d50301d9528fc587d53b758981419efe"
+      "sha256": "a3c98da915a821650f461b5bdd31adb1ba2f01935f3857f12d708d1a31672bc7"
     },
     {
       "path": "code/game/objects/minecart_system/minecart.dm",
@@ -2121,7 +2129,7 @@
     },
     {
       "path": "code/game/objects/structures/bearpelt.dm",
-      "sha256": "6eb6e3d7baa2764177435788a3bb84fbc79122717d9290369e80fc3e29edacf1"
+      "sha256": "46ae07dd8ad792a77ef290a0049bedd7e4ba4aab34917afb186f8de16f44a432"
     },
     {
       "path": "code/game/objects/structures/beds_chairs/bed.dm",
@@ -2133,7 +2141,7 @@
     },
     {
       "path": "code/game/objects/structures/beds_chairs/roguechair.dm",
-      "sha256": "d5f45dcd0b290c68d6685c695c8dab79db166a460f6da3ddeedb36545e0c806f"
+      "sha256": "0fe9c069b43ed592e72dc32e7b7ae2050379dbe88787928c545d534f6f6148b5"
     },
     {
       "path": "code/game/objects/structures/beds_chairs/silk_bed.dm",
@@ -2149,7 +2157,7 @@
     },
     {
       "path": "code/game/objects/structures/crates_lockers/crates_preloaded.dm",
-      "sha256": "52985fb7e837a955a49a083e8399107c3b6c9964327853e967769aa8507558dc"
+      "sha256": "52fa39f5cd804c59480d3844bb9eb87a05c0a98f8fe3d31aa0e7322b605eed80"
     },
     {
       "path": "code/game/objects/structures/crates_lockers/cratestrapped.dm",
@@ -2157,11 +2165,11 @@
     },
     {
       "path": "code/game/objects/structures/crates_lockers/roguetown.dm",
-      "sha256": "28a711ee5c3e4a25f883318f11f91a3d91b1a2146a18fc47084f0b08e7a42330"
+      "sha256": "8eafd792ab0fa016c2a943a185250dd008d61bc29330f6fce544ae0b1bd92c8d"
     },
     {
       "path": "code/game/objects/structures/curtain.dm",
-      "sha256": "00210c1eb7bc72d6d18aca27f1815de9eb15e8e525be5d98683cc6f1b6dc0fae"
+      "sha256": "6903d1936b49914fdb887d4bfcea7e423e7cc5c3d278e8eb1ed5db4564ed7bd4"
     },
     {
       "path": "code/game/objects/structures/decorations/stone_path.dm",
@@ -2201,7 +2209,7 @@
     },
     {
       "path": "code/game/objects/structures/fluff.dm",
-      "sha256": "0ab4c9533fcb5fcf4fddddd3afe20194181595976e710eef044c6fbb0d0f090e"
+      "sha256": "f76aa6977f55b14e567ae1887fe5bee6bd7ef1c5f3bb4cfa75ad5ad1aaa4e906"
     },
     {
       "path": "code/game/objects/structures/guillotine.dm",
@@ -2265,7 +2273,7 @@
     },
     {
       "path": "code/game/objects/structures/roguetent.dm",
-      "sha256": "1edd98cfd7aa04e21cf09a6964b57189ca5dcf4c97c9f6d50f460c77bc840bc1"
+      "sha256": "c3e1d6e80a6eb62cb076de0cc7ac7391676980e5462f4c91329d827bb487a86b"
     },
     {
       "path": "code/game/objects/structures/roguetown/bell.dm",
@@ -2345,7 +2353,7 @@
     },
     {
       "path": "code/game/objects/structures/roguetown/sanctified_tree.dm",
-      "sha256": "379530f61d2b4ce8a003ac4b68191d969f837b7c0eea7eeaac0f3ef4f9a3b3aa"
+      "sha256": "b23b2c263aa61364f0b5fa90e1d146ae65fad759dcb7eb9034366fd6424651e9"
     },
     {
       "path": "code/game/objects/structures/roguetown/talkstatue.dm",
@@ -2401,7 +2409,7 @@
     },
     {
       "path": "code/game/objects/structures/tables_racks.dm",
-      "sha256": "44917e34aef14634a508d50212ba48f13e8c587bc74510daea9d4fcca6e66f67"
+      "sha256": "9c41d50457b7b2a5bea0606359116aff5f25bbac8c9a317cf5b76f18e62895e0"
     },
     {
       "path": "code/game/objects/structures/target_stake.dm",
@@ -2421,7 +2429,7 @@
     },
     {
       "path": "code/game/objects/structures/walldeco.dm",
-      "sha256": "79e968777a82b30bb3a11b8e0967616f845bf56096b73a9c9cd6410edeea55cc"
+      "sha256": "34bb04666887261c1fbad67cb1c183a3dd54c067507dab10ddede2a69b512ba8"
     },
     {
       "path": "code/game/objects/structures/well.dm",
@@ -2493,7 +2501,7 @@
     },
     {
       "path": "code/game/turfs/closed/wall/roguewalls.dm",
-      "sha256": "bb4a8acd9dd7779bd9957142589e07b072bb8e0d73a3348916255d6c574d5dd5"
+      "sha256": "4f7be8679875d799d12f6e041b159ac7d68c7231e53816d31812e412de6a4d76"
     },
     {
       "path": "code/game/turfs/closed/walls.dm",
@@ -2513,7 +2521,7 @@
     },
     {
       "path": "code/game/turfs/open/floor/roguefloor.dm",
-      "sha256": "c7ec98de8107b5ba2039f5ac9302ce0609c4f1230ca7ac5f32aa1e6c6358c627"
+      "sha256": "7960328daa3051ad74313a66575323eca6c070bdedd6c587fe42b873e19fb20b"
     },
     {
       "path": "code/game/turfs/open/lava.dm",
@@ -2769,7 +2777,7 @@
     },
     {
       "path": "code/modules/cargo/packsrogue/merchant/seeds.dm",
-      "sha256": "e55d2255ab9217edcd7e7b6f3b6e91bc28c8e3d2975846c7968be6ab136f934f"
+      "sha256": "8338032c49a48ab5f273b2d9b01f3f2ab2e2fb1906d7067e1d3806ae6984a8d5"
     },
     {
       "path": "code/modules/cargo/packsrogue/merchant/substances.dm",
@@ -2809,11 +2817,11 @@
     },
     {
       "path": "code/modules/clothing/adjustable_component.dm",
-      "sha256": "1f8cd803722481c2f7634f6f62e2285c19975beccf494e71b871f67e1e7a7760"
+      "sha256": "dcfbf76c552d3b066f42c37356ad28c37e9eedb60674e987e9aee62f719378bc"
     },
     {
       "path": "code/modules/clothing/clothing.dm",
-      "sha256": "4bae10e3743cde6626b0daebf48422d73d1b6348f7019318c0e5b0cd983c0e81"
+      "sha256": "4e38b3458bde5b85e1a7132d454d1a63f0d16d0f0b52f029bb56a7ee7b16fc6b"
     },
     {
       "path": "code/modules/clothing/glasses/_glasses.dm",
@@ -2853,7 +2861,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/armor/baotha.dm",
-      "sha256": "a88ce664a979bd8a6259a08d4364f559f867d1c9df24e218f6c75ff6e8388377"
+      "sha256": "9546ea9e1aed9e633f5170bc6de35603327bac4e0fb39c637c0eec575d1f59cb"
     },
     {
       "path": "code/modules/clothing/rogueclothes/armor/blacksteel.dm",
@@ -2869,11 +2877,11 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/armor/gambeson.dm",
-      "sha256": "8a5b38e49831fb75cca2455646e291ddac8a8ba875c7a59c2c3b3a91496a8956"
+      "sha256": "054dc902682d41ad7a73f5868f68ba85f210fc4ffe041562dba2e4cf934b4b96"
     },
     {
       "path": "code/modules/clothing/rogueclothes/armor/hammerhold.dm",
-      "sha256": "e4d217c9c5dcb0285a2192ded6ba367ad326688ad61a7dc8b04ac0ccabf8831d"
+      "sha256": "5101ba19d3334a5b177522f4a27c075e26a6deb2ea92fdf3d2415623b23ee4e7"
     },
     {
       "path": "code/modules/clothing/rogueclothes/armor/leather.dm",
@@ -2889,7 +2897,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/armor/plate.dm",
-      "sha256": "7868b5d0851670455df8d1968adc5711b21b8dd7096d613ff2ce7f5710eb1d9f"
+      "sha256": "0d1db77122d1183d42ed6c867037b988743d194a0b8a12f84f11116b876f520f"
     },
     {
       "path": "code/modules/clothing/rogueclothes/armor/regenerating.dm",
@@ -2901,7 +2909,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/cloaks.dm",
-      "sha256": "910007a1715203f94a33a887a0d2a8b60f451bcb682c4ecb39595fb1d1cf0a75"
+      "sha256": "3a5a8b5855d4d7b5347551f94c3be2ed9a68cfd08575a28e7445548cff1a5a80"
     },
     {
       "path": "code/modules/clothing/rogueclothes/dummy_items.dm",
@@ -2945,11 +2953,11 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/_head.dm",
-      "sha256": "59eca47f0d4d72c40c4367c93aaa1c0b7932c47d12d00d5cae5ff342b0fc041d"
+      "sha256": "ca0c9c94092c5b2c1fcff57067b18f96217888d7e01115063beda4faaffd0d76"
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/adjusthoods.dm",
-      "sha256": "0f70926642dd844ffd58453d66f0ea649c83d05d912fbfe50006749643e09f8a"
+      "sha256": "eb23b9806a79b3eea27443ca256883c2afd5a48bf06eea67d10c1bea195b4d19"
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/crowns.dm",
@@ -2957,23 +2965,23 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/hats.dm",
-      "sha256": "2075c52a153ec2c3f5e3f89c50c73645497e3c353cbea96cd36c45372263adb2"
+      "sha256": "a342ab75d8951f4b5a521a55ec1a0581c85a97d782421ffa3ab370f865acb9ec"
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/helmet/blacksteel.dm",
-      "sha256": "44d54821f7bf1304aa4d79482a14aa5112bf6eeb0b5939d44ca7918aa2aedc85"
+      "sha256": "4fc08a220c0c4bacf6c2a3a660f3586e5de8364d2b3f86482a5c36c65dd9b18c"
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm",
-      "sha256": "72a79d4d397c1387914db73415685cecd1a7b01b99ee13cf6cdfdf0aa39c23df"
+      "sha256": "be30b7ee90eb0c9c0deda2c27149ad38e5f83f392445a1266ab05ac2064a6410"
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/helmet/light_helmet.dm",
-      "sha256": "234817c2f5906b1ec3356865d082d5c30c200d58996ac42d201546c58655dd73"
+      "sha256": "dae374f7047632ece97aa59eec850db966175719e940de6f743915e839c1d2a9"
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/helmet/medium_helmet.dm",
-      "sha256": "d7f3fba11dd69edf33e806524a14235a6992cc3c645dd32e3782e8090f9a2ab4"
+      "sha256": "7d3dcaa397ed4900ff318e2c1ab8264aa9af6e56dbbdd975be1a728c7c086e7f"
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/helmet/special.dm",
@@ -2985,11 +2993,11 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/otherhoods.dm",
-      "sha256": "40c1db7afa77d531ffa32392a3d947b16df2a2e2b5c8465ca96bf95db124ed44"
+      "sha256": "42ec5a3df891b6b5b2a92af8c0949ba50a887c63051fed45f1b273b7596b3218"
     },
     {
       "path": "code/modules/clothing/rogueclothes/mask.dm",
-      "sha256": "f699fa115e5d352c266da5ff97c798fd98324497ad160bed73e176ad06abee17"
+      "sha256": "5afaa525773b5f7c09c6bf652451f91c2df8427491a97e62db73d2167bba0034"
     },
     {
       "path": "code/modules/clothing/rogueclothes/mouth.dm",
@@ -2997,7 +3005,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/neck.dm",
-      "sha256": "2c6ec7e07c73816c5dd7c4a258201bc441fb2e9b862221eb42611ebba80bbde5"
+      "sha256": "7ba32100d7c9e2fedf5cc4f8d6c13605ea5ec82adbdd9c4212e1993c4be56d6e"
     },
     {
       "path": "code/modules/clothing/rogueclothes/npc/goblin.dm",
@@ -3005,7 +3013,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/pants/_pants.dm",
-      "sha256": "a4901a4908353e43df9ea2bfca6216b9ceccdec4b22a0ea4a26a948059666d77"
+      "sha256": "ad7bd566f600d540d286f279421faed7be84e8e9b9ed09fea464dc9b2331f104"
     },
     {
       "path": "code/modules/clothing/rogueclothes/pants/blacksteel.dm",
@@ -3017,19 +3025,19 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/pants/cloth.dm",
-      "sha256": "ed72ec89959b9e8f2cbb3038c1a753168f67c04fe8df4159107b2d358e366767"
+      "sha256": "4798a110cea79a237709d317e70b10ceea4cb7aaec7925b1a66df75f9dfda3db"
     },
     {
       "path": "code/modules/clothing/rogueclothes/pants/heavy_leather.dm",
-      "sha256": "13b12849da4dadfa59ade5f7b6279b32f45ac9acb8bf21b4a7673af7c26e27bc"
+      "sha256": "3be0bd88c0f86630d26357c6e5cf756cf18d2d5be9c2409ada7f3302202c1c4f"
     },
     {
       "path": "code/modules/clothing/rogueclothes/pants/leather.dm",
-      "sha256": "2a9dde954f5962dae0754a43c1c79350fe7d9f13faac1cbf59a510ea8d797e6b"
+      "sha256": "37da10400eca3d4189d306e44cf7c6a2c304f323e34d3135b4c93c9e4a73352f"
     },
     {
       "path": "code/modules/clothing/rogueclothes/pants/plate.dm",
-      "sha256": "243c74ba0e36c2ef534b7bda958de033b22cf69c8b3f8848bfde1e921782d7ca"
+      "sha256": "987d0ce76b7e2a82239a529c37bcba233c9b121f37e6db1f06d47b07f2b73ce1"
     },
     {
       "path": "code/modules/clothing/rogueclothes/pants/skirt.dm",
@@ -3049,7 +3057,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/storage/pouch.dm",
-      "sha256": "10eede2388ddf3e14cfffa340e7f9e993167c57bbcd3b78da27d590ae4b3af97"
+      "sha256": "7e4fc8f4dd01edb1f4b115641266d8a8b8621a4bbd6049d9af3502429ff08d05"
     },
     {
       "path": "code/modules/clothing/rogueclothes/storage/storage.dm",
@@ -3073,7 +3081,7 @@
     },
     {
       "path": "code/modules/clothing/suits/toggles.dm",
-      "sha256": "dbd38c9e83897ca86a740f03fdebfc476cb34d593b801190b77041b4f4040db4"
+      "sha256": "010caff684755891e752ba8a5a97aace0224b5f22094100a3e3a65a3966a8247"
     },
     {
       "path": "code/modules/clothing/under/_under.dm",
@@ -3129,11 +3137,11 @@
     },
     {
       "path": "code/modules/farming/produce.dm",
-      "sha256": "3846f9ec35a8a22931611627f0c2c5ea0ecadc84edd3e7464838f86883e05852"
+      "sha256": "9c6586b5ed7114e750a19ca6ec91a12d0fe6d302193c9119ffa6ef6ac25f1ffa"
     },
     {
       "path": "code/modules/farming/seeds.dm",
-      "sha256": "27de4c2d9a4a2859df8141604890bda7e94a4c45a2e37e894d7844e932b63914"
+      "sha256": "99063efae0c0ce9a6ee0d24cbfd68df6ca1fce95adceae7f09deb78081a29705"
     },
     {
       "path": "code/modules/farming/shellplant.dm",
@@ -3165,7 +3173,7 @@
     },
     {
       "path": "code/modules/food_and_drinks/food/snacks.dm",
-      "sha256": "13e224c36451fc3d43e94edf250776a123e9c9d041a67323ec81a19c6aeb68a8"
+      "sha256": "6f7a09d6003860ac10caf4891f86838e6617f4ace9f33b2a830e51a6c60f2874"
     },
     {
       "path": "code/modules/food_and_drinks/recipes/food_mixtures.dm",
@@ -3365,7 +3373,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/zybantu.dm",
-      "sha256": "771a78f823818f706c5357b09e6989a3352f450e15f17b5941371eec34c2a277"
+      "sha256": "9a2e76138c9b128b03bf005475b4f3491aa93b9d33c8686815ef3b252881879a"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/mage.dm",
@@ -3765,7 +3773,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/church/martyr/martyr_items.dm",
-      "sha256": "18a65941e1e9022c1cda14243f4a4f87341122eda67410b0d3f5db2276972fe4"
+      "sha256": "2e47bcadd4882a8d1e06aebacc3660b001f2640dcc68c6528bcebc8048d9838a"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/church/martyr/martyr_summon.dm",
@@ -3777,7 +3785,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/church/priest.dm",
-      "sha256": "936a455cc61116da3fa87115c81a045e0c1522fd8cc83c722267847b2780cea5"
+      "sha256": "02714a514f1ecf34e0760be899bc57aa7439d351155ae6bf98a39119644ac7fb"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/church/templar.dm",
@@ -4001,11 +4009,11 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/bailiff.dm",
-      "sha256": "7c753c94839998a24fa33bf5a7d49ce48350ac74f277264eab31cc170c968103"
+      "sha256": "705575fb2d59c703f06018be6bf59b1746956778b6d5b892362a74317e210633"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/baron.dm",
-      "sha256": "e0b6f0f05fecc9d53297eae68e606a543a3ac11882a86cd7668f0788e0c4caed"
+      "sha256": "6094c5041655eb385b4de5d68eefebaa5a02b3330156aa58edb40bf4098d106f"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/captain.dm",
@@ -4017,7 +4025,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/consort.dm",
-      "sha256": "9dfbfd7a4c833fb37ed78bcad4531b99b473291bd8dd0a54ee110841de89061a"
+      "sha256": "067fbf65133152dac45482a3c53bc2fc7e1ce1cc053534fed42e4979da112304"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/hand.dm",
@@ -4025,7 +4033,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/lord.dm",
-      "sha256": "88d7cfbebb1250befe0824a5f6b2bf461ecf283916b1ba31f22d2ce52c56dde6"
+      "sha256": "2f38c79bb292b1029f8dc4591c2adb18c961a8b88f9539463c7d6d2575cb0fb9"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/prince.dm",
@@ -4241,7 +4249,7 @@
     },
     {
       "path": "code/modules/mob/living/carbon/human/human_defense.dm",
-      "sha256": "c0bcaad59c533073a51c70b3efd965c10b04562a172f502326fcd17dfaf6d998"
+      "sha256": "9e7e2caf62fd1ed93a2d13a81fa13a320aa371ff3e4b0a3d97c75072bd017add"
     },
     {
       "path": "code/modules/mob/living/carbon/human/species_types/roguetown/construct/_construct.dm",
@@ -4285,7 +4293,7 @@
     },
     {
       "path": "code/modules/mob/living/simple_animal/rogue/creacher/boar.dm",
-      "sha256": "46b8cc171634629d68a45e932c739f9652a226834f78b0103f5cd6add371c7e3"
+      "sha256": "b348af2c3a73fc1999f9e20157c9dc7b90c5866dd420d25700da0cd0f68cc589"
     },
     {
       "path": "code/modules/mob/living/simple_animal/rogue/creacher/bobcat.dm",
@@ -4401,7 +4409,7 @@
     },
     {
       "path": "code/modules/mob/living/simple_animal/rogue/farm/hog.dm",
-      "sha256": "7651517e5e9d623696bce39915c709233bf6f27ce501b3d7b89a9736896e65c7"
+      "sha256": "c8d64dfec8256cb698c194fad0a91e9fafb3d0910b8cdaf3a178cee87f6e7f35"
     },
     {
       "path": "code/modules/mob/living/simple_animal/rogue/game/antlion.dm",
@@ -4657,7 +4665,7 @@
     },
     {
       "path": "code/modules/roguetown/roguecrafting/alchemy/alch_grind_recipes.dm",
-      "sha256": "5bb098ee2d5b1d8aa01408784290e1142f5a3c82bbb1c268724921f0f078d59d"
+      "sha256": "6c9f20ac3f8c3f1695571151c3099ade2de8a5cd6ab1367cb9e6424bf3998d90"
     },
     {
       "path": "code/modules/roguetown/roguecrafting/alchemy/alch_items.dm",
@@ -4669,11 +4677,11 @@
     },
     {
       "path": "code/modules/roguetown/roguecrafting/alchemy/ingredients.dm",
-      "sha256": "1127732c736b6e62343067e68fd65d6c0445d10fa98fbafc0c5660c7be3abe97"
+      "sha256": "274be90c73fdf58b0c0f4e0f6a0902e121700dc63afadd6d8bc768131b03e591"
     },
     {
       "path": "code/modules/roguetown/roguecrafting/alchemy/mortarpestle.dm",
-      "sha256": "ed08f15b75132238a9b49217033681e0897ab9316889dafa0301a6750b753bf3"
+      "sha256": "a978fc1b1e515e0ccef9716d8366f27683178abc30a2e4a919d090db7b43f128"
     },
     {
       "path": "code/modules/roguetown/roguecrafting/alchemy/potionbuffs.dm",
@@ -4697,7 +4705,7 @@
     },
     {
       "path": "code/modules/roguetown/roguecrafting/crafting/clothes.dm",
-      "sha256": "4ec3ad07d9bbbaff9e047b51f649e94524e87b9d925c03216e11c7e6f843fd68"
+      "sha256": "d5ca3625fe0683694ebf1fb8cdb56ec48f9a0c6308cecb3395ff9eb4206c0c7a"
     },
     {
       "path": "code/modules/roguetown/roguecrafting/crafting/gemcarving.dm",
@@ -4761,15 +4769,15 @@
     },
     {
       "path": "code/modules/roguetown/roguecrafting/sewing.dm",
-      "sha256": "180ecb8cd343adae6082fb501fd68aac0b7050e41ed9005184dc43c510a85f91"
+      "sha256": "38c3e9ba8bde1a03a23ac0ac78e7b1a4eb257e3da7029b7b667daa07ed57d737"
     },
     {
       "path": "code/modules/roguetown/roguecrafting/statues.dm",
-      "sha256": "cee64eb3f46045499183055f1962c5378502598a9a2e21a6e5be5515172dc48b"
+      "sha256": "fdea29f1e6e2c0b5756f1e1d1b3a864292a549f0ec7bd3a5e102b540186f3426"
     },
     {
       "path": "code/modules/roguetown/roguecrafting/structure.dm",
-      "sha256": "01add872d5b1af5dbd71648372973f16dd75df5b757d4e20e93aa1e19ebb3553"
+      "sha256": "da8fce867707d69d7a17aee3961358edbfb1ea3de270502004070082d79cdd4d"
     },
     {
       "path": "code/modules/roguetown/roguecrafting/tallow.dm",
@@ -4777,7 +4785,7 @@
     },
     {
       "path": "code/modules/roguetown/roguecrafting/turfs.dm",
-      "sha256": "e072674d1b31c92357c0820e9032b116a17c8c7ee5512f8769346909d2342f24"
+      "sha256": "aab0551326a6386a146df7b0797ad1096c2b4f9779f12790344ee69fc1ca66d6"
     },
     {
       "path": "code/modules/roguetown/roguecrafting/weaving.dm",
@@ -4789,11 +4797,11 @@
     },
     {
       "path": "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm",
-      "sha256": "b7497c34cba53efeb033cd44f642adc1d69a9c92f5cd8c87072d72ac7f15cbc5"
+      "sha256": "f87c44ec90332b687ff5de9fe40339be47dc3fb8eba020435778021dfcd5c366"
     },
     {
       "path": "code/modules/roguetown/roguejobs/alchemist/herb_seeds.dm",
-      "sha256": "8299db4b0919623846b925dfe1f4647bdba4c4e38cc3d11edddf89a0995155c5"
+      "sha256": "01a4b57e6608b03ed0bf0688479bc5dde6cfbd9439b8d189835f6229becbbaa8"
     },
     {
       "path": "code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm",
@@ -4893,7 +4901,7 @@
     },
     {
       "path": "code/modules/roguetown/roguejobs/cook/tools/grinding.dm",
-      "sha256": "6e070b6e120787468182970313a2628f811e470b98887ef26c9d5bceff649836"
+      "sha256": "36c1886c58df3ea06a9b2beeeb41a7fc9610cfe0674e7415e0cdb302c226f37c"
     },
     {
       "path": "code/modules/roguetown/roguejobs/cook/tools/oven.dm",
@@ -5009,7 +5017,7 @@
     },
     {
       "path": "code/modules/roguetown/roguemachine/ATM.dm",
-      "sha256": "f925ed809326fc8f9123a28e3730ad34bf7beae529add1a8e9a7999f13587e9e"
+      "sha256": "420aed556844804d7b7f1c4283d1411e34ac1733ea0b65caa52aabb97d0cb946"
     },
     {
       "path": "code/modules/roguetown/roguemachine/_roguemachine.dm",
@@ -5549,11 +5557,11 @@
     },
     {
       "path": "code/modules/roguetown/roguemachine/throne.dm",
-      "sha256": "f233f29add66d7c1e4794947616fb9d8a164c14fba9cad3b79fa1b8bfce7d393"
+      "sha256": "34a671c52290039240df7bf3fe1fddd2b150e6d87087e8470ba53a9b4005f366"
     },
     {
       "path": "code/modules/roguetown/roguemachine/titan.dm",
-      "sha256": "69371b229f0724899537d9c115a0401ae3fc82f0e543aab593a65930b0f4e89d"
+      "sha256": "f523f07eca1ef19d426168ec62ccfb644190a997597e0916e4bc4233797981fd"
     },
     {
       "path": "code/modules/roguetown/roguemachine/treasureseeker.dm",
@@ -5653,7 +5661,7 @@
     },
     {
       "path": "code/modules/roguetown/roguestock/stockpile_fruit.dm",
-      "sha256": "54d1ef3d5989b066e747f7a53374d83539affef2da30801e40f2af3786defcd8"
+      "sha256": "cce25bf6228582b9fa83edb0a7824cd5bb77e067f04532ab2d9fa0c3580049b0"
     },
     {
       "path": "code/modules/roguetown/roguestock/stockpile_intermediary.dm",
@@ -5669,7 +5677,7 @@
     },
     {
       "path": "code/modules/roguetown/roguestock/stockpile_vegetable.dm",
-      "sha256": "c653e481b7df191094688338e098f9cdb0a6b81b462e9eb0000981dc1626e1e2"
+      "sha256": "00e74a9148652f92eab1d5e626758c7db7174ba7fdebf3abe3d7c5a0e997acea"
     },
     {
       "path": "code/modules/roguetown/roguestock/trade_goods/_trade_goods.dm",
@@ -5713,15 +5721,15 @@
     },
     {
       "path": "code/modules/roguetown/roguestock/trade_goods/food_fruit.dm",
-      "sha256": "3140a9421b4ad1daec4f241bbf6b190c430af83fa85b5c906475a407069ea574"
+      "sha256": "2c06e269c820571bcfba37375af9dea8ed4c975868f7691d78a54e36bc77fcdd"
     },
     {
       "path": "code/modules/roguetown/roguestock/trade_goods/food_grain.dm",
-      "sha256": "66a14bf54fa415ac85bc1b3cabaa917c5a1da727e727477e835b58b0245f4492"
+      "sha256": "f404e48abb055684ec8f71a32cf7d7ff2bec9103ba97765554e6beb05802a230"
     },
     {
       "path": "code/modules/roguetown/roguestock/trade_goods/food_vegetable.dm",
-      "sha256": "c64bf6b037f5fabe6b04ced92c24592a0a6570e16cc7e73092ba08931ff1d1d4"
+      "sha256": "5528251ebd99802433da2e6a16768943bcf67ef5f171cf65d113cc2a66fd0cab"
     },
     {
       "path": "code/modules/roguetown/roguestock/trade_goods/gems.dm",
@@ -5929,11 +5937,11 @@
     },
     {
       "path": "code/modules/spells/spell.dm",
-      "sha256": "fe67e5f2d6aee60ffedd5a0387cf573aa6a9aa2e789d40e5fc8d81041847eb4a"
+      "sha256": "f4e8972f1f42a4c40a21ed90f8b8ada4a34b28a504a69f6afa254181a0182cd9"
     },
     {
       "path": "code/modules/spells/spell_cooldown.dm",
-      "sha256": "8a0bce68f94bf7c180c5963b746d837d894f90f6627659ea0b602e085eea440f"
+      "sha256": "e6f2e9ab163a3cccf72feb0d8cd4dfe38ef4a6d957698d583c734db356cfb404"
     },
     {
       "path": "code/modules/spells/spell_cooldown_projectile.dm",
@@ -6289,7 +6297,7 @@
     },
     {
       "path": "code/modules/spells/spell_types/wizard/aspect_picker.dm",
-      "sha256": "7bba1ae897d651cb8f4b7a3a47b01d29f150d72aeb837a7a0c91b4a4752d24f8"
+      "sha256": "5546d799a2b0cb3740c69c673ea34f47d3e12511cba73b6f43f99b8fc4015073"
     },
     {
       "path": "code/modules/spells/spell_types/wizard/aspect_viewer.dm",
@@ -6425,7 +6433,7 @@
     },
     {
       "path": "code/modules/spells/spell_types/wizard/conjure/conjure_spectacles.dm",
-      "sha256": "e26719b52dedb1b5f69a2b194c863577c325d821d20df8bd728657275391b7c2"
+      "sha256": "57392a8facde11636cbeb9c1024ac1f5214d71cd5aa07a3d9715942133f68c55"
     },
     {
       "path": "code/modules/spells/spell_types/wizard/conjure/forcewall.dm",
@@ -6633,7 +6641,7 @@
     },
     {
       "path": "code/modules/spells/spell_types/wizard/magic_aspect.dm",
-      "sha256": "b0c90d96d24498bb386b8a5b4a612f059cb5d0d819ec2643343fa167625c8921"
+      "sha256": "9f1f756158720d0e9c0576043c4c2cbcb34f7c3b77ae686d0757dbf576157cc4"
     },
     {
       "path": "code/modules/spells/spell_types/wizard/major_aspects.dm",
@@ -6641,7 +6649,7 @@
     },
     {
       "path": "code/modules/spells/spell_types/wizard/minor_aspects.dm",
-      "sha256": "de1c1d19fb5008e9f2724152158f6dc87b624b5d01e597df75da584c9950965f"
+      "sha256": "b5735cb2bbcdbab19408f9a68443e267921b2f18033738ad4d40d21354cf9eec"
     },
     {
       "path": "code/modules/spells/spell_types/wizard/misc/aetherknife.dm",
@@ -7349,7 +7357,7 @@
     },
     {
       "path": "html/changelogs/archive/2026-12.yml",
-      "sha256": "3dce5b218182c7fcc8a3578e1780b4344fcbbcbf2bced7f059b8d69f7af73b45"
+      "sha256": "3145b91b880d2cbaf394e31eef8dfc7cd318f68422ed2c14b70bde8f601db07e"
     },
     {
       "path": "html/changelogs/example.yml",
@@ -7365,11 +7373,11 @@
     },
     {
       "path": "modular/Neu_Farming/code/eggs.dm",
-      "sha256": "8d312ec3e3a8952651a72949ba729b1532289e00fc1fdc5428594afe8c3b95fd"
+      "sha256": "70d563aef6f0775386239a0578b74f5f635c9c3b0eb31e59d42664113a0d0c62"
     },
     {
       "path": "modular/Neu_Food/code/NeuFood.dm",
-      "sha256": "5f508de6cfe11a07cde005765ed23605f5a1649c8abb7aade0c107a77e21f079"
+      "sha256": "765c33cdf4dae3eb06b6baef6469d512efe4d20f5dd0359ca646ddb2144105a4"
     },
     {
       "path": "modular/Neu_Food/code/cooked/cooked_baked.dm",
@@ -7405,7 +7413,7 @@
     },
     {
       "path": "modular/Neu_Food/code/cooked/cooked_pastry.dm",
-      "sha256": "e37926d738943a2da029eb59a6f19b79474c1d3cc3f7f2bbbafba0c5150f73f3"
+      "sha256": "f341743be8799b01d7a1364da40c6259d870cdceda52a3d3ddaf8cee523ec717"
     },
     {
       "path": "modular/Neu_Food/code/cooked/cooked_pies.dm",
@@ -7432,6 +7440,10 @@
       "sha256": "051f524f3df965d1a52fd2ac46b2162ed7c68882cae34d2fb61af25db703cd31"
     },
     {
+      "path": "modular/Neu_Food/code/cookware/bakers_trough.dm",
+      "sha256": "bdfb8acec054ce3c8d3d4448db06282917c87d2c37ec774399badb5e839f2084"
+    },
+    {
       "path": "modular/Neu_Food/code/cookware/bowl.dm",
       "sha256": "fa6588eae0c11259cb460cf1617b58ac74dfef24f1f7c567459958b36797a4e1"
     },
@@ -7449,7 +7461,7 @@
     },
     {
       "path": "modular/Neu_Food/code/cookware/pan.dm",
-      "sha256": "53cbf1a782e1d9b9d5ce1cda0b2fe66e5dea7f94c672cfc9244c9305b2ed36d9"
+      "sha256": "7ceadc670d403f2a850fcc0bdd3054aac4b8ab3c03545a7a12d7791eb243b4b7"
     },
     {
       "path": "modular/Neu_Food/code/cookware/peppermill.dm",
@@ -7461,11 +7473,15 @@
     },
     {
       "path": "modular/Neu_Food/code/cookware/pot.dm",
-      "sha256": "6c7f2cbc860eb6873720a0eeb870f1d2476c2cb1f163aeb334e9403b3b72fedf"
+      "sha256": "6b7f4dd6ea3bf0c492ecb144ccf4fc8a96f35f62cab41f15f18fe818d5880c5f"
     },
     {
       "path": "modular/Neu_Food/code/cookware/ration.dm",
       "sha256": "c63e4402e0a30568be45bdac33c3c124d28c2308b8d1f6134e0d97af84da8d7e"
+    },
+    {
+      "path": "modular/Neu_Food/code/cookware/smoker.dm",
+      "sha256": "b975cd501f04aac3ff85440006a3c3c30851fb4d15dcd2bb0e045de0f5973b6b"
     },
     {
       "path": "modular/Neu_Food/code/cookware/spoon.dm",
@@ -7473,15 +7489,111 @@
     },
     {
       "path": "modular/Neu_Food/code/drinks/drinks_reagents.dm",
-      "sha256": "ea5fbfc23fd5979fda2d85c4e0993654e836bdf089387d1b2c3bdc63b27840b0"
+      "sha256": "dc6d0bfa56d5d40458267164743d5f88a397f41d971550c3433ea50271be9628"
     },
     {
       "path": "modular/Neu_Food/code/drinks/stew.dm",
-      "sha256": "c21efa7a0523224289f415ec2e08ec9cdfb05cfbe2e1f8f96e7e2ff1e13e25b9"
+      "sha256": "74df13af68425619c89e2e7c2fc8b86f65b776cbf271b34f928f5e912ce81c69"
     },
     {
       "path": "modular/Neu_Food/code/drinks/tea_coffee_drinks.dm",
-      "sha256": "0d0b01224eaf4cf9a34997b0a83166599389dcbee8800eea73713ed03ae50149"
+      "sha256": "104554bf515c9a4adfa1ef1bc49e61ec00a9de07d7f946678b839ab6a190d4da"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/baked.dm",
+      "sha256": "061bfa6a63b286d9c4fde4abac3d9f582b506519223aac582510bbe92ef1b53e"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/brew_effects.dm",
+      "sha256": "f59129c3b9afaf010a8a3c029ebc3dc927135d886a606fd964d5f292a53bcd11"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/brews.dm",
+      "sha256": "0b231edf880c08db0c81d6aff88108a667e212765e9cd61d1568be872a2d7dbe"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/cakes.dm",
+      "sha256": "ba5967b868a01ebdb5657176cf5d5ab899e2958ac2a2c5f78104570c67690d2a"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/corn.dm",
+      "sha256": "5d21ceb708781ff08e53a1cd723b3a1253af9a8fbbce38511ca6ff135a3a97bc"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/interactions.dm",
+      "sha256": "7677bff5844f3767faa9554a38eba00f9cda2f8a6bef69051a26eef4db6f4f21"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/maize_snacks.dm",
+      "sha256": "47b856851192c006851d0812603668ba139ba67a86564ac14a7f00f901d11add"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/meals.dm",
+      "sha256": "f404462d5383a1dcfd3d7f94591d1cf051d6a36685e76d8f503c2add69d80341"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/meats.dm",
+      "sha256": "efb86fcaaa39e9c287e2426f0f0ccc322d7bc55da70f9c7bb1dcf7768c0ddba7"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/mixed_drinks.dm",
+      "sha256": "6be6427a12d274b6716989732e43aab4997c3de4e565b09f8cee5cf8a7e68538"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/pasta_durum.dm",
+      "sha256": "eda66e23c833c1f4d1d289850f834d2ae86b89deee3e158dc245e5c592923463"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/pastry.dm",
+      "sha256": "370db930b6aacfb6af489c6d2dbc0b79a863d2dfffe22b94e39b912cb240329f"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/plants.dm",
+      "sha256": "a54fcb3748d4a5887d5f4016b36c70435bd4963a33bf8b275a6538a79ee2eb7d"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/produce_fruit_mushroom.dm",
+      "sha256": "66f3adc45601cd91d4d808b8ca1e792bcb53971afeaf102d3fe80d2df21c5a2b"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/produce_grain.dm",
+      "sha256": "eed54da0313b4c3f4b651fa498af7d078c0bbc152039327265f6176e815f77df"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/recipes_crafting.dm",
+      "sha256": "92791410f6e92eebb2c000a8e8011095f23adc2fb573470cf1c094d6f5be0864"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/recipes_food.dm",
+      "sha256": "0e1919371de9519c19d2ae23498bf78a6a404cc395302d696e3d427a9fcccba1"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/recipes_stew.dm",
+      "sha256": "c7dd306c857ba19d538ef6684ef3e6d7f3fbf9f7ef199b353cb20fb610ecabc4"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/smoked.dm",
+      "sha256": "dc0b7cad2f73f35520e80fd4f78a652c71de0ddb189db595439b34e1f314307e"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/smoking_results.dm",
+      "sha256": "307c41938413076c823a400e918b78e9b79c0c5bcfb05ed7c1453a9fb4cebf65"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/spreads.dm",
+      "sha256": "f6dffa0f75859a7cabbbb7b1abac9be2b085aea4373cb57b4db2d1ac2cbf028a"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/tarts_pies.dm",
+      "sha256": "6be1b17ac479f835bddb4e1f6703ea004d6e18ee8ce66ff8528e6dd153ad8452"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/tea_items.dm",
+      "sha256": "f9ddf249be356493a259e4dbedbc5053205765cb7d555016eab1c8f2e2e082ba"
+    },
+    {
+      "path": "modular/Neu_Food/code/expansion/tea_reagents.dm",
+      "sha256": "f276634840d912c5df2f529e6634030344036b020caf197c0176be1ea12f9fe2"
     },
     {
       "path": "modular/Neu_Food/code/others/dairy.dm",
@@ -7513,7 +7625,7 @@
     },
     {
       "path": "modular/Neu_Food/code/raw/raw_dough.dm",
-      "sha256": "6eac68931432bd5d077b5f5b24c1cdb917c25647cd0bcfbb599db6bd3569f68f"
+      "sha256": "bd93301c4b1aa470d22594f56316c7e6a0491c2b1aa88950fc59ee43c7e02e7b"
     },
     {
       "path": "modular/Neu_Food/code/raw/raw_fish.dm",
@@ -7537,7 +7649,7 @@
     },
     {
       "path": "modular/Neu_Food/code/raw/raw_pies.dm",
-      "sha256": "e61f0a820409fb5a3e2eb329ab7431c46c930b3ae5aec1a374612d50df8fa639"
+      "sha256": "d667f29f2f7dad206c82dc354c8e5fc1546b378ed71d036df109072291fa4a47"
     },
     {
       "path": "modular/Neu_Food/code/raw/raw_shellfish.dm",
@@ -7561,7 +7673,7 @@
     },
     {
       "path": "modular/Neu_Food/code/recipes/drying_recipes.dm",
-      "sha256": "2d06280e8f22f670ba75393dbe719d4d5fc903695250d1c0c34c56ea68c5e1f1"
+      "sha256": "64716ff563766fdd320b7491e252dc3bf8b13d4bd1c07b6ee29a9338063d606d"
     },
     {
       "path": "modular/Neu_Food/code/recipes/egg_recipes.dm",
@@ -7589,7 +7701,7 @@
     },
     {
       "path": "modular/Neu_Food/code/recipes/stew_recipes.dm",
-      "sha256": "ca3c914fef2a71a9a0f690740632b84745445918bc5db19469eb89c558f5a297"
+      "sha256": "763e57d2c82224f8e5b769be05dd830c03c6a53e88dc731362b80c4f16ef9365"
     },
     {
       "path": "modular/Neu_Food/code/recipes/veggies_recipes.dm",
@@ -7973,7 +8085,7 @@
     },
     {
       "path": "modular_azurepeak/code/game/objects/structures/fartravel.dm",
-      "sha256": "6d6712b982eb4cb37a3e2c6453d5e5fd180dd82f86be82c28960c40dd0d922d9"
+      "sha256": "dad4e6d6cd1f1d37eeb8d56e338f2eaefa2e4f0676493c430250a556fe0c631b"
     },
     {
       "path": "modular_azurepeak/code/game/objects/weapons/axes.dm",
@@ -8413,7 +8525,7 @@
     },
     {
       "path": "modular_rmh/code/modules/clothing/vladegeg/leo_robe.dm",
-      "sha256": "e7b1e2c945ebd0cf0d30d1f735623ee32b9114ea26942276b065aa6b709732b9"
+      "sha256": "81b808bed3dc6262e0ff8cfe685c769300c84e1b961fb69d89abd20863f98890"
     },
     {
       "path": "modular_rmh/code/modules/clothing/vladegeg/nightie.dm",
@@ -8553,7 +8665,7 @@
     },
     {
       "path": "roguetown.dme",
-      "sha256": "ba25ccbb226fc85c1ace6e51765ad6241d80debfa340f06a6681cba3a04626f8"
+      "sha256": "172fca321794e8fb6c7775c210d2e5889f44526b742ea4e6366b3ead410cbed4"
     }
   ],
   "excluded": [
@@ -8859,9 +8971,149 @@
     }
   ],
   "changes": {
-    "previousRevision": "8e775c501d3211fc7b0282a0161d1a3e5b4a81e2",
-    "added": [],
+    "previousRevision": "03c31bd2c35293070601ae32dfa655350c20adbc",
+    "added": [
+      "code/__DEFINES/usurpation.dm",
+      "code/game/objects/items/rogueitems/pillow.dm",
+      "modular/Neu_Food/code/cookware/bakers_trough.dm",
+      "modular/Neu_Food/code/cookware/smoker.dm",
+      "modular/Neu_Food/code/expansion/baked.dm",
+      "modular/Neu_Food/code/expansion/brew_effects.dm",
+      "modular/Neu_Food/code/expansion/brews.dm",
+      "modular/Neu_Food/code/expansion/cakes.dm",
+      "modular/Neu_Food/code/expansion/corn.dm",
+      "modular/Neu_Food/code/expansion/interactions.dm",
+      "modular/Neu_Food/code/expansion/maize_snacks.dm",
+      "modular/Neu_Food/code/expansion/meals.dm",
+      "modular/Neu_Food/code/expansion/meats.dm",
+      "modular/Neu_Food/code/expansion/mixed_drinks.dm",
+      "modular/Neu_Food/code/expansion/pasta_durum.dm",
+      "modular/Neu_Food/code/expansion/pastry.dm",
+      "modular/Neu_Food/code/expansion/plants.dm",
+      "modular/Neu_Food/code/expansion/produce_fruit_mushroom.dm",
+      "modular/Neu_Food/code/expansion/produce_grain.dm",
+      "modular/Neu_Food/code/expansion/recipes_crafting.dm",
+      "modular/Neu_Food/code/expansion/recipes_food.dm",
+      "modular/Neu_Food/code/expansion/recipes_stew.dm",
+      "modular/Neu_Food/code/expansion/smoked.dm",
+      "modular/Neu_Food/code/expansion/smoking_results.dm",
+      "modular/Neu_Food/code/expansion/spreads.dm",
+      "modular/Neu_Food/code/expansion/tarts_pies.dm",
+      "modular/Neu_Food/code/expansion/tea_items.dm",
+      "modular/Neu_Food/code/expansion/tea_reagents.dm"
+    ],
     "removed": [],
-    "changed": []
+    "changed": [
+      "code/__DEFINES/cooking.dm",
+      "code/__DEFINES/inventory.dm",
+      "code/__DEFINES/layers.dm",
+      "code/__DEFINES/roguetown/combat.dm",
+      "code/__DEFINES/spell_defines.dm",
+      "code/__DEFINES/trade_goods.dm",
+      "code/__HELPERS/fishing_hunting.dm",
+      "code/controllers/subsystem/rogue/cooking/cooking_recipes.dm",
+      "code/controllers/subsystem/rogue/cooking_subsystem.dm",
+      "code/datums/components/storage/storage_types.dm",
+      "code/game/objects/effects/spawners/roguemapgen.dm",
+      "code/game/objects/items/candle.dm",
+      "code/game/objects/items/rogueitems/bouquet.dm",
+      "code/game/objects/items/rogueitems/ceramics.dm",
+      "code/game/objects/items/rogueitems/coins.dm",
+      "code/game/objects/items/rogueitems/inquisitionrelics.dm",
+      "code/game/objects/items/rogueitems/natural/clothfibersthorn.dm",
+      "code/game/objects/items/rogueitems/painting.dm",
+      "code/game/objects/lighting/rogue_fires.dm",
+      "code/game/objects/structures/bearpelt.dm",
+      "code/game/objects/structures/beds_chairs/roguechair.dm",
+      "code/game/objects/structures/crates_lockers/crates_preloaded.dm",
+      "code/game/objects/structures/crates_lockers/roguetown.dm",
+      "code/game/objects/structures/curtain.dm",
+      "code/game/objects/structures/fluff.dm",
+      "code/game/objects/structures/roguetent.dm",
+      "code/game/objects/structures/roguetown/sanctified_tree.dm",
+      "code/game/objects/structures/tables_racks.dm",
+      "code/game/objects/structures/walldeco.dm",
+      "code/game/turfs/closed/wall/roguewalls.dm",
+      "code/game/turfs/open/floor/roguefloor.dm",
+      "code/modules/cargo/packsrogue/merchant/seeds.dm",
+      "code/modules/clothing/adjustable_component.dm",
+      "code/modules/clothing/clothing.dm",
+      "code/modules/clothing/rogueclothes/armor/baotha.dm",
+      "code/modules/clothing/rogueclothes/armor/gambeson.dm",
+      "code/modules/clothing/rogueclothes/armor/hammerhold.dm",
+      "code/modules/clothing/rogueclothes/armor/plate.dm",
+      "code/modules/clothing/rogueclothes/cloaks.dm",
+      "code/modules/clothing/rogueclothes/headwear/_head.dm",
+      "code/modules/clothing/rogueclothes/headwear/adjusthoods.dm",
+      "code/modules/clothing/rogueclothes/headwear/hats.dm",
+      "code/modules/clothing/rogueclothes/headwear/helmet/blacksteel.dm",
+      "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm",
+      "code/modules/clothing/rogueclothes/headwear/helmet/light_helmet.dm",
+      "code/modules/clothing/rogueclothes/headwear/helmet/medium_helmet.dm",
+      "code/modules/clothing/rogueclothes/headwear/otherhoods.dm",
+      "code/modules/clothing/rogueclothes/mask.dm",
+      "code/modules/clothing/rogueclothes/neck.dm",
+      "code/modules/clothing/rogueclothes/pants/_pants.dm",
+      "code/modules/clothing/rogueclothes/pants/cloth.dm",
+      "code/modules/clothing/rogueclothes/pants/heavy_leather.dm",
+      "code/modules/clothing/rogueclothes/pants/leather.dm",
+      "code/modules/clothing/rogueclothes/pants/plate.dm",
+      "code/modules/clothing/rogueclothes/storage/pouch.dm",
+      "code/modules/clothing/suits/toggles.dm",
+      "code/modules/farming/produce.dm",
+      "code/modules/farming/seeds.dm",
+      "code/modules/food_and_drinks/food/snacks.dm",
+      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/zybantu.dm",
+      "code/modules/jobs/job_types/roguetown/church/martyr/martyr_items.dm",
+      "code/modules/jobs/job_types/roguetown/church/priest.dm",
+      "code/modules/jobs/job_types/roguetown/nobility/bailiff.dm",
+      "code/modules/jobs/job_types/roguetown/nobility/baron.dm",
+      "code/modules/jobs/job_types/roguetown/nobility/consort.dm",
+      "code/modules/jobs/job_types/roguetown/nobility/lord.dm",
+      "code/modules/mob/living/carbon/human/human_defense.dm",
+      "code/modules/mob/living/simple_animal/rogue/creacher/boar.dm",
+      "code/modules/mob/living/simple_animal/rogue/farm/hog.dm",
+      "code/modules/roguetown/roguecrafting/alchemy/alch_grind_recipes.dm",
+      "code/modules/roguetown/roguecrafting/alchemy/ingredients.dm",
+      "code/modules/roguetown/roguecrafting/alchemy/mortarpestle.dm",
+      "code/modules/roguetown/roguecrafting/crafting/clothes.dm",
+      "code/modules/roguetown/roguecrafting/sewing.dm",
+      "code/modules/roguetown/roguecrafting/statues.dm",
+      "code/modules/roguetown/roguecrafting/structure.dm",
+      "code/modules/roguetown/roguecrafting/turfs.dm",
+      "code/modules/roguetown/roguejobs/alchemist/herb_flora.dm",
+      "code/modules/roguetown/roguejobs/alchemist/herb_seeds.dm",
+      "code/modules/roguetown/roguejobs/cook/tools/grinding.dm",
+      "code/modules/roguetown/roguemachine/ATM.dm",
+      "code/modules/roguetown/roguemachine/throne.dm",
+      "code/modules/roguetown/roguemachine/titan.dm",
+      "code/modules/roguetown/roguestock/stockpile_fruit.dm",
+      "code/modules/roguetown/roguestock/stockpile_vegetable.dm",
+      "code/modules/roguetown/roguestock/trade_goods/food_fruit.dm",
+      "code/modules/roguetown/roguestock/trade_goods/food_grain.dm",
+      "code/modules/roguetown/roguestock/trade_goods/food_vegetable.dm",
+      "code/modules/spells/spell.dm",
+      "code/modules/spells/spell_cooldown.dm",
+      "code/modules/spells/spell_types/wizard/aspect_picker.dm",
+      "code/modules/spells/spell_types/wizard/conjure/conjure_spectacles.dm",
+      "code/modules/spells/spell_types/wizard/magic_aspect.dm",
+      "code/modules/spells/spell_types/wizard/minor_aspects.dm",
+      "html/changelogs/archive/2026-12.yml",
+      "modular/Neu_Farming/code/eggs.dm",
+      "modular/Neu_Food/code/NeuFood.dm",
+      "modular/Neu_Food/code/cooked/cooked_pastry.dm",
+      "modular/Neu_Food/code/cookware/pan.dm",
+      "modular/Neu_Food/code/cookware/pot.dm",
+      "modular/Neu_Food/code/drinks/drinks_reagents.dm",
+      "modular/Neu_Food/code/drinks/stew.dm",
+      "modular/Neu_Food/code/drinks/tea_coffee_drinks.dm",
+      "modular/Neu_Food/code/raw/raw_dough.dm",
+      "modular/Neu_Food/code/raw/raw_pies.dm",
+      "modular/Neu_Food/code/recipes/drying_recipes.dm",
+      "modular/Neu_Food/code/recipes/stew_recipes.dm",
+      "modular_azurepeak/code/game/objects/structures/fartravel.dm",
+      "modular_rmh/code/modules/clothing/vladegeg/leo_robe.dm",
+      "roguetown.dme"
+    ]
   }
 }
