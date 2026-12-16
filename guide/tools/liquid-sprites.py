@@ -19,7 +19,6 @@ from PIL import Image, ImageChops
 ROOT = Path(__file__).resolve().parents[1]
 HELP = runpy.run_path(str(ROOT / 'tools/extract-sprites.py'))
 OUT = ROOT / 'assets/sprites/liquids'
-CATEGORIES = {'Potions', 'Drinks', 'Liquids', 'Soups & stews'}
 QUALITY = {'0': 0, 'DRINK_NICE': 1, 'DRINK_GOOD': 2, 'DRINK_VERYGOOD': 3, 'DRINK_FANTASTIC': 4, 'FOOD_AMAZING': 4}
 # drink quality 0-4 shown as a container: the guide's own marker, using the game's cups
 CUPS = [('wooden', 'Wooden cup'), ('iron', 'Metal cup'), (None, 'Bottle'), ('silver', 'Silver goblet'), ('golden', 'Golden goblet')]
@@ -108,7 +107,7 @@ def main():
         # the liquid itself: its own type, the reagent its text comes from, or what its brewing recipe makes
         found = [topic.get('sourceObjectType') or '', (topic.get('itemInfo') or {}).get('type') or '', brews.get((topic.get('itemProperties') or {}).get('type') or '', '')]
         kind = next((k for k in found if k in reagents), '')
-        if topic.get('category') not in CATEGORIES or not kind:
+        if not kind:  # any page that is a liquid, even one filed elsewhere (Vinaigrette under Ingredients)
             continue
         color = (reagents[kind].get('color') or '').strip()
         if re.fullmatch(r'[0-9A-Fa-f]{6}', color):  # a few liquids leave out the #
