@@ -2,11 +2,21 @@
  "pending": [
   {
    "kind": "Fixed",
-   "text": "properly spawns all the clothing options.",
-   "author": "AlucardHellsingChapel"
+   "text": "fixed stalker falx being invisible",
+   "author": "Xander3359"
   }
  ],
  "days": [
+  {
+   "date": "2026-12-17",
+   "changes": [
+    {
+     "kind": "Fixed",
+     "text": "properly spawns all the clothing options.",
+     "author": "AlucardHellsingChapel"
+    }
+   ]
+  },
   {
    "date": "2026-12-16",
    "changes": [

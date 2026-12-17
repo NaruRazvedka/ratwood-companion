@@ -1,38 +1,27 @@
 {
-  "from": "f57cb2a5675411685652ca452fe12f610271378d",
-  "to": "56e4692dc39d282f621fcf7ba8aac03f46357f2c",
+  "from": "56e4692dc39d282f621fcf7ba8aac03f46357f2c",
+  "to": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
   "changes": [
     {
-      "state": "A",
-      "path": "SQL/role_time_unquote.sql",
-      "inSnapshot": false
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
+      "inSnapshot": true
     },
     {
-      "state": "M",
-      "path": "code/modules/cargo/packsrogue/bathmatron/bath_clothes.dm",
+      "state": "D",
+      "path": "html/changelogs/AutoChangeLog-pr-3638.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3669.yml",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "code/modules/jobs/job_exp.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "A",
-      "path": "html/changelogs/AutoChangeLog-pr-3638.yml",
+      "path": "html/changelogs/archive/2026-12.yml",
       "inSnapshot": true
     }
   ],
-  "outsideSnapshot": [
-    {
-      "state": "A",
-      "path": "SQL/role_time_unquote.sql",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/modules/jobs/job_exp.dm",
-      "inSnapshot": false
-    }
-  ]
+  "outsideSnapshot": []
 }

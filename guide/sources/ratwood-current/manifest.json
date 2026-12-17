@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "56e4692dc39d282f621fcf7ba8aac03f46357f2c",
-  "reviewed": "2026-12-16",
+  "revision": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
+  "reviewed": "2026-12-17",
   "files": [
     {
       "path": "LICENSE",
@@ -1889,7 +1889,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
-      "sha256": "3e49c559eaec4b04a5a16332f1952fa7bce5e7d0f0c48559641e7fd73137a6a8"
+      "sha256": "4a72172a11022fe45f63f5dddd75c7fb58057dc0d1ad246adb650dc9c6a8cc3b"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/unarmed.dm",
@@ -7096,8 +7096,8 @@
       "sha256": "6522bb379e918c685f7ab3cf6dbbda8aac0bb465876dac56528f3a22f1f7dfc4"
     },
     {
-      "path": "html/changelogs/AutoChangeLog-pr-3638.yml",
-      "sha256": "1cffc7d07ce7302c470a336d9b933509ffde8c9d2fb76ffd72966f59f680a8f3"
+      "path": "html/changelogs/AutoChangeLog-pr-3669.yml",
+      "sha256": "779e579d9d1c67f01c4aa980bfea0b5b2df56a802fe6de3c4118411ae52b1d97"
     },
     {
       "path": "html/changelogs/archive/2015-04.yml",
@@ -7361,7 +7361,7 @@
     },
     {
       "path": "html/changelogs/archive/2026-12.yml",
-      "sha256": "3145b91b880d2cbaf394e31eef8dfc7cd318f68422ed2c14b70bde8f601db07e"
+      "sha256": "9675102cdabb86dc0cab8c32f6d658c9f859ee06a63ee7cafd1ba25ef724065b"
     },
     {
       "path": "html/changelogs/example.yml",
@@ -8975,13 +8975,16 @@
     }
   ],
   "changes": {
-    "previousRevision": "f57cb2a5675411685652ca452fe12f610271378d",
+    "previousRevision": "56e4692dc39d282f621fcf7ba8aac03f46357f2c",
     "added": [
+      "html/changelogs/AutoChangeLog-pr-3669.yml"
+    ],
+    "removed": [
       "html/changelogs/AutoChangeLog-pr-3638.yml"
     ],
-    "removed": [],
     "changed": [
-      "code/modules/cargo/packsrogue/bathmatron/bath_clothes.dm"
+      "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
+      "html/changelogs/archive/2026-12.yml"
     ]
   }
 }
