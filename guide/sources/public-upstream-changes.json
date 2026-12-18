@@ -1,19 +1,259 @@
 {
-  "from": "56e4692dc39d282f621fcf7ba8aac03f46357f2c",
-  "to": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
+  "from": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
+  "to": "27374f5ea849cb36a61465c6fce2dea85bc96a45",
   "changes": [
     {
       "state": "M",
-      "path": "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
-      "inSnapshot": true
+      "path": "code/controllers/subsystem/garbage.dm",
+      "inSnapshot": false
     },
     {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3638.yml",
-      "inSnapshot": true
+      "state": "M",
+      "path": "code/controllers/subsystem/rogue/bardicinspiration.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/rogue/role_class_handler/class_register.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/rogue/role_class_handler/class_select_handler/class_select_handler.dm",
+      "inSnapshot": false
     },
     {
       "state": "A",
+      "path": "code/datums/json_savefile.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/particle_weathers/_base.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sexcon.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/skill_holder.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/datums/status_effects/neutral.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/bakers_dozen.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/dice_poker.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/dice_war.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/dwarven_dice.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/farkle.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/liars_dice.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/threes_away.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/lighting/rogue_fires.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/structures/mineral_doors.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/structures/tables_racks.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/turfs/closed/minerals.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/admin.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/playerquality.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/verbs/adminhelp.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/chooseslotorname.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/character_gallery_images.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/character_gallery_prefs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/client_procs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/familiar_prefs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/gnoll_prefs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences_family.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/preferences_json.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences_savefile.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/human_helpers.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/grabbing.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/living.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/simple_animal/hostile/hostile.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/simple_animal/simple_animal.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/login.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/logout.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/mob_defines.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/cook/tools/oven.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguemachine/noticeboard/noticeboard.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/roguetown/acolyte/malum.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/surgery/bodyparts/_bodyparts.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/surgery/organs/organ_internal.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/surgery/surgery_tools_rogue.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/unit_tests/_unit_tests.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/unit_tests/preferences_json.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
       "path": "html/changelogs/AutoChangeLog-pr-3669.yml",
       "inSnapshot": true
     },
@@ -21,7 +261,178 @@
       "state": "M",
       "path": "html/changelogs/archive/2026-12.yml",
       "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular/code/modules/slave_collar/collar_master_component.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/_quirk.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/quirks/quirks.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_hearthstone/code/game/objects/effects/track.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "roguetown.dme",
+      "inSnapshot": true
     }
   ],
-  "outsideSnapshot": []
+  "outsideSnapshot": [
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/garbage.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/rogue/bardicinspiration.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/rogue/role_class_handler/class_register.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/controllers/subsystem/rogue/role_class_handler/class_select_handler/class_select_handler.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/datums/json_savefile.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/particle_weathers/_base.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sexcon/sexcon.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/admin.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/playerquality.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/verbs/adminhelp.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/chooseslotorname.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/character_gallery_images.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/character_gallery_prefs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/client_procs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/familiar_prefs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/gnoll_prefs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences_family.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/client/preferences_json.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences_savefile.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/human_helpers.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/grabbing.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/simple_animal/hostile/hostile.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/simple_animal/simple_animal.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/login.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/logout.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/mob_defines.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/unit_tests/_unit_tests.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/modules/unit_tests/preferences_json.dm",
+      "inSnapshot": false
+    }
+  ]
 }

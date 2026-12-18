@@ -90,7 +90,7 @@
 	var/list/ingredients = list()
 	var/brewing = 0
 	var/waterneed = 90
-	var/mob/living/carbon/human/lastuser
+	var/datum/weakref/lastuser
 /datum/fixture_reagents
 	var/list/amounts = list()
 /datum/fixture_reagents/proc/get_reagent_amount(path)
@@ -112,3 +112,12 @@ var/global/fixture_action_completes = TRUE
 /proc/do_after(a, b, target)
 	return fixture_action_completes
 /proc/add_sleep_experience(a, b, c)
+// Weakref stand-in: holds the target directly. Garbage-collection behaviour is not modelled.
+/datum/weakref
+	var/target
+/datum/weakref/proc/resolve()
+	return target
+/proc/WEAKREF(datum/d)
+	var/datum/weakref/W = new
+	W.target = d
+	return W

@@ -6,7 +6,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SOURCE = HERE.parents[1] / 'guide/sources/ratwood-current'
-REVISION = '96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c'
+REVISION = '27374f5ea849cb36a61465c6fce2dea85bc96a45'
 SPECS = [
     ('code/modules/roguetown/roguejobs/blacksmith/smelter.dm', '/obj/machinery/light/rogue/smelter/proc/handle_smelting()', '/obj/machinery/light/rogue/smelter/burn_out()'),
     ('code/modules/roguetown/roguecrafting/alchemy/cauldron.dm', '/obj/machinery/light/rogue/cauldron/process()', '/obj/machinery/light/rogue/cauldron/attackby('),
@@ -62,7 +62,7 @@ def main():
                   'scaffolding': ['minimal types and state', 'fixed getarmor tier (no coverage/layer/integrity calculation)', 'dictionary reagent storage', 'immediate deletion',
                                   'descending associative sort (ties not tested)', 'configured do_after result',
                                   'cooktime update and XP no-ops', 'audio/messages/logging/statistics no-ops',
-                                  'empty resource placeholders', 'no subsystem scheduler'],
+                                  'empty resource placeholders', 'no subsystem scheduler', 'weakref stand-in without garbage-collection lifecycle'],
                   'fullGameBlocker': 'Sparse lab clone omits assets/maps and full-game runtime dependencies. No installation or full-game compile attempted.'}
     provenance['harnessFiles'] = [{'path': name, 'sha256': hashlib.sha256((HERE/name).read_bytes()).hexdigest()}
                                   for name in ['prepare.py', 'scaffold.dm', 'checks.dm', 'mechanics.dme', 'run.ps1']]
