@@ -1,94 +1,11 @@
 {
-  "revision": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
+  "revision": "27374f5ea849cb36a61465c6fce2dea85bc96a45",
   "evidenceKind": "native-isolated-handler",
   "byondVersion": "516.1688",
-  "recordedAtUtc": "2026-11-28T19:30:43.501541Z",
-  "manifestSha256": "9cbd0b7df295accbde14978ed4e433fb6db74389e6f13f5e945ce84eb021f63c",
+  "recordedAtUtc": "2026-12-18T17:17:57.385444+00:00",
+  "manifestSha256": "5a1276810295b414d0b9672d912b444d01bc92dcad0eee67d8f56eb41c45a6a0",
   "passed": 75,
   "total": 75,
-  "sourceBlocks": [
-    {
-      "path": "code/modules/roguetown/roguejobs/blacksmith/smelter.dm",
-      "sourceSha256": "822185e1abeaf05453c435cd2cc7f92ee1433f3a5d3f0029e11d3655b80cacd3",
-      "firstLine": 188,
-      "lastLine": 205,
-      "normalizedBlockSha256": "1584c0c615b03e548f1b2fc9931e48a3401948f91076a545a5656462a73968ea"
-    },
-    {
-      "path": "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm",
-      "sourceSha256": "d706c58a96d2b001b28e08b60718d0e7e22bedd61f91c9c76561d46b3eb79d57",
-      "firstLine": 56,
-      "lastLine": 135,
-      "normalizedBlockSha256": "83b077a8993e430b8d269c340358348e28d03b40437993f9a8fef113edb098ae"
-    },
-    {
-      "path": "code/datums/armor.dm",
-      "sourceSha256": "e3225061df0b842e78cd0bdaab836fda65f950a36adf38bce40eb142e55fec6b",
-      "firstLine": 1,
-      "lastLine": 70,
-      "normalizedBlockSha256": "6dcc7e63137ebf3917d8e4eae0c8140ea84fa333ade504619c5f49a1955cf68e"
-    },
-    {
-      "path": "code/__DEFINES/roguetown/armor_defines.dm",
-      "sourceSha256": "cb046bfc61bb3b63ddea4a6056a762a7292db4a1f4a2fac447e7dc8eefa75fea",
-      "firstLine": 13,
-      "lastLine": 84,
-      "normalizedBlockSha256": "e0e9ca661b137455f371efb909eb218325c31ed5c4ef4d826d81ce9b9afc80da"
-    },
-    {
-      "path": "code/__DEFINES/combat.dm",
-      "sourceSha256": "fc6e78e8e0e007dc7e728b6191f1e3554f9d397049a03b3e6a51223665bb4ef1",
-      "firstLine": 412,
-      "lastLine": 413,
-      "normalizedBlockSha256": "56b7983fc7eaa35d05edde8cf297f18fcdf3afaed0a4d1117006b782e6c088b5"
-    },
-    {
-      "path": "code/modules/mob/living/living_defense.dm",
-      "sourceSha256": "eb94c01af6dddfb3bd95810b6c997d1e8a9a03261d6c0650c091391472cd1b12",
-      "firstLine": 12,
-      "lastLine": 84,
-      "normalizedBlockSha256": "00e3a64f9c25edfe88267e0cbf50a8a6c2b3208b25e7f3480291b58978beada9"
-    },
-    {
-      "path": "modular/Neu_Food/code/raw/raw_dough.dm",
-      "sourceSha256": "bd93301c4b1aa470d22594f56316c7e6a0491c2b1aa88950fc59ee43c7e02e7b",
-      "firstLine": 41,
-      "lastLine": 101,
-      "normalizedBlockSha256": "545acc0aa0fde1d0c0f3caf69ec4c7208e2284a0bb591841188803dcf25bdbe4"
-    },
-    {
-      "path": "modular/Neu_Food/code/raw/raw_dough.dm",
-      "sourceSha256": "bd93301c4b1aa470d22594f56316c7e6a0491c2b1aa88950fc59ee43c7e02e7b",
-      "firstLine": 115,
-      "lastLine": 156,
-      "normalizedBlockSha256": "b5582ffdd4bb4a80a5348404c7ccd5b1c54ab433772f4a1f99da9c1b550d989d"
-    },
-    {
-      "path": "code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipe_base.dm",
-      "sourceSha256": "08f92a61c6e81cd4cab9042ecae378597bd81a0d3b70773e5ef07b28f3aad7b2",
-      "firstLine": 1,
-      "lastLine": 9,
-      "normalizedBlockSha256": "9459ad3ee44cd40ba978b3c9d9807cefd90da5dce03bbc0a02bd70986e27697b"
-    },
-    {
-      "path": "code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipes.dm",
-      "sourceSha256": "952a41f17057127f83b09ce3d0287cf60be0a5e91917c9699fd9a9dbcd1289d5",
-      "firstLine": 2,
-      "lastLine": 6,
-      "normalizedBlockSha256": "ca5ede20175f98b03c5c49b18ce20dd5a0373229e28490af496cad935fab6a06"
-    }
-  ],
-  "procedures": [
-    "/obj/machinery/light/rogue/smelter/proc/handle_smelting",
-    "/obj/machinery/light/rogue/cauldron/process",
-    "/datum/armor/proc/multiplymodifyAllRatings",
-    "/datum/armor/proc/attachArmor",
-    "/datum/armor/proc/detachArmor",
-    "/datum/armor/proc/setRating",
-    "/mob/living/proc/run_armor_check",
-    "/obj/item/reagent_containers/food/snacks/rogue/dough/attackby",
-    "/obj/item/reagent_containers/food/snacks/rogue/flatdough/attackby"
-  ],
   "checks": [
     {
       "id": "furnace-bars-1-output-count",
@@ -616,6 +533,89 @@
       "tolerance": 0
     }
   ],
+  "sourceBlocks": [
+    {
+      "path": "code/modules/roguetown/roguejobs/blacksmith/smelter.dm",
+      "sourceSha256": "822185e1abeaf05453c435cd2cc7f92ee1433f3a5d3f0029e11d3655b80cacd3",
+      "firstLine": 188,
+      "lastLine": 205,
+      "normalizedBlockSha256": "1584c0c615b03e548f1b2fc9931e48a3401948f91076a545a5656462a73968ea"
+    },
+    {
+      "path": "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm",
+      "sourceSha256": "f4c1897d92711ba3e61701947475bffa4da4222640bc87fdecdeb5fd625ef436",
+      "firstLine": 56,
+      "lastLine": 136,
+      "normalizedBlockSha256": "ad98de1633652407e7abbd1ca0ca822f389870dd6be77ab86e9c661ae1fc1ed3"
+    },
+    {
+      "path": "code/datums/armor.dm",
+      "sourceSha256": "e3225061df0b842e78cd0bdaab836fda65f950a36adf38bce40eb142e55fec6b",
+      "firstLine": 1,
+      "lastLine": 70,
+      "normalizedBlockSha256": "6dcc7e63137ebf3917d8e4eae0c8140ea84fa333ade504619c5f49a1955cf68e"
+    },
+    {
+      "path": "code/__DEFINES/roguetown/armor_defines.dm",
+      "sourceSha256": "cb046bfc61bb3b63ddea4a6056a762a7292db4a1f4a2fac447e7dc8eefa75fea",
+      "firstLine": 13,
+      "lastLine": 84,
+      "normalizedBlockSha256": "e0e9ca661b137455f371efb909eb218325c31ed5c4ef4d826d81ce9b9afc80da"
+    },
+    {
+      "path": "code/__DEFINES/combat.dm",
+      "sourceSha256": "fc6e78e8e0e007dc7e728b6191f1e3554f9d397049a03b3e6a51223665bb4ef1",
+      "firstLine": 412,
+      "lastLine": 413,
+      "normalizedBlockSha256": "56b7983fc7eaa35d05edde8cf297f18fcdf3afaed0a4d1117006b782e6c088b5"
+    },
+    {
+      "path": "code/modules/mob/living/living_defense.dm",
+      "sourceSha256": "eb94c01af6dddfb3bd95810b6c997d1e8a9a03261d6c0650c091391472cd1b12",
+      "firstLine": 12,
+      "lastLine": 84,
+      "normalizedBlockSha256": "00e3a64f9c25edfe88267e0cbf50a8a6c2b3208b25e7f3480291b58978beada9"
+    },
+    {
+      "path": "modular/Neu_Food/code/raw/raw_dough.dm",
+      "sourceSha256": "bd93301c4b1aa470d22594f56316c7e6a0491c2b1aa88950fc59ee43c7e02e7b",
+      "firstLine": 41,
+      "lastLine": 101,
+      "normalizedBlockSha256": "545acc0aa0fde1d0c0f3caf69ec4c7208e2284a0bb591841188803dcf25bdbe4"
+    },
+    {
+      "path": "modular/Neu_Food/code/raw/raw_dough.dm",
+      "sourceSha256": "bd93301c4b1aa470d22594f56316c7e6a0491c2b1aa88950fc59ee43c7e02e7b",
+      "firstLine": 115,
+      "lastLine": 156,
+      "normalizedBlockSha256": "b5582ffdd4bb4a80a5348404c7ccd5b1c54ab433772f4a1f99da9c1b550d989d"
+    },
+    {
+      "path": "code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipe_base.dm",
+      "sourceSha256": "08f92a61c6e81cd4cab9042ecae378597bd81a0d3b70773e5ef07b28f3aad7b2",
+      "firstLine": 1,
+      "lastLine": 9,
+      "normalizedBlockSha256": "9459ad3ee44cd40ba978b3c9d9807cefd90da5dce03bbc0a02bd70986e27697b"
+    },
+    {
+      "path": "code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipes.dm",
+      "sourceSha256": "952a41f17057127f83b09ce3d0287cf60be0a5e91917c9699fd9a9dbcd1289d5",
+      "firstLine": 2,
+      "lastLine": 6,
+      "normalizedBlockSha256": "ca5ede20175f98b03c5c49b18ce20dd5a0373229e28490af496cad935fab6a06"
+    }
+  ],
+  "procedures": [
+    "/obj/machinery/light/rogue/smelter/proc/handle_smelting",
+    "/obj/machinery/light/rogue/cauldron/process",
+    "/datum/armor/proc/multiplymodifyAllRatings",
+    "/datum/armor/proc/attachArmor",
+    "/datum/armor/proc/detachArmor",
+    "/datum/armor/proc/setRating",
+    "/mob/living/proc/run_armor_check",
+    "/obj/item/reagent_containers/food/snacks/rogue/dough/attackby",
+    "/obj/item/reagent_containers/food/snacks/rogue/flatdough/attackby"
+  ],
   "limitations": [
     "Native isolated handlers with explicit scaffolding; not full-game or client tests.",
     "Reagents use dictionary storage, deletion is immediate, sorting is simplified; ties are not validated.",
@@ -625,7 +625,7 @@
     "Dough rolling and sharp scoring handlers are covered; shared snack slicing is not.",
     "Native random bubble-sound branch calls a no-op; scenario state expectations are deterministic.",
     "No full-game build: sparse assets/maps and runtime dependencies are missing.",
-    "Installed Windows daemon automatically authenticated its saved BYOND session; no client launched or account settings changed. Not completely network-isolated."
+    "Linux DreamDaemon 516.1688 run; no client launched and no account settings changed."
   ],
   "execution": {
     "bind": "127.0.0.1",
@@ -636,7 +636,5 @@
     "visibility": 0,
     "deadlineSeconds": 30,
     "cleanup": "Linux DreamDaemon 516.1688 run under a 30-second timeout; the world deleted itself and no daemon remained."
-  },
-  "runRevision": "7685503bd357b95bd5c50379fb5edfd7f1cbf047",
-  "carriedForward": "Engine run recorded at 7685503bd357b95bd5c50379fb5edfd7f1cbf047; every executed source block is byte-identical at 96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c, so the results were carried forward without a rerun."
+  }
 }

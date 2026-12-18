@@ -17,8 +17,9 @@ var/global/passed = 0
 	C.reagents = new
 	C.reagents.add_reagent(/datum/reagent/water, water)
 	if(with_user)
-		C.lastuser = new
-		C.lastuser.fixture_skill = skill
+		var/mob/living/carbon/human/brewer = new
+		brewer.fixture_skill = skill
+		C.lastuser = WEAKREF(brewer)
 	var/obj/item/alch/A = new(C)
 	A.major_pot = /datum/alch_cauldron_recipe/antidote
 	C.ingredients += A
@@ -42,7 +43,7 @@ var/global/passed = 0
 	..()
 	world.OpenPort("none")
 	run_checks()
-	var/list/result = list("revision"="7685503bd357b95bd5c50379fb5edfd7f1cbf047", "evidenceKind"="native-isolated-handler", "byondVersion"="[world.byond_version].[world.byond_build]", "passed"=passed, "total"=checks.len, "checks"=checks)
+	var/list/result = list("revision"="27374f5ea849cb36a61465c6fce2dea85bc96a45", "evidenceKind"="native-isolated-handler", "byondVersion"="[world.byond_version].[world.byond_build]", "passed"=passed, "total"=checks.len, "checks"=checks)
 	text2file(json_encode(result), "results.json")
 	del(world)
 /proc/run_checks()

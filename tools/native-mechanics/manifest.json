@@ -1,5 +1,5 @@
 {
-  "revision": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
+  "revision": "27374f5ea849cb36a61465c6fce2dea85bc96a45",
   "evidenceKind": "native-isolated-handler",
   "sourceBlocks": [
     {
@@ -11,10 +11,10 @@
     },
     {
       "path": "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm",
-      "sourceSha256": "d706c58a96d2b001b28e08b60718d0e7e22bedd61f91c9c76561d46b3eb79d57",
+      "sourceSha256": "f4c1897d92711ba3e61701947475bffa4da4222640bc87fdecdeb5fd625ef436",
       "firstLine": 56,
-      "lastLine": 135,
-      "normalizedBlockSha256": "83b077a8993e430b8d269c340358348e28d03b40437993f9a8fef113edb098ae"
+      "lastLine": 136,
+      "normalizedBlockSha256": "ad98de1633652407e7abbd1ca0ca822f389870dd6be77ab86e9c661ae1fc1ed3"
     },
     {
       "path": "code/datums/armor.dm",
@@ -91,21 +91,22 @@
     "cooktime update and XP no-ops",
     "audio/messages/logging/statistics no-ops",
     "empty resource placeholders",
-    "no subsystem scheduler"
+    "no subsystem scheduler",
+    "weakref stand-in without garbage-collection lifecycle"
   ],
   "fullGameBlocker": "Sparse lab clone omits assets/maps and full-game runtime dependencies. No installation or full-game compile attempted.",
   "harnessFiles": [
     {
       "path": "prepare.py",
-      "sha256": "9a8b612629cf07e36c1206a7919bc65cd1c20e8b705a66ba507d91b1b7eece63"
+      "sha256": "9104575d9428cbada9b7fdd59770685fc81b8cb523d6bdb442ce34ff8a10db4f"
     },
     {
       "path": "scaffold.dm",
-      "sha256": "6b82e6e32f4ba2a0e11ef9658b77e4ce0258936dd273e3093ead8464471d82b3"
+      "sha256": "1a58a2a7d3c7650e815370ea4a10a8e0374f65b897e9b4df26e371e70d1a8cda"
     },
     {
       "path": "checks.dm",
-      "sha256": "9da7c4ed2d7294e5c994fe3fe1ae904afdbb5a925096519cc04d3de51aa8d93e"
+      "sha256": "0d8dd0df8c79a972ab75582137124d82d2698994dbb4dfa74bad90914c5bfd92"
     },
     {
       "path": "mechanics.dme",
