@@ -1,12 +1,22 @@
 {
  "pending": [
   {
-   "kind": "Fixed",
-   "text": "fixed stalker falx being invisible",
-   "author": "Xander3359"
+   "kind": "Merged",
+   "text": "Optimizes prefs a bit",
+   "author": "Rotwood-Vale"
   }
  ],
  "days": [
+  {
+   "date": "2026-12-18",
+   "changes": [
+    {
+     "kind": "Fixed",
+     "text": "fixed stalker falx being invisible",
+     "author": "Xander3359"
+    }
+   ]
+  },
   {
    "date": "2026-12-17",
    "changes": [

@@ -1,0 +1,39 @@
+{
+ "modules": {
+  "guide/tools/guides-content.cjs": {
+   "reviewedAt": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
+   "files": [
+    "code/modules/mob/living/simple_animal/simple_animal.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm"
+   ]
+  },
+  "guide/tools/handler-content.cjs": {
+   "reviewedAt": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
+   "files": [
+    "code/game/objects/lighting/rogue_fires.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm",
+    "code/modules/roguetown/roguejobs/cook/tools/oven.dm"
+   ]
+  },
+  "guide/tools/characters-content.cjs": {
+   "reviewedAt": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
+   "files": [
+    "code/modules/client/preferences.dm",
+    "modular_azurepeak/_quirk.dm",
+    "modular_azurepeak/quirks/quirks.dm"
+   ]
+  },
+  "guide/tools/scenario-data.cjs": {
+   "reviewedAt": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
+   "files": [
+    "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm"
+   ]
+  },
+  "tools/native-mechanics": {
+   "reviewedAt": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
+   "files": [
+    "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm"
+   ]
+  }
+ }
+}
