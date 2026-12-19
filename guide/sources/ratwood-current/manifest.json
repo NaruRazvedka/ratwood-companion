@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "27374f5ea849cb36a61465c6fce2dea85bc96a45",
-  "reviewed": "2026-12-18",
+  "revision": "2ef4085b6f393ff60920109704fb7b87d9046c89",
+  "reviewed": "2026-12-19",
   "files": [
     {
       "path": "LICENSE",
@@ -8971,39 +8971,9 @@
     }
   ],
   "changes": {
-    "previousRevision": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
+    "previousRevision": "27374f5ea849cb36a61465c6fce2dea85bc96a45",
     "added": [],
-    "removed": [
-      "html/changelogs/AutoChangeLog-pr-3669.yml"
-    ],
-    "changed": [
-      "code/datums/skill_holder.dm",
-      "code/datums/status_effects/neutral.dm",
-      "code/game/objects/items/bakers_dozen.dm",
-      "code/game/objects/items/dice_poker.dm",
-      "code/game/objects/items/dice_war.dm",
-      "code/game/objects/items/dwarven_dice.dm",
-      "code/game/objects/items/farkle.dm",
-      "code/game/objects/items/liars_dice.dm",
-      "code/game/objects/items/threes_away.dm",
-      "code/game/objects/lighting/rogue_fires.dm",
-      "code/game/objects/structures/mineral_doors.dm",
-      "code/game/objects/structures/tables_racks.dm",
-      "code/game/turfs/closed/minerals.dm",
-      "code/modules/mob/living/living.dm",
-      "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm",
-      "code/modules/roguetown/roguejobs/cook/tools/oven.dm",
-      "code/modules/roguetown/roguemachine/noticeboard/noticeboard.dm",
-      "code/modules/spells/roguetown/acolyte/malum.dm",
-      "code/modules/surgery/bodyparts/_bodyparts.dm",
-      "code/modules/surgery/organs/organ_internal.dm",
-      "code/modules/surgery/surgery_tools_rogue.dm",
-      "html/changelogs/archive/2026-12.yml",
-      "modular/code/modules/slave_collar/collar_master_component.dm",
-      "modular_azurepeak/_quirk.dm",
-      "modular_azurepeak/quirks/quirks.dm",
-      "modular_hearthstone/code/game/objects/effects/track.dm",
-      "roguetown.dme"
-    ]
+    "removed": [],
+    "changed": []
   }
 }
