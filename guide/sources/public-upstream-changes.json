@@ -1,17 +1,958 @@
 {
-  "from": "2ef4085b6f393ff60920109704fb7b87d9046c89",
-  "to": "19c519366a085e25b39734a1cbf514d159dcc77e",
+  "from": "19c519366a085e25b39734a1cbf514d159dcc77e",
+  "to": "44c92f5771ec58b030c484c1bd61bd7e95184cc3",
   "changes": [
     {
       "state": "M",
-      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/rogue.dm",
-      "inSnapshot": true
+      "path": "tgui/bun.lock",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/global.d.ts",
+      "inSnapshot": false
     },
     {
       "state": "A",
-      "path": "html/changelogs/AutoChangeLog-pr-3679.yml",
-      "inSnapshot": true
+      "path": "tgui/packages/common/assets.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/common/redux.test.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/common/redux.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/Panel.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/audio/NowPlayingWidget.jsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/audio/atoms.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/audio/handlers.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/audio/hooks.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/audio/index.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/audio/middleware.js",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/audio/player.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/audio/reducer.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/audio/selectors.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/chat/ChatPageSettings.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/chat/ChatPanel.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/chat/ChatTabs.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/chat/actions.js",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/chat/actions.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/chat/atoms.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/chat/index.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/chat/middleware.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/chat/reducer.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/chat/selectors.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/events/listeners.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/game/actions.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/game/atoms.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/game/handlers.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/game/hooks.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/game/index.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/game/middleware.js",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/game/reducer.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/game/selectors.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/index.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/package.json",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/ping/PingIndicator.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/ping/actions.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/ping/atoms.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/ping/handlers.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/ping/index.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/ping/middleware.js",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/ping/reducer.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/ping/selectors.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/settings/SettingsGeneral.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/settings/SettingsPanel.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/settings/SettingsStatPanel.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/settings/TextHighlight.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/settings/actions.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/settings/atoms.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/settings/hooks.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/settings/index.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/settings/middleware.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/settings/reducer.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/settings/selectors.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/settings/settingsImExport.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/telemetry.js",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/telemetry.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/App.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/assets.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/backend.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/components/NanoMap.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/components/index.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/debug/actions.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/debug/hooks.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/debug/index.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/debug/middleware.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/debug/reducer.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/debug/selectors.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/debug/use-debug.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/act.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/handlers/assets.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/handlers/chunking.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/handlers/ping.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/handlers/suspense.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/handlers/update.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/listeners.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/store.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/types.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/index.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ContractLedger.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ControllerOverview/OverviewSection.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ControllerOverview/SubsystemDialog.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ControllerOverview/SubsystemRow.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ControllerOverview/SubsystemViews.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ControllerOverview/filters.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ControllerOverview/index.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ControllerOverview/types.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/layouts/Pane.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/layouts/TitleBar.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/layouts/Window.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/package.json",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/routes.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/stack.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/store.ts",
+      "inSnapshot": false
     }
   ],
-  "outsideSnapshot": []
+  "outsideSnapshot": [
+    {
+      "state": "M",
+      "path": "tgui/bun.lock",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/global.d.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/common/assets.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/common/redux.test.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/common/redux.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/Panel.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/audio/NowPlayingWidget.jsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/audio/atoms.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/audio/handlers.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/audio/hooks.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/audio/index.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/audio/middleware.js",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/audio/player.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/audio/reducer.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/audio/selectors.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/chat/ChatPageSettings.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/chat/ChatPanel.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/chat/ChatTabs.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/chat/actions.js",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/chat/actions.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/chat/atoms.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/chat/index.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/chat/middleware.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/chat/reducer.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/chat/selectors.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/events/listeners.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/game/actions.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/game/atoms.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/game/handlers.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/game/hooks.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/game/index.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/game/middleware.js",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/game/reducer.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/game/selectors.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/index.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/package.json",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/ping/PingIndicator.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/ping/actions.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/ping/atoms.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/ping/handlers.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/ping/index.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/ping/middleware.js",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/ping/reducer.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/ping/selectors.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/settings/SettingsGeneral.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/settings/SettingsPanel.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/settings/SettingsStatPanel.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/settings/TextHighlight.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/settings/actions.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/settings/atoms.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/settings/hooks.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/settings/index.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/settings/middleware.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/settings/reducer.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/settings/selectors.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui-panel/settings/settingsImExport.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui-panel/telemetry.js",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui-panel/telemetry.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/App.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/assets.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/backend.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/components/NanoMap.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/components/index.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/debug/actions.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/debug/hooks.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/debug/index.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/debug/middleware.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/debug/reducer.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/debug/selectors.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/debug/use-debug.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/act.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/handlers/assets.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/handlers/chunking.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/handlers/ping.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/handlers/suspense.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/handlers/update.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/listeners.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/store.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/events/types.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/index.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ContractLedger.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ControllerOverview/OverviewSection.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ControllerOverview/SubsystemDialog.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ControllerOverview/SubsystemRow.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ControllerOverview/SubsystemViews.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ControllerOverview/filters.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ControllerOverview/index.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/interfaces/ControllerOverview/types.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/layouts/Pane.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/layouts/TitleBar.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/layouts/Window.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/package.json",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "tgui/packages/tgui/routes.tsx",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "tgui/packages/tgui/stack.ts",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
+      "path": "tgui/packages/tgui/store.ts",
+      "inSnapshot": false
+    }
+  ]
 }

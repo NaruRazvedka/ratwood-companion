@@ -1,6 +1,6 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "19c519366a085e25b39734a1cbf514d159dcc77e",
+  "revision": "44c92f5771ec58b030c484c1bd61bd7e95184cc3",
   "reviewed": "2026-12-20",
   "files": [
     {
@@ -8975,13 +8975,9 @@
     }
   ],
   "changes": {
-    "previousRevision": "2ef4085b6f393ff60920109704fb7b87d9046c89",
-    "added": [
-      "html/changelogs/AutoChangeLog-pr-3679.yml"
-    ],
+    "previousRevision": "19c519366a085e25b39734a1cbf514d159dcc77e",
+    "added": [],
     "removed": [],
-    "changed": [
-      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/rogue.dm"
-    ]
+    "changed": []
   }
 }
