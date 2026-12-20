@@ -1,28 +1,17 @@
 {
-  "from": "27374f5ea849cb36a61465c6fce2dea85bc96a45",
-  "to": "2ef4085b6f393ff60920109704fb7b87d9046c89",
+  "from": "2ef4085b6f393ff60920109704fb7b87d9046c89",
+  "to": "19c519366a085e25b39734a1cbf514d159dcc77e",
   "changes": [
     {
       "state": "M",
-      "path": "code/modules/client/preferences_json.dm",
-      "inSnapshot": false
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/rogue.dm",
+      "inSnapshot": true
     },
     {
-      "state": "M",
-      "path": "code/modules/unit_tests/preferences_json.dm",
-      "inSnapshot": false
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3679.yml",
+      "inSnapshot": true
     }
   ],
-  "outsideSnapshot": [
-    {
-      "state": "M",
-      "path": "code/modules/client/preferences_json.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/modules/unit_tests/preferences_json.dm",
-      "inSnapshot": false
-    }
-  ]
+  "outsideSnapshot": []
 }

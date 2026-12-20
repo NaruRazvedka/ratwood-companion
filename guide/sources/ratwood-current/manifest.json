@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "2ef4085b6f393ff60920109704fb7b87d9046c89",
-  "reviewed": "2026-12-19",
+  "revision": "19c519366a085e25b39734a1cbf514d159dcc77e",
+  "reviewed": "2026-12-20",
   "files": [
     {
       "path": "LICENSE",
@@ -3397,7 +3397,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/rogue.dm",
-      "sha256": "6a20a28ecc123cd66bb2aaed7eefdb7cb438bec8adf510005e43e1afc3a46cfc"
+      "sha256": "b85667a8ab43f8b986864369409005392bcc4e0be971f20ef4fa76e11ebbad30"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/spellblade_chant.dm",
@@ -7096,6 +7096,10 @@
       "sha256": "95c7940e5916d853c3f3f3f65775e6980db328e39244d29c5d7e0482f436e400"
     },
     {
+      "path": "html/changelogs/AutoChangeLog-pr-3679.yml",
+      "sha256": "3b242a116c95549701c746bc13556ae105eb7024bf8825d8bd8271f9a59f72ca"
+    },
+    {
       "path": "html/changelogs/archive/2015-04.yml",
       "sha256": "da81df9c4e58b0ebebcab9ed0f81e0a19708efdb644d9ea87eb6a1a4d4118ede"
     },
@@ -8971,9 +8975,13 @@
     }
   ],
   "changes": {
-    "previousRevision": "27374f5ea849cb36a61465c6fce2dea85bc96a45",
-    "added": [],
+    "previousRevision": "2ef4085b6f393ff60920109704fb7b87d9046c89",
+    "added": [
+      "html/changelogs/AutoChangeLog-pr-3679.yml"
+    ],
     "removed": [],
-    "changed": []
+    "changed": [
+      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/rogue.dm"
+    ]
   }
 }
