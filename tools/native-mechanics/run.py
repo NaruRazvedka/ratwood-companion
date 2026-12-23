@@ -10,6 +10,7 @@ import os
 import re
 import runpy
 import subprocess
+import sys
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -19,6 +20,8 @@ ROOT = HERE.parents[1]
 PUBLIC = ROOT / 'guide/sources/current-native-mechanics.json'
 VERSION = '516.1688'
 SHA256 = '16278f318cdeb4b77c57868dd7135032fde717ea6226269d22b2a1a50968e7f9'
+SOURCES = [f'https://www.byond.com/download/build/516/{VERSION}_byond_linux.zip',
+           f'https://spacestation13.github.io/byond-builds/516/{VERSION}_byond_linux.zip']  # byond.com refuses GitHub's runners
 FILES = [HERE / n for n in ['prepare.py', 'checks.dm', 'manifest.json', 'results.json', 'README.md', 'generated/upstream.dm', 'generated/types.dm']] + [PUBLIC]
 
 
@@ -28,8 +31,14 @@ def engine():
     archive = folder / 'byond.zip'
     if not archive.exists():
         folder.mkdir(parents=True, exist_ok=True)
-        request = urllib.request.Request(f'https://www.byond.com/download/build/516/{VERSION}_byond_linux.zip', headers={'User-Agent': 'curl/8'})
-        archive.write_bytes(urllib.request.urlopen(request, timeout=60).read())
+        for url in SOURCES:
+            try:
+                archive.write_bytes(urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'curl/8'}), timeout=60).read())
+                break
+            except OSError as error:
+                print(f'{url}: {error}', file=sys.stderr)
+        else:
+            raise RuntimeError('The BYOND engine could not be downloaded.')
     if hashlib.sha256(archive.read_bytes()).hexdigest() != SHA256:
         archive.unlink()
         raise RuntimeError('The BYOND download does not match its pinned hash.')
