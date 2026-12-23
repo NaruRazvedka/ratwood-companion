@@ -1,0 +1,78 @@
+name: Rehearse update (temporary)
+on:
+  push:
+    branches: [claude/happy-cray-i8etu4]
+permissions:
+  contents: read
+concurrency:
+  group: ratwood-rehearsal
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # cheap check first: most of the time upstream has not moved
+      - id: upstream
+        run: |
+          revision=$(git ls-remote https://github.com/Rotwood-Vale/Ratwood-2.0.git refs/heads/main | cut -f1)
+          [[ $revision =~ ^[0-9a-f]{40}$ ]] || { echo "Could not read upstream main."; exit 1; }
+          guide=$(python3 -c "import json;print(json.load(open('guide/sources/ratwood-current/manifest.json'))['revision'])")
+          map=$(python3 -c "import json;print(json.load(open('map/data/index.json'))['revision'])")
+          echo "revision=$revision" >> "$GITHUB_OUTPUT"
+          if [ "$guide" = "$revision" ] && [ "$map" = "$revision" ]; then echo "Guide and map already on ${revision:0:10}."; else echo "stale=true" >> "$GITHUB_OUTPUT"; fi
+          [ "$guide" = "$revision" ] || echo "guide=true" >> "$GITHUB_OUTPUT"
+      - if: steps.upstream.outputs.stale
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - if: steps.upstream.outputs.stale
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - if: steps.upstream.outputs.stale
+        run: python -m pip install Pillow==12.3.0 PyYAML==6.0.3
+      - if: steps.upstream.outputs.guide
+        run: node tools/refresh-guide.cjs ${{ steps.upstream.outputs.revision }}
+      # the native checks rerun in the pinned BYOND engine when code they test changed; without it the update still publishes
+      - if: steps.upstream.outputs.guide
+        uses: actions/cache@v4
+        with:
+          path: .cache/byond
+          key: byond-516.1688
+      - if: steps.upstream.outputs.guide
+        continue-on-error: true
+        run: |
+          sudo dpkg --add-architecture i386
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libstdc++6:i386 libcurl4:i386
+      - if: steps.upstream.outputs.guide
+        run: |
+          python tools/carry-reviews.py > carried.md
+          cat carried.md
+          python tools/native-mechanics/run.py
+          node guide/tools/build-data.cjs --public
+      # the sparse upstream clone is kept between runs so each run only fetches the newest commit
+      - if: steps.upstream.outputs.stale
+        uses: actions/cache@v4
+        with:
+          path: .cache/ratwood-map
+          key: ratwood-map-${{ github.run_id }}
+          restore-keys: ratwood-map-
+      - if: steps.upstream.outputs.stale
+        run: |
+          python tools/map/build-map.py --fetch ${{ steps.upstream.outputs.revision }}
+          python guide/tools/liquid-sprites.py  # potions and drinks drawn in their containers, from the same checkout
+          python guide/tools/statpacks.py  # character-creation statpacks for the Characters tab
+          node guide/tools/build-public.cjs > /dev/null  # the guide's map buttons follow the new map data
+      - if: steps.upstream.outputs.stale
+        id: checks
+        run: |
+          set +e
+          node --test tests/*.test.cjs guide/tests/*.test.cjs > node-tests.log 2>&1; node_status=$?
+          python -m unittest discover -s guide/tests -p 'test_current*.py' > python-tests.log 2>&1; python_status=$?
+          { grep -E '^not ok' node-tests.log; grep -E '^(FAIL|ERROR):' python-tests.log; } > failed-checks.txt
+          tail -n 20 node-tests.log python-tests.log
+          if [ $node_status -ne 0 ] || [ $python_status -ne 0 ]; then echo "failed=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.checks.outputs.failed
+        run: cat failed-checks.txt; exit 1
