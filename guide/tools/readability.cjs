@@ -42,8 +42,6 @@ const REWRITE=new Map([
   ['This required equipment is source-identified; its acquisition remains unconfirmed.','The guide does not know where to get this yet.'],
   ['Answer as the beast’s designated listener; other speakers are ignored by this task handler.','Answer as the beast’s chosen listener; it ignores anyone else.'],
   ['No fixed base value; recipe-derived appraisal may apply','No fixed price'],
-  ['The audited poison-berry branch creates ordinary berry handpie dough, not the separately defined poisonous subtype. This recipe does not establish a poisonous result.','Poison berries here make ordinary berry handpie dough, not the poisoned version.'],
-  ['The parent berry branch consumes poison berries and returns before the poison-specific branch. This route does not establish the separately defined poisonous loaf.','The poison berries are used up, but you get the ordinary loaf, not the poisoned one.'],
   ['An aspect with the following source-defined spell selections.','An aspect with these spell choices.'],
   ['Obtained by butchering animals; choose a source-backed carcass and quality route below. Yields depend on the animal and butchering result.','Obtained by butchering animals. Pick an animal and result below; the amount depends on both.'],
   ['Granted by character traits, roles or effects that explicitly supply it. This entry does not imply that it can be selected at character creation.','Granted by a role, trait or effect.'],

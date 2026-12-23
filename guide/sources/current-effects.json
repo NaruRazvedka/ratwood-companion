@@ -272,6 +272,39 @@
     "source": "code/modules/spells/spell_types/classunique/spellblade/gate_of_reckoning.dm#L54"
    }
   },
+  "/datum/action/cooldown/spell/harpy_flight": {
+   "cast": {
+    "status": [
+     {
+      "type": "/datum/status_effect/debuff/harpy_flight",
+      "cond": false,
+      "duration": "stamina_cost_final"
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/modules/surgery/organs/feature_organs/wings.dm#L156"
+   }
+  },
+  "/datum/action/cooldown/spell/ink_presence": {
+   "cast": {
+    "status": [
+     {
+      "type": "/datum/status_effect/buff/ink_presence",
+      "cond": true
+     }
+    ],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/modules/spells/roguetown/acolyte/abyssor/paintmiracles.dm#L71"
+   }
+  },
   "/datum/action/cooldown/spell/leap": {
    "cast": {
     "status": [],
@@ -334,6 +367,22 @@
     "stamina": [],
     "stats": [],
     "source": "code/modules/spells/spell_types/wizard/augmentation/nondetection.dm#L35"
+   }
+  },
+  "/datum/action/cooldown/spell/paint_attunement": {
+   "cast": {
+    "status": [],
+    "traits": [
+     {
+      "trait": "TRAIT_INK_AFFINITY",
+      "cond": false
+     }
+    ],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/modules/spells/roguetown/acolyte/abyssor/paintmiracles.dm#L147"
    }
   },
   "/datum/action/cooldown/spell/phase": {
@@ -432,6 +481,22 @@
     "source": "code/modules/spells/spell_types/wizard/cryomancy/verglas.dm#L72"
    }
   },
+  "/datum/action/cooldown/spell/wake_dreamfiend": {
+   "cast": {
+    "status": [],
+    "traits": [
+     {
+      "trait": "TRAIT_INK_AFFINITY",
+      "cond": false
+     }
+    ],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/modules/spells/roguetown/acolyte/abyssor/paintmiracles.dm#L468"
+   }
+  },
   "/datum/action/cooldown/spell/zizo/rituos": {
    "cast": {
     "status": [],
@@ -462,7 +527,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L1297"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L1304"
    }
   },
   "/datum/reagent/allspice": {
@@ -2550,7 +2615,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L742"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L749"
    }
   },
   "/datum/reagent/fuel": {
@@ -2567,7 +2632,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L887"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L894"
    }
   },
   "/datum/reagent/fuel/unholywater": {
@@ -2599,7 +2664,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L434"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L441"
    }
   },
   "/datum/reagent/hellwater": {
@@ -2621,7 +2686,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L448"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L455"
    }
   },
   "/datum/reagent/herozium": {
@@ -2669,7 +2734,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L416"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L423"
    }
   },
   "/datum/reagent/lam_venom": {
@@ -3131,7 +3196,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L1520"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L1527"
    }
   },
   "/datum/reagent/peaceborg/tire": {
@@ -3148,7 +3213,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L1559"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L1566"
    }
   },
   "/datum/reagent/plantnutriment": {
@@ -3165,7 +3230,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L1212"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L1219"
    }
   },
   "/datum/reagent/poison/drowsbane": {
@@ -3192,7 +3257,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/expansion/interactions.dm#L371"
+    "source": "modular/Neu_Food/code/expansion/interactions.dm#L372"
    }
   },
   "/datum/reagent/rogueacid": {
@@ -3258,7 +3323,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L951"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L958"
    },
    "reaction_mob": {
     "status": [],
@@ -3278,7 +3343,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L957"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L964"
    }
   },
   "/datum/reagent/stampoison": {
@@ -3351,7 +3416,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L1063"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L1070"
    },
    "on_mob_life": {
     "status": [],
@@ -3366,7 +3431,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L1073"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L1080"
    }
   },
   "/datum/reagent/strongpoison": {
@@ -3958,7 +4023,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L358"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L365"
    }
   },
   "/datum/reagent/water/rosewater": {
@@ -4049,7 +4114,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L220"
+    "source": "code/modules/reagents/chemistry/reagents/other_reagents.dm#L227"
    }
   },
   "/datum/special_trait/atrophy": {
@@ -5128,6 +5193,22 @@
     "source": "code/datums/status_effects/rogue/roguebuff.dm#L228"
    }
   },
+  "/datum/status_effect/buff/ink_surge": {
+   "on_apply": {
+    "status": [],
+    "traits": [],
+    "damage": [],
+    "energy": [
+     {
+      "amount": 1.0,
+      "cond": false
+     }
+    ],
+    "stamina": [],
+    "stats": [],
+    "source": "code/modules/spells/roguetown/acolyte/abyssor/painteffects.dm#L200"
+   }
+  },
   "/datum/status_effect/buff/journey_end": {
    "on_apply": {
     "status": [],
@@ -5337,7 +5418,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L338"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L339"
    }
   },
   "/datum/status_effect/buff/ozium": {
@@ -5667,7 +5748,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/debuff.dm#L1295"
+    "source": "code/datums/status_effects/rogue/debuff.dm#L1305"
    }
   },
   "/datum/status_effect/debuff/conjure_backlash": {
@@ -5745,7 +5826,23 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/debuff.dm#L957"
+    "source": "code/datums/status_effects/rogue/debuff.dm#L963"
+   }
+  },
+  "/datum/status_effect/debuff/ink_clog": {
+   "on_apply": {
+    "status": [],
+    "traits": [],
+    "damage": [],
+    "energy": [],
+    "stamina": [
+     {
+      "amount": 2.0,
+      "cond": true
+     }
+    ],
+    "stats": [],
+    "source": "code/modules/spells/roguetown/acolyte/abyssor/painteffects.dm#L221"
    }
   },
   "/datum/status_effect/debuff/mishap_arcane_high": {
@@ -5890,7 +5987,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/debuff.dm#L1222"
+    "source": "code/datums/status_effects/rogue/debuff.dm#L1232"
    }
   },
   "/datum/status_effect/debuff/weapon_binded": {
@@ -5906,7 +6003,7 @@
      }
     ],
     "stats": [],
-    "source": "code/datums/status_effects/rogue/debuff.dm#L1377"
+    "source": "code/datums/status_effects/rogue/debuff.dm#L1387"
    }
   },
   "/datum/status_effect/dendor_favor": {
@@ -5999,6 +6096,22 @@
     "stamina": [],
     "stats": [],
     "source": "code/datums/status_effects/debuffs.dm#L305"
+   }
+  },
+  "/datum/status_effect/infusion/ambush_trait": {
+   "on_apply": {
+    "status": [],
+    "traits": [
+     {
+      "trait": "TRAIT_AZURENATIVE",
+      "cond": false
+     }
+    ],
+    "damage": [],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/modules/spells/roguetown/acolyte/abyssor/paint_infusions.dm#L60"
    }
   },
   "/datum/status_effect/mouth_branded": {
@@ -6467,7 +6580,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L856"
+    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L855"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/convert_heretic_priest": {
@@ -6997,7 +7110,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L426"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L427"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/heartfelt/focustarget": {
@@ -7029,7 +7142,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L354"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L355"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/movemovemove": {
@@ -7045,7 +7158,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L161"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L162"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/onfeet": {
@@ -7061,7 +7174,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L282"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L283"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/retreat": {
@@ -7093,7 +7206,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L237"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L238"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/painkiller": {
@@ -7500,7 +7613,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/roguetown/acolyte/dendor.dm#L588"
+    "source": "code/modules/spells/roguetown/acolyte/dendor.dm#L591"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/stasis": {
@@ -7810,23 +7923,6 @@
     "stamina": [],
     "stats": [],
     "source": "modular_azurepeak/code/modules/spells/pantheon/inhumen/graggar.dm#L358"
-   }
-  },
-  "/obj/effect/proc_holder/spell/self/harpy_flight": {
-   "cast": {
-    "status": [
-     {
-      "type": "/datum/status_effect/debuff/harpy_flight",
-      "cond": false,
-      "duration": "stamina_cost_final"
-     }
-    ],
-    "traits": [],
-    "damage": [],
-    "energy": [],
-    "stamina": [],
-    "stats": [],
-    "source": "code/modules/surgery/organs/feature_organs/wings.dm#L151"
    }
   },
   "/obj/effect/proc_holder/spell/self/martial_prowess": {
@@ -8443,7 +8539,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L1158"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L1165"
    }
   },
   "/obj/item/clothing/neck/roguetown/dragon_scale": {
@@ -8477,7 +8573,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L1226"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L1233"
    }
   },
   "/obj/item/clothing/neck/roguetown/luckcharm": {
@@ -8494,7 +8590,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L1008"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L1015"
    }
   },
   "/obj/item/clothing/neck/roguetown/psicross/inhumen/matthios/gilded": {
@@ -8547,7 +8643,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L1048"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L1055"
    }
   },
   "/obj/item/clothing/neck/roguetown/psicross/silver": {
@@ -8563,7 +8659,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L742"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L749"
    }
   },
   "/obj/item/clothing/neck/roguetown/psicross/weeping": {
@@ -8611,7 +8707,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/neck.dm#L1090"
+    "source": "code/modules/clothing/rogueclothes/neck.dm#L1097"
    }
   },
   "/obj/item/clothing/ring/dragon_ring": {
@@ -9019,7 +9115,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L476"
+    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L595"
    }
   },
   "/obj/projectile/bullet/bolt/pyro": {
@@ -9036,7 +9132,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L394"
+    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L513"
    }
   },
   "/obj/projectile/bullet/cannonball_straight": {
@@ -9151,6 +9247,29 @@
     "source": "modular/timesoldier/code/flammen.dm#L87"
    }
   },
+  "/obj/projectile/bullet/reusable/arrow/iron/paint/shard": {
+   "on_hit": {
+    "status": [
+     {
+      "type": "/datum/status_effect/debuff/ink_leak",
+      "cond": false,
+      "duration": "caster"
+     }
+    ],
+    "traits": [],
+    "damage": [
+     {
+      "kind": "bruises and cuts",
+      "amount": 10.0,
+      "cond": false
+     }
+    ],
+    "energy": [],
+    "stamina": [],
+    "stats": [],
+    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L322"
+   }
+  },
   "/obj/projectile/bullet/reusable/heavy_bolt/tempest": {
    "on_hit": {
     "status": [
@@ -9164,7 +9283,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L1127"
+    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L1246"
    }
   },
   "/obj/projectile/bullet/spider": {
@@ -9180,7 +9299,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L601"
+    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L720"
    }
   },
   "/obj/projectile/bullet/spider_shroom": {
@@ -9200,7 +9319,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L616"
+    "source": "code/game/objects/items/rogueweapons/ranged/ammo.dm#L735"
    }
   },
   "/obj/projectile/energy/divineblast": {
@@ -10311,6 +10430,16 @@
    "duration": "2 MINUTES",
    "source": "code/modules/spells/spell_types/wizard/conjure/conjure_dragonhide.dm#L27"
   },
+  "/datum/status_effect/buff/dream_fragment": {
+   "stats": {},
+   "duration": "DREAM_BUFF_DURATION",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/dream_fragments.dm#L29"
+  },
+  "/datum/status_effect/buff/dream_fragment/swim": {
+   "stats": {},
+   "duration": "DREAM_BUFF_DURATION",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/dream_fragments.dm#L137"
+  },
   "/datum/status_effect/buff/drunk": {
    "stats": {
     "INT": -2,
@@ -10671,10 +10800,25 @@
    "duration": "10 SECONDS",
    "source": "code/modules/spells/roguetown/acolyte/pestra.dm#L324"
   },
+  "/datum/status_effect/buff/ink_presence": {
+   "stats": {},
+   "duration": "7 SECONDS",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/painteffects.dm#L160"
+  },
+  "/datum/status_effect/buff/ink_surge": {
+   "stats": {},
+   "duration": "1.5 SECONDS",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/painteffects.dm#L195"
+  },
   "/datum/status_effect/buff/invigoration": {
    "stats": {},
    "duration": "10 SECONDS",
    "source": "code/datums/status_effects/rogue/roguebuff.dm#L2272"
+  },
+  "/datum/status_effect/buff/invigoration/ink_trail": {
+   "stats": {},
+   "duration": "20 SECONDS",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/paint_trails.dm#L24"
   },
   "/datum/status_effect/buff/inviolability": {
    "stats": {
@@ -10956,19 +11100,19 @@
     "CON": 2
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L403"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L404"
   },
   "/datum/status_effect/buff/order/movemovemove": {
    "stats": {
     "SPD": 5
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L202"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L203"
   },
   "/datum/status_effect/buff/order/onfeet": {
    "stats": {},
    "duration": "30 SECONDS",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L328"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L329"
   },
   "/datum/status_effect/buff/order/retreat": {
    "stats": {
@@ -10982,7 +11126,7 @@
     "PER": 5
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L222"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L223"
   },
   "/datum/status_effect/buff/originhealing": {
    "stats": {},
@@ -11407,6 +11551,11 @@
    "duration": "",
    "source": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm#L407"
   },
+  "/datum/status_effect/buff/umbral_recovery": {
+   "stats": {},
+   "duration": "-1",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/painteffects.dm#L286"
+  },
   "/datum/status_effect/buff/undermaidenbargain": {
    "stats": {},
    "duration": "30 MINUTES",
@@ -11495,11 +11644,6 @@
    "stats": {},
    "duration": "20 MINUTES",
    "source": "code/datums/status_effects/rogue/roguebuff.dm#L1582"
-  },
-  "/datum/status_effect/bugged": {
-   "stats": {},
-   "duration": "-1",
-   "source": "code/datums/status_effects/neutral.dm#L110"
   },
   "/datum/status_effect/churned": {
    "stats": {
@@ -11732,7 +11876,7 @@
   "/datum/status_effect/debuff/brittle": {
    "stats": {},
    "duration": "10 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1290"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1300"
   },
   "/datum/status_effect/debuff/burnedfood": {
    "stats": {},
@@ -11934,7 +12078,7 @@
   "/datum/status_effect/debuff/enchantmenttriggered": {
    "stats": {},
    "duration": "-1",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1344"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1354"
   },
   "/datum/status_effect/debuff/eoran_wilting": {
    "stats": {},
@@ -11986,7 +12130,7 @@
     "CON": -1
    },
    "duration": "100",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1279"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1289"
   },
   "/datum/status_effect/debuff/frosted1": {
    "stats": {
@@ -12012,7 +12156,7 @@
   "/datum/status_effect/debuff/glass_gut": {
    "stats": {},
    "duration": "3 MINUTES",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1499"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1509"
   },
   "/datum/status_effect/debuff/graggar_challenge": {
    "stats": {},
@@ -12040,7 +12184,7 @@
     "SPD": -2
    },
    "duration": "8 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1257"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1267"
   },
   "/datum/status_effect/debuff/hungryt1": {
    "stats": {
@@ -12067,13 +12211,33 @@
    "duration": "100",
    "source": "code/datums/status_effects/rogue/debuff.dm#L30"
   },
+  "/datum/status_effect/debuff/ink_clog": {
+   "stats": {},
+   "duration": "2.5 SECONDS",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/painteffects.dm#L216"
+  },
+  "/datum/status_effect/debuff/ink_leak": {
+   "stats": {},
+   "duration": "8 SECONDS",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/painteffects.dm#L244"
+  },
+  "/datum/status_effect/debuff/ink_spike": {
+   "stats": {},
+   "duration": "10 SECONDS",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/painteffects.dm#L400"
+  },
+  "/datum/status_effect/debuff/ink_spike/weak": {
+   "stats": {},
+   "duration": "10 SECONDS",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/painteffects.dm#L407"
+  },
   "/datum/status_effect/debuff/kiss_ecstasy": {
    "stats": {
     "CON": -2,
     "WIL": -2
    },
    "duration": "30 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1333"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1343"
   },
   "/datum/status_effect/debuff/knockout": {
    "stats": {},
@@ -12160,6 +12324,11 @@
    "duration": "2 MINUTES",
    "source": "code/datums/status_effects/debuffs.dm#L883"
   },
+  "/datum/status_effect/debuff/mishap_blindness/abyssor": {
+   "stats": {},
+   "duration": "3 SECONDS",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/dream_fragments.dm#L77"
+  },
   "/datum/status_effect/debuff/mishap_confused": {
    "stats": {},
    "duration": "5 MINUTES",
@@ -12240,7 +12409,7 @@
     "CON": -2
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L443"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L444"
   },
   "/datum/status_effect/debuff/order/heartfelt/focustarget": {
    "stats": {
@@ -12255,14 +12424,14 @@
     "WIL": -4
    },
    "duration": "10 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1312"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1322"
   },
   "/datum/status_effect/debuff/parasitized": {
    "stats": {
     "SPD": 0
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1409"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1419"
   },
   "/datum/status_effect/debuff/parish_scorn": {
    "stats": {},
@@ -12434,7 +12603,7 @@
   "/datum/status_effect/debuff/slip_recovery": {
    "stats": {},
    "duration": "30 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1359"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1369"
   },
   "/datum/status_effect/debuff/song/dirge_misfortune": {
    "stats": {
@@ -12522,7 +12691,7 @@
     "PER": -5
    },
    "duration": "",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1382"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1392"
   },
   "/datum/status_effect/debuff/sunder_stacks": {
    "stats": {
@@ -12572,7 +12741,7 @@
   "/datum/status_effect/debuff/vampbite": {
    "stats": {},
    "duration": "30 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1217"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1227"
   },
   "/datum/status_effect/debuff/viciousmockery": {
    "stats": {
@@ -12589,10 +12758,15 @@
    "duration": "10 SECONDS",
    "source": "code/datums/status_effects/debuffs.dm#L570"
   },
+  "/datum/status_effect/debuff/waterlogged": {
+   "stats": {},
+   "duration": "15 SECONDS",
+   "source": "code/modules/roguetown/roguemachine/abyssorcult/dream_ritual_datums.dm#L350"
+  },
   "/datum/status_effect/debuff/weapon_binded": {
    "stats": {},
    "duration": "5 SECONDS",
-   "source": "code/datums/status_effects/rogue/debuff.dm#L1371"
+   "source": "code/datums/status_effects/rogue/debuff.dm#L1381"
   },
   "/datum/status_effect/debuff/yeetcd": {
    "stats": {},
@@ -12622,7 +12796,7 @@
   "/datum/status_effect/dream_teleport": {
    "stats": {},
    "duration": "3 MINUTES",
-   "source": "code/game/objects/effects/gods/unassuming_fluff.dm#L161"
+   "source": "code/game/objects/effects/gods/unassuming_fluff.dm#L163"
   },
   "/datum/status_effect/eora_blessing": {
    "stats": {},
@@ -12703,6 +12877,51 @@
    "stats": {},
    "duration": "-1",
    "source": "code/datums/status_effects/neutral.dm#L43"
+  },
+  "/datum/status_effect/infusion": {
+   "stats": {},
+   "duration": "20 MINUTES",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/paint_infusion.dm#L1"
+  },
+  "/datum/status_effect/infusion/ambush_trait": {
+   "stats": {},
+   "duration": "20 MINUTES",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/paint_infusions.dm#L54"
+  },
+  "/datum/status_effect/infusion/fortune": {
+   "stats": {
+    "LCK": 3
+   },
+   "duration": "20 MINUTES",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/paint_infusions.dm#L21"
+  },
+  "/datum/status_effect/infusion/intelligence": {
+   "stats": {
+    "INT": 2
+   },
+   "duration": "20 MINUTES",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/paint_infusions.dm#L1"
+  },
+  "/datum/status_effect/infusion/perception": {
+   "stats": {
+    "PER": 2
+   },
+   "duration": "20 MINUTES",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/paint_infusions.dm#L11"
+  },
+  "/datum/status_effect/infusion/speed": {
+   "stats": {
+    "SPD": 1
+   },
+   "duration": "20 MINUTES",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/paint_infusions.dm#L43"
+  },
+  "/datum/status_effect/infusion/strength": {
+   "stats": {
+    "STR": 2
+   },
+   "duration": "20 MINUTES",
+   "source": "code/modules/spells/roguetown/acolyte/abyssor/paint_infusions.dm#L31"
   },
   "/datum/status_effect/light_buff": {
    "stats": {},
@@ -12915,7 +13134,7 @@
   "/datum/status_effect/wheel": {
    "stats": {},
    "duration": "3000",
-   "source": "code/datums/status_effects/neutral.dm#L155"
+   "source": "code/datums/status_effects/neutral.dm#L120"
   },
   "/datum/status_effect/wish_granters_gift": {
    "stats": {},

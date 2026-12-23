@@ -1,5 +1,5 @@
 {
-  "revision": "44c92f5771ec58b030c484c1bd61bd7e95184cc3",
+  "revision": "653da84a321bd134374da6a155e5080075bfd9fd",
   "evidenceKind": "native-isolated-handler",
   "sourceBlocks": [
     {
@@ -25,16 +25,16 @@
     },
     {
       "path": "code/__DEFINES/roguetown/armor_defines.dm",
-      "sourceSha256": "cb046bfc61bb3b63ddea4a6056a762a7292db4a1f4a2fac447e7dc8eefa75fea",
+      "sourceSha256": "7976a8334e3f327d78ddaa8b2d5d23e6c7bdecd1a66a0012c184aca59b55cae9",
       "firstLine": 13,
       "lastLine": 84,
       "normalizedBlockSha256": "e0e9ca661b137455f371efb909eb218325c31ed5c4ef4d826d81ce9b9afc80da"
     },
     {
       "path": "code/__DEFINES/combat.dm",
-      "sourceSha256": "fc6e78e8e0e007dc7e728b6191f1e3554f9d397049a03b3e6a51223665bb4ef1",
-      "firstLine": 412,
-      "lastLine": 413,
+      "sourceSha256": "00a6407d801941a3a42043ceeb47c85d12bfa9c3b140fc2656d63531af7e914a",
+      "firstLine": 423,
+      "lastLine": 424,
       "normalizedBlockSha256": "56b7983fc7eaa35d05edde8cf297f18fcdf3afaed0a4d1117006b782e6c088b5"
     },
     {
@@ -46,24 +46,24 @@
     },
     {
       "path": "modular/Neu_Food/code/raw/raw_dough.dm",
-      "sourceSha256": "bd93301c4b1aa470d22594f56316c7e6a0491c2b1aa88950fc59ee43c7e02e7b",
-      "firstLine": 41,
-      "lastLine": 101,
+      "sourceSha256": "c49e85bc71b26b886e64314d815d6296c230bc40f46379137de437b140e09fa3",
+      "firstLine": 42,
+      "lastLine": 102,
       "normalizedBlockSha256": "545acc0aa0fde1d0c0f3caf69ec4c7208e2284a0bb591841188803dcf25bdbe4"
     },
     {
       "path": "modular/Neu_Food/code/raw/raw_dough.dm",
-      "sourceSha256": "bd93301c4b1aa470d22594f56316c7e6a0491c2b1aa88950fc59ee43c7e02e7b",
-      "firstLine": 115,
-      "lastLine": 156,
+      "sourceSha256": "c49e85bc71b26b886e64314d815d6296c230bc40f46379137de437b140e09fa3",
+      "firstLine": 116,
+      "lastLine": 157,
       "normalizedBlockSha256": "b5582ffdd4bb4a80a5348404c7ccd5b1c54ab433772f4a1f99da9c1b550d989d"
     },
     {
       "path": "code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipe_base.dm",
-      "sourceSha256": "08f92a61c6e81cd4cab9042ecae378597bd81a0d3b70773e5ef07b28f3aad7b2",
+      "sourceSha256": "fe7def6157cf1056bb53a7e4bcc0f11e2b2ccd3f6f083ec13309fd5c90090370",
       "firstLine": 1,
-      "lastLine": 9,
-      "normalizedBlockSha256": "9459ad3ee44cd40ba978b3c9d9807cefd90da5dce03bbc0a02bd70986e27697b"
+      "lastLine": 8,
+      "normalizedBlockSha256": "fe7def6157cf1056bb53a7e4bcc0f11e2b2ccd3f6f083ec13309fd5c90090370"
     },
     {
       "path": "code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipes.dm",
@@ -98,7 +98,7 @@
   "harnessFiles": [
     {
       "path": "prepare.py",
-      "sha256": "e51406b9fe6ea092e02be6afdf2f69f2187a44400aeb43a57a825d814e788357"
+      "sha256": "64cedd5be3e37b92a1ac5ebe791383a917a94ad6308feb10365a217a6d560ffa"
     },
     {
       "path": "scaffold.dm",
@@ -106,7 +106,7 @@
     },
     {
       "path": "checks.dm",
-      "sha256": "0d8dd0df8c79a972ab75582137124d82d2698994dbb4dfa74bad90914c5bfd92"
+      "sha256": "507b56569fc7ade149b6f13414286ff6e50361e4618613fca3d6ba7ae9d7dcb1"
     },
     {
       "path": "mechanics.dme",
@@ -115,6 +115,10 @@
     {
       "path": "run.ps1",
       "sha256": "5ad2edaa02c5b8cafdd5d752c1777dd2177c19b319bc125fb104561b215c6536"
+    },
+    {
+      "path": "run.py",
+      "sha256": "67c527aba1bf0c2c35803de37fa6e4afc8790721e3631f496eebd4e5ccab042f"
     }
   ],
   "runtime": {

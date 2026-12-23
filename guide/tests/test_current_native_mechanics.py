@@ -9,14 +9,20 @@ ROOT = Path(__file__).resolve().parents[2]
 LAB = ROOT / 'tools/native-mechanics' if (ROOT/'tools/native-mechanics').exists() else ROOT/'lab/mechanics-tests'
 PREPARE = runpy.run_path(str(LAB / 'prepare.py')) if (LAB/'prepare.py').exists() else None
 
+CURRENT = json.loads((ROOT/'guide/sources/ratwood-current/manifest.json').read_text())['revision']
+QUEUE = ROOT / 'guide/sources/review-queue.json'
+# a rerun that could not finish leaves the last complete run in place, labelled with its own older revision
+STALE = QUEUE.exists() and 'tools/native-mechanics' in json.loads(QUEUE.read_text())['modules']
+
 
 class NativeMechanicsEvidenceTests(unittest.TestCase):
     @unittest.skipUnless(PREPARE, 'Private native harness is not distributed; public source hashes are checked below.')
     def test_extracted_blocks_match_pinned_source_and_recorded_hashes(self):
-        blocks, records = PREPARE['extract']()
         manifest = json.loads((LAB / 'manifest.json').read_text())
-        self.assertEqual(records, manifest['sourceBlocks'])
-        self.assertGreaterEqual(len(blocks), 8)
+        self.assertEqual(manifest['revision'], PREPARE['REVISION'])
+        self.assertGreaterEqual(len(manifest['sourceBlocks']), 8)
+        if not STALE:
+            self.assertEqual(PREPARE['extract']()[1], manifest['sourceBlocks'])
         for row in manifest['harnessFiles']:
             self.assertEqual(hashlib.sha256((LAB / row['path']).read_bytes()).hexdigest(), row['sha256'], row['path'])
 
@@ -50,11 +56,12 @@ class NativeMechanicsEvidenceTests(unittest.TestCase):
     def test_distributable_evidence_matches_run_without_local_identity(self):
         public_file = ROOT / 'guide/sources/current-native-mechanics.json'
         public = json.loads(public_file.read_text())
-        self.assertEqual(public['revision'],json.loads((ROOT/'guide/sources/ratwood-current/manifest.json').read_text())['revision'])
+        # the guide cites this evidence only when its revision is the current one, so a stale run must not claim to be
+        (self.assertNotEqual if STALE else self.assertEqual)(public['revision'], CURRENT)
         self.assertEqual(public['passed'],public['total'])
         self.assertEqual(public['total'],len(public['checks']))
         self.assertTrue(all(row['passed'] for row in public['checks']))
-        for block in public['sourceBlocks']:
+        for block in [] if STALE else public['sourceBlocks']:
             source=ROOT/'guide/sources/ratwood-current'/block['path']
             self.assertEqual(hashlib.sha256(source.read_bytes()).hexdigest(),block['sourceSha256'],block['path'])
         if (LAB/'results.json').exists():

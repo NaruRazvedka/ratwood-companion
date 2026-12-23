@@ -20,6 +20,8 @@ function apply(data,queue){
     const match=PAGES[module];if(!match)continue; // scenario data and native mechanics have no pages of their own
     for(const t of data.topics)if(match(t,entry.files)){t.reviewFlag={checked:entry.reviewedAt.slice(0,10)};flagged++;}
   }
+  // hand-written recipe steps whose own game code changed carry the mark from import-preparation-routes.py
+  for(const t of data.topics)if(!t.reviewFlag&&t.preparationRoutes?.some(r=>r.recheck)){t.reviewFlag={};flagged++;}
   return flagged;
 }
 module.exports={apply,PAGES};

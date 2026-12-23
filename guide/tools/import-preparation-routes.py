@@ -21,6 +21,44 @@ def uncomment(text):
     return '\n'.join(re.split(r'//(?=(?:[^\"]*\"[^\"]*\")*[^\"]*$)',line,maxsplit=1)[0] for line in text.splitlines())
 
 
+def code_blocks(text):
+    """Top-level blocks as (owning type, header, [(line number, code)]), without comments, blank lines or spacing."""
+    blocks=[]
+    for number,line in enumerate(uncomment(text.replace('\r\n','\n')).splitlines(),1):
+        code=' '.join(line.split())
+        if not code:continue
+        if line[0] in '/#':
+            head=code.split('(',1)[0]
+            blocks.append((re.sub(r'(?:/proc)?/\w+$','',head) if '(' in code else head,code,[]))
+        if blocks:blocks[-1][2].append((number,code))
+    return blocks
+
+
+def recheck(old,new,line):
+    """Did the code a reviewed recipe rests on change? Only the type defined around `line` counts, comments never do.
+    Returns (changed, the same line's number in the new file or None)."""
+    before,after=code_blocks(old),code_blocks(new)
+    block=next((b for b in reversed(before) if b[2][0][0]<=line),None)
+    if not block:return True,None
+    def owned(blocks):return {head:[code for _,code in rows] for owner,head,rows in blocks if owner==block[0]}
+    twin=next((b for b in after if b[1]==block[1]),None)
+    if not twin:return True,None
+    wanted=next((code for number,code in reversed(block[2]) if number<=line),block[1])
+    index=[code for number,code in block[2] if number<=line].count(wanted)-1
+    same=[number for number,code in twin[2] if code==wanted]
+    return owned(before)!=owned(after),same[index] if index<len(same) else twin[2][0][0]
+
+
+def shadowed(method_lines,added,own):
+    """An earlier parent-type branch takes the item first, unless that branch excludes it."""
+    for line in method_lines:
+        checks=re.findall(r'(!?)istype\(I,\s*('+PATH+r')\)',line)
+        if ('',added) in checks:return False
+        if line.strip() in own or ('!',added) in checks:continue
+        if any(not no and added.startswith(path+'/') for no,path in checks):return True
+    return False
+
+
 def parse_definitions(text,source):
     """Read literal top-level properties, including multiline lists and var declarations."""
     definitions={}
@@ -255,11 +293,10 @@ def main():
                         inputs.append({'type':addition,'amount':1})
                     else:tools.append({'type':addition,'amount':1});requirements.append(label(addition) or addition)
                 if sharp:requirements.append('Sharp tool')
-                patterns=[r'if\(istype\(I,\s*'+PATH+r'\)\)',r'if\(istype\(I,\s*'+PATH+r'\)(?:\s*\|\|\s*istype\(I,\s*'+PATH+r'\))+\)',r'if\(I.get_sharpness\(\)\)',r'if\(isturf\(loc\)\s*&&\s*\(?found_table\)?\)',r'if\(do_after\(.*\)\)']
+                patterns=[r'if\(istype\(I,\s*'+PATH+r'\)(?:\s*&&\s*!istype\(I,\s*'+PATH+r'\))*\)',r'if\(istype\(I,\s*'+PATH+r'\)(?:\s*\|\|\s*istype\(I,\s*'+PATH+r'\))+\)',r'if\(I.get_sharpness\(\)\)',r'if\(isturf\(loc\)\s*&&\s*\(?found_table\)?\)',r'if\(do_after\(.*\)\)']
                 unsupported=[c for c in conditions if not any(re.fullmatch(p,c) for p in patterns)]
                 safe=bool((additions or sharp) and not unsupported and label(owner) and label(output))
-                # These branches are known to be shadowed by earlier parent-type branches.
-                if 'poison' in output:safe=False
+                if any(shadowed(method_lines,a,conditions) for a in additions):safe=False
                 if not any('qdel(src)' in l for l in method_lines):safe=False
                 if output.endswith('/prezzel_raw'):requirements.append('Dwarf or Dwarven Chef trait')
                 definition={'type':owner,'source':source,'line':first['line']}
@@ -319,11 +356,12 @@ def main():
     piedough=prefix+'piedough'
     # These calls choose a runtime type argument; the target is explicit at each call site.
     handpie_calls=[
-        ('/obj/item/reagent_containers/food/snacks/rogue/truffles','mushroom',806),
-        (prefix+'meat/mince/fish','fish',808),(prefix+'meat/mince','meat',810),(prefix+'meat/crab','crab',812),
-        ('/obj/item/reagent_containers/food/snacks/grown/berries/rogue','berry',816),
-        ('/obj/item/reagent_containers/food/snacks/grown/apple','apple',818),
-        (prefix+'veg/potato_sliced','potato',820),('/obj/item/reagent_containers/food/snacks/grown/cabbage/rogue','cabbage',822)]
+        ('/obj/item/reagent_containers/food/snacks/rogue/truffles','mushroom',808),
+        (prefix+'meat/mince/fish','fish',810),(prefix+'meat/mince','meat',812),(prefix+'meat/crab','crab',814),
+        ('/obj/item/reagent_containers/food/snacks/grown/berries/rogue/poison','poison',816),
+        ('/obj/item/reagent_containers/food/snacks/grown/berries/rogue','berry',818),
+        ('/obj/item/reagent_containers/food/snacks/grown/apple','apple',820),
+        (prefix+'veg/potato_sliced','potato',822),('/obj/item/reagent_containers/food/snacks/grown/cabbage/rogue','cabbage',824)]
     for filling,suffix,line in handpie_calls:
         output=prefix+'foodbase/handpieraw/'+suffix
         definition={'type':piedough,'source':raw_dough,'line':line}
@@ -331,10 +369,6 @@ def main():
         steps=[f'Use one {label(filling) or "source-listed filling"} on one pie dough and finish the preparation action.',f'This consumes the filling and pie dough and creates one {label(output)}.','The raw handpie is now ready for its separate baking or frying route.']
         route=add('Reviewed preparation',definition,piedough,output,[{'type':piedough,'amount':1},{'type':filling,'amount':1}],requirements,steps,quantity=1)
         coverage.append({'type':piedough,'source':URL+raw_dough+f'#L{line}','field':'prepare_handpie runtime type argument','state':'indexed','routeIds':[route]})
-    definition={'type':piedough,'source':raw_dough,'line':814}
-    route=add('Reviewed preparation',definition,piedough,prefix+'foodbase/handpieraw/poison',[{'type':piedough,'amount':1},{'type':'/obj/item/reagent_containers/food/snacks/grown/berries/rogue/poison','amount':1}],[],[],evidence='needs-review',
-        gaps=['The poison-berry branch calls the ordinary raw berry handpie type, not the separately defined raw poison handpie. No preparation route for the dedicated poison variant is confirmed.'])
-    coverage.append({'type':piedough,'source':URL+raw_dough+'#L814','field':'prepare_handpie runtime type argument','state':'needs-review','routeIds':[route],'reason':'The caller does not select the dedicated poison variant.'})
     # Filled large pies retain one runtime object while cooked_type changes; no new raw subtype is spawned.
     piebottom=prefix+'foodbase/piebottom'
     pie_variants=[
@@ -364,10 +398,10 @@ def main():
             ['Start with a baked pie bottom.','Add pumpkin slice or pumpkin mash, then fresh cheese, then an egg, then sugar, completing each action in that order.','Bake the assembled pumpkin pie; this branch does not require a pie-dough roof.'],quantity=1,variant=filling)
         coverage.append({'type':piebottom,'source':URL+raw_pies+'#L221','field':'reviewed pumpkin pie stages','state':'indexed','routeIds':[route]})
     strudel=prefix+'strudeldough'
-    definition={'type':strudel,'source':raw_dough,'line':848}
+    definition={'type':strudel,'source':raw_dough,'line':850}
     route=add('Reviewed preparation',definition,strudel,prefix+'strudel',[{'type':strudel,'amount':1},{'type':'/obj/item/reagent_containers/food/snacks/grown/apple','amount':1},{'type':'/obj/item/reagent_containers/food/snacks/grown/nut','amount':1}],['Oven'],
         ['Use an apple on strudel dough and complete the filling action.','Add rocknut after the apple stage and complete the second action.','Bake the filled strudel.'],quantity=1)
-    coverage.append({'type':strudel,'source':URL+raw_dough+'#L848','field':'reviewed strudel process stages','state':'indexed','routeIds':[route]})
+    coverage.append({'type':strudel,'source':URL+raw_dough+'#L850','field':'reviewed strudel process stages','state':'indexed','routeIds':[route]})
     def reviewed_route(definition,input_type,output,inputs,requirements,steps,**extra):
         route=add('Reviewed preparation',definition,input_type,output,inputs,requirements,steps,quantity=extra.pop('quantity',1),**extra)
         coverage.append({'type':definition['type'],'source':URL+definition['source']+f'#L{definition["line"]}','field':'reviewed stateful preparation','state':'indexed','routeIds':[route]})
@@ -398,13 +432,13 @@ def main():
         definition={'type':raw,'source':deep_source,'line':line}
         reviewed_route(definition,raw,output,[{'type':raw,'amount':1},{'type':egg,'amount':1},{'type':prefix+'toastcrumbs','amount':1},{'type':'/datum/reagent/consumable/oil/tallow','amount':5,'unit':'source reagent units'}],['Pot on a lit hearth','Tallow; no water in the pot'],
             [f'Prepare {label(raw) or "the tenderized raw base"} using its linked tenderizing route.','Apply an egg first and complete the action, then apply toast crumbs and complete the coating action.','Prepare a hearth-mounted pot containing at least 5 source units of tallow and no water. Fat can be rendered into tallow in the pot.','Use the fully coated food on the hearth pot to deep-fry it; retrieve the finished food.'])
-        routes[-1]['sources'].append({'title':'Deep-frying hearth interaction','url':URL+'code/game/objects/lighting/rogue_fires.dm#L641'})
+        routes[-1]['sources'].append({'title':'Deep-frying hearth interaction','url':URL+'code/game/objects/lighting/rogue_fires.dm#L643'})
     raw=prefix+'foodbase/squires_delight'
     reviewed_route({'type':raw,'source':deep_source,'line':88},raw,'/obj/item/reagent_containers/food/snacks/squiresdelight',[{'type':raw,'amount':1},{'type':prefix+'toastcrumbs','amount':1},{'type':'/datum/reagent/consumable/oil/tallow','amount':5,'unit':'source reagent units'}],['Pot on a lit hearth','Tallow; no water in the pot'],
         ['Begin with the unfinished butter-and-egg base from its linked recipe.','Apply toast crumbs and complete the coating action.','Deep-fry the coated base in a hearth-mounted pot with at least 5 source units of tallow and no water.'])
-    routes[-1]['sources'].append({'title':'Deep-frying hearth interaction','url':URL+'code/game/objects/lighting/rogue_fires.dm#L641'})
+    routes[-1]['sources'].append({'title':'Deep-frying hearth interaction','url':URL+'code/game/objects/lighting/rogue_fires.dm#L643'})
     fat='/obj/item/reagent_containers/food/snacks/fat'
-    reviewed_route({'type':fat,'source':'code/game/objects/lighting/rogue_fires.dm','line':628},fat,'/datum/reagent/consumable/oil/tallow',[{'type':fat,'amount':1}],['Pot on a lit hearth','No water in the pot'],
+    reviewed_route({'type':fat,'source':'code/game/objects/lighting/rogue_fires.dm','line':634},fat,'/datum/reagent/consumable/oil/tallow',[{'type':fat,'amount':1}],['Pot on a lit hearth','No water in the pot'],
         ['Put an empty pot on a lit hearth; ensure it contains no water.','Use a lump of animal fat on the hearth pot and complete rendering. The fat is consumed and adds 20 source reagent units of liquid tallow.'],quantity=20,outputUnit='source reagent units')
     routes[-1]['sources'].append({'title':'Animal fat rendering yield','url':URL+'modular/Neu_Food/code/others/fat.dm#L10'})
     # These two table recipes had unresolved display-name dependencies in the earlier index.
@@ -425,14 +459,21 @@ def main():
                 route['outputName']=label(route['outputType']);route['outputQuantity']=(route['outputQuantity'] or 1)*2
                 route['sources'].append({'title':'Paired sending-stone creation','url':URL+sending_source+'#L'+str(sending_text[:sending_match.start()].count('\n')+1)})
     if current:
-        # Hand-reviewed interaction templates cannot silently survive a changed source file.
+        # Line numbers above are in the reviewed copy; links follow the same code to its line in this revision.
+        # When that code changed, the steps stay and the page says they may be out of date until someone rechecks them.
         for route in routes:
             if route['method'] != 'Reviewed preparation':continue
-            relative=route['source'].split('/blob/'+REV+'/',1)[-1].split('#',1)[0]
-            old=next((ROOT/'sources'/folder/relative for folder in ['ratwood-2-preparation','ratwood-2','ratwood-2-production','ratwood-2-system','ratwood-2-text'] if (ROOT/'sources'/folder/relative).exists()),None)
-            if not old or old.read_bytes() != files.get(relative,old).read_bytes():
+            for source in route['sources']:
+                relative,line=source['url'].split('/blob/'+REV+'/',1)[-1].split('#L')
+                old=next((ROOT/'sources'/folder/relative for folder in ['ratwood-2-preparation','ratwood-2','ratwood-2-production','ratwood-2-system','ratwood-2-text'] if (ROOT/'sources'/folder/relative).exists()),None)
+                changed,now=recheck(old.read_text(encoding='utf-8-sig'),texts[relative],int(line)) if old and relative in texts else (True,None)
+                if changed:route['recheck']=relative
+                if now:source['url']=URL+relative+f'#L{now}'
+            route['source']=route['sources'][0]['url']
+            if not route['outputName'] and not route['outputType'].startswith('/datum/reagent/'): # gone from the game
                 route['evidence']='needs-review';route['steps']=[]
-                route['gaps'].append('The interaction source changed since its manual review. Recheck the current source before following the historical procedure.')
+        moved={r['id']:r['source'] for r in routes if r['method']=='Reviewed preparation'}
+        for entry in coverage:entry['source']=moved.get(next(iter(entry.get('routeIds',[])),None),entry['source'])
     for route in routes:
         if route['outputType']==prefix+'foodbase/hardtack_raw':route['outputAliases']=['Slab of dough','Cracker dough']
     routes.sort(key=lambda r:(r['outputType'],r['method'],r['id']))

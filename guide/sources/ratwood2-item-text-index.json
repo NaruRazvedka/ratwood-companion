@@ -364,6 +364,10 @@
     "file": "sources/ratwood-current/code/__DEFINES/elastic.dm"
   },
   {
+    "path": "code/__DEFINES/encyclopedia.dm",
+    "file": "sources/ratwood-current/code/__DEFINES/encyclopedia.dm"
+  },
+  {
     "path": "code/__DEFINES/events.dm",
     "file": "sources/ratwood-current/code/__DEFINES/events.dm"
   },
@@ -2096,6 +2100,10 @@
     "file": "sources/ratwood-current/code/game/objects/structures/artstuff.dm"
   },
   {
+    "path": "code/game/objects/structures/bandit_camp.dm",
+    "file": "sources/ratwood-current/code/game/objects/structures/bandit_camp.dm"
+  },
+  {
     "path": "code/game/objects/structures/barricades.dm",
     "file": "sources/ratwood-current/code/game/objects/structures/barricades.dm"
   },
@@ -3760,6 +3768,10 @@
     "file": "sources/ratwood-current/code/modules/jobs/job_types/roguetown/church/monk.dm"
   },
   {
+    "path": "code/modules/jobs/job_types/roguetown/church/painter.dm",
+    "file": "sources/ratwood-current/code/modules/jobs/job_types/roguetown/church/painter.dm"
+  },
+  {
     "path": "code/modules/jobs/job_types/roguetown/church/priest.dm",
     "file": "sources/ratwood-current/code/modules/jobs/job_types/roguetown/church/priest.dm"
   },
@@ -3786,6 +3798,10 @@
   {
     "path": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm",
     "file": "sources/ratwood-current/code/modules/jobs/job_types/roguetown/courtier/councillor.dm"
+  },
+  {
+    "path": "code/modules/jobs/job_types/roguetown/courtier/councillor_offices.dm",
+    "file": "sources/ratwood-current/code/modules/jobs/job_types/roguetown/courtier/councillor_offices.dm"
   },
   {
     "path": "code/modules/jobs/job_types/roguetown/courtier/jester.dm",
@@ -5000,6 +5016,54 @@
     "file": "sources/ratwood-current/code/modules/roguetown/roguemachine/_shop.dm"
   },
   {
+    "path": "code/modules/roguetown/roguemachine/abyssorcult/_cult_globals.dm",
+    "file": "sources/ratwood-current/code/modules/roguetown/roguemachine/abyssorcult/_cult_globals.dm"
+  },
+  {
+    "path": "code/modules/roguetown/roguemachine/abyssorcult/dream_equipment.dm",
+    "file": "sources/ratwood-current/code/modules/roguetown/roguemachine/abyssorcult/dream_equipment.dm"
+  },
+  {
+    "path": "code/modules/roguetown/roguemachine/abyssorcult/dream_materials.dm",
+    "file": "sources/ratwood-current/code/modules/roguetown/roguemachine/abyssorcult/dream_materials.dm"
+  },
+  {
+    "path": "code/modules/roguetown/roguemachine/abyssorcult/dream_pool.dm",
+    "file": "sources/ratwood-current/code/modules/roguetown/roguemachine/abyssorcult/dream_pool.dm"
+  },
+  {
+    "path": "code/modules/roguetown/roguemachine/abyssorcult/dream_quests.dm",
+    "file": "sources/ratwood-current/code/modules/roguetown/roguemachine/abyssorcult/dream_quests.dm"
+  },
+  {
+    "path": "code/modules/roguetown/roguemachine/abyssorcult/dream_quests_t2.dm",
+    "file": "sources/ratwood-current/code/modules/roguetown/roguemachine/abyssorcult/dream_quests_t2.dm"
+  },
+  {
+    "path": "code/modules/roguetown/roguemachine/abyssorcult/dream_quests_t3.dm",
+    "file": "sources/ratwood-current/code/modules/roguetown/roguemachine/abyssorcult/dream_quests_t3.dm"
+  },
+  {
+    "path": "code/modules/roguetown/roguemachine/abyssorcult/dream_ritual_datums.dm",
+    "file": "sources/ratwood-current/code/modules/roguetown/roguemachine/abyssorcult/dream_ritual_datums.dm"
+  },
+  {
+    "path": "code/modules/roguetown/roguemachine/abyssorcult/dream_rituals.dm",
+    "file": "sources/ratwood-current/code/modules/roguetown/roguemachine/abyssorcult/dream_rituals.dm"
+  },
+  {
+    "path": "code/modules/roguetown/roguemachine/abyssorcult/dream_rune.dm",
+    "file": "sources/ratwood-current/code/modules/roguetown/roguemachine/abyssorcult/dream_rune.dm"
+  },
+  {
+    "path": "code/modules/roguetown/roguemachine/abyssorcult/dream_ui.dm",
+    "file": "sources/ratwood-current/code/modules/roguetown/roguemachine/abyssorcult/dream_ui.dm"
+  },
+  {
+    "path": "code/modules/roguetown/roguemachine/abyssorcult/dream_visions.dm",
+    "file": "sources/ratwood-current/code/modules/roguetown/roguemachine/abyssorcult/dream_visions.dm"
+  },
+  {
     "path": "code/modules/roguetown/roguemachine/atm_tgui.dm",
     "file": "sources/ratwood-current/code/modules/roguetown/roguemachine/atm_tgui.dm"
   },
@@ -5778,6 +5842,38 @@
   {
     "path": "code/modules/spells/roguetown/_roguetown.dm",
     "file": "sources/ratwood-current/code/modules/spells/roguetown/_roguetown.dm"
+  },
+  {
+    "path": "code/modules/spells/roguetown/acolyte/abyssor/dream_fragments.dm",
+    "file": "sources/ratwood-current/code/modules/spells/roguetown/acolyte/abyssor/dream_fragments.dm"
+  },
+  {
+    "path": "code/modules/spells/roguetown/acolyte/abyssor/dream_pylon.dm",
+    "file": "sources/ratwood-current/code/modules/spells/roguetown/acolyte/abyssor/dream_pylon.dm"
+  },
+  {
+    "path": "code/modules/spells/roguetown/acolyte/abyssor/paint_infusion.dm",
+    "file": "sources/ratwood-current/code/modules/spells/roguetown/acolyte/abyssor/paint_infusion.dm"
+  },
+  {
+    "path": "code/modules/spells/roguetown/acolyte/abyssor/paint_infusions.dm",
+    "file": "sources/ratwood-current/code/modules/spells/roguetown/acolyte/abyssor/paint_infusions.dm"
+  },
+  {
+    "path": "code/modules/spells/roguetown/acolyte/abyssor/paint_trails.dm",
+    "file": "sources/ratwood-current/code/modules/spells/roguetown/acolyte/abyssor/paint_trails.dm"
+  },
+  {
+    "path": "code/modules/spells/roguetown/acolyte/abyssor/paintcomponents.dm",
+    "file": "sources/ratwood-current/code/modules/spells/roguetown/acolyte/abyssor/paintcomponents.dm"
+  },
+  {
+    "path": "code/modules/spells/roguetown/acolyte/abyssor/painteffects.dm",
+    "file": "sources/ratwood-current/code/modules/spells/roguetown/acolyte/abyssor/painteffects.dm"
+  },
+  {
+    "path": "code/modules/spells/roguetown/acolyte/abyssor/paintmiracles.dm",
+    "file": "sources/ratwood-current/code/modules/spells/roguetown/acolyte/abyssor/paintmiracles.dm"
   },
   {
     "path": "code/modules/spells/roguetown/acolyte/abyssor.dm",
@@ -7370,10 +7466,6 @@
   {
     "path": "modular/Neu_Food/code/recipes/cakes_recipes.dm",
     "file": "sources/ratwood-current/modular/Neu_Food/code/recipes/cakes_recipes.dm"
-  },
-  {
-    "path": "modular/Neu_Food/code/recipes/cooking_recipes_base.dm",
-    "file": "sources/ratwood-current/modular/Neu_Food/code/recipes/cooking_recipes_base.dm"
   },
   {
     "path": "modular/Neu_Food/code/recipes/drying_recipes.dm",

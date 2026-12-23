@@ -6,8 +6,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SOURCE = HERE.parents[1] / 'guide/sources/ratwood-current'
-REVISION = '44c92f5771ec58b030c484c1bd61bd7e95184cc3'
-SPECS = [
+REVISION = '653da84a321bd134374da6a155e5080075bfd9fd'
+SPECS = [  # path, first text of the block, text that follows it (None: the next definition or the end of the file)
     ('code/modules/roguetown/roguejobs/blacksmith/smelter.dm', '/obj/machinery/light/rogue/smelter/proc/handle_smelting()', '/obj/machinery/light/rogue/smelter/burn_out()'),
     ('code/modules/roguetown/roguecrafting/alchemy/cauldron.dm', '/obj/machinery/light/rogue/cauldron/process()', '/obj/machinery/light/rogue/cauldron/attackby('),
     ('code/datums/armor.dm', '#define ARMORID', '/datum/armor/vv_edit_var('),
@@ -16,7 +16,7 @@ SPECS = [
     ('code/modules/mob/living/living_defense.dm', '/mob/living/proc/run_armor_check(', '/proc/get_pen_info('),
     ('modular/Neu_Food/code/raw/raw_dough.dm', '/obj/item/reagent_containers/food/snacks/rogue/dough/attackby(', '/*\t.................   Flatdough'),
     ('modular/Neu_Food/code/raw/raw_dough.dm', '/obj/item/reagent_containers/food/snacks/rogue/flatdough/attackby(', '/*\t.................   Tomatoplate'),
-    ('code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipe_base.dm', '/datum/alch_cauldron_recipe\n', '/datum/alch_cauldron_recipe/proc/'),
+    ('code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipe_base.dm', '/datum/alch_cauldron_recipe\n', None),
     ('code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipes.dm', '/datum/alch_cauldron_recipe/antidote\n', '/datum/alch_cauldron_recipe/strong_antidote'),
 ]
 
@@ -31,7 +31,8 @@ def extract():
         assert hashlib.sha256(raw).hexdigest() == hashes[path], path
         text = raw.decode('utf-8-sig').replace('\r\n', '\n')
         begin = text.index(start)
-        finish = text.index(end, begin + len(start))
+        after = begin + len(start)
+        finish = text.index(end, after) if end else (re.search(r'^/|\Z', text[after:], re.M).start() + after)
         block = text[begin:finish]
         blocks.append(block)
         records.append({'path': path, 'sourceSha256': hashes[path],
@@ -65,7 +66,7 @@ def main():
                                   'empty resource placeholders', 'no subsystem scheduler', 'weakref stand-in without garbage-collection lifecycle'],
                   'fullGameBlocker': 'Sparse lab clone omits assets/maps and full-game runtime dependencies. No installation or full-game compile attempted.'}
     provenance['harnessFiles'] = [{'path': name, 'sha256': hashlib.sha256((HERE/name).read_bytes()).hexdigest()}
-                                  for name in ['prepare.py', 'scaffold.dm', 'checks.dm', 'mechanics.dme', 'run.ps1']]
+                                  for name in ['prepare.py', 'scaffold.dm', 'checks.dm', 'mechanics.dme', 'run.ps1', 'run.py']]
     provenance['runtime'] = {'bind': '127.0.0.1', 'allowedPorts': [54397], 'safeMode': True,
                              'visibility': 0, 'deadlineSeconds': 30,
                              'rng': 'Native prob(10) only controls a no-op bubble sound; scenarios have deterministic state assertions.',

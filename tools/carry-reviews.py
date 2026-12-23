@@ -4,12 +4,16 @@
 Every module moves to the new revision, so an update is never held back. A module whose game files changed
 (files the native mechanics run extracts count as unchanged when every extracted block is byte-identical) is also
 listed in guide/sources/review-queue.json with the files to recheck; its pages show a "may be out of date" line
-until someone rechecks them and deletes the entry. Prints a Markdown summary for the update.
+until someone rechecks them and deletes the entry. When a natively tested block changed, the engine checks are run again;
+if they cannot run or do not pass, the old results stay labelled with their own revision and the guide stops citing them.
+Prints a Markdown summary for the update.
 """
+import contextlib
 import hashlib
 import json
 import re
 import runpy
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -35,6 +39,7 @@ MODULES = {  # file -> files it depends on (None: the paths it cites)
 }
 
 
+ROUTES = 'guide/tools/import-preparation-routes.py'
 QUEUE = ROOT / 'guide/sources/review-queue.json'
 FOLDER = re.compile(r"(\w+)\s*=\s*'((?:code|modular\w*)/[\w./-]+/)'")
 
@@ -71,8 +76,8 @@ def native_blocks_same(prepare, manifest):
 
 
 def carry_native(prepare):
-    script = NATIVE / 'prepare.py'
-    script.write_text(script.read_text().replace(OLD, NEW))
+    script, pinned = NATIVE / 'prepare.py', prepare['REVISION']
+    script.write_text(script.read_text().replace(pinned, NEW))
     before = {p: p.read_bytes() for p in (NATIVE / 'generated').glob('*.dm')}
     runpy.run_path(str(script), run_name='__main__')
     for p, old in before.items():  # same blocks: keep the committed bytes rather than churn line endings
@@ -91,7 +96,26 @@ def carry_native(prepare):
             data['sourceBlocks'] = blocks
         path.write_text(json.dumps(data, indent=indent) + '\n')
     readme = NATIVE / 'README.md'
-    readme.write_text(readme.read_text().replace(OLD, NEW))
+    readme.write_text(readme.read_text().replace(pinned, NEW))
+
+
+def native(prepare, manifest, same, queue):
+    """Carry the native results forward, or run the engine again. Returns (summary line, rerun failed)."""
+    paths = {r['path'] for r in manifest['sourceBlocks']}
+    if same is not None and paths <= same:
+        carry_native(prepare)
+        queue['modules'].pop('tools/native-mechanics', None)
+        return '- native mechanics results (tested blocks byte-identical)', False
+    try:
+        with contextlib.redirect_stdout(sys.stderr):
+            data = runpy.run_path(str(NATIVE / 'run.py'))['main']()
+    except Exception as error:  # no engine, a compile error or a failed check: publish without the evidence
+        entry = queue['modules'].setdefault('tools/native-mechanics', {'reviewedAt': prepare['REVISION'], 'files': []})
+        entry['files'] = sorted(set(entry['files']) | paths - (same or set()))
+        reason = (str(error).splitlines() or [type(error).__name__])[0]
+        return f'- native mechanics: a tested code block changed and the rerun failed ({reason}).', True
+    queue['modules'].pop('tools/native-mechanics', None)
+    return f"- native mechanics: a tested code block changed; rerun passed {data['passed']}/{data['total']}", False
 
 
 def main():
@@ -101,7 +125,7 @@ def main():
     changed = {c['path'] for c in upstream['changes']}
     prepare = runpy.run_path(str(NATIVE / 'prepare.py'))
     manifest = json.loads((NATIVE / 'manifest.json').read_text())
-    same = native_blocks_same(prepare, manifest) if prepare['REVISION'] == OLD else None
+    same = native_blocks_same(prepare, manifest)
     effective = changed - (same or set())
     queue = json.loads(QUEUE.read_text()) if QUEUE.exists() else {'modules': {}}
     lines, queued = [], []
@@ -119,14 +143,17 @@ def main():
             queued.append(f'- `{name}`: ' + ', '.join(f'`{h}`' for h in hits[:8]) + (' …' if len(hits) > 8 else ''))
         else:
             lines.append(f'- `{name}`')
-    if same is not None and {r['path'] for r in manifest['sourceBlocks']} <= same:
-        carry_native(prepare)
-        lines.append('- native mechanics results (tested blocks byte-identical)')
-    elif prepare['REVISION'] == OLD:
-        entry = queue['modules'].setdefault('tools/native-mechanics', {'reviewedAt': OLD, 'files': []})
-        entry['files'] = sorted(set(entry['files']) | {r['path'] for r in manifest['sourceBlocks']} - (same or set()))
-        queued.append('- native mechanics: a tested code block changed; rerun `tools/native-mechanics/run.ps1`.')
-    if queue['modules']:
+    line, failed = native(prepare, manifest, same, queue)
+    (queued if failed else lines).append(line)
+    # hand-written recipes compare themselves with their reviewed copy on every import, so their entry is rebuilt each time
+    routes = json.loads((ROOT / 'guide/sources/ratwood2-preparation-routes.json').read_text())
+    stale = sorted({r['recheck'] for r in routes if r.get('recheck')})
+    if stale:
+        queue['modules'][ROUTES] = {'reviewedAt': queue['modules'].get(ROUTES, {}).get('reviewedAt', OLD), 'files': stale}
+        queued.append(f'- `{ROUTES}`: ' + ', '.join(f'`{f}`' for f in stale))
+    else:
+        queue['modules'].pop(ROUTES, None)
+    if queue['modules'] or QUEUE.exists():
         QUEUE.write_text(json.dumps(queue, indent=1) + '\n')
     out = [f'Hand-reviewed content moved to `{NEW[:10]}`. Unchanged game files:', *(lines or ['- none'])]
     if queued:

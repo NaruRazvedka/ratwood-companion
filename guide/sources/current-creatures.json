@@ -2286,7 +2286,8 @@
  {
   "faction": [
    "mad",
-   "zombie"
+   "zombie",
+   "spiders"
   ],
   "maxHealth": 80,
   "move_to_delay": 3,
@@ -4253,7 +4254,7 @@
   "STASTR": 20,
   "STAPER": 20,
   "type": "/mob/living/simple_animal/hostile/rogue/dreamfiend/ancient/unbound",
-  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/abyssal_monsters.dm#L230"
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/abyssal_monsters.dm#L234"
  },
  {
   "name": "major dream fiend",
@@ -4283,7 +4284,7 @@
   "STASTR": 15,
   "STAPER": 15,
   "type": "/mob/living/simple_animal/hostile/rogue/dreamfiend/major/unbound",
-  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/abyssal_monsters.dm#L217"
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/abyssal_monsters.dm#L221"
  },
  {
   "name": "minor dream fiend",
@@ -4295,7 +4296,7 @@
   "melee_damage_lower": 25,
   "melee_damage_upper": 40,
   "type": "/mob/living/simple_animal/hostile/rogue/dreamfiend/unbound",
-  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/abyssal_monsters.dm#L213"
+  "source": "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/abyssal_monsters.dm#L217"
  },
  {
   "name": "wraith",
@@ -4363,7 +4364,8 @@
   "name": "mire lurker",
   "faction": [
    "mad",
-   "zombie"
+   "zombie",
+   "spiders"
   ],
   "botchedDrops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 2,
@@ -4476,7 +4478,8 @@
   "name": "aragn",
   "faction": [
    "mad",
-   "zombie"
+   "zombie",
+   "spiders"
   ],
   "botchedDrops": {
    "/obj/item/reagent_containers/food/snacks/rogue/meat/spider": 1,
@@ -4540,5 +4543,10 @@
   "melee_damage_upper": 5,
   "type": "/mob/living/simple_animal/pet/cat/witch_shifted",
   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/witch.dm#L255"
+ },
+ {
+  "maxHealth": 1,
+  "type": "/mob/living/simple_animal/undine",
+  "source": "code/modules/spells/roguetown/acolyte/abyssor/paintmiracles.dm#L622"
  }
 ]
