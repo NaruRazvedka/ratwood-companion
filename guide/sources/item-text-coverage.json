@@ -23863,6 +23863,20 @@
     "mechanics": 6
   },
   {
+    "id": "prep-385d84b4669c",
+    "title": "Raw Berry Handpie (Poison)",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/handpieraw/poison",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-41c29a257b29",
+    "title": "Uncooked Tomatoplate with Truffles (Poisontruffles)",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tomatoplate_raw_poisontruffles",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
     "id": "prep-685557d5dbda",
     "title": "Apple Gelatine Slice",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_apple",
@@ -23936,6 +23950,13 @@
     "id": "prep-2c2c68d3fe76",
     "title": "Pestran Stick",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/pestranstick",
+    "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-7651bc391d7f",
+    "title": "Jackberry-stuffed Butterdough (Uncooked)",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/poisonberrybread_uncooked",
     "status": "description",
     "mechanics": 6
   },
@@ -25001,6 +25022,13 @@
     "title": "Crimson Pine Cake",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/crimsoncake_cooked",
     "status": "description",
+    "mechanics": 6
+  },
+  {
+    "id": "prep-c1c17ead7e9f",
+    "title": "Truffles (Toxicshrooms)",
+    "type": "/obj/item/reagent_containers/food/snacks/rogue/toxicshrooms",
+    "status": "empty",
     "mechanics": 6
   },
   {

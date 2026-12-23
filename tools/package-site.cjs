@@ -16,7 +16,7 @@ function permitted(name,repository=false){
   if(/^guide\/assets\/(?:icons|sprites)\//.test(name))return /\.(?:png|svg|dmi|md|txt|json|dm)$/i.test(name);
   if(name==='guide/sources/current-native-mechanics.json')return true;
   if(!repository)return false;
-  if(name.startsWith('tools/native-mechanics/'))return /^tools\/native-mechanics\/(?:prepare\.py|run\.ps1|README\.md|checks\.dm|scaffold\.dm|mechanics\.dme|manifest\.json|generated\/[\w.-]+\.dm)$/.test(name);
+  if(name.startsWith('tools/native-mechanics/'))return /^tools\/native-mechanics\/(?:prepare\.py|run\.ps1|run\.py|README\.md|checks\.dm|scaffold\.dm|mechanics\.dme|manifest\.json|generated\/[\w.-]+\.dm)$/.test(name);
   if(/^(?:tools|tests|guide\/tools|guide\/tests)\//.test(name))return /\.(?:cjs|js|py|json)$/i.test(name);
   if(/^guide\/sources\/ratwood-(?:current|2(?:-[\w-]+)?)\//.test(name))return /\.(?:dm|dme|json|md|txt|ya?ml)$/i.test(name)||/\/(?:LICENSE|README)$/.test(name);
   return /^guide\/sources\/(?:ratwood2-|public-|current-|cookbook-ledger|catalogue-decisions|item-text-(?:aliases|coverage)|recipe-guidance-audit|source-manifest|coverage)[\w.-]*\.json(?:\.gz)?$/.test(name);

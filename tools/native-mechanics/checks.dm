@@ -43,7 +43,7 @@ var/global/passed = 0
 	..()
 	world.OpenPort("none")
 	run_checks()
-	var/list/result = list("revision"="27374f5ea849cb36a61465c6fce2dea85bc96a45", "evidenceKind"="native-isolated-handler", "byondVersion"="[world.byond_version].[world.byond_build]", "passed"=passed, "total"=checks.len, "checks"=checks)
+	var/list/result = list("revision"="653da84a321bd134374da6a155e5080075bfd9fd", "evidenceKind"="native-isolated-handler", "byondVersion"="[world.byond_version].[world.byond_build]", "passed"=passed, "total"=checks.len, "checks"=checks)
 	text2file(json_encode(result), "results.json")
 	del(world)
 /proc/run_checks()

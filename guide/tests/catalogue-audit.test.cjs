@@ -29,18 +29,15 @@ test('the main catalogue contains no duplicate normalized names or verified obje
   assert.equal(byId.get('sheet-7-r18').sourceObjectType,'/obj/item/reagent_containers/food/snacks/rogue/meat/mince/beef');
 });
 
-test('historical preparation stays out of the public menu and conflicts remain explicit',()=>{
+test('historical preparation stays out of the public menu and poison berries make the poisoned food',()=>{
   const archived=topics.filter(t=>t.availability?.state==='historical-unconfirmed');
   if(data.publicEdition){assert.equal(archived.length,0);assert.ok(topics.every(t=>t.section!=='sources'));}
   else{assert.equal(archived.length,8);assert.ok(archived.every(t=>t.section==='sources'&&t.sources.length&&t.steps.length));assert.ok(core.search(topics,{section:'sources',query:'pancake'}).length);}
+  // since 653da84a32 poison berries make their own handpie and loaf instead of the ordinary ones
   for(const id of ['sheet-7-r45','sheet-7-r170']){
-    const item=byId.get(id);assert.equal(item.availability.state,'conflicting-route');
-    if(data.publicEdition){
-      assert.equal(item.previousPreparation,undefined);
-      // A verified final heating step does not establish how to obtain its poisonous raw precursor.
-      for(const route of item.heatingRoutes||[]){assert.equal(route.outputType,item.sourceObjectType);assert.match(route.inputType,/poison/);}
-      assert.ok(item.availability.reason);
-    }else{assert.equal(item.recipe,false);assert.equal(item.steps.length,0);assert.ok(item.previousPreparation.steps.length);}
+    const item=byId.get(id),raw=topics.find(t=>t.sourceObjectType===item.heatingRoutes[0]?.inputType);
+    assert.equal(item.availability,undefined);assert.match(raw.sourceObjectType,/poison/);
+    assert.ok(raw.preparationRoutes.some(r=>r.steps.length&&r.ingredients.some(i=>i.type.endsWith('/berries/rogue/poison'))),id);
   }
   const cabbage=byId.get('sheet-7-r51'),chain=[];
   function visit(node){chain.push(node.id);for(const group of node.groups)for(const option of group.options)if(option.node&&!option.node.cycle)visit(option.node);}

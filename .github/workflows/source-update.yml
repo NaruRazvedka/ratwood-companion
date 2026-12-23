@@ -41,6 +41,18 @@ jobs:
         run: python -m pip install Pillow==12.3.0 PyYAML==6.0.3
       - if: steps.upstream.outputs.guide
         run: node tools/refresh-guide.cjs ${{ steps.upstream.outputs.revision }}
+      # the native checks rerun in the pinned BYOND engine when code they test changed; without it the update still publishes
+      - if: steps.upstream.outputs.guide
+        uses: actions/cache@v4
+        with:
+          path: .cache/byond
+          key: byond-516.1688
+      - if: steps.upstream.outputs.guide
+        continue-on-error: true
+        run: |
+          sudo dpkg --add-architecture i386
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libstdc++6:i386 libcurl4:i386
       - if: steps.upstream.outputs.guide
         run: |
           python tools/carry-reviews.py > carried.md

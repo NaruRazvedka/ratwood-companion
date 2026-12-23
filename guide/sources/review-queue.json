@@ -61,20 +61,6 @@
     "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm"
    ]
   },
-  "tools/native-mechanics": {
-   "reviewedAt": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
-   "files": [
-    "code/__DEFINES/combat.dm",
-    "code/__DEFINES/roguetown/armor_defines.dm",
-    "code/datums/armor.dm",
-    "code/modules/mob/living/living_defense.dm",
-    "code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipe_base.dm",
-    "code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipes.dm",
-    "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm",
-    "code/modules/roguetown/roguejobs/blacksmith/smelter.dm",
-    "modular/Neu_Food/code/raw/raw_dough.dm"
-   ]
-  },
   "guide/tools/special-items-content.cjs": {
    "reviewedAt": "44c92f5771ec58b030c484c1bd61bd7e95184cc3",
    "files": [

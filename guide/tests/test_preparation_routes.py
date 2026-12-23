@@ -45,7 +45,7 @@ class PreparationRoutes(unittest.TestCase):
         self.assertIn('Slab of dough',score['outputAliases'])
         self.assertFalse(any(r['inputType']==prefix+'dough' and r['outputType']==prefix+'foodbase/hardtack_raw' for r in rows))
 
-    def test_dynamic_alchemy_and_poison_branches_do_not_claim_verified_steps(self):
+    def test_dynamic_alchemy_branches_do_not_claim_verified_steps(self):
         rows=json.loads((ROOT/'sources/ratwood2-preparation-routes.json').read_text())
         cauldron=[r for r in rows if r['method']=='Alchemy cauldron']
         self.assertGreater(len(cauldron),10)
@@ -54,10 +54,6 @@ class PreparationRoutes(unittest.TestCase):
             self.assertEqual(row['steps'],[])
             self.assertEqual(row['ingredients'][0]['amount'],90)
             self.assertTrue(row['gaps'])
-        for row in rows:
-            if row['method']=='Direct food preparation' and 'poison' in row['outputType']:
-                self.assertEqual(row['evidence'],'needs-review')
-                self.assertEqual(row['steps'],[])
 
     def test_stateful_pies_have_complete_filling_and_roof_rules(self):
         rows=json.loads((ROOT/'sources/ratwood2-preparation-routes.json').read_text())
@@ -79,8 +75,8 @@ class PreparationRoutes(unittest.TestCase):
         self.assertTrue(any(i['type']==prefix+'meat/mince/fish' and i['amount']==3 for i in fish['ingredients']))
         self.assertTrue(any(i['type']==prefix+'piedough' and i['amount']==1 for i in fish['ingredients']))
         poison=next(r for r in rows if r['outputType']==prefix+'foodbase/handpieraw/poison')
-        self.assertEqual(poison['evidence'],'needs-review')
-        self.assertEqual(poison['steps'],[])
+        self.assertEqual(poison['ingredients'][1]['type'],'/obj/item/reagent_containers/food/snacks/grown/berries/rogue/poison')
+        self.assertTrue(poison['steps'])
         pumpkin_balls=[r for r in rows if r['method']=='Direct food preparation' and r['outputType']==prefix+'foodbase/pumpkinball_raw' and r['evidence']=='source']
         self.assertEqual(len(pumpkin_balls),3)
         self.assertEqual({r['ingredients'][1]['type'] for r in pumpkin_balls},{prefix+'fruit/pumpkin_sliced',prefix+'preserved/pumpkin_mashed','/obj/item/reagent_containers/food/snacks/pumpkinspice'})

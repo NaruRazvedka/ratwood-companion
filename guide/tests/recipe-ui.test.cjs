@@ -52,7 +52,7 @@ test('articles use one compact recipe panel with collapsed prerequisites and foo
     assert.doesNotMatch(html,/<details class="ingredient-card"[^>]* open/);
     assert.doesNotMatch(html,/source-details|Other preparation routes|Source preparation routes/);
   }
-  const conflict=ui.articleHTML(topics.find(t=>t.availability?.state==='conflicting-route'),true);
+  const conflict=ui.articleHTML({...topics.find(t=>t.id==='sheet-7-r52'),availability:{state:'conflicting-route',label:'Conflicting preparation route',reason:'Two recipes.',sources:[]}},true);
   assert.match(conflict,/availability-note/);if(conflict.includes('recipe-panel'))assert.ok(conflict.indexOf('availability-note')<conflict.indexOf('recipe-panel'));
   const hostile=ui.recipePanelHTML({id:'unsafe',title:'<img src=x>',section:'items',recipeRoutes:[{ingredients:[{name:'<script>bad()</script>'}],steps:['<b>unsafe</b>']}]});
   assert.match(hostile,/&lt;script&gt;/);assert.doesNotMatch(hostile,/<script>|<img src=x>/);

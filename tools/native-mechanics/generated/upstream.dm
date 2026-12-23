@@ -434,7 +434,6 @@
 	var/list/output_reagents = list() //list of paths of new reagents to create in the cauldron. Remember, 1 oz is 3 units! [reagent = amnt]
 	var/list/output_items = list() //List of paths for new items that should be created, [path = chance to be created]
 
-
 /datum/alch_cauldron_recipe/antidote
 	name = "Antidote"
 	smells_like = "wet moss"

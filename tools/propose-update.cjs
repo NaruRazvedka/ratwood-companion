@@ -84,7 +84,7 @@ async function syncRecheck(api){
   const [issue]=await api('/issues?state=open&labels='+recheckLabel);
   const names=Object.keys(modules);
   if(!names.length){if(issue)await api('/issues/'+issue.number,'PATCH',{state:'closed'});return;}
-  const body=`The game changed files these hand-written notes rely on. The updates were published anyway; the affected pages say they may be out of date.\n\nTo clear an entry: check the notes against the listed files, fix anything wrong, then delete the module's entry from \`${file}\`. This issue closes itself once the list is empty.\n\n`+
+  const body=`The game changed files these hand-written notes rely on. The updates were published anyway; the affected pages say they may be out of date.\n\nTo clear an entry: check the notes against the listed files, fix anything wrong, then delete the module's entry from \`${file}\`. Two entries clear themselves on the next update: for \`import-preparation-routes.py\`, copy the checked files into \`guide/sources/ratwood-2-preparation\`; for \`tools/native-mechanics\`, get \`run.py\` passing. This issue closes itself once the list is empty.\n\n`+
     names.map(n=>`- \`${n}\` (last checked at \`${modules[n].reviewedAt.slice(0,10)}\`)\n${modules[n].files.map(f=>'  - `'+f+'`').join('\n')}`).join('\n');
   if(issue)await api('/issues/'+issue.number,'PATCH',{body});
   else await api('/issues','POST',{title:'Recheck hand-written notes against the game',body,labels:[recheckLabel]});

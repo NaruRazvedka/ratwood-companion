@@ -949,9 +949,9 @@
       "id": "sheet-7-r45",
       "title": "Handpie (Poison Berry)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/handpie/poison",
-      "state": "conflicting-route",
-      "procedures": 0,
-      "note": "The game has conflicting recipes for this. Read the warning before following it."
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r46",
@@ -1005,65 +1005,65 @@
       "id": "sheet-7-r52",
       "title": "Pie (Meat)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/meat",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r53",
       "title": "Pie (Fish)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/meat/fish",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r54",
       "title": "Pie (Pot)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/pot",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 7,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r55",
       "title": "Pie (Crab)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/crab",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r56",
       "title": "Pie (Berry)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/berry",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r57",
       "title": "Pie (Poison Berry)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/poison",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r58",
       "title": "Pie (Apple)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/apple",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r59",
       "title": "Pie (Pumpkin)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/pumpkin",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r60",
@@ -1133,33 +1133,33 @@
       "id": "sheet-7-r68",
       "title": "Fresh Cheese",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/cheese",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r69",
       "title": "Cheese Wheel",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/cheddar",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r70",
       "title": "Aged Cheese Wheel",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/cheddar/aged",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r71",
       "title": "Butter",
       "type": "/obj/item/reagent_containers/food/snacks/butter",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r72",
@@ -1422,16 +1422,16 @@
       "title": "Fried Egg",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/friedegg/fried",
       "state": "source-procedure",
-      "procedures": 1,
+      "procedures": 2,
       "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r105",
       "title": "Washed Rice",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/ricewet",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r106",
@@ -1661,17 +1661,17 @@
       "id": "sheet-7-r134",
       "title": "Squire's Delight",
       "type": "/obj/item/reagent_containers/food/snacks/squiresdelight",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r135",
       "title": "Nitzel",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/nitzel",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r136",
@@ -1701,9 +1701,9 @@
       "id": "sheet-7-r139",
       "title": "Pumpkin Slice",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/fruit/pumpkin_sliced",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 2,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r140",
@@ -1805,17 +1805,17 @@
       "id": "sheet-7-r152",
       "title": "Wiener Nitzel",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/nitzel/wiener",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r153",
       "title": "Tender Frybird",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/chickentender",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r154",
@@ -1949,9 +1949,9 @@
       "id": "sheet-7-r170",
       "title": "Jackberry Bookbread (Poisoned)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/poisonberrybookbread",
-      "state": "conflicting-route",
-      "procedures": 0,
-      "note": "The game has conflicting recipes for this. Read the warning before following it."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "sheet-7-r171",
@@ -3478,7 +3478,7 @@
       "title": "Ash",
       "type": "/obj/item/ash",
       "state": "source-procedure",
-      "procedures": 930,
+      "procedures": 934,
       "note": "Recipe from the game source."
     },
     {
@@ -3837,9 +3837,9 @@
       "id": "item-milk",
       "title": "Milk",
       "type": "/datum/reagent/consumable/milk/salted",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "item-honey",
@@ -4853,9 +4853,9 @@
       "id": "r2-food-2ee43f2a9c2c",
       "title": "Strudel",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/strudel",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-96f72690e983",
@@ -5037,9 +5037,9 @@
       "id": "r2-food-557541c398f6",
       "title": "Jackberry-stuffed Butterdough",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/jackberrybread_uncooked",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-ff658de46bcc",
@@ -5517,9 +5517,9 @@
       "id": "r2-food-e03f41d87839",
       "title": "Schnitzel (Deep-fried)",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/meat/nitzel/schnitzel",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-9bfaa97f4262",
@@ -6141,17 +6141,17 @@
       "id": "r2-food-5ac4a67343d1",
       "title": "Raw Berry Handpie",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/handpieraw/berry",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-febb5c3bf0ee",
       "title": "Raw Meat Handpie",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/handpieraw/meat",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-aea2d37141e4",
@@ -6165,41 +6165,41 @@
       "id": "r2-food-b7cc5e34a2ed",
       "title": "Raw Mushroom Handpie",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/handpieraw/mushroom",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-f1ec4b86f27f",
       "title": "Raw Potato Handpie",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/handpieraw/potato",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-932893e2c9b3",
       "title": "Raw Fish Handpie",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/handpieraw/fish",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-e5a76edfc9c6",
       "title": "Raw Crab Handpie",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/handpieraw/crab",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-5d56c0a9f001",
       "title": "Raw Cabbage Handpie",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/handpieraw/cabbage",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-dde8768ac770",
@@ -6253,9 +6253,9 @@
       "id": "r2-food-cd81184d0e93",
       "title": "Uncooked Dot Tart with Apples",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tartdough_apple",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "r2-food-bee7bc4def7e",
@@ -16085,9 +16085,9 @@
       "id": "prep-0623df308eed",
       "title": "Unfinished Dough",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/dough_base",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-ba42fbc6d63a",
@@ -16125,9 +16125,9 @@
       "id": "prep-9fb5ef3cbc51",
       "title": "Raw Apple Handpie",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/handpieraw/apple",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-3440c593423e",
@@ -16293,9 +16293,9 @@
       "id": "prep-4f42334e7ce3",
       "title": "De-scallax Pie",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/pie/cooked/meat/spider",
-      "state": "needs-review",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-6bfebc9920ed",
@@ -23685,9 +23685,9 @@
       "id": "prep-21b471d53d66",
       "title": "Tallow (Oil)",
       "type": "/datum/reagent/consumable/oil/tallow",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
     },
     {
       "id": "prep-c7d57119c168",
@@ -27274,6 +27274,22 @@
       "note": "Recipe from the game source."
     },
     {
+      "id": "prep-385d84b4669c",
+      "title": "Raw Berry Handpie (Poison)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/handpieraw/poison",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-41c29a257b29",
+      "title": "Uncooked Tomatoplate with Truffles (Poisontruffles)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tomatoplate_raw_poisontruffles",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
       "id": "prep-685557d5dbda",
       "title": "Apple Gelatine Slice",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/jellyslice_apple",
@@ -27357,6 +27373,14 @@
       "id": "prep-2c2c68d3fe76",
       "title": "Pestran Stick",
       "type": "/obj/item/reagent_containers/food/snacks/rogue/pestranstick",
+      "state": "source-procedure",
+      "procedures": 1,
+      "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-7651bc391d7f",
+      "title": "Jackberry-stuffed Butterdough (Uncooked)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/poisonberrybread_uncooked",
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
@@ -28576,6 +28600,14 @@
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
+    },
+    {
+      "id": "prep-c1c17ead7e9f",
+      "title": "Truffles (Toxicshrooms)",
+      "type": "/obj/item/reagent_containers/food/snacks/rogue/toxicshrooms",
+      "state": "mechanics-only",
+      "procedures": 0,
+      "note": "No recipe is listed yet, only the game’s usage hints."
     },
     {
       "id": "prep-bae7318d7cd5",
@@ -41990,18 +42022,18 @@
     {
       "id": "prep-646b06200fb3ce",
       "recipeType": "/obj/item/reagent_containers",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/others/dairy.dm#L13",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/others/dairy.dm#L14",
+      "evidence": "source",
       "topicId": "item-milk",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
-      "id": "prep-2d0b2a8bc8c910",
+      "id": "prep-99f76c4464ba4d",
       "recipeType": "/obj/item/reagent_containers/food/snacks/fat",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/code/game/objects/lighting/rogue_fires.dm#L628",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/code/game/objects/lighting/rogue_fires.dm#L634",
+      "evidence": "source",
       "topicId": "prep-21b471d53d66",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-86be3cd20dfe05",
@@ -54710,10 +54742,10 @@
     {
       "id": "prep-0b029dfb07aa72",
       "recipeType": "/obj/item/reagent_containers/glass/bucket",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/others/dairy.dm#L29",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/others/dairy.dm#L30",
+      "evidence": "source",
       "topicId": "sheet-7-r71",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-d5e3c96b7fb6d3",
@@ -55486,18 +55518,18 @@
     {
       "id": "prep-932697158ce64b",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/cheesewheel",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/others/dairy.dm#L133",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/others/dairy.dm#L134",
+      "evidence": "source",
       "topicId": "sheet-7-r69",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-f39841c4de2c55",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/cheddar",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/others/dairy.dm#L215",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/others/dairy.dm#L216",
+      "evidence": "source",
       "topicId": "sheet-7-r70",
-      "reason": "The initial counter uses SHELFLIFE_LONG; actual elapsed aging time depends on the food-processing and preservation rules. This is maturation, not a claim that the cheese becomes rotten. The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-886242ceb58464",
@@ -55542,10 +55574,10 @@
     {
       "id": "prep-76379d2784ae89",
       "recipeType": "/obj/item/reagent_containers/glass/bucket",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/others/dairy.dm#L117",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/others/dairy.dm#L29",
+      "evidence": "source",
       "topicId": "sheet-7-r68",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-72fc985d894200",
@@ -55734,10 +55766,10 @@
     {
       "id": "prep-d26168d1084180",
       "recipeType": "/obj/item/reagent_containers/powder/flour",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/NeuFood.dm#L293",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/NeuFood.dm#L294",
+      "evidence": "source",
       "topicId": "prep-0623df308eed",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-36dc0e9b46a6f7",
@@ -55844,76 +55876,76 @@
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
-      "id": "prep-10be2182e08599",
-      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L818",
-      "evidence": "needs-review",
-      "topicId": "prep-9fb5ef3cbc51",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    },
-    {
-      "id": "prep-1752ec22644e8d",
-      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L816",
-      "evidence": "needs-review",
-      "topicId": "r2-food-5ac4a67343d1",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    },
-    {
-      "id": "prep-e9f3737e9f3a09",
-      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L822",
-      "evidence": "needs-review",
-      "topicId": "r2-food-5d56c0a9f001",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    },
-    {
-      "id": "prep-760a372268f98b",
-      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L812",
-      "evidence": "needs-review",
-      "topicId": "r2-food-e5a76edfc9c6",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    },
-    {
-      "id": "prep-76d2883dac56c2",
-      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L808",
-      "evidence": "needs-review",
-      "topicId": "r2-food-932893e2c9b3",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    },
-    {
-      "id": "prep-f5823fcbab45e9",
-      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L810",
-      "evidence": "needs-review",
-      "topicId": "r2-food-febb5c3bf0ee",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    },
-    {
-      "id": "prep-96b52464d02cd3",
-      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L806",
-      "evidence": "needs-review",
-      "topicId": "r2-food-b7cc5e34a2ed",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    },
-    {
-      "id": "prep-4f12189c6f2d64",
-      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L814",
-      "evidence": "needs-review",
-      "topicId": null,
-      "reason": "The poison-berry branch calls the ordinary raw berry handpie type, not the separately defined raw poison handpie. No preparation route for the dedicated poison variant is confirmed. The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
-    },
-    {
-      "id": "prep-d2e141529dab2a",
+      "id": "prep-b2e59ed1d1a25e",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L820",
-      "evidence": "needs-review",
+      "evidence": "source",
+      "topicId": "prep-9fb5ef3cbc51",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-5f134076bd614a",
+      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L818",
+      "evidence": "source",
+      "topicId": "r2-food-5ac4a67343d1",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-7ec57693e1208a",
+      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L824",
+      "evidence": "source",
+      "topicId": "r2-food-5d56c0a9f001",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-5a5ed528f9fb6a",
+      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L814",
+      "evidence": "source",
+      "topicId": "r2-food-e5a76edfc9c6",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-e42a05b2f5e114",
+      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L810",
+      "evidence": "source",
+      "topicId": "r2-food-932893e2c9b3",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-19a9c25024aa53",
+      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L812",
+      "evidence": "source",
+      "topicId": "r2-food-febb5c3bf0ee",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-6a4748a07ef6ae",
+      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L808",
+      "evidence": "source",
+      "topicId": "r2-food-b7cc5e34a2ed",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-2f0f7edf4096d0",
+      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L816",
+      "evidence": "source",
+      "topicId": "prep-385d84b4669c",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
+    },
+    {
+      "id": "prep-31799512a5aca9",
+      "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/piedough",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L822",
+      "evidence": "source",
       "topicId": "r2-food-f1ec4b86f27f",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-065fd4d691e17e",
@@ -56015,9 +56047,9 @@
       "id": "prep-be3e3d438cc491",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/tartdough",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L969",
-      "evidence": "needs-review",
+      "evidence": "source",
       "topicId": "r2-food-cd81184d0e93",
-      "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted. if(istype(I, /obj/item/reagent_containers/food/snacks/rogue/fruit/apple_sliced) && !istype(I, /obj/item/reagent_containers/food/snacks/rogue/fruit/apple_sliced/gold))"
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-99c7577be255e4",
@@ -56143,9 +56175,9 @@
       "id": "prep-de85cb63501301",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/tomatoplate_raw_cheese",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L243",
-      "evidence": "needs-review",
-      "topicId": null,
-      "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted."
+      "evidence": "source",
+      "topicId": "prep-41c29a257b29",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-908378ab8c843b",
@@ -56182,10 +56214,10 @@
     {
       "id": "prep-696886a9800d09",
       "recipeType": "/obj/item/reagent_containers/food/snacks/egg",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Farming/code/eggs.dm#L1",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Farming/code/eggs.dm#L2",
+      "evidence": "source",
       "topicId": "sheet-7-r104",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-4dfb51ef103b52",
@@ -56270,18 +56302,18 @@
     {
       "id": "prep-b05689ff7a534b",
       "recipeType": "/obj/item/natural/shellplant/pumpkin",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/code/modules/farming/shellplant.dm#L30",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/code/modules/farming/shellplant.dm#L31",
+      "evidence": "source",
       "topicId": "sheet-7-r139",
-      "reason": "Seed yield is random and is not part of the fixed six-slice yield. The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-bfb407bf435a1f",
       "recipeType": "/obj/item/natural/shellplant/pumpkin",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/code/modules/farming/shellplant.dm#L39",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/code/modules/farming/shellplant.dm#L40",
+      "evidence": "source",
       "topicId": "sheet-7-r139",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-50594b546dfecf",
@@ -56311,9 +56343,9 @@
       "id": "prep-34d69a392b15aa",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/butterdough",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L567",
-      "evidence": "needs-review",
+      "evidence": "source",
       "topicId": "r2-food-557541c398f6",
-      "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted. if(istype(I, /obj/item/reagent_containers/food/snacks/grown/berries/rogue) && !istype(I, /obj/item/reagent_containers/food/snacks/grown/berries/rogue/poison))"
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-5e92e3fede2e12",
@@ -56462,10 +56494,10 @@
     {
       "id": "prep-ec347991818bee",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/chickentender",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_deep_fried.dm#L110",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_deep_fried.dm#L111",
+      "evidence": "source",
       "topicId": "sheet-7-r153",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-f04e1b636b7794",
@@ -56846,26 +56878,26 @@
     {
       "id": "prep-eb2e3b756feb42",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/nitzel",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_deep_fried.dm#L9",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_deep_fried.dm#L10",
+      "evidence": "source",
       "topicId": "sheet-7-r135",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-bae2559cd365db",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/schnitzel",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_deep_fried.dm#L47",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_deep_fried.dm#L46",
+      "evidence": "source",
       "topicId": "r2-food-e03f41d87839",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-b5714f79b2e118",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/wienernitzel",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_deep_fried.dm#L148",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_deep_fried.dm#L149",
+      "evidence": "source",
       "topicId": "sheet-7-r152",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-7d9a8c9c0badb7",
@@ -57078,138 +57110,138 @@
     {
       "id": "prep-4eda6b5f70f5ae",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L432",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L433",
+      "evidence": "source",
       "topicId": "sheet-7-r58",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-14e109dcc478b3",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L479",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L480",
+      "evidence": "source",
       "topicId": "sheet-7-r56",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-8991ca663d09e4",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L381",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L382",
+      "evidence": "source",
       "topicId": "sheet-7-r55",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-8c4fc11b601c26",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L408",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L409",
+      "evidence": "source",
       "topicId": "sheet-7-r55",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-df8d3836bd0016",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L166",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L167",
+      "evidence": "source",
       "topicId": "sheet-7-r52",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-8a00b394d68713",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L139",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L140",
+      "evidence": "source",
       "topicId": "sheet-7-r53",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-a083a1121aa403",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L195",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L196",
+      "evidence": "source",
       "topicId": "prep-4f42334e7ce3",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-70ae6e156f7854",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L459",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L460",
+      "evidence": "source",
       "topicId": "sheet-7-r57",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-0b57ff9dbc5a19",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L267",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L268",
+      "evidence": "source",
       "topicId": "sheet-7-r54",
-      "reason": "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option. The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-53d3010e0beb5f",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L267",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L268",
+      "evidence": "source",
       "topicId": "sheet-7-r54",
-      "reason": "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option. The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-cd290aba14cf37",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L267",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L268",
+      "evidence": "source",
       "topicId": "sheet-7-r54",
-      "reason": "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option. The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-d57087884bc605",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L267",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L268",
+      "evidence": "source",
       "topicId": "sheet-7-r54",
-      "reason": "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option. The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-e5e81d43ba5018",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L267",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L268",
+      "evidence": "source",
       "topicId": "sheet-7-r54",
-      "reason": "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option. The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-fe48bb5562c205",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L267",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L268",
+      "evidence": "source",
       "topicId": "sheet-7-r54",
-      "reason": "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option. The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-ff58dc873fef03",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L267",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L268",
+      "evidence": "source",
       "topicId": "sheet-7-r54",
-      "reason": "Pot pie accepts mixtures of its allowed potato, cheese, egg, bacon, poultry-mince and fat fillings across the three filling stages; this route shows a single-filling option. The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-4cd5c002f261a1",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L221",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L222",
+      "evidence": "source",
       "topicId": "sheet-7-r59",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-d0e43e63ef9b5f",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/piebottom",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L221",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_pies.dm#L222",
+      "evidence": "source",
       "topicId": "sheet-7-r59",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-3214539226f9e4",
@@ -57335,9 +57367,9 @@
       "id": "prep-42818831627499",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/butterdough",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L579",
-      "evidence": "needs-review",
-      "topicId": null,
-      "reason": "Conditional/direct interaction requires manual verification; no complete preparation is asserted."
+      "evidence": "source",
+      "topicId": "prep-7651bc391d7f",
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-6e7eb25a158f3c",
@@ -57486,10 +57518,10 @@
     {
       "id": "prep-bd50df9e593f3d",
       "recipeType": "/obj/item/reagent_containers/food/snacks/grown/rice",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/NeuFood.dm#L353",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/NeuFood.dm#L354",
+      "evidence": "source",
       "topicId": "sheet-7-r105",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-b49a94e69bdb1e",
@@ -57532,12 +57564,12 @@
       "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
-      "id": "prep-9a634b52a3673e",
+      "id": "prep-7bca66c6c316c7",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/strudeldough",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L848",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_dough.dm#L850",
+      "evidence": "source",
       "topicId": "r2-food-2ee43f2a9c2c",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-338771f41f138b",
@@ -57774,10 +57806,10 @@
     {
       "id": "prep-04d19d24f86227",
       "recipeType": "/obj/item/reagent_containers/food/snacks/rogue/foodbase/squires_delight",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_deep_fried.dm#L88",
-      "evidence": "needs-review",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/653da84a321bd134374da6a155e5080075bfd9fd/modular/Neu_Food/code/raw/raw_deep_fried.dm#L89",
+      "evidence": "source",
       "topicId": "sheet-7-r134",
-      "reason": "The interaction source changed since its manual review. Recheck the current source before following the historical procedure."
+      "reason": "Source procedure indexed; unmatched outputs retain an identity gap."
     },
     {
       "id": "prep-030ad1065366fb",

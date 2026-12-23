@@ -1008,30 +1008,6 @@
       ]
     },
     {
-      "action": "caveat",
-      "id": "sheet-7-r45",
-      "label": "Conflicting preparation route",
-      "reason": "The audited poison-berry branch creates ordinary berry handpie dough, not the separately defined poisonous subtype. This recipe does not establish a poisonous result.",
-      "sources": [
-        {
-          "title": "Audited assembly branch",
-          "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/80907df21ed15bde91106da41ce82e6ac6c40069/modular/Neu_Food/code/raw/raw_dough.dm#L849"
-        }
-      ]
-    },
-    {
-      "action": "caveat",
-      "id": "sheet-7-r170",
-      "label": "Conflicting preparation route",
-      "reason": "The parent berry branch consumes poison berries and returns before the poison-specific branch. This route does not establish the separately defined poisonous loaf.",
-      "sources": [
-        {
-          "title": "Audited assembly branch",
-          "url": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/80907df21ed15bde91106da41ce82e6ac6c40069/modular/Neu_Food/code/raw/raw_dough.dm#L556"
-        }
-      ]
-    },
-    {
       "action": "merge",
       "id": "item-bacon",
       "target": "sheet-7-r19",
