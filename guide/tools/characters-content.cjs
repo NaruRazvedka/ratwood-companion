@@ -2,7 +2,7 @@
 // The Characters tab: roles, traits and skills, plus character creation split into Vices, Virtues, Quirks and Statpacks.
 // NOTES say in plain words what a choice does in play, read from the game code at REVIEWED; the game's own text often
 // says only how it feels. A new game version keeps them, and tools/carry-reviews.py flags the files to re-check.
-const REVIEWED='44c92f5771ec58b030c484c1bd61bd7e95184cc3';
+const REVIEWED='653da84a321bd134374da6a155e5080075bfd9fd';
 const MOVED=['Roles','Role traits','Traits','Skills'];
 const CREATION=[['/datum/charflaw/','Vices'],['/datum/virtue/','Virtues'],['/datum/quirk/','Quirks']];
 const STATS=['STR','PER','INT','CON','WIL','SPD','LCK'];

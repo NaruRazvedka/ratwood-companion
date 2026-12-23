@@ -12667,28 +12667,28 @@
     "title": "Shortbow",
     "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/bow",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 1
   },
   {
     "id": "prep-d5b47854edf9",
     "title": "Yew Longbow",
     "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/longbow",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 1
   },
   {
     "id": "prep-7c11acdccc76",
     "title": "Blackhorn Longbow",
     "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/longbow/warden",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 1
   },
   {
     "id": "prep-bce0c1c3ff3c",
     "title": "Recurve Bow",
     "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/recurve",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 1
   },
   {
     "id": "prep-12c9215b87e0",
@@ -20570,7 +20570,7 @@
     "title": "Blackhorn Bow",
     "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/recurve/warden",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 1
   },
   {
     "id": "prep-a6a239341ce8",
@@ -23149,6 +23149,13 @@
     "mechanics": 1
   },
   {
+    "id": "prep-623ebac22f52",
+    "title": "Close Caress",
+    "type": "/obj/item/clothing/gloves/roguetown/knuckles/eora",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
     "id": "prep-79810677e222",
     "title": "Banded Iron Gauntlets",
     "type": "/obj/item/clothing/gloves/roguetown/plate/iron/banded",
@@ -23331,6 +23338,13 @@
     "mechanics": 0
   },
   {
+    "id": "prep-d5002983be30",
+    "title": "Grenzelhoftian Hip-shirt w/hauberk",
+    "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/grenzelhoft",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "prep-b7e8700d403d",
     "title": "Iron Plate-and-maille",
     "type": "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/iron/heavy",
@@ -23371,6 +23385,13 @@
     "type": "/obj/item/clothing/suit/roguetown/armor/plate/scale/iron",
     "status": "description",
     "mechanics": 0
+  },
+  {
+    "id": "prep-776e33a9add8",
+    "title": "Grenzelhoftian Paumpers w/chain Chausses",
+    "type": "/obj/item/clothing/under/roguetown/chainlegs/grenzelhoft",
+    "status": "description",
+    "mechanics": 3
   },
   {
     "id": "prep-1382a150e584",
@@ -23518,6 +23539,20 @@
     "type": "/obj/item/gavelhammer",
     "status": "description",
     "mechanics": 4
+  },
+  {
+    "id": "prep-6ec4011755c5",
+    "title": "Eoran Harp-bow",
+    "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/longbow/eora",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-2708dd155d9b",
+    "title": "Recurve Bow, Eora",
+    "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/recurve/eora",
+    "status": "description",
+    "mechanics": 1
   },
   {
     "id": "prep-9e2ed9172f05",
@@ -23982,6 +24017,13 @@
     "mechanics": 6
   },
   {
+    "id": "prep-c8f1d55e6e8b",
+    "title": "Swift Journey",
+    "type": "/obj/item/rogueweapon/flail/sflail/necraflail",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "prep-0abb08b6c800",
     "title": "Poleaxe",
     "type": "/obj/item/rogueweapon/greataxe/poleaxe",
@@ -24006,6 +24048,48 @@
     "id": "prep-17ccafddecd2",
     "title": "Poleaxe, Silver",
     "type": "/obj/item/rogueweapon/greataxe/poleaxe/silver",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-87d8266893f1",
+    "title": "Respite",
+    "type": "/obj/item/rogueweapon/greataxe/steel/necran",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-c0dd8aaeb79b",
+    "title": "Forgefiend Flamberge",
+    "type": "/obj/item/rogueweapon/greatsword/grenz/flamberge/malum",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-7d5308884b40",
+    "title": "Censure",
+    "type": "/obj/item/rogueweapon/greatsword/grenz/flamberge/ravox",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-abdf18d81050",
+    "title": "Summer Scythe",
+    "type": "/obj/item/rogueweapon/halberd/bardiche/scythe",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-299ffa575604",
+    "title": "Barotrauma",
+    "type": "/obj/item/rogueweapon/katar/abyssor",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-c01e6302f907",
+    "title": "Kargrund Maul",
+    "type": "/obj/item/rogueweapon/mace/maul/grand/malum",
     "status": "description",
     "mechanics": 0
   },
@@ -24045,9 +24129,23 @@
     "mechanics": 0
   },
   {
+    "id": "prep-bb1c3b072042",
+    "title": "Tidecleaver",
+    "type": "/obj/item/rogueweapon/stoneaxe/battle/abyssoraxe",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "prep-f447dfa9a7f3",
     "title": "Psydonic Tomahawk",
     "type": "/obj/item/rogueweapon/stoneaxe/handaxe/psy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-885d3b323037",
+    "title": "Executioner Sword, Astrata",
+    "type": "/obj/item/rogueweapon/sword/long/exe/astrata",
     "status": "description",
     "mechanics": 0
   },
@@ -24059,6 +24157,13 @@
     "mechanics": 0
   },
   {
+    "id": "prep-92c64e34071f",
+    "title": "Eclipsum Longsword",
+    "type": "/obj/item/rogueweapon/sword/long/holysee_lesser",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "prep-15df57d184af",
     "title": "Psydonic Arming Sword",
     "type": "/obj/item/rogueweapon/sword/psy",
@@ -24066,9 +24171,30 @@
     "mechanics": 0
   },
   {
+    "id": "prep-e5a1ac9904fc",
+    "title": "Rapier (Eora)",
+    "type": "/obj/item/rogueweapon/sword/rapier/eora",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-7cb78acae54e",
+    "title": "Moonlight Khopesh",
+    "type": "/obj/item/rogueweapon/sword/sabre/nockhopesh",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "prep-d168583a9f90",
     "title": "Banded Iron Sword",
     "type": "/obj/item/rogueweapon/sword/short/iron/banded",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-3a24c312f121",
+    "title": "Cackle Lash",
+    "type": "/obj/item/rogueweapon/whip/xylix",
     "status": "description",
     "mechanics": 0
   },
@@ -25018,6 +25144,20 @@
     "mechanics": 0
   },
   {
+    "id": "prep-6a6e0db09b47",
+    "title": "Toll",
+    "type": "/obj/item/thetoll",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-5cad5cda48db",
+    "title": "Essence of Lumber",
+    "type": "/obj/item/grown/log/tree/small/essence",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "r2-food-7bfa59bb0d7f",
     "title": "Porcelain Cameo",
     "type": "/obj/item/carvedgem/porcelain/cameo",
@@ -25851,13 +25991,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-6a6e0db09b471a",
-    "title": "Toll",
-    "type": "/obj/item/thetoll",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-1740598a89656d",
     "title": "Zadcage",
     "type": "/obj/item/zadcage",
@@ -26481,6 +26614,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-fdb4a53ec78a78",
+    "title": "Paint Palette",
+    "type": "/obj/item/paint_palette",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-59ed0fdab634f8",
     "title": "Myrrh Perfume",
     "type": "/obj/item/perfume/myrrh",
@@ -26576,6 +26716,13 @@
     "title": "Strange D20",
     "type": "/obj/item/dice/eightbd20",
     "status": "empty",
+    "mechanics": 0
+  },
+  {
+    "id": "item-a97e911f425f24",
+    "title": "Dream Item",
+    "type": "/obj/item/dream_material",
+    "status": "description",
     "mechanics": 0
   },
   {
@@ -27482,6 +27629,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-fa243db67759d2",
+    "title": "Painted Bait",
+    "type": "/obj/item/natural/worms/dream",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-b9c3e6ce21fa22",
     "title": "Grub",
     "type": "/obj/item/natural/worms/grubs",
@@ -27692,6 +27846,13 @@
     "mechanics": 2
   },
   {
+    "id": "item-1a480d7d25bcff",
+    "title": "Midnight Pearl",
+    "type": "/obj/item/listeningdevice_hand",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-370416927a1fdf",
     "title": "Lockpickring",
     "type": "/obj/item/lockpickring/mundane",
@@ -27723,13 +27884,6 @@
     "id": "handler-2ccf8f5f16bfa8",
     "title": "Heated Glass",
     "type": "/obj/item/natural/glass/heated",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "item-30a2bff81902a7",
-    "title": "Paint Palette",
-    "type": "/obj/item/paint_palette/filled",
     "status": "description",
     "mechanics": 0
   },
@@ -28182,13 +28336,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-3a24c312f1216d",
-    "title": "Cackle Lash",
-    "type": "/obj/item/rogueweapon/whip/xylix",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-183460fa49f3d0",
     "title": "Houndstone",
     "type": "/obj/item/scomstone/bad/garrison",
@@ -28490,9 +28637,23 @@
     "mechanics": 0
   },
   {
+    "id": "item-85fd26b4859896",
+    "title": "Spymasters Crownstone",
+    "type": "/obj/item/scomstone/garrison/hand",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-52108f1c6937dd",
     "title": "Hemostat Staple",
     "type": "/obj/item/surgery_staple/hemostat",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-be84fc6fc53465",
+    "title": "Greater Abyssal Talisman",
+    "type": "/obj/item/abyssal_talisman/greater",
     "status": "description",
     "mechanics": 0
   },
@@ -28812,6 +28973,27 @@
     "mechanics": 0
   },
   {
+    "id": "item-e3fd6949a12912",
+    "title": "Gleaming Ring",
+    "type": "/obj/item/dream_material/dream_ring",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-b804d4a3b1ff40",
+    "title": "Seed of Intelligence",
+    "type": "/obj/item/dream_material/dream_seed",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
+    "id": "item-1448e9be173a2f",
+    "title": "Wronged Star",
+    "type": "/obj/item/dream_material/dream_star",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-eaf549403ca5aa",
     "title": "'Gilded Great Axe' Morphing Elixir",
     "type": "/obj/item/enchantingkit/bigfoot_axe",
@@ -28857,13 +29039,6 @@
     "id": "item-6a9ad777aad43b",
     "title": "Painting of Ursula Dragowyla",
     "type": "/obj/item/rogue/painting/vamp/three",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "handler-299ffa5756046b",
-    "title": "Barotrauma",
-    "type": "/obj/item/rogueweapon/katar/abyssor",
     "status": "description",
     "mechanics": 0
   },
@@ -28976,6 +29151,20 @@
     "id": "handler-4ad5b032799961",
     "title": "Wood Metalizer",
     "type": "/obj/item/contraption/wood_metalizer",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-6a08681710f376",
+    "title": "Shattered Blade",
+    "type": "/obj/item/dream_material/dream_blade",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-6a66df22040417",
+    "title": "Effervescent Spike",
+    "type": "/obj/item/dream_material/dream_spike",
     "status": "description",
     "mechanics": 0
   },
@@ -29144,6 +29333,27 @@
     "id": "handler-c0c1907b85f6d8",
     "title": "Steel Prosthetic",
     "type": "/obj/item/contraption/steelprosthetic",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-972d8c3b3ffcff",
+    "title": "Glittering Effigy",
+    "type": "/obj/item/dream_material/dream_effigy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-bcdd374eddda7e",
+    "title": "Spiraling Eels",
+    "type": "/obj/item/dream_material/dream_fishes",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-28ab30550a237d",
+    "title": "Distant Shards",
+    "type": "/obj/item/dream_material/dream_shards",
     "status": "description",
     "mechanics": 0
   },
@@ -29351,9 +29561,9 @@
     "mechanics": 0
   },
   {
-    "id": "handler-5cad5cda48dbf8",
-    "title": "Essence of Lumber",
-    "type": "/obj/item/grown/log/tree/small/essence",
+    "id": "item-4daf051c733dc6",
+    "title": "Imagined Parchment",
+    "type": "/obj/item/dream_material/parchment_raw",
     "status": "description",
     "mechanics": 0
   },
@@ -29529,6 +29739,13 @@
     "id": "item-e1e15ef4a6e25a",
     "title": "Gem Bracelet Base",
     "type": "/obj/item/clothing/wrists/roguetown/gem",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-97d58b1b02b53f",
+    "title": "Auric Parchment",
+    "type": "/obj/item/dream_material/parchment_gold",
     "status": "description",
     "mechanics": 0
   },
@@ -29771,6 +29988,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-8eed6d7a8fe274",
+    "title": "Sylveric Parchment",
+    "type": "/obj/item/dream_material/parchment_dream",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-35f0df538c7a48",
     "title": "Enchanting Scroll of Mining",
     "type": "/obj/item/enchantmentscroll/basic/mining",
@@ -29816,6 +30040,13 @@
     "id": "item-324fdb60afd8da",
     "title": "Arcyne Halberd",
     "type": "/obj/item/rogueweapon/halberd/ferramancy",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-7517d715773eba",
+    "title": "Painted Knife",
+    "type": "/obj/item/rogueweapon/huntingknife/paint",
     "status": "description",
     "mechanics": 0
   },
@@ -29951,6 +30182,20 @@
     "type": "/obj/item/clothing/under/roguetown/tights",
     "status": "description",
     "mechanics": 3
+  },
+  {
+    "id": "item-84b5a2d958624a",
+    "title": "Seed of Speed",
+    "type": "/obj/item/dream_material/dream_seed/speed",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
+    "id": "item-d3b426bc40d4a2",
+    "title": "Quicksilver Parchment",
+    "type": "/obj/item/dream_material/parchment_silver",
+    "status": "description",
+    "mechanics": 0
   },
   {
     "id": "item-3868d4553383c4",
@@ -30240,6 +30485,27 @@
     "mechanics": 0
   },
   {
+    "id": "item-5e2a4512492bb9",
+    "title": "Geyser Seed",
+    "type": "/obj/item/dream_material/dream_seed/geyser",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
+    "id": "item-85d4fe306a4a6c",
+    "title": "Seed of Stealth",
+    "type": "/obj/item/dream_material/dream_seed/sneaky",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
+    "id": "item-b54d17abac7026",
+    "title": "Abyssal Parchment",
+    "type": "/obj/item/dream_material/parchment_abyssal",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-fb3d0e57451645",
     "title": "Enchanting Scroll of Longstriding",
     "type": "/obj/item/enchantmentscroll/superior/trekk",
@@ -30380,6 +30646,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-9f28732f3b6ff6",
+    "title": "Seed of Fortune",
+    "type": "/obj/item/dream_material/dream_seed/fortune",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
     "id": "item-2de0f50bb21b82",
     "title": "Enchanting Scroll of Revealing",
     "type": "/obj/item/enchantmentscroll/basic/revealing",
@@ -30429,13 +30702,6 @@
     "mechanics": 0
   },
   {
-    "id": "handler-87d8266893f1ea",
-    "title": "Respite",
-    "type": "/obj/item/rogueweapon/greataxe/steel/necran",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "handler-916c622fdf9320",
     "title": "Forgotten Blade",
     "type": "/obj/item/rogueweapon/greatsword/bsword/psy",
@@ -30467,13 +30733,6 @@
     "id": "handler-51294dc1d6e539",
     "title": "Aavnic Punchdagger",
     "type": "/obj/item/rogueweapon/katar/punchdagger/aav",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "handler-c01e6302f90747",
-    "title": "Kargrund Maul",
-    "type": "/obj/item/rogueweapon/mace/maul/grand/malum",
     "status": "description",
     "mechanics": 0
   },
@@ -30660,6 +30919,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-0d3880c21e12fb",
+    "title": "Seed of Strength",
+    "type": "/obj/item/dream_material/dream_seed/strength",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
     "id": "item-af61e17806b866",
     "title": "Hei Long Pao",
     "type": "/obj/item/gun/ballistic/timesoldier_fire_wep",
@@ -30754,13 +31020,6 @@
     "id": "item-dd65513cae7755",
     "title": "Arcyne Khopesh",
     "type": "/obj/item/rogueweapon/sword/sabre/ferramancy",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "handler-7cb78acae54e5b",
-    "title": "Moonlight Khopesh",
-    "type": "/obj/item/rogueweapon/sword/sabre/nockhopesh",
     "status": "description",
     "mechanics": 0
   },
@@ -30891,23 +31150,9 @@
     "mechanics": 2
   },
   {
-    "id": "handler-c8f1d55e6e8b4f",
-    "title": "Swift Journey",
-    "type": "/obj/item/rogueweapon/flail/sflail/necraflail",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "handler-fc4b2bef01c124",
     "title": "Weeper's Lathe",
     "type": "/obj/item/rogueweapon/greatsword/weeperslathe",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "handler-abdf18d810503e",
-    "title": "Summer Scythe",
-    "type": "/obj/item/rogueweapon/halberd/bardiche/scythe",
     "status": "description",
     "mechanics": 0
   },
@@ -31113,6 +31358,13 @@
     "type": "/obj/item/clothing/suit/roguetown/shirt/sultan",
     "status": "description",
     "mechanics": 0
+  },
+  {
+    "id": "item-b1593ff8eefd17",
+    "title": "Seed of Perception",
+    "type": "/obj/item/dream_material/dream_seed/perception",
+    "status": "description",
+    "mechanics": 2
   },
   {
     "id": "item-1c116231e8f04a",
@@ -31395,13 +31647,6 @@
     "mechanics": 0
   },
   {
-    "id": "handler-92c64e34071fe1",
-    "title": "Eclipsum Longsword",
-    "type": "/obj/item/rogueweapon/sword/long/holysee_lesser",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "handler-b2278859d1a9f6",
     "title": "Drow Shotel",
     "type": "/obj/item/rogueweapon/sword/long/shotel/stalker",
@@ -31633,13 +31878,6 @@
     "mechanics": 0
   },
   {
-    "id": "handler-bb1c3b07204228",
-    "title": "Tidecleaver",
-    "type": "/obj/item/rogueweapon/stoneaxe/battle/abyssoraxe",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "handler-dd1891035f2396",
     "title": "Enduring War Axe",
     "type": "/obj/item/rogueweapon/stoneaxe/battle/psyaxe/old",
@@ -31687,13 +31925,6 @@
     "type": "/obj/item/clothing/gloves/roguetown/angle/atgervi",
     "status": "description",
     "mechanics": 1
-  },
-  {
-    "id": "handler-623ebac22f5253",
-    "title": "Close Caress",
-    "type": "/obj/item/clothing/gloves/roguetown/knuckles/eora",
-    "status": "description",
-    "mechanics": 2
   },
   {
     "id": "handler-8073f8cd249256",
@@ -31876,6 +32107,13 @@
     "type": "/obj/item/clothing/wrists/roguetown/bracers/cloth",
     "status": "description",
     "mechanics": 3
+  },
+  {
+    "id": "item-688429249da03c",
+    "title": "Spiked Geyser Seed",
+    "type": "/obj/item/dream_material/dream_seed/geyser/spiked",
+    "status": "description",
+    "mechanics": 2
   },
   {
     "id": "item-fd345676094d87",
@@ -32067,11 +32305,11 @@
     "mechanics": 3
   },
   {
-    "id": "item-9e4a7178123303",
-    "title": "Leather Bracers",
-    "type": "/obj/item/clothing/wrists/roguetown/sheathebracers",
+    "id": "item-31576d042dcf32",
+    "title": "Soothing Geyser Seed",
+    "type": "/obj/item/dream_material/dream_seed/geyser/healing",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 2
   },
   {
     "id": "item-4e8aab4b386dd2",
@@ -32396,6 +32634,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-90953b42072ada",
+    "title": "Golden Amulet of Abyssor",
+    "type": "/obj/item/clothing/neck/roguetown/psicross/abyssor/g",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-c1d6ed23af9bdc",
     "title": "Golden Inverted Psycross",
     "type": "/obj/item/clothing/neck/roguetown/psicross/inhumen/g",
@@ -32501,6 +32746,13 @@
     "mechanics": 3
   },
   {
+    "id": "handler-5f1ce4637d6c2b",
+    "title": "Fluted Bracers",
+    "type": "/obj/item/clothing/wrists/roguetown/bracers/sheathed",
+    "status": "description",
+    "mechanics": 3
+  },
+  {
     "id": "item-e41e73578e2371",
     "title": "Psy-do-lamptern",
     "type": "/obj/item/flashlight/flare/torch/lantern/pumpkin/psy",
@@ -32597,6 +32849,13 @@
     "type": "/obj/item/rogueweapon/whip/urumi/silver/psydonic/old",
     "status": "description",
     "mechanics": 0
+  },
+  {
+    "id": "item-f5a4bfdeef7e9d",
+    "title": "Dream Shard",
+    "type": "/obj/item/ammo_casing/caseless/rogue/arrow/iron/paint",
+    "status": "description",
+    "mechanics": 2
   },
   {
     "id": "item-4af631551f26c5",
@@ -32984,13 +33243,6 @@
     "mechanics": 0
   },
   {
-    "id": "handler-7d5308884b4016",
-    "title": "Censure",
-    "type": "/obj/item/rogueweapon/greatsword/grenz/flamberge/ravox",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "handler-e3798ac147bc5a",
     "title": "Czwarteki Ćiupaga",
     "type": "/obj/item/rogueweapon/stoneaxe/battle/steppesman/chupa",
@@ -33206,6 +33458,13 @@
     "type": "/obj/item/clothing/under/roguetown/trou/leather/atgervi",
     "status": "description",
     "mechanics": 3
+  },
+  {
+    "id": "item-1502f7a2949f15",
+    "title": "Invigorating Geyser Seed",
+    "type": "/obj/item/dream_material/dream_seed/geyser/invigorating",
+    "status": "description",
+    "mechanics": 2
   },
   {
     "id": "item-c392ad6fe4d26e",
@@ -33477,6 +33736,13 @@
     "id": "handler-a13a30ffa187f5",
     "title": "Profane Dagger",
     "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/profane",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-23b6940b01996c",
+    "title": "Sacred Paintbrush",
+    "type": "/obj/item/rogueweapon/woodstaff/quarterstaff/steel/paint",
     "status": "description",
     "mechanics": 0
   },
@@ -33761,6 +34027,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-99eb76e089e661",
+    "title": "Shielding Paint",
+    "type": "/obj/item/ammo_casing/caseless/rogue/arrow/iron/paint/coat",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
     "id": "item-f30d696bd996d6",
     "title": "Elder's Chaperon Hat",
     "type": "/obj/item/clothing/head/roguetown/chaperon/greyscale/elder",
@@ -33971,6 +34244,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-9627e03e9d2a20",
+    "title": "Abyssal Tendril",
+    "type": "/obj/item/ammo_casing/caseless/rogue/arrow/iron/paint/grasp",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
     "id": "handler-cb937bed43e6b5",
     "title": "Templar Silver Sallet",
     "type": "/obj/item/clothing/head/roguetown/helmet/heavy/silversallet",
@@ -33995,6 +34275,13 @@
     "id": "handler-0fb1db72acd1e4",
     "title": "Warden's Volfskull Helm",
     "type": "/obj/item/clothing/head/roguetown/helmet/sallet/warden/wolf",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "item-17e157d00e46ae",
+    "title": "Quicksilver Hood",
+    "type": "/obj/item/clothing/head/roguetown/roguehood/abyssor_painter",
     "status": "description",
     "mechanics": 1
   },
@@ -34276,7 +34563,7 @@
     "title": "Bow",
     "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/classic",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 1
   },
   {
     "id": "handler-013c2514bac392",
@@ -34618,6 +34905,13 @@
     "id": "handler-bfa378f0018d1d",
     "title": "Forester's Antler Helm",
     "type": "/obj/item/clothing/head/roguetown/helmet/bascinet/antler/melee",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "item-93b328ab814239",
+    "title": "Sylveric Helmet",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/abyssor_painter",
     "status": "description",
     "mechanics": 1
   },
@@ -35028,6 +35322,13 @@
     "mechanics": 0
   },
   {
+    "id": "item-d6a30b4e7f3841",
+    "title": "Painted Bow",
+    "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/short/paint",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "handler-9ade7c36d2b0c2",
     "title": "Glowing Honey",
     "type": "/obj/item/reagent_containers/food/snacks/rogue/honey/luminescent",
@@ -35201,13 +35502,6 @@
     "type": "/obj/item/clothing/under/roguetown/heavy_leather_pants/nomadpants",
     "status": "description",
     "mechanics": 3
-  },
-  {
-    "id": "item-6ec4011755c5d0",
-    "title": "Eoran Harp-bow",
-    "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/longbow/eora",
-    "status": "description",
-    "mechanics": 0
   },
   {
     "id": "handler-ab1c07d77a5320",
@@ -35494,7 +35788,7 @@
     "title": "Woad Recurve Bow",
     "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/recurve/blackoak",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 1
   },
   {
     "id": "item-1bcbec9b8d6ea8",
@@ -35599,7 +35893,7 @@
     "title": "Aavnic Riding Bow",
     "type": "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/recurve/steppesman",
     "status": "description",
-    "mechanics": 0
+    "mechanics": 1
   },
   {
     "id": "handler-e86af2b589bb46",
@@ -35612,6 +35906,13 @@
     "id": "item-d57d3c00d3dbea",
     "title": "Tooth Necklace",
     "type": "/obj/item/clothing/neck/roguetown/psicross/inhumen/matthios/pagan/generic",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "item-144d6f57b31f28",
+    "title": "Painted Ward",
+    "type": "/obj/item/clothing/suit/roguetown/armor/manual/arcyne_ward/bestowed/paint",
     "status": "description",
     "mechanics": 0
   },

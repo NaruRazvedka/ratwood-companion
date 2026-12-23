@@ -10,7 +10,7 @@
     "/obj/item/reagent_containers/food/snacks/fish/creepy_shark": 1,
     "/obj/item/reagent_containers/food/snacks/fish/creepy_squid": 1
    },
-   "source": "code/game/objects/effects/gods/unassuming_fluff.dm#L117"
+   "source": "code/game/objects/effects/gods/unassuming_fluff.dm#L119"
   },
   "/obj/effect/spawner/lootdrop/cheap_clutter_spawner": {
    "loot": {
@@ -1159,6 +1159,71 @@
    },
    "source": "code/game/objects/effects/spawners/roguemapgen.dm#L134"
   },
+  "/obj/effect/spawner/lootdrop/roguetown/random_paint_staff": {
+   "loot": {
+    "/obj/item/rogueweapon/woodstaff/quarterstaff/steel/paint": 1,
+    "/obj/item/rogueweapon/woodstaff/quarterstaff/steel/paint_heal": 1
+   },
+   "source": "code/modules/roguetown/roguemachine/abyssorcult/dream_equipment.dm#L190"
+  },
+  "/obj/effect/spawner/lootdrop/roguetown/dream_material": {
+   "loot": {
+    "/obj/item/dream_material/parchment_raw": 50,
+    "/obj/item/dream_material/parchment_silver": 25
+   },
+   "source": "code/modules/roguetown/roguemachine/abyssorcult/dream_materials.dm#L283"
+  },
+  "/obj/effect/spawner/lootdrop/roguetown/dream_material/tier1": {
+   "loot": {
+    "/obj/item/dream_material/dream_spike": 40,
+    "/obj/item/dream_material/parchment_raw": 30,
+    "/obj/item/dream_material/dream_ring": 30
+   },
+   "source": "code/modules/roguetown/roguemachine/abyssorcult/dream_materials.dm#L293"
+  },
+  "/obj/effect/spawner/lootdrop/roguetown/dream_material/tier2": {
+   "loot": {
+    "/obj/item/dream_material/dream_effigy": 40,
+    "/obj/item/dream_material/dream_fishes": 30,
+    "/obj/item/dream_material/dream_blade": 30
+   },
+   "source": "code/modules/roguetown/roguemachine/abyssorcult/dream_materials.dm#L302"
+  },
+  "/obj/effect/spawner/lootdrop/roguetown/dream_material/tier3": {
+   "loot": {
+    "/obj/item/dream_material/dream_shards": 50,
+    "/obj/item/dream_material/dream_star": 50
+   },
+   "source": "code/modules/roguetown/roguemachine/abyssorcult/dream_materials.dm#L311"
+  },
+  "/obj/effect/spawner/lootdrop/roguetown/dream_material/seeds": {
+   "loot": {
+    "/obj/item/dream_material/dream_seed": 20,
+    "/obj/item/dream_material/dream_seed/perception": 20,
+    "/obj/item/dream_material/dream_seed/fortune": 20,
+    "/obj/item/dream_material/dream_seed/strength": 15,
+    "/obj/item/dream_material/dream_seed/speed": 15,
+    "/obj/item/dream_material/dream_seed/sneaky": 10
+   },
+   "source": "code/modules/roguetown/roguemachine/abyssorcult/dream_materials.dm#L319"
+  },
+  "/obj/effect/spawner/lootdrop/roguetown/dream_material/geyser": {
+   "loot": {
+    "/obj/item/dream_material/dream_seed/geyser": 5,
+    "/obj/item/dream_material/dream_seed/geyser/healing": 25,
+    "/obj/item/dream_material/dream_seed/geyser/invigorating": 25,
+    "/obj/item/dream_material/dream_seed/geyser/spiked": 15
+   },
+   "source": "code/modules/roguetown/roguemachine/abyssorcult/dream_materials.dm#L331"
+  },
+  "/obj/effect/spawner/lootdrop/roguetown/dream_material/parchment": {
+   "loot": {
+    "/obj/item/dream_material/parchment_silver": 60,
+    "/obj/item/dream_material/parchment_gold": 30,
+    "/obj/item/dream_material/parchment_dream": 10
+   },
+   "source": "code/modules/roguetown/roguemachine/abyssorcult/dream_materials.dm#L341"
+  },
   "/obj/effect/spawner/lootdrop/roguetown/dungeon_chest": {
    "loot": {
     "/obj/structure/closet/crate/chest/dungeon/generic_item": 6,
@@ -2270,6 +2335,71 @@
   "/obj/item/cooking/platter/silver": [
    "/obj/effect/spawner/lootdrop/valuable_tableware_spawner"
   ],
+  "/obj/item/dream_material/dream_blade": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/tier2"
+  ],
+  "/obj/item/dream_material/dream_effigy": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/tier2"
+  ],
+  "/obj/item/dream_material/dream_fishes": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/tier2"
+  ],
+  "/obj/item/dream_material/dream_ring": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/tier1"
+  ],
+  "/obj/item/dream_material/dream_seed": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/seeds"
+  ],
+  "/obj/item/dream_material/dream_seed/fortune": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/seeds"
+  ],
+  "/obj/item/dream_material/dream_seed/geyser": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/geyser"
+  ],
+  "/obj/item/dream_material/dream_seed/geyser/healing": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/geyser"
+  ],
+  "/obj/item/dream_material/dream_seed/geyser/invigorating": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/geyser"
+  ],
+  "/obj/item/dream_material/dream_seed/geyser/spiked": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/geyser"
+  ],
+  "/obj/item/dream_material/dream_seed/perception": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/seeds"
+  ],
+  "/obj/item/dream_material/dream_seed/sneaky": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/seeds"
+  ],
+  "/obj/item/dream_material/dream_seed/speed": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/seeds"
+  ],
+  "/obj/item/dream_material/dream_seed/strength": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/seeds"
+  ],
+  "/obj/item/dream_material/dream_shards": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/tier3"
+  ],
+  "/obj/item/dream_material/dream_spike": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/tier1"
+  ],
+  "/obj/item/dream_material/dream_star": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/tier3"
+  ],
+  "/obj/item/dream_material/parchment_dream": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/parchment"
+  ],
+  "/obj/item/dream_material/parchment_gold": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/parchment"
+  ],
+  "/obj/item/dream_material/parchment_raw": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material",
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/tier1"
+  ],
+  "/obj/item/dream_material/parchment_silver": [
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material",
+   "/obj/effect/spawner/lootdrop/roguetown/dream_material/parchment"
+  ],
   "/obj/item/flashlight/flare/torch": [
    "/obj/effect/spawner/lootdrop/general_loot_low",
    "/obj/effect/spawner/lootdrop/general_loot_mid"
@@ -3372,6 +3502,12 @@
   "/obj/item/rogueweapon/woodstaff/quarterstaff/steel": [
    "/obj/effect/spawner/lootdrop/steel_weapon_spawner",
    "/obj/effect/spawner/lootdrop/general_loot_hi"
+  ],
+  "/obj/item/rogueweapon/woodstaff/quarterstaff/steel/paint": [
+   "/obj/effect/spawner/lootdrop/roguetown/random_paint_staff"
+  ],
+  "/obj/item/rogueweapon/woodstaff/quarterstaff/steel/paint_heal": [
+   "/obj/effect/spawner/lootdrop/roguetown/random_paint_staff"
   ],
   "/obj/item/rope": [
    "/obj/effect/spawner/lootdrop/general_loot_low",

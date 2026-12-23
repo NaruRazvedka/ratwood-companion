@@ -3,22 +3,46 @@
   "guide/tools/guides-content.cjs": {
    "reviewedAt": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
    "files": [
+    "code/__DEFINES/roguetown/armor_defines.dm",
+    "code/controllers/subsystem/rogue/miscprocs.dm",
+    "code/datums/brewing_recipes/_brewing_recipe_base.dm",
+    "code/game/objects/items/rogueitems/coins.dm",
+    "code/game/objects/items/rogueitems/keys.dm",
+    "code/game/objects/items/rogueweapons/ranged/bows.dm",
+    "code/game/turfs/open/water.dm",
+    "code/modules/farming/fermentation_keg.dm",
     "code/modules/mob/living/simple_animal/simple_animal.dm",
-    "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm"
+    "code/modules/reagents/chemistry/reagents/other_reagents.dm",
+    "code/modules/reagents/reagent_containers/glass.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipe_base.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/alch_grind_recipe_base.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm",
+    "code/modules/roguetown/roguecrafting/items.dm",
+    "code/modules/roguetown/roguecrafting/tallow.dm",
+    "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/_anvil_recipe.dm",
+    "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/weapons.dm",
+    "code/modules/roguetown/roguestock/crown_imports.dm",
+    "modular/Neu_Food/code/NeuFood.dm",
+    "modular/Neu_Food/code/cookware/pot.dm"
    ]
   },
   "guide/tools/handler-content.cjs": {
    "reviewedAt": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
    "files": [
+    "code/game/objects/items.dm",
     "code/game/objects/lighting/rogue_fires.dm",
+    "code/modules/farming/fermentation_keg.dm",
     "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm",
-    "code/modules/roguetown/roguejobs/cook/tools/oven.dm"
+    "code/modules/roguetown/roguejobs/cook/tools/oven.dm",
+    "code/modules/roguetown/roguejobs/miner/rogueores.dm"
    ]
   },
   "guide/tools/characters-content.cjs": {
    "reviewedAt": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
    "files": [
+    "code/__DEFINES/traits.dm",
     "code/modules/client/preferences.dm",
+    "code/modules/jobs/jobs.dm",
     "modular_azurepeak/_quirk.dm",
     "modular_azurepeak/quirks/quirks.dm"
    ]
@@ -26,13 +50,35 @@
   "guide/tools/scenario-data.cjs": {
    "reviewedAt": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
    "files": [
+    "code/__DEFINES/combat.dm",
+    "code/__DEFINES/roguetown/armor_defines.dm",
+    "code/datums/brewing_recipes/_brewing_recipe_base.dm",
+    "code/game/objects/items.dm",
+    "code/modules/farming/fermentation_keg.dm",
+    "code/modules/farming/shellplant.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipe_base.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/alch_grind_recipe_base.dm",
     "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm"
    ]
   },
   "tools/native-mechanics": {
    "reviewedAt": "96cb2e6e62bf7e5d2f8228bee3e7771a2c07b09c",
    "files": [
-    "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm"
+    "code/__DEFINES/combat.dm",
+    "code/__DEFINES/roguetown/armor_defines.dm",
+    "code/datums/armor.dm",
+    "code/modules/mob/living/living_defense.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipe_base.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipes.dm",
+    "code/modules/roguetown/roguecrafting/alchemy/cauldron.dm",
+    "code/modules/roguetown/roguejobs/blacksmith/smelter.dm",
+    "modular/Neu_Food/code/raw/raw_dough.dm"
+   ]
+  },
+  "guide/tools/special-items-content.cjs": {
+   "reviewedAt": "44c92f5771ec58b030c484c1bd61bd7e95184cc3",
+   "files": [
+    "code/game/objects/effects/gods/unassuming_fluff.dm"
    ]
   }
  }

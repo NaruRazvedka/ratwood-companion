@@ -27,6 +27,16 @@
   "source": "code/game/area/byos.dm#L82"
  },
  {
+  "type": "/area/rogue/indoors/banditcamp/hoard",
+  "name": "Bandit Hoard",
+  "file": "roguetownareas.dm",
+  "effects": [
+   "hoardmaster_protected"
+  ],
+  "outdoors": false,
+  "source": "code/game/area/roguetownareas.dm#L87"
+ },
+ {
   "type": "/area/rogue/indoors/banditcamp/hoardmaster",
   "name": "The Hoard",
   "file": "roguetownareas.dm",
@@ -100,7 +110,15 @@
    "necra_area"
   ],
   "outdoors": false,
-  "source": "code/game/area/roguetownareas.dm#L117"
+  "source": "code/game/area/roguetownareas.dm#L125"
+ },
+ {
+  "type": "/area/rogue/indoors/dreamer",
+  "name": "Painter's Sanctum",
+  "file": "town/town.dm",
+  "effects": [],
+  "outdoors": false,
+  "source": "code/game/area/town/town.dm#L449"
  },
  {
   "type": "/area/rogue/indoors/inq",
@@ -148,7 +166,7 @@
   "file": "roguetownareas.dm",
   "effects": [],
   "outdoors": false,
-  "source": "code/game/area/roguetownareas.dm#L319"
+  "source": "code/game/area/roguetownareas.dm#L327"
  },
  {
   "type": "/area/rogue/indoors/ravoxarena",
@@ -156,7 +174,7 @@
   "file": "roguetownareas.dm",
   "effects": [],
   "outdoors": false,
-  "source": "code/game/area/roguetownareas.dm#L105"
+  "source": "code/game/area/roguetownareas.dm#L113"
  },
  {
   "type": "/area/rogue/indoors/shelter/woods",
@@ -378,7 +396,7 @@
   "file": "roguetownareas.dm",
   "effects": [],
   "outdoors": false,
-  "source": "code/game/area/roguetownareas.dm#L86"
+  "source": "code/game/area/roguetownareas.dm#L94"
  },
  {
   "type": "/area/rogue/outdoors/abisland",
@@ -398,7 +416,7 @@
    "warden_area"
   ],
   "outdoors": true,
-  "source": "code/game/area/roguetownareas.dm#L157"
+  "source": "code/game/area/roguetownareas.dm#L165"
  },
  {
   "type": "/area/rogue/outdoors/beach",
@@ -600,7 +618,7 @@
    "warden_area"
   ],
   "outdoors": true,
-  "source": "code/game/area/roguetownareas.dm#L283"
+  "source": "code/game/area/roguetownareas.dm#L291"
  },
  {
   "type": "/area/rogue/outdoors/exposed/bath/vault",
@@ -641,7 +659,7 @@
    "warden_area"
   ],
   "outdoors": true,
-  "source": "code/game/area/roguetownareas.dm#L168"
+  "source": "code/game/area/roguetownareas.dm#L176"
  },
  {
   "type": "/area/rogue/outdoors/mountains/decap",
@@ -701,7 +719,7 @@
    "warden_area"
   ],
   "outdoors": true,
-  "source": "code/game/area/roguetownareas.dm#L187"
+  "source": "code/game/area/roguetownareas.dm#L195"
  },
  {
   "type": "/area/rogue/outdoors/rtfield",
@@ -942,7 +960,7 @@
   "file": "roguetownareas.dm",
   "effects": [],
   "outdoors": false,
-  "source": "code/game/area/roguetownareas.dm#L195"
+  "source": "code/game/area/roguetownareas.dm#L203"
  },
  {
   "type": "/area/rogue/under/cave/dragonden",
@@ -972,7 +990,7 @@
    "warden_area"
   ],
   "outdoors": false,
-  "source": "code/game/area/roguetownareas.dm#L246"
+  "source": "code/game/area/roguetownareas.dm#L254"
  },
  {
   "type": "/area/rogue/under/cave/dungeon1/gethsmane",
@@ -1042,7 +1060,7 @@
    "warden_area"
   ],
   "outdoors": false,
-  "source": "code/game/area/roguetownareas.dm#L273"
+  "source": "code/game/area/roguetownareas.dm#L281"
  },
  {
   "type": "/area/rogue/under/cave/licharena",
@@ -1052,7 +1070,7 @@
    "warden_area"
   ],
   "outdoors": false,
-  "source": "code/game/area/roguetownareas.dm#L254"
+  "source": "code/game/area/roguetownareas.dm#L262"
  },
  {
   "type": "/area/rogue/under/cave/licharena/bossroom",
@@ -1062,7 +1080,7 @@
    "warden_area"
   ],
   "outdoors": false,
-  "source": "code/game/area/roguetownareas.dm#L265"
+  "source": "code/game/area/roguetownareas.dm#L273"
  },
  {
   "type": "/area/rogue/under/cave/mazedungeon",
@@ -1120,7 +1138,7 @@
   "file": "roguetownareas.dm",
   "effects": [],
   "outdoors": false,
-  "source": "code/game/area/roguetownareas.dm#L213"
+  "source": "code/game/area/roguetownareas.dm#L221"
  },
  {
   "type": "/area/rogue/under/cavewet",
@@ -1264,7 +1282,7 @@
   "file": "roguetownareas.dm",
   "effects": [],
   "outdoors": false,
-  "source": "code/game/area/roguetownareas.dm#L238"
+  "source": "code/game/area/roguetownareas.dm#L246"
  },
  {
   "type": "/area/rogue/under/spiderbase",
@@ -1409,7 +1427,7 @@
   "file": "roguetownareas.dm",
   "effects": [],
   "outdoors": false,
-  "source": "code/game/area/roguetownareas.dm#L330"
+  "source": "code/game/area/roguetownareas.dm#L338"
  },
  {
   "type": "/area/rogue/underworld/adventurespawn",
@@ -1417,7 +1435,7 @@
   "file": "roguetownareas.dm",
   "effects": [],
   "outdoors": false,
-  "source": "code/game/area/roguetownareas.dm#L343"
+  "source": "code/game/area/roguetownareas.dm#L351"
  },
  {
   "type": "/area/rogue/underworld/dream",
@@ -1425,6 +1443,6 @@
   "file": "roguetownareas.dm",
   "effects": [],
   "outdoors": false,
-  "source": "code/game/area/roguetownareas.dm#L338"
+  "source": "code/game/area/roguetownareas.dm#L346"
  }
 ]

@@ -2,11 +2,331 @@
  "pending": [
   {
    "kind": "Added",
-   "text": "Added vicious mockery to bards",
-   "author": "string-thing"
+   "text": "Added Many Voiced quirk, allowing you to change your voice whenever you desire",
+   "author": "Xander3359"
+  },
+  {
+   "kind": "Map",
+   "text": "Fixed ATM tags on DW, added bathhouse travel tile, added apothecary seed crates to DW and RH",
+   "author": "IronDragoon"
+  },
+  {
+   "kind": "Balance",
+   "text": "Buffed iron, steel, and blacksteel quarterstaff defense and durability. Silver ones got a bit extra durability as well.",
+   "author": "ophaq"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "Bathwater can now be boiled like any other water type.",
+   "author": "ophaq"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "Cloth now supports bathwater, salt water and orison waters as something to dip in for cleaning.",
+   "author": "ophaq"
+  },
+  {
+   "kind": "Added",
+   "text": "Adds Volf-Face helmet to sarge and knight",
+   "author": "Plaguewalker"
+  },
+  {
+   "kind": "Map",
+   "text": "fixed on dunworld atm tag I forgot as I suck",
+   "author": "IronDragoon"
   }
  ],
  "days": [
+  {
+   "date": "2026-12-22",
+   "changes": [
+    {
+     "kind": "Fixed",
+     "text": "fixed the description of Shieldmaiden's Mead",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Fixed",
+     "text": "adds dreamer/abyssor cultist roles to the stewardry so they can be fined",
+     "author": "AlucardHellsingChapel"
+    },
+    {
+     "kind": "Map",
+     "text": "Fixed ATM tags on DW, added bathhouse travel tile, added apothecary seed crates to DW and RH",
+     "author": "IronDragoon"
+    },
+    {
+     "kind": "Added",
+     "text": "Added a lesser version of the Arbiter's sheathed bracers to Confessor and Inquisitor Inspector loadouts.",
+     "author": "SirSwagmeyer"
+    },
+    {
+     "kind": "Balance",
+     "text": "Gave Confessors knife-fighting skills by default, and now spawn with a parrying dagger.",
+     "author": "SirSwagmeyer"
+    },
+    {
+     "kind": "Balance",
+     "text": "Gave Confessors the option to pick expert knife-fighting and a psydonic dagger as their main weapon choice.",
+     "author": "SirSwagmeyer"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "changes": [
+    {
+     "kind": "Balance",
+     "text": "Bows hit through armor again. Gambesons and leather no longer stop arrows outright, longbows pierce one tier deeper on a full draw, and holding a draw is kinder on stamina.",
+     "author": "IronDragoon"
+    },
+    {
+     "kind": "Added",
+     "text": "Arrows that pierce armor now lodge in the body until pulled out. They bleed, slow you if they're in a leg, and show on the character. Someone else can pull one out instantly; pulling it out of yourself takes a moment.",
+     "author": "IronDragoon"
+    },
+    {
+     "kind": "Added",
+     "text": "Ported and adapted AP's Encyclopedia to provide easier access to recipes for all sorts of crafting and cooking. Accessible through the OOC 'Encyclopedia' verb.",
+     "author": "IronDragoon"
+    },
+    {
+     "kind": "Added",
+     "text": "Adds new goal system and briefing panel for Bandits, offering triumphs depending on performance",
+     "author": "IronDragoon"
+    },
+    {
+     "kind": "Balance",
+     "text": "Bandits can now ONLY OFFER COIN, they will have to fence their goods",
+     "author": "IronDragoon"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Fixed some stuff around brigands including the hoardmaster changing menu whenever someone buys stuff",
+     "author": "IronDragoon"
+    },
+    {
+     "kind": "Map",
+     "text": "New brigand abandoned fortress map, courtesy of Kyogon",
+     "author": "IronDragoon"
+    },
+    {
+     "kind": "Fixed",
+     "text": "fixed a bug that caused the psydonite heretic spies to not receive their unique nocshaded masks when picking the Orthodoxist loadout.",
+     "author": "SirSwagmeyer"
+    },
+    {
+     "kind": "Fixed",
+     "text": "fixed a bug that caused iron barbutes to not appear on the character's mob sprite.",
+     "author": "SirSwagmeyer"
+    },
+    {
+     "kind": "Added",
+     "text": "Adds new templar weapon recipes to holy steel",
+     "author": "ThatReformedEngineer"
+    },
+    {
+     "kind": "Balance",
+     "text": "Increased holy steel value from 20 to 40",
+     "author": "ThatReformedEngineer"
+    },
+    {
+     "kind": "Balance",
+     "text": "Upped new craftable malum flamberge to 777 integrity",
+     "author": "ThatReformedEngineer"
+    },
+    {
+     "kind": "Added",
+     "text": "Added a houndstone import to the nervemaster",
+     "author": "Useroth"
+    },
+    {
+     "kind": "Added",
+     "text": "New Consort subclasses: the Laureate, a mage, and the Gutter Darling, a former bathhouse favorite with underworld ties.",
+     "author": "WitchLilly"
+    },
+    {
+     "kind": "Added",
+     "text": "New Councillor subclasses: Chamberlain, Magistrate, Envoy, Royal Taster, Master of Works and Thaumaturge.",
+     "author": "WitchLilly"
+    },
+    {
+     "kind": "Added",
+     "text": "New Discerning Palate trait for the Royal Taster and Seneschal. Tasting poisoned food or drink gives a warning. It is not poison immunity however",
+     "author": "WitchLilly"
+    },
+    {
+     "kind": "Added",
+     "text": "The Huntmaster can now petition a ministry.",
+     "author": "WitchLilly"
+    },
+    {
+     "kind": "Balance",
+     "text": "The Heartthrob gains Steelhearted and a steel dagger.",
+     "author": "WitchLilly"
+    },
+    {
+     "kind": "Balance",
+     "text": "The Trophy is now a social subclass. Its sneaking and stealing are lowered, and it gains Beautiful, Empath and Household Insight.",
+     "author": "WitchLilly"
+    },
+    {
+     "kind": "Balance",
+     "text": "The Homemaker gains Household Insight and Journeyman medicine.",
+     "author": "WitchLilly"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Joining the Arcane Ministry no longer lowers the mage aspects of a councillor who already has aspect points",
+     "author": "WitchLilly"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Fixes every \"Envoy\" class description from bugging out, they all display properly",
+     "author": "WitchLilly"
+    },
+    {
+     "kind": "Fixed",
+     "text": "the keep craft master Councillor now spawns with a correct hammer",
+     "author": "WitchLilly"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Fixed Necra staff sprite being placeholder",
+     "author": "Xander3359"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Fixed fly-up / fly-down keybinds now work in bat/zad form",
+     "author": "Xander3359"
+    },
+    {
+     "kind": "Quality of life",
+     "text": "Bats/Zads can still move while going down a z level",
+     "author": "Xander3359"
+    },
+    {
+     "kind": "Balance",
+     "text": "Harpies can now fly while wearing armor. It is temporary flight with a cooldown but you cannot fly up a z level",
+     "author": "Xander3359"
+    },
+    {
+     "kind": "Balance",
+     "text": "gnoll chop intent is now parriable",
+     "author": "acssination"
+    },
+    {
+     "kind": "Added",
+     "text": "Added Butts. (GYATT!!)",
+     "author": "ariaworld"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Fixes mirespiders attacking you despite having the spider speak buff or being a spider faction shapeshift form.",
+     "author": "ophaq"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Fixed tame beast not letting you click anything when the spell scroll was open.",
+     "author": "ophaq"
+    },
+    {
+     "kind": "Added",
+     "text": "Added the large rous, direbears, and spiders to tameable mobs for tame beast miracle.",
+     "author": "ophaq"
+    },
+    {
+     "kind": "Added",
+     "text": "Crafting Recipe - Mailled Grenzelhoftian Hip-shirt/Paumpers",
+     "author": "ronfino"
+    },
+    {
+     "kind": "Added",
+     "text": "Added attacks over palisades. Stab, pick or use whip and flails to injure your foe.",
+     "author": "ronfino"
+    },
+    {
+     "kind": "Added",
+     "text": "Added attacks over palisades from the opposite side with hit penalties, aim higher! Stab, pick or use whip and flails to injure your foe.",
+     "author": "ronfino"
+    },
+    {
+     "kind": "Quality of life",
+     "text": "You can drink from kegs.",
+     "author": "ronfino"
+    },
+    {
+     "kind": "Added",
+     "text": "Added vicious mockery to bards",
+     "author": "string-thing"
+    },
+    {
+     "kind": "Added",
+     "text": "Clan selection, Crimson Crucible and Rift Gate now use TGUI windows.",
+     "author": "trueroguan"
+    },
+    {
+     "kind": "Added",
+     "text": "Crucible cup that stores vitae. Mortals can donate blood to it.",
+     "author": "trueroguan"
+    },
+    {
+     "kind": "Added",
+     "text": "World Anchor crucible ritual, makes a Gate Amulet.",
+     "author": "trueroguan"
+    },
+    {
+     "kind": "Added",
+     "text": "Clan Library: save and load clan hierarchy layouts.",
+     "author": "trueroguan"
+    },
+    {
+     "kind": "Balance",
+     "text": "Rifts go both ways for 2 minutes. Coming back needs a worn Gate Amulet (3 charges), and you can carry one person with you.",
+     "author": "trueroguan"
+    },
+    {
+     "kind": "Balance",
+     "text": "Only vampires can use the Rift Gate.",
+     "author": "trueroguan"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Steal the Sun can only be triggered once.",
+     "author": "trueroguan"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Servant summons no longer overlap.",
+     "author": "trueroguan"
+    },
+    {
+     "kind": "Fixed",
+     "text": "Clan selection opens for vampires made through the admin panel.",
+     "author": "trueroguan"
+    },
+    {
+     "kind": "Added",
+     "text": "Hand now gets magic pearl listeners for his own network",
+     "author": "wikimody"
+    },
+    {
+     "kind": "Added",
+     "text": "Hand now gets deceiving meekness by default",
+     "author": "wikimody"
+    },
+    {
+     "kind": "Added",
+     "text": "Spymaster gets the see chems trait",
+     "author": "wikimody"
+    },
+    {
+     "kind": "Added",
+     "text": "Added kanabo and ssangsudo to eastern warrior",
+     "author": "zVineatic"
+    }
+   ]
+  },
   {
    "date": "2026-12-18",
    "changes": [
