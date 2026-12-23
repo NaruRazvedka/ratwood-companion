@@ -1,42 +1,46 @@
 {
- "pending": [
-  {
-   "kind": "Added",
-   "text": "Added Many Voiced quirk, allowing you to change your voice whenever you desire",
-   "author": "Xander3359"
-  },
-  {
-   "kind": "Map",
-   "text": "Fixed ATM tags on DW, added bathhouse travel tile, added apothecary seed crates to DW and RH",
-   "author": "IronDragoon"
-  },
-  {
-   "kind": "Balance",
-   "text": "Buffed iron, steel, and blacksteel quarterstaff defense and durability. Silver ones got a bit extra durability as well.",
-   "author": "ophaq"
-  },
-  {
-   "kind": "Quality of life",
-   "text": "Bathwater can now be boiled like any other water type.",
-   "author": "ophaq"
-  },
-  {
-   "kind": "Quality of life",
-   "text": "Cloth now supports bathwater, salt water and orison waters as something to dip in for cleaning.",
-   "author": "ophaq"
-  },
-  {
-   "kind": "Added",
-   "text": "Adds Volf-Face helmet to sarge and knight",
-   "author": "Plaguewalker"
-  },
-  {
-   "kind": "Map",
-   "text": "fixed on dunworld atm tag I forgot as I suck",
-   "author": "IronDragoon"
-  }
- ],
+ "pending": [],
  "days": [
+  {
+   "date": "2026-12-23",
+   "changes": [
+    {
+     "kind": "Map",
+     "text": "fixed on dunworld atm tag I forgot as I suck",
+     "author": "IronDragoon"
+    },
+    {
+     "kind": "Map",
+     "text": "Fixed ATM tags on DW, added bathhouse travel tile, added apothecary seed crates to DW and RH",
+     "author": "IronDragoon"
+    },
+    {
+     "kind": "Added",
+     "text": "Adds Volf-Face helmet to sarge and knight",
+     "author": "Plaguewalker"
+    },
+    {
+     "kind": "Added",
+     "text": "Added Many Voiced quirk, allowing you to change your voice whenever you desire",
+     "author": "Xander3359"
+    },
+    {
+     "kind": "Balance",
+     "text": "Buffed iron, steel, and blacksteel quarterstaff defense and durability. Silver ones got a bit extra durability as well.",
+     "author": "ophaq"
+    },
+    {
+     "kind": "Quality of life",
+     "text": "Bathwater can now be boiled like any other water type.",
+     "author": "ophaq"
+    },
+    {
+     "kind": "Quality of life",
+     "text": "Cloth now supports bathwater, salt water and orison waters as something to dip in for cleaning.",
+     "author": "ophaq"
+    }
+   ]
+  },
   {
    "date": "2026-12-22",
    "changes": [

@@ -1,6 +1,6 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "653da84a321bd134374da6a155e5080075bfd9fd",
+  "revision": "4d95fe5efc5a413fb476b2dbbab2faf8853957e9",
   "reviewed": "2026-12-23",
   "files": [
     {
@@ -7192,30 +7192,6 @@
       "sha256": "95c7940e5916d853c3f3f3f65775e6980db328e39244d29c5d7e0482f436e400"
     },
     {
-      "path": "html/changelogs/AutoChangeLog-pr-3700.yml",
-      "sha256": "4a4016c206aa495c831481044a80bb65543786f27cad3115162ae34602c3557c"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3704.yml",
-      "sha256": "c1803a31f197f3781a37c1ee16a170eba327599f87d2e026545f47bc05bbad15"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3708.yml",
-      "sha256": "3dfbc68331f85cf7ad4645ae8cd28ea145dcd3541b362c3b687e4d3b532a5767"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3710.yml",
-      "sha256": "b3e843c6c5457b965b3d0bde6c646d3db2d437e0debad5b23bb15183d22a500c"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3712.yml",
-      "sha256": "e9f980daab5c71a56141a93866a1c7a2f2fcca9e6cbe47b2a74c140570ab808f"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3716.yml",
-      "sha256": "7b0cfdf35a4809a00f20945e451996ff341d41328a2f0fd4f4efad8550f54b22"
-    },
-    {
       "path": "html/changelogs/archive/2015-04.yml",
       "sha256": "da81df9c4e58b0ebebcab9ed0f81e0a19708efdb644d9ea87eb6a1a4d4118ede"
     },
@@ -7477,7 +7453,7 @@
     },
     {
       "path": "html/changelogs/archive/2026-12.yml",
-      "sha256": "ffc5a2cbc182502834653b635c15a68fbf1768f69ba6bb278a041ef4aa821e26"
+      "sha256": "1270c604587a9ee831d209da3b3e4c50f4417e84ab7f08b526fe424bde8d810d"
     },
     {
       "path": "html/changelogs/example.yml",
@@ -9087,32 +9063,9 @@
     }
   ],
   "changes": {
-    "previousRevision": "44c92f5771ec58b030c484c1bd61bd7e95184cc3",
-    "added": [
-      "code/__DEFINES/encyclopedia.dm",
-      "code/game/objects/structures/bandit_camp.dm",
-      "code/modules/jobs/job_types/roguetown/church/painter.dm",
-      "code/modules/jobs/job_types/roguetown/courtier/councillor_offices.dm",
-      "code/modules/roguetown/roguemachine/abyssorcult/_cult_globals.dm",
-      "code/modules/roguetown/roguemachine/abyssorcult/dream_equipment.dm",
-      "code/modules/roguetown/roguemachine/abyssorcult/dream_materials.dm",
-      "code/modules/roguetown/roguemachine/abyssorcult/dream_pool.dm",
-      "code/modules/roguetown/roguemachine/abyssorcult/dream_quests.dm",
-      "code/modules/roguetown/roguemachine/abyssorcult/dream_quests_t2.dm",
-      "code/modules/roguetown/roguemachine/abyssorcult/dream_quests_t3.dm",
-      "code/modules/roguetown/roguemachine/abyssorcult/dream_ritual_datums.dm",
-      "code/modules/roguetown/roguemachine/abyssorcult/dream_rituals.dm",
-      "code/modules/roguetown/roguemachine/abyssorcult/dream_rune.dm",
-      "code/modules/roguetown/roguemachine/abyssorcult/dream_ui.dm",
-      "code/modules/roguetown/roguemachine/abyssorcult/dream_visions.dm",
-      "code/modules/spells/roguetown/acolyte/abyssor/dream_fragments.dm",
-      "code/modules/spells/roguetown/acolyte/abyssor/dream_pylon.dm",
-      "code/modules/spells/roguetown/acolyte/abyssor/paint_infusion.dm",
-      "code/modules/spells/roguetown/acolyte/abyssor/paint_infusions.dm",
-      "code/modules/spells/roguetown/acolyte/abyssor/paint_trails.dm",
-      "code/modules/spells/roguetown/acolyte/abyssor/paintcomponents.dm",
-      "code/modules/spells/roguetown/acolyte/abyssor/painteffects.dm",
-      "code/modules/spells/roguetown/acolyte/abyssor/paintmiracles.dm",
+    "previousRevision": "653da84a321bd134374da6a155e5080075bfd9fd",
+    "added": [],
+    "removed": [
       "html/changelogs/AutoChangeLog-pr-3700.yml",
       "html/changelogs/AutoChangeLog-pr-3704.yml",
       "html/changelogs/AutoChangeLog-pr-3708.yml",
@@ -9120,116 +9073,8 @@
       "html/changelogs/AutoChangeLog-pr-3712.yml",
       "html/changelogs/AutoChangeLog-pr-3716.yml"
     ],
-    "removed": [
-      "html/changelogs/AutoChangeLog-pr-3679.yml",
-      "modular/Neu_Food/code/recipes/cooking_recipes_base.dm"
-    ],
     "changed": [
-      "code/__DEFINES/antagonists.dm",
-      "code/__DEFINES/colors.dm",
-      "code/__DEFINES/combat.dm",
-      "code/__DEFINES/cooking.dm",
-      "code/__DEFINES/flags.dm",
-      "code/__DEFINES/jobs.dm",
-      "code/__DEFINES/misc.dm",
-      "code/__DEFINES/movespeed_modification.dm",
-      "code/__DEFINES/roguetown.dm",
-      "code/__DEFINES/roguetown/armor_defines.dm",
-      "code/__DEFINES/traits.dm",
-      "code/__DEFINES/vampires.dm",
-      "code/controllers/subsystem/rogue/cooking/cooking_recipes.dm",
-      "code/datums/brewing_recipes/_brewing_recipe_base.dm",
-      "code/datums/components/crafting/recipes.dm",
-      "code/datums/status_effects/neutral.dm",
-      "code/datums/status_effects/rogue/debuff.dm",
-      "code/game/area/roguetownareas.dm",
-      "code/game/area/town/town.dm",
-      "code/game/objects/effects/gods/unassuming_fluff.dm",
-      "code/game/objects/effects/landmarks.dm",
-      "code/game/objects/items.dm",
-      "code/game/objects/items/rogueitems/coins.dm",
-      "code/game/objects/items/rogueitems/keyrings.dm",
-      "code/game/objects/items/rogueitems/keys.dm",
-      "code/game/objects/items/rogueweapons/intents.dm",
-      "code/game/objects/items/rogueweapons/melee/axe/axes.dm",
-      "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm",
-      "code/game/objects/items/rogueweapons/melee/swords/greatswords.dm",
-      "code/game/objects/items/rogueweapons/ranged/ammo.dm",
-      "code/game/objects/items/rogueweapons/ranged/bows.dm",
-      "code/game/objects/lighting/rogue_fires.dm",
-      "code/game/objects/structures/fluff.dm",
-      "code/game/objects/structures/roguewindow.dm",
-      "code/game/objects/structures/stairs.dm",
-      "code/game/turfs/open/floor/roguefloor.dm",
-      "code/game/turfs/open/water.dm",
-      "code/modules/clothing/rogueclothes/armor/chainmail.dm",
-      "code/modules/clothing/rogueclothes/neck.dm",
-      "code/modules/clothing/rogueclothes/pants/chain.dm",
-      "code/modules/clothing/rogueclothes/wrists.dm",
-      "code/modules/farming/fermentation_keg.dm",
-      "code/modules/farming/shellplant.dm",
-      "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/confessor.dm",
-      "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/bandit.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/cleric.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/eastern.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm",
-      "code/modules/jobs/job_types/roguetown/church/monk.dm",
-      "code/modules/jobs/job_types/roguetown/courtier/butler.dm",
-      "code/modules/jobs/job_types/roguetown/courtier/councillor.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/knight/knight_champion.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/knight/knight_foot.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/knight/knight_heavy.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/knight/knight_mounted.dm",
-      "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/consort.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/hand.dm",
-      "code/modules/mob/living/carbon/human/human_defense.dm",
-      "code/modules/projectiles/projectile.dm",
-      "code/modules/projectiles/projectile/reusable/_reusable.dm",
-      "code/modules/reagents/chemistry/reagents/other_reagents.dm",
-      "code/modules/reagents/reagent_containers/glass.dm",
-      "code/modules/roguetown/roguecrafting/alchemy/alch_cauldron_recipe_base.dm",
-      "code/modules/roguetown/roguecrafting/alchemy/alch_grind_recipe_base.dm",
-      "code/modules/roguetown/roguecrafting/items.dm",
-      "code/modules/roguetown/roguecrafting/tallow.dm",
-      "code/modules/roguetown/roguejobs/alchemist/container.dm",
-      "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/_anvil_recipe.dm",
-      "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/weapons.dm",
-      "code/modules/roguetown/roguejobs/mages/rituals/_ritual.dm",
-      "code/modules/roguetown/roguejobs/miner/rogueores.dm",
-      "code/modules/roguetown/roguemachine/hoardmaster.dm",
-      "code/modules/roguetown/roguemachine/scomm/listener.dm",
-      "code/modules/roguetown/roguemachine/steward/steward.dm",
-      "code/modules/roguetown/roguestock/crown_imports.dm",
-      "code/modules/spells/roguetown/acolyte/abyssor.dm",
-      "code/modules/spells/roguetown/acolyte/dendor.dm",
-      "code/modules/spells/roguetown/acolyte/resurrect.dm",
-      "code/modules/spells/roguetown/vampire.dm",
-      "code/modules/spells/spell_types/classunique/spellblade/anime_spells_helper.dm",
-      "code/modules/surgery/bodyparts/bodypart_wounds.dm",
-      "code/modules/surgery/organs/feature_organs/wings.dm",
-      "html/changelogs/archive/2026-12.yml",
-      "modular/Neu_Farming/code/eggs.dm",
-      "modular/Neu_Food/code/NeuFood.dm",
-      "modular/Neu_Food/code/cooked/cooked_meat.dm",
-      "modular/Neu_Food/code/cookware/bakers_trough.dm",
-      "modular/Neu_Food/code/cookware/pot.dm",
-      "modular/Neu_Food/code/expansion/interactions.dm",
-      "modular/Neu_Food/code/others/dairy.dm",
-      "modular/Neu_Food/code/others/dried_fruits.dm",
-      "modular/Neu_Food/code/others/fat.dm",
-      "modular/Neu_Food/code/raw/raw_deep_fried.dm",
-      "modular/Neu_Food/code/raw/raw_dough.dm",
-      "modular/Neu_Food/code/raw/raw_meat.dm",
-      "modular/Neu_Food/code/raw/raw_pies.dm",
-      "modular/Neu_Food/code/raw/raw_shellfish.dm",
-      "modular/Neu_Food/code/recipes/stew_recipes.dm",
-      "modular_azurepeak/code/datums/status_effects/spider_speak.dm",
-      "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/abyssal_monsters.dm",
-      "modular_azurepeak/code/modules/mob/living/simple_animal/rogue/creacher/mirespiders.dm",
-      "modular_azurepeak/quirks/quirks.dm",
-      "roguetown.dme"
+      "html/changelogs/archive/2026-12.yml"
     ]
   }
 }
