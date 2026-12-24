@@ -51,6 +51,7 @@ async function main(){
   run(process.env.PYTHON||'python',['guide/tools/import-worn-effects.py']);
   run(process.env.PYTHON||'python',['guide/tools/import-natural.py']);
   run(process.env.PYTHON||'python',['guide/tools/import-effects.py']);
+  run(process.env.PYTHON||'python',['guide/tools/import-origins.py']); // after the lists it fills the gaps of
   // the leftover check reads maps and every compiled file, which the snapshot does not carry
   const full=path.join(root,'lab/Ratwood-2.0');
   if(fs.existsSync(path.join(full,'_maps')))run(process.env.PYTHON||'python',['guide/tools/import-item-uses.py','--checkout',full]);

@@ -17,7 +17,7 @@ test('recipe summary retains source units, unknowns and route differences',()=>{
   const slab=topics.find(t=>t.aliases?.includes('Slab of dough'));
   assert.equal(core.recipeSummary(slab).yield,'2 item(s)');
   assert.ok(core.recipeSummary(slab).tools.includes('Sharp tool'));
-  const wine=core.recipeSummary(topics.find(t=>t.title==='Wine-Raspberry'));
+  const wine=core.recipeSummary(topics.find(t=>t.title==='Raspberry Wine'));
   assert.equal(wine.yield,'6 bottles per batch');assert.match(wine.time,/300 seconds brewing/);assert.match(wine.value,/65 mammons/);
   const cake=topics.find(t=>t.title==='Apple Cake');
   const timed=(cake.sourceRecipeVariants||[]).map(r=>r.baseSecondsPerStep).filter(v=>v!=null);

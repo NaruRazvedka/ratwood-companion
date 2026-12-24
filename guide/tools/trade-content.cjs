@@ -18,7 +18,7 @@ function apply(data,trade){
   for(const p of trade.packs){
     if(p.hidden)continue;
     const isAdult=adultPack(p,items);
-    const names=Object.entries(p.contains).map(([type,count])=>{const t=items.get(type);if(t&&(!isAdult||lewd(t)))note(t,{how:'Sold by',title:p.seller==='Merchant'?'The merchant':p.seller,topicId:PRICES,note:`${count} for about ${p.cost} mammons`+(shortName(p.name).toLowerCase()===shortName(t.title).toLowerCase()?'':` (${p.name})`)});const n=shortName(t?.title||type.split('/').pop().replace(/_/g,' '))||type;return n[0].toUpperCase()+n.slice(1)+(count>1?` ×${count}`:'');});
+    const names=Object.entries(p.contains).map(([type,count])=>{const t=items.get(type);if(t&&(!isAdult||lewd(t)))note(t,{how:'Sold by',title:p.seller==='Merchant'?'The merchant':p.seller,topicId:PRICES,note:`${count} for about ${p.cost} mammons${p.private?', on the merchant’s own machine only':''}`+(shortName(p.name).toLowerCase()===shortName(t.title).toLowerCase()?'':` (${p.name})`)});const n=shortName(t?.title||type.split('/').pop().replace(/_/g,' '))||type;return n[0].toUpperCase()+n.slice(1)+(count>1?` ×${count}`:'');});
     if(isAdult){adult.push({label:p.name,value:`${p.cost} mammons · ${names.join(', ')}`});continue;}
     const key=p.seller+(p.group?' · '+p.group:'');
     if(!sections.has(key))sections.set(key,[]);

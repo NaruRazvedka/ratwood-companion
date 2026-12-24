@@ -2,15 +2,18 @@
   "revision": "bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8",
   "reviewed": "2026-12-24",
   "files": 2091,
-  "routeCount": 3075,
-  "actionableRoutes": 3045,
+  "routeCount": 3232,
+  "actionableRoutes": 3202,
   "methods": {
     "Alchemy cauldron": 23,
-    "Brewing": 38,
+    "Brewing": 51,
     "Reviewed preparation": 45,
-    "Crafting menu": 1796,
+    "Crafting menu": 1808,
     "Alchemical grinding": 70,
+    "Artificer table": 67,
     "Smithing": 807,
+    "Rune ritual": 27,
+    "Potter's wheel": 38,
     "Direct food preparation": 77,
     "Cutting": 175,
     "Milling": 44
@@ -8004,44 +8007,692 @@
       "state": "indexed"
     },
     {
-      "type": "/datum/brewing_recipe/aqua_vitae",
-      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/datums/brewing_recipes/aqua_vitae.dm#L1",
-      "family": "/datum/brewing_recipe",
+      "type": "/datum/artificer_recipe/ammunition",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L430",
+      "family": "/datum/artificer_recipe",
       "routeIds": [],
       "state": "needs-review",
       "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+    },
+    {
+      "type": "/datum/artificer_recipe/ammunition/arrows",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L479",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-215bddb24ed226"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/ammunition/bodkinarrows",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L507",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-33d86e7fe8ec36"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/ammunition/bolts",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L433",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-cae5c96a3b9ba9"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/ammunition/bsarrows",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L535",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-cafaa5a95df737"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/ammunition/bsbolts",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L461",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-ebd8e4bab98dd7"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/ammunition/grapeshot",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L599",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-77a07748f0139c"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/ammunition/lead_ball",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L582",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-a9013739ef5d83"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/ammunition/pyroarrow_five",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L568",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-491fe49695a84e"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/ammunition/pyrobolt_five",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L553",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-dd69a126730dfb"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/bronze",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L96",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-2ad9adce734828"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/bronze/bulk",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L104",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-654f739ae7d86e"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/bronze/prosthetic",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L655",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-cf3a0f86ca28c7"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/bronze/tools",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L151",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-4d81d03b95ce87"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/bronze/tools/grappler",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L184",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-d981f1d25c1111"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/bronze/tools/headhook",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L172",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-c933c48b28e205"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/bronze/tools/skillcore",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L165",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-ec461aa2cc9e0f"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/bronze/tools/waterpurifier",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L178",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-5634a7e227b43b"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/bronze/tools/wrench",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L158",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-b2d965055ad691"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L201",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [],
+      "state": "needs-review",
+      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/artificerarmor",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L321",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-4dc63c0f5453bd"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/coolingbackpack",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L345",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-99f771629bfc0c"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/cursed_chastity_device",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/modular/code/modules/crafting/lewd/chastity_crafting.dm#L99",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-8f5a8e97d009ed"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/cursed_collar",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L352",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-9743464bab5907"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/dwarven_music_box",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L360",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-4cc3e822c34640"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/emeraldchoker",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L225",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-6fc37f02aaa2c7"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/folding_alchcauldron",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L240",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-034556d3750cd3"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/folding_alchstation_stored",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L247",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-efbe88a876c27f"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/folding_table",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L232",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-6a81aef1275dd2"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/houndstone",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L211",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-91a9d952039a95"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/imprinter",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L294",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-f000935bf741b6"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/mess_kit",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L254",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-54497a9e785d81"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/metalizer",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L278",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-3ba31c8850582b"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/mobilestove",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L262",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-61c563f2a61b27"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/orestore",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L313",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-a15709f119d076"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/scomstone",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L218",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-5d401cc6621198"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/serfstone",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L204",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-04c9b9818a24f5"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/shears",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L270",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-07ba013b9cbe8b"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/smelter",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L286",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-ccd76d665d64c3"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/smokebombs",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L303",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-6ce4ea6458c35b"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/steamshield",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L337",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-6ee9e970c5cd53"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/contraptions/volticgauntlet",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L329",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-a62739af01a7ba"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/general",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L64",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [],
+      "state": "needs-review",
+      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+    },
+    {
+      "type": "/datum/artificer_recipe/general/satchelbomb",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L715",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-28499c53e7464b"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/general/smokebomb",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L725",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-ed3c43eeca85d8"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/general/tntbomb",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L701",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-5a37eaee68ecc9"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/gold/prosthetic",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L665",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-def317760c8266"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/iron",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L111",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [],
+      "state": "needs-review",
+      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+    },
+    {
+      "type": "/datum/artificer_recipe/iron/keys",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L121",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-3f87221b23fe99"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/iron/lockpickring",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L136",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-160f256a115023"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/iron/lockpicks",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L129",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-59de2ae7e75e88"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/iron/locks",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L114",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-f4dc102e142918"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/iron/prosthetic",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L687",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-8640e662062e90"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/prosthetics",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L618",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [],
+      "state": "needs-review",
+      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+    },
+    {
+      "type": "/datum/artificer_recipe/prosthetics/wood/arm_left",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L621",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-795c0cc79dfb4c"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/prosthetics/wood/arm_right",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L629",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-42bbce6c71562a"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/prosthetics/wood/leg_left",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L637",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-1b42893251a9a7"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/prosthetics/wood/leg_right",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L645",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-d76eb99506c8ad"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/steel/artificedbracers",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L191",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-503dd4bdf79b3f"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/steel/prosthetic",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L676",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-47cc49347fd154"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/wood",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L67",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-e5f26ccd852562"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/wood/bulk",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L89",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-14aab40b87bdbe"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/wood/reliable",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L75",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-022a84b5785e7d"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/wood/tools",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L145",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-5d8cfc542dd9a4"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/wood/unstable",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L82",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-ef9c42ac43a498"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/wood/weapons",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L370",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-3bf48a7896d53c"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/wood/weapons/bow",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L377",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-128fbd453d0915"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/wood/weapons/crossbow",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L421",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-807d895eb9e72c"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/wood/weapons/hshield",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L409",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-424c2886b5d4ff"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/wood/weapons/wdagger",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L389",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-d298d738f80db1"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/wood/weapons/wshield",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L399",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-29921a9dad6372"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/artificer_recipe/wood/weapons/wsword",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/artificer/artificer_recipes/artificer_recipes.dm#L383",
+      "family": "/datum/artificer_recipe",
+      "routeIds": [
+        "prep-dfd74236e38889"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/brewing_recipe/aqua_vitae",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/datums/brewing_recipes/aqua_vitae.dm#L1",
+      "family": "/datum/brewing_recipe",
+      "routeIds": [
+        "prep-b7ac15406dc349"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/brewing_recipe/aqua_vitae/pear",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/datums/brewing_recipes/aqua_vitae.dm#L13",
       "family": "/datum/brewing_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-e85430b85c4c29"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/brewing_recipe/aqua_vitae/plum",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/datums/brewing_recipes/aqua_vitae.dm#L25",
       "family": "/datum/brewing_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-2e52e1ca27eee1"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/brewing_recipe/aqua_vitae/strawberry",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/datums/brewing_recipes/aqua_vitae.dm#L17",
       "family": "/datum/brewing_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-dd4f1da7c4425c"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/brewing_recipe/aqua_vitae/tangerine",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/datums/brewing_recipes/aqua_vitae.dm#L21",
       "family": "/datum/brewing_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-098057752f360c"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/brewing_recipe/beer",
@@ -8092,41 +8743,46 @@
       "type": "/datum/brewing_recipe/brandy",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/datums/brewing_recipes/brandy.dm#L1",
       "family": "/datum/brewing_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-1f43bcac36fecb"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/brewing_recipe/brandy/pear",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/datums/brewing_recipes/brandy.dm#L14",
       "family": "/datum/brewing_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-5be15508536dd1"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/brewing_recipe/brandy/plum",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/datums/brewing_recipes/brandy.dm#L38",
       "family": "/datum/brewing_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-9ef9f12dda31e9"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/brewing_recipe/brandy/strawberry",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/datums/brewing_recipes/brandy.dm#L22",
       "family": "/datum/brewing_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-aad5fd9eb99509"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/brewing_recipe/brandy/tangerine",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/datums/brewing_recipes/brandy.dm#L30",
       "family": "/datum/brewing_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-e520595af96fef"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/brewing_recipe/butterhairs",
@@ -8258,9 +8914,10 @@
       "type": "/datum/brewing_recipe/liquor/ricespirit",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/datums/brewing_recipes/liquor.dm#L15",
       "family": "/datum/brewing_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-3c42ba6edd88d0"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/brewing_recipe/luxintenebre",
@@ -8356,9 +9013,10 @@
       "type": "/datum/brewing_recipe/rum",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/datums/brewing_recipes/sugar.dm#L12",
       "family": "/datum/brewing_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-158705c8a5d373"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/brewing_recipe/soothing_valerian_tea",
@@ -8418,9 +9076,10 @@
       "type": "/datum/brewing_recipe/whiskey",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/modular/Neu_Food/code/expansion/brews.dm#L255",
       "family": "/datum/brewing_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-2429cf65326d58"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/brewing_recipe/winespiced",
@@ -8479,7 +9138,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/alchemy/ingredients.dm#L587",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-a7946f22174d8a",
         "prep-a7946f22174d8a"
       ],
       "state": "indexed"
@@ -8570,7 +9228,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/alchemy.dm#L279",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-69a53214737ed4",
         "prep-69a53214737ed4"
       ],
       "state": "indexed"
@@ -8580,7 +9237,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/alchemy.dm#L296",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-ecac28b6223f9d",
         "prep-ecac28b6223f9d"
       ],
       "state": "indexed"
@@ -8617,11 +9273,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/alchemy.dm#L142",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-bef17cd21e6d74",
-        "prep-bef17cd21e6d74",
-        "prep-bef17cd21e6d74",
-        "prep-bef17cd21e6d74",
-        "prep-bef17cd21e6d74",
         "prep-bef17cd21e6d74"
       ],
       "state": "indexed"
@@ -8631,8 +9282,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/alchemy.dm#L150",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-86ef504cd04445",
-        "prep-86ef504cd04445",
         "prep-86ef504cd04445"
       ],
       "state": "indexed"
@@ -8678,8 +9327,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/alchemy.dm#L39",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-a9ce1a996d6fa4",
-        "prep-a9ce1a996d6fa4",
         "prep-a9ce1a996d6fa4"
       ],
       "state": "indexed"
@@ -8698,8 +9345,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/alchemy.dm#L23",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-cd7d9e7dc083ce",
-        "prep-cd7d9e7dc083ce",
         "prep-cd7d9e7dc083ce"
       ],
       "state": "indexed"
@@ -8817,8 +9462,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/alchemy.dm#L323",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-c583073c7af3d6",
-        "prep-c583073c7af3d6",
         "prep-c583073c7af3d6"
       ],
       "state": "indexed"
@@ -8892,8 +9535,6 @@
       "family": "/datum/crafting_recipe",
       "routeIds": [
         "prep-4c3162450c2009",
-        "prep-4c3162450c2009",
-        "prep-4c3162450c2009",
         "prep-3195de7e0e27c6",
         "prep-469ab30df52af5",
         "prep-faef8d8c4ce2e0",
@@ -8909,23 +9550,13 @@
       "family": "/datum/crafting_recipe",
       "routeIds": [
         "prep-6a9302f7e6c18e",
-        "prep-6a9302f7e6c18e",
-        "prep-6a9302f7e6c18e",
-        "prep-6a9302f7e6c18e",
-        "prep-6a9302f7e6c18e",
         "prep-6b6f4232e1aeee",
-        "prep-6b6f4232e1aeee",
-        "prep-06b5ddc27cea15",
         "prep-06b5ddc27cea15",
         "prep-300fd7ea672d4e",
         "prep-b2a8dc821f158a",
-        "prep-b2a8dc821f158a",
-        "prep-ab78d5c09725db",
         "prep-ab78d5c09725db",
         "prep-87c27807070ebe",
         "prep-b16ad8a90f1b44",
-        "prep-b16ad8a90f1b44",
-        "prep-4e06b92cffa7cb",
         "prep-4e06b92cffa7cb",
         "prep-7ceab72edd8d4a"
       ],
@@ -9457,7 +10088,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/ceramics.dm#L21",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-ce2b96e0f20535",
         "prep-ce2b96e0f20535"
       ],
       "state": "indexed"
@@ -9546,7 +10176,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/ceramics.dm#L108",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-26f767e57e59a5",
         "prep-26f767e57e59a5"
       ],
       "state": "indexed"
@@ -10255,8 +10884,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/modular/Neu_Food/code/expansion/recipes_crafting.dm#L208",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-a901b61fd3d96e",
-        "prep-a901b61fd3d96e",
         "prep-a901b61fd3d96e"
       ],
       "state": "indexed"
@@ -10329,8 +10956,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/modular/Neu_Food/code/expansion/recipes_crafting.dm#L248",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-6618ca1620d68c",
-        "prep-6618ca1620d68c",
         "prep-6618ca1620d68c"
       ],
       "state": "indexed"
@@ -10439,8 +11064,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/tallow.dm#L45",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-6cc55c49c6f0ce",
-        "prep-6cc55c49c6f0ce",
         "prep-6cc55c49c6f0ce"
       ],
       "state": "indexed"
@@ -10585,8 +11208,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/modular/Neu_Food/code/expansion/recipes_crafting.dm#L218",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-6db4ea94e027ba",
-        "prep-6db4ea94e027ba",
         "prep-6db4ea94e027ba"
       ],
       "state": "indexed"
@@ -10965,25 +11586,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L215",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
-        "prep-f771bf8186b269",
         "prep-f771bf8186b269"
       ],
       "state": "indexed"
@@ -11002,11 +11604,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L438",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-465347e70aed31",
-        "prep-465347e70aed31",
-        "prep-465347e70aed31",
-        "prep-465347e70aed31",
-        "prep-465347e70aed31",
         "prep-465347e70aed31"
       ],
       "state": "indexed"
@@ -11070,7 +11667,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L475",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-b645b8b0586f9b",
         "prep-b645b8b0586f9b"
       ],
       "state": "indexed"
@@ -11080,15 +11676,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L244",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-bd6f09fdfcb61d",
-        "prep-bd6f09fdfcb61d",
-        "prep-bd6f09fdfcb61d",
-        "prep-bd6f09fdfcb61d",
-        "prep-bd6f09fdfcb61d",
-        "prep-bd6f09fdfcb61d",
-        "prep-bd6f09fdfcb61d",
-        "prep-bd6f09fdfcb61d",
-        "prep-bd6f09fdfcb61d",
         "prep-bd6f09fdfcb61d"
       ],
       "state": "indexed"
@@ -11107,8 +11694,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L668",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-c73d54aa3e106a",
-        "prep-c73d54aa3e106a",
         "prep-c73d54aa3e106a"
       ],
       "state": "indexed"
@@ -11118,8 +11703,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L608",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-a76ba5f6854037",
-        "prep-a76ba5f6854037",
         "prep-a76ba5f6854037"
       ],
       "state": "indexed"
@@ -11129,8 +11712,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L656",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-3367659a5c536a",
-        "prep-3367659a5c536a",
         "prep-3367659a5c536a"
       ],
       "state": "indexed"
@@ -11140,8 +11721,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L692",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-2db58bd85f6a8e",
-        "prep-2db58bd85f6a8e",
         "prep-2db58bd85f6a8e"
       ],
       "state": "indexed"
@@ -11151,8 +11730,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L680",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-1f88a7591d1c64",
-        "prep-1f88a7591d1c64",
         "prep-1f88a7591d1c64"
       ],
       "state": "indexed"
@@ -11162,8 +11739,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L644",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-e2780705062395",
-        "prep-e2780705062395",
         "prep-e2780705062395"
       ],
       "state": "indexed"
@@ -11173,8 +11748,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L632",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-e79d0c708a6076",
-        "prep-e79d0c708a6076",
         "prep-e79d0c708a6076"
       ],
       "state": "indexed"
@@ -11202,8 +11775,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L463",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-4078df50673827",
-        "prep-4078df50673827",
         "prep-4078df50673827"
       ],
       "state": "indexed"
@@ -11285,10 +11856,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L300",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-7e66beb9b19c3d",
-        "prep-7e66beb9b19c3d",
-        "prep-7e66beb9b19c3d",
-        "prep-7e66beb9b19c3d",
         "prep-7e66beb9b19c3d"
       ],
       "state": "indexed"
@@ -11307,10 +11874,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L274",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-a8bb48572e953b",
-        "prep-a8bb48572e953b",
-        "prep-a8bb48572e953b",
-        "prep-a8bb48572e953b",
         "prep-a8bb48572e953b"
       ],
       "state": "indexed"
@@ -11320,13 +11883,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L527",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-18afe30df2de57",
-        "prep-18afe30df2de57",
-        "prep-18afe30df2de57",
-        "prep-18afe30df2de57",
-        "prep-18afe30df2de57",
-        "prep-18afe30df2de57",
-        "prep-18afe30df2de57",
         "prep-18afe30df2de57"
       ],
       "state": "indexed"
@@ -11336,25 +11892,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L497",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
-        "prep-d1d3aab7b48d92",
         "prep-d1d3aab7b48d92"
       ],
       "state": "indexed"
@@ -11391,13 +11928,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L406",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-03365eabbfd14f",
-        "prep-03365eabbfd14f",
-        "prep-03365eabbfd14f",
-        "prep-03365eabbfd14f",
-        "prep-03365eabbfd14f",
-        "prep-03365eabbfd14f",
-        "prep-03365eabbfd14f",
         "prep-03365eabbfd14f"
       ],
       "state": "indexed"
@@ -11434,9 +11964,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L620",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-30f8041fc39411",
-        "prep-30f8041fc39411",
-        "prep-30f8041fc39411",
         "prep-30f8041fc39411"
       ],
       "state": "indexed"
@@ -11482,7 +12009,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L425",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-f5b40b72459d33",
         "prep-f5b40b72459d33"
       ],
       "state": "indexed"
@@ -11492,8 +12018,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L588",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-ee8bfbeae5fed5",
-        "prep-ee8bfbeae5fed5",
         "prep-ee8bfbeae5fed5"
       ],
       "state": "indexed"
@@ -11512,25 +12036,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L186",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
-        "prep-c511cc7927a5b3",
         "prep-c511cc7927a5b3"
       ],
       "state": "indexed"
@@ -11540,7 +12045,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L486",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-6351d3bb8ad2fc",
         "prep-6351d3bb8ad2fc"
       ],
       "state": "indexed"
@@ -11550,7 +12054,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/engineering.dm#L451",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-4548e9287612a7",
         "prep-4548e9287612a7"
       ],
       "state": "indexed"
@@ -11710,8 +12213,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/fleshcrafting.dm#L229",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-854c113263f0be",
-        "prep-854c113263f0be",
         "prep-854c113263f0be"
       ],
       "state": "indexed"
@@ -12122,9 +12623,10 @@
       "type": "/datum/crafting_recipe/roguetown/gemcarving/chitin/rawchitin",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/gemcarving.dm#L1375",
       "family": "/datum/crafting_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-ac0366b851778e"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/crafting_recipe/roguetown/gemcarving/chitin/ring",
@@ -13516,9 +14018,11 @@
       "type": "/datum/crafting_recipe/roguetown/gemcarving/shell/openclam",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/gemcarving.dm#L177",
       "family": "/datum/crafting_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-7f52e9c20365cd",
+        "prep-d2ce997f892176"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/crafting_recipe/roguetown/gemcarving/shell/platter",
@@ -13533,9 +14037,10 @@
       "type": "/datum/crafting_recipe/roguetown/gemcarving/shell/rawshell",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/gemcarving.dm#L186",
       "family": "/datum/crafting_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-db0fd1b2bdb7e9"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/crafting_recipe/roguetown/gemcarving/shell/ring",
@@ -14406,7 +14911,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/leather/leather_container_recipes.dm#L6",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-742c994aa65f10",
         "prep-742c994aa65f10"
       ],
       "state": "indexed"
@@ -14668,7 +15172,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/leather/leather.dm#L48",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-e9a51a5af29bfa",
         "prep-e9a51a5af29bfa"
       ],
       "state": "indexed"
@@ -15307,9 +15810,10 @@
       "type": "/datum/crafting_recipe/roguetown/sewing/anklets",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/sewing.dm#L1513",
       "family": "/datum/crafting_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-794cdc0c9638cd"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/crafting_recipe/roguetown/sewing/apothpants",
@@ -16377,25 +16881,28 @@
       "type": "/datum/crafting_recipe/roguetown/sewing/exoticsilkbelt",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/sewing.dm#L1520",
       "family": "/datum/crafting_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-8d75a49f98da25"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/crafting_recipe/roguetown/sewing/exoticsilkbra",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/sewing.dm#L1506",
       "family": "/datum/crafting_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-2e55f71bcd9233"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/crafting_recipe/roguetown/sewing/exoticsilkmask",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/sewing.dm#L1527",
       "family": "/datum/crafting_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-e4fb817a3a1c16"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/crafting_recipe/roguetown/sewing/fabricbedsheet",
@@ -21795,10 +22302,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/ammo_and_ranged.dm#L144",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-8261f06e53db4d",
-        "prep-8261f06e53db4d",
-        "prep-8261f06e53db4d",
-        "prep-8261f06e53db4d",
         "prep-8261f06e53db4d"
       ],
       "state": "indexed"
@@ -21952,8 +22455,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/houseware.dm#L102",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-93de3b6f116952",
-        "prep-93de3b6f116952",
         "prep-93de3b6f116952"
       ],
       "state": "indexed"
@@ -21963,8 +22464,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/houseware.dm#L113",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-cc2dc43f088b5e",
-        "prep-cc2dc43f088b5e",
         "prep-cc2dc43f088b5e"
       ],
       "state": "indexed"
@@ -22280,8 +22779,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/houseware.dm#L12",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-f73a0fb119728c",
-        "prep-f73a0fb119728c",
         "prep-f73a0fb119728c"
       ],
       "state": "indexed"
@@ -22490,7 +22987,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/items.dm#L178",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-14ac6b8b8cc5a9",
         "prep-14ac6b8b8cc5a9"
       ],
       "state": "indexed"
@@ -22536,8 +23032,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/items.dm#L195",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-85e61f3dbe48be",
-        "prep-85e61f3dbe48be",
         "prep-85e61f3dbe48be"
       ],
       "state": "indexed"
@@ -22655,7 +23149,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/houseware.dm#L23",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-7ec8f7b423e164",
         "prep-7ec8f7b423e164"
       ],
       "state": "indexed"
@@ -22674,10 +23167,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/ammo_and_ranged.dm#L190",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-cd73f3ac128490",
-        "prep-cd73f3ac128490",
-        "prep-cd73f3ac128490",
-        "prep-cd73f3ac128490",
         "prep-cd73f3ac128490"
       ],
       "state": "indexed"
@@ -22687,10 +23176,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/ammo_and_ranged.dm#L207",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-70b900b23923f2",
-        "prep-70b900b23923f2",
-        "prep-70b900b23923f2",
-        "prep-70b900b23923f2",
         "prep-70b900b23923f2"
       ],
       "state": "indexed"
@@ -22774,8 +23259,6 @@
       "family": "/datum/crafting_recipe",
       "routeIds": [
         "prep-4a9de960b196f1",
-        "prep-7eb95dec40989d",
-        "prep-7eb95dec40989d",
         "prep-7eb95dec40989d"
       ],
       "state": "indexed"
@@ -22839,7 +23322,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/items.dm#L416",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-d219f3893b81e7",
         "prep-d219f3893b81e7"
       ],
       "state": "indexed"
@@ -23055,17 +23537,16 @@
       "type": "/datum/crafting_recipe/roguetown/survival/slingpouchcraft",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/ammo_and_ranged.dm#L347",
       "family": "/datum/crafting_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-b1435cc7a86103"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/crafting_recipe/roguetown/survival/soap",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/houseware.dm#L91",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-54b804e7b1fee4",
-        "prep-54b804e7b1fee4",
         "prep-54b804e7b1fee4"
       ],
       "state": "indexed"
@@ -23075,8 +23556,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/houseware.dm#L1",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-3f91abb2a3657d",
-        "prep-3f91abb2a3657d",
         "prep-3f91abb2a3657d"
       ],
       "state": "indexed"
@@ -23104,10 +23583,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/ammo_and_ranged.dm#L118",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-af689aed26b1ea",
-        "prep-af689aed26b1ea",
-        "prep-af689aed26b1ea",
-        "prep-af689aed26b1ea",
         "prep-af689aed26b1ea"
       ],
       "state": "indexed"
@@ -23126,7 +23601,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/ammo_and_ranged.dm#L359",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-8133da477c2b1e",
         "prep-8133da477c2b1e"
       ],
       "state": "indexed"
@@ -23136,15 +23610,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/ammo_and_ranged.dm#L371",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-d43ac7e68eeda1",
-        "prep-d43ac7e68eeda1",
-        "prep-d43ac7e68eeda1",
-        "prep-d43ac7e68eeda1",
-        "prep-d43ac7e68eeda1",
-        "prep-d43ac7e68eeda1",
-        "prep-d43ac7e68eeda1",
-        "prep-d43ac7e68eeda1",
-        "prep-d43ac7e68eeda1",
         "prep-d43ac7e68eeda1"
       ],
       "state": "indexed"
@@ -23289,15 +23754,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/ammo_and_ranged.dm#L282",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-533e43a87d0da0",
-        "prep-533e43a87d0da0",
-        "prep-533e43a87d0da0",
-        "prep-533e43a87d0da0",
-        "prep-533e43a87d0da0",
-        "prep-533e43a87d0da0",
-        "prep-533e43a87d0da0",
-        "prep-533e43a87d0da0",
-        "prep-533e43a87d0da0",
         "prep-533e43a87d0da0"
       ],
       "state": "indexed"
@@ -23307,25 +23763,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/ammo_and_ranged.dm#L305",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
-        "prep-c541565df7b6bc",
         "prep-c541565df7b6bc"
       ],
       "state": "indexed"
@@ -23335,15 +23772,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/ammo_and_ranged.dm#L225",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-4d7b827c814dee",
-        "prep-4d7b827c814dee",
-        "prep-4d7b827c814dee",
-        "prep-4d7b827c814dee",
-        "prep-4d7b827c814dee",
-        "prep-4d7b827c814dee",
-        "prep-4d7b827c814dee",
-        "prep-4d7b827c814dee",
-        "prep-4d7b827c814dee",
         "prep-4d7b827c814dee"
       ],
       "state": "indexed"
@@ -23353,26 +23781,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/ammo_and_ranged.dm#L248",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
-        "prep-536ac61a89ae4e",
         "prep-536ac61a89ae4e"
       ],
       "state": "indexed"
@@ -23409,8 +23817,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/houseware.dm#L73",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-de3929fc0e0a47",
-        "prep-de3929fc0e0a47",
         "prep-de3929fc0e0a47"
       ],
       "state": "indexed"
@@ -23447,8 +23853,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/houseware.dm#L49",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-603482b7f1fc03",
-        "prep-603482b7f1fc03",
         "prep-603482b7f1fc03"
       ],
       "state": "indexed"
@@ -23458,8 +23862,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/weapons_tools.dm#L337",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-38ccbfe80af717",
-        "prep-38ccbfe80af717",
         "prep-38ccbfe80af717"
       ],
       "state": "indexed"
@@ -23496,8 +23898,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/weapons_tools.dm#L253",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-4507977692533e",
-        "prep-4507977692533e",
         "prep-4507977692533e"
       ],
       "state": "indexed"
@@ -23507,7 +23907,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/weapons_tools.dm#L323",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-a9ec9c5f9ee3d6",
         "prep-a9ec9c5f9ee3d6"
       ],
       "state": "indexed"
@@ -23517,7 +23916,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/crafting/houseware.dm#L63",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-9b8e06eeb512c0",
         "prep-9b8e06eeb512c0"
       ],
       "state": "indexed"
@@ -23536,8 +23934,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/tallow.dm#L26",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-3ac4d29a25a4cb",
-        "prep-3ac4d29a25a4cb",
         "prep-3ac4d29a25a4cb"
       ],
       "state": "indexed"
@@ -23556,9 +23952,6 @@
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/tallow.dm#L10",
       "family": "/datum/crafting_recipe",
       "routeIds": [
-        "prep-1eb7d138588da2",
-        "prep-1eb7d138588da2",
-        "prep-1eb7d138588da2",
         "prep-1eb7d138588da2"
       ],
       "state": "indexed"
@@ -24537,9 +24930,10 @@
       "type": "/datum/crafting_recipe/roguetown/weaving/barkeep",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/weaving.dm#L127",
       "family": "/datum/crafting_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-7ba00089e7778d"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/crafting_recipe/roguetown/weaving/cloak",
@@ -24698,17 +25092,19 @@
       "type": "/datum/crafting_recipe/roguetown/weaving/silkcoat",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/weaving.dm#L145",
       "family": "/datum/crafting_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-6cc5d077c71d8a"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/crafting_recipe/roguetown/weaving/silkdress",
       "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguecrafting/weaving.dm#L136",
       "family": "/datum/crafting_recipe",
-      "routeIds": [],
-      "state": "needs-review",
-      "reason": "No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression."
+      "routeIds": [
+        "prep-f7214da0b1ea84"
+      ],
+      "state": "indexed"
     },
     {
       "type": "/datum/crafting_recipe/roguetown/weaving/suit_roguetown_shirt_robe_ravox",
@@ -24797,6 +25193,591 @@
       "family": "/datum/crafting_recipe",
       "routeIds": [
         "prep-a54c450a0b4253"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/basic/bottle",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L288",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-960e4a4fe2ebaf"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/basic/brick",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L273",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-674cf3f41becf7"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/basic/cup",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L281",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-6b9c115c930f18"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/basic/fancy_vase",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L302",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-dc08cae981eb1e"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/basic/jarhelm",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L368",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-be664ab5563931"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/basic/statue_1",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L323",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-6cfd568e62807c"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/basic/statue_2",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L332",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-0683be63dec25d"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/basic/statue_3",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L341",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-3d068cd78dc72c"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/basic/statue_4",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L350",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-c27b06704aae40"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/basic/statue_5",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L359",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-d4f29a3d5cc7f3"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/basic/teacup",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L316",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-6eb3ed1ab6dcf5"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/basic/teapot",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L309",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-8757346b1975d6"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/basic/vase",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L295",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-96f334eb50edf6"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/advanced/bauble",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L480",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-ace96416a2064f"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/advanced/bust",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L436",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-60a341892033d5"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/advanced/comb",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L444",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-b6b322e0cd3574"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/advanced/duck",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L448",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-d26f240608ed0d"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/advanced/fancy_cup",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L452",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-95467921256862"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/advanced/fancy_teacup",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L456",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-70fcb9f3a9f783"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/advanced/fancy_vase",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L440",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-9e06daf99ac974"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/advanced/mask",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L460",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-5e40d04671db13"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/advanced/obelisk",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L472",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-79eee0547f8e56"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/advanced/rungu",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L484",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-02974a1cd57344"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/advanced/statue",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L468",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-cea15c6df60f88"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/advanced/turtle",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L476",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-180920209e04c8"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/advanced/urn",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L464",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-e0afffc7cd77c1"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/bowl",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L411",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-4fd5d74a5c5bb1"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/cameo",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L383",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-18196ee61d3f12"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/cup",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L415",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-04ddb7b460a395"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/fancy_teapot",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L427",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-71bcd8815857de"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/figurine",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L387",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-e4180ad20023f6"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/fish",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L391",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-854ee6e53dd061"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/fork",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L403",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-d22bbc7b682b9f"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/platter",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L419",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-1adf4bc59cc00a"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/spoon",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L407",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-23a7a826df64b7"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/tablet",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L395",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-7f8392527fef34"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/teapot",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L423",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-d6b20f73cbe541"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/pottery_wheel_recipe/porcelain/vase",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/ceramicist/potterWheel.dm#L399",
+      "family": "/datum/pottery_wheel_recipe",
+      "routeIds": [
+        "prep-15c0ce524e7993"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/briars",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L194",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-3ff970d0259e58"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/chaosstorm",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L228",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-2318ee9f07a26c"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/climbing",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L92",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-9c3402cb679a91"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/featherstep",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L76",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-c3aeec27bb7240"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/fireresist",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L84",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-4147674803fbab"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/freeze",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L211",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-b9855562f603e5"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/frostveil",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L150",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-eb5db13eb6f707"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/holding",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L41",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-16762ed34390f8"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/infernalflame",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L202",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-d0f14d1ccd5f5a"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/lifesteal",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L126",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-492a4435b2db3d"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/light",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L33",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-da528b810d8752"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/lightning",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L134",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-82a0a6f42c3a8f"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/mining",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L17",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-8d7e556385093a"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/nightvision",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L60",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-19125226150de6"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/phoenixguard",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L158",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-1d725a8db7b307"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/returningweapon",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L166",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-ce7bb95bf669ad"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/revealing",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L49",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-d23160007e3143"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/rewind",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L220",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-a46b0058c83b0e"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/sharshooting",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L182",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-d6bd882ad1e0f5"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/smithing",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L116",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-addf45e55c4d0e"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/thievery",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L100",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-893403b29ee544"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/trekk",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L108",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-114dcaaeb1c614"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/unbreaking",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L68",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-0897f29848ce26"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/voidtouched",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L142",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-375a5f2ef02931"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/woodcut",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L9",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-a8b3be2d1c40fd"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/woundclosing",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L174",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-7b9b210e09fd4d"
+      ],
+      "state": "indexed"
+    },
+    {
+      "type": "/datum/runeritual/enchanting/xylix",
+      "source": "https://github.com/Rotwood-Vale/Ratwood-2.0/blob/bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8/code/modules/roguetown/roguejobs/mages/rituals/enchanting.dm#L25",
+      "family": "/datum/runeritual/enchanting",
+      "routeIds": [
+        "prep-d2e78fb450e2d1"
       ],
       "state": "indexed"
     },

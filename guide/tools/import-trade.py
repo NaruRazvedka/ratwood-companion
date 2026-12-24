@@ -69,7 +69,9 @@ def main():
             continue
         packs.append({'type': path, 'name': text(merged.get('name')) or parts[-1], 'group': text(merged.get('group')) or '',
                       'seller': SELLERS.get(rel.split('/')[4], rel.split('/')[4]), 'cost': cost, 'contains': contains,
-                      'hidden': merged.get('hidden') == 'TRUE' or merged.get('not_in_public') == 'TRUE', 'source': f'{rel}#L{line}'})
+                      'hidden': merged.get('hidden') == 'TRUE',
+                      # left out of the public machine, but still on the seller's own one
+                      **({'private': True} if merged.get('not_in_public') == 'TRUE' else {}), 'source': f'{rel}#L{line}'})
     goods = {}
     for path, rel, line, fields in blocks(BASE / 'code/modules/roguetown/roguestock/trade_goods', '/datum/trade_good/'):
         if 'item_type' in fields and 'base_price' in fields:

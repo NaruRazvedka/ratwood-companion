@@ -1,6 +1,6 @@
 {
  "revision": "bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8",
- "entriesWithMapButton": 1380,
+ "entriesWithMapButton": 1381,
  "withoutEntry": {
   "creature or NPC without an entry": [
    "dwarfskeleton — /mob/living/carbon/human/species/dwarfskeleton/ambush",
@@ -113,12 +113,12 @@
    "bolts — /obj/item/quiver/bolts",
    "lead — /obj/item/quiver/bullet/lead",
    "heavybluntbolts — /obj/item/quiver/heavybluntbolts",
+   "iron — /obj/item/quiver/javelin/iron",
    "steel — /obj/item/quiver/javelin/steel",
+   "iron — /obj/item/quiver/sling/iron",
    "zad — /obj/item/reagent_containers/food/snacks/crow",
    "dead mouse — /obj/item/reagent_containers/food/snacks/deadmouse",
    "fried rat — /obj/item/reagent_containers/food/snacks/rogue/friedrat",
-   "rat — /obj/item/reagent_containers/food/snacks/smallrat",
-   "rat — /obj/item/reagent_containers/food/snacks/smallrat/dead",
    "Psydon's Chalice — /obj/item/reagent_containers/glass/cup/golden/psydon",
    "gross — /obj/item/roguebin/water/gross",
    "pile — /obj/item/roguecoin/copper/pile",
@@ -126,7 +126,6 @@
    "pile — /obj/item/roguecoin/gold/pile",
    "pile — /obj/item/roguecoin/silver/pile",
    "oar — /obj/item/rogueweapon/mace/oar",
-   "skull — /obj/item/skull",
    "mid — /obj/item/storage/belt/rogue/pouch/coins/mid",
    "poor — /obj/item/storage/belt/rogue/pouch/coins/poor",
    "rich — /obj/item/storage/belt/rogue/pouch/coins/rich",
