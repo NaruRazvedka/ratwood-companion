@@ -4,7 +4,7 @@
 // the files to re-check.
 const REVIEWED='bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8';
 const DREAM="Abyssor's dream realm";
-const DREAM_NOTE=`${DREAM}: a strange place you are pulled into for 3 minutes before you wake where you were. Two random finds appear there, most often a volatile abyssal marker, otherwise an otherworldly axe, spear or sword, and rarely the otherworldly trident, a brain squid or an iridescent reaver. You get there by picking up an abyssal eel for the first time, or by a very rare chance while sleeping (five times likelier for Abyssor's faithful), when a fish bites, or when you witness a ritual.`;
+const DREAM_NOTE=`${DREAM}: a strange place you are pulled into for 3 minutes before you wake where you were. Two random finds appear there, most often a volatile abyssal marker, otherwise an otherworldly axe, spear or sword, and rarely the otherworldly trident, a brain squid or an iridescent reaver. You get there by picking up an abyssal eel for the first time, or by a very rare chance while sleeping (five times likelier for Abyssor's faithful), when a fish bites, or when you witness a ritual. A Painter of Abyssor can also bring along someone they are holding who agrees, and Zizo's cult has ways to send people there; no finds appear on those visits, and some of the cult's last only 30 seconds.`;
 const found={how:'Random loot',title:DREAM}; // the same row loot-content.cjs gives the dream's loot table
 const reaver={how:'Produced by',title:'An iridescent reaver (use it in hand)'};
 const NOTES={ // item type -> what it does, extra ways to get it
