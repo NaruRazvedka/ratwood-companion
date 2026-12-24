@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "4d95fe5efc5a413fb476b2dbbab2faf8853957e9",
-  "reviewed": "2026-12-23",
+  "revision": "bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8",
+  "reviewed": "2026-12-24",
   "files": [
     {
       "path": "LICENSE",
@@ -4761,7 +4761,7 @@
     },
     {
       "path": "code/modules/roguetown/roguecrafting/leather/leather_armor_recipes.dm",
-      "sha256": "f1316884b91ab56e9d7b647390b84da81d84a22edbb02dd9ba8e3502c277ec23"
+      "sha256": "d2ab12ad4e8e9c0efc3d61bb1d0333c8bb8f1f0cdb65c929f89de8e3677a52c0"
     },
     {
       "path": "code/modules/roguetown/roguecrafting/leather/leather_container_recipes.dm",
@@ -7192,6 +7192,10 @@
       "sha256": "95c7940e5916d853c3f3f3f65775e6980db328e39244d29c5d7e0482f436e400"
     },
     {
+      "path": "html/changelogs/AutoChangeLog-pr-3715.yml",
+      "sha256": "ed28e8e2415d4206c9939b40fff955683a59ac6d0048420aceed8af3d4000849"
+    },
+    {
       "path": "html/changelogs/archive/2015-04.yml",
       "sha256": "da81df9c4e58b0ebebcab9ed0f81e0a19708efdb644d9ea87eb6a1a4d4118ede"
     },
@@ -9063,18 +9067,13 @@
     }
   ],
   "changes": {
-    "previousRevision": "653da84a321bd134374da6a155e5080075bfd9fd",
-    "added": [],
-    "removed": [
-      "html/changelogs/AutoChangeLog-pr-3700.yml",
-      "html/changelogs/AutoChangeLog-pr-3704.yml",
-      "html/changelogs/AutoChangeLog-pr-3708.yml",
-      "html/changelogs/AutoChangeLog-pr-3710.yml",
-      "html/changelogs/AutoChangeLog-pr-3712.yml",
-      "html/changelogs/AutoChangeLog-pr-3716.yml"
+    "previousRevision": "4d95fe5efc5a413fb476b2dbbab2faf8853957e9",
+    "added": [
+      "html/changelogs/AutoChangeLog-pr-3715.yml"
     ],
+    "removed": [],
     "changed": [
-      "html/changelogs/archive/2026-12.yml"
+      "code/modules/roguetown/roguecrafting/leather/leather_armor_recipes.dm"
     ]
   }
 }

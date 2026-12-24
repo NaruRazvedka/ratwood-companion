@@ -23156,6 +23156,13 @@
     "mechanics": 2
   },
   {
+    "id": "prep-fab6031f7422",
+    "title": "Arm Harness",
+    "type": "/obj/item/clothing/gloves/roguetown/leather/horsey",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "prep-79810677e222",
     "title": "Banded Iron Gauntlets",
     "type": "/obj/item/clothing/gloves/roguetown/plate/iron/banded",
@@ -23303,6 +23310,20 @@
     "mechanics": 1
   },
   {
+    "id": "prep-b9f64c6a9651",
+    "title": "Head Bit",
+    "type": "/obj/item/clothing/head/roguetown/horsey",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-a38a79471577",
+    "title": "Head Blinders",
+    "type": "/obj/item/clothing/mask/rogue/horsey",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "prep-b69de38a0537",
     "title": "Full Iron Chain Coif",
     "type": "/obj/item/clothing/neck/roguetown/chaincoif/iron/full",
@@ -23313,6 +23334,13 @@
     "id": "prep-0de09bf25ace",
     "title": "Iron Aventail",
     "type": "/obj/item/clothing/neck/roguetown/gorget/aventail/iron",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-a12181f8f03a",
+    "title": "Leg Harness",
+    "type": "/obj/item/clothing/shoes/roguetown/boots/horsey",
     "status": "description",
     "mechanics": 0
   },
@@ -23369,6 +23397,13 @@
     "id": "prep-c15358da0f30",
     "title": "Shamanic Coat (Atgervi)",
     "type": "/obj/item/clothing/suit/roguetown/armor/leather/heavy/coat/atgervi",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-c7755f827c02",
+    "title": "Harness Corset",
+    "type": "/obj/item/clothing/suit/roguetown/armor/leather/studded/bikini/horsey",
     "status": "description",
     "mechanics": 0
   },
@@ -29148,13 +29183,6 @@
     "mechanics": 1
   },
   {
-    "id": "item-a38a79471577b0",
-    "title": "Head Blinders",
-    "type": "/obj/item/clothing/mask/rogue/horsey",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "handler-d7242e99240446",
     "title": "Golden Prosthetic",
     "type": "/obj/item/contraption/goldprosthetic",
@@ -29977,13 +30005,6 @@
     "id": "item-5020ef88b85118",
     "title": "Hennin",
     "type": "/obj/item/clothing/head/roguetown/hennin",
-    "status": "description",
-    "mechanics": 1
-  },
-  {
-    "id": "item-b9f64c6a9651d5",
-    "title": "Head Bit",
-    "type": "/obj/item/clothing/head/roguetown/horsey",
     "status": "description",
     "mechanics": 1
   },
@@ -31591,13 +31612,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-a12181f8f03abc",
-    "title": "Leg Harness",
-    "type": "/obj/item/clothing/shoes/roguetown/boots/horsey",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-887408be1423fe",
     "title": "Sultanas Dress",
     "type": "/obj/item/clothing/suit/roguetown/shirt/sultana",
@@ -32233,13 +32247,6 @@
     "type": "/obj/item/storage/backpack/rogue/satchel/beltpack",
     "status": "description",
     "mechanics": 0
-  },
-  {
-    "id": "item-fab6031f7422e2",
-    "title": "Arm Harness",
-    "type": "/obj/item/clothing/gloves/roguetown/leather/horsey",
-    "status": "description",
-    "mechanics": 1
   },
   {
     "id": "handler-d1faac3246cdee",
@@ -35766,13 +35773,6 @@
     "id": "item-48898f677efa41",
     "title": "Drowcraft Vest",
     "type": "/obj/item/clothing/suit/roguetown/armor/leather/heavy/coat/shadowvest",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
-    "id": "handler-c7755f827c029d",
-    "title": "Harness Corset",
-    "type": "/obj/item/clothing/suit/roguetown/armor/leather/studded/bikini/horsey",
     "status": "description",
     "mechanics": 0
   },

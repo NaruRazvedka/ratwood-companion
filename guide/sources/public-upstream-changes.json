@@ -1,40 +1,15 @@
 {
-  "from": "653da84a321bd134374da6a155e5080075bfd9fd",
-  "to": "4d95fe5efc5a413fb476b2dbbab2faf8853957e9",
+  "from": "4d95fe5efc5a413fb476b2dbbab2faf8853957e9",
+  "to": "bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8",
   "changes": [
     {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3700.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3704.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3708.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3710.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3712.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3716.yml",
-      "inSnapshot": true
-    },
-    {
       "state": "M",
-      "path": "html/changelogs/archive/2026-12.yml",
+      "path": "code/modules/roguetown/roguecrafting/leather/leather_armor_recipes.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3715.yml",
       "inSnapshot": true
     }
   ],
