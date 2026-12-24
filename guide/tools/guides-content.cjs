@@ -108,7 +108,7 @@ const guides={
         'Right-click an empty, idle keg to choose a drink. You need Apprentice Cooking.',
         'Load the listed ingredients and liquid. If anything is missing, starting tells you what.',
         'Left-click it with an empty hand, outside combat mode, to start brewing.',
-        'When it is done, bottle it with a bottle kit, or middle-click to tap it and pour with the Fill intent.'],
+        'When it is done, bottle it with a bottle kit, or middle-click to tap it and pour with the Fill intent. You can also drink straight from it: select Bite (H) and middle-click it.'],
         text:'Right-clicking a keg with a chosen but unstarted drink empties it (5 seconds).',links:['Fermentation Keg','Bottle Kit']},
       {title:'Distilling',text:'A copper distiller works like a keg but needs heat. Fuel it with logs or coal: a log burns 4 minutes, coal 6 minutes and hotter. Each piece of fuel adds heat on top of what is there, up to a limit, and the heat slowly falls once the fuel burns out. The brew only moves forward while the heat is above what the drink needs. Each drink entry lists its ingredients, time, heat and yield.',links:['Copper Distiller','Coal']},
       {title:'Aging and price',text:'Some wines improve if they rest in the finished keg before bottling or serving; the drink entry gives the times. An untapped keg is worth the recipe price plus the keg; tapping or opening drops the price to zero.'}
@@ -264,7 +264,11 @@ const guides={
         {label:'Slash and stab',value:'Blocked unless penetration matches or beats the armour tier.'},
         {label:'Arrows and bolts',value:'Pass 20% at equal penetration and 80% at higher penetration.'},
         {label:'Dull blades',value:'Below 20% sharpness, a blade cannot penetrate armour at all.'}]},
-      {title:'Bows and crossbows',text:'Load a bow by using an arrow on it, or click a quiver with the bow. Crossbows cannot load straight from a quiver and take time to load. Arrows deal full damage only within their best range.',links:['Shortbow','Crossbow','Quiver']}
+      {title:'Bows and crossbows',text:'Load a bow by using an arrow on it, or click a quiver with the bow. Crossbows cannot load straight from a quiver and take time to load. Arrows deal full damage only within their best range.',facts:[
+        {label:'Draw fully',value:'A partial draw deals only that share of the damage, flies less straight and sticks in half as often.'},
+        {label:'Holding a full draw',value:'Free for the first second, then it drains stamina, a tenth less per Bows level. If you run out, you ease the string off instead of loosing.'},
+        {label:'Perception',value:'Adds 10% bow damage per point up to 15, then 5% per point.'},
+        {label:'Longbows',value:'Raise arrow penetration by one tier on a full draw.'}],links:['Shortbow','Crossbow','Quiver']}
     ],
     sources:['code/modules/mob/living/combat/parry.dm','code/modules/mob/living/combat/dodge.dm','code/modules/mob/living/living_defense.dm','code/__DEFINES/roguetown/armor_defines.dm','code/game/objects/items/rogueweapons/ranged/bows.dm']
   },
@@ -305,7 +309,7 @@ const guides={
           {label:'Tier 4 runes',value:'Need an arcyne silver dagger: press cinnabar into a silver dagger (6 seconds, half a second less per Arcane level). The first use cuts your palm; use it again to pick and carve the rune.'},
           {label:'Who can draw',value:'Only arcyne characters can draw or carve runes.'}],
         links:['Stick of Chalk','Ritual Chalk','Cinnabar','Silver Dagger']},
-      {title:'Devotion',text:'Use Check Devotion to see your devotion and Give Prayer to build it. Miracles spend it.',links:['Psycross']},
+      {title:'Devotion',text:'Use Check Devotion to see your devotion and Give Prayer to build it. Miracles spend it. Followers of Abyssor choose a path once they reach the first miracle tier: the Dreamer (offense) or the Painter (support). Those with Paint Affinity always become Painters. After that their devotion level no longer rises.',links:['Psycross']},
       {title:'Orison',text:'The praying hand has four actions. Fill makes blessed water. Touch strengthens your next spoken phrase or flickers lights. Use gives an adjacent living target five minutes of light, more on each repeat; middle-click the hand to remove your own. Shove heals a living target while you stay still and next to them, spending devotion.',links:['Blessed Water']}
     ],
     sources:['code/modules/spells/spell_types/wizard/magic_aspect.dm','code/modules/spells/spell_types/wizard/minor_aspects.dm','code/modules/spells/spell_types/wizard/utility/prestidigitation.dm','code/game/objects/items/rogueitems/magic/mageitems.dm','code/modules/roguetown/roguejobs/mages/ritualrunes.dm','code/controllers/subsystem/rogue/miscprocs.dm']
