@@ -65,7 +65,7 @@ const guides={
           {label:'Hand-feeding',value:'Each item adds 30 to a belly of 100, so four fill it.'},
           {label:'Food on the ground',value:'A wandering animal at half a belly or less eats food it can reach on a tile next to it, and one item fills it to 100. Drop feed beside it rather than hand-feeding.'},
           {label:'Cows and bulls',value:'Wheat grain or oat grain. Thresh stalks first (right-click with an empty hand); the stockpile also sells Grain and Oats.'}],
-        links:['Cow','Wheat','Oat']},
+        links:['Cow','Wheat Grain','Oat Grain']},
       {title:'Harvesting',text:'Harvest a ripe crop with a sickle. A scythe on the Reap intent harvests every ripe plant in a 3×2 area in front of you. A shovel uproots a plant or flattens the soil. Base wheat harvest is 3 to 5 stalks; Farming skill and conditions change it. With Master Farming or better, a crop that would be pulled up by harvesting stays planted and grows again.',links:['Sickle','Shovel']},
       {title:'Seed',text:'Put whole produce on the ground and strike it with a blunt attack. You get one seed, a second 90% of the time, a third 23% and a fourth 6%. The produce is used up, and one try in twenty fails and gives nothing, so keep spare crops. Grind harvested herbs in an alchemical mortar to get matching herb seed.',links:['Wheat Seeds','Alchemical Mortar','Pestle']},
       {title:'Grain',steps:[
@@ -74,14 +74,14 @@ const guides={
         'Mill grain into flour at a millstone, or keep it for brewing and seed.'],
         links:['Wooden Club','Millstone','Flour']},
       {title:'Herbs',text:'Pick named herb bushes by hand. They grow back after five minutes. Planted herb seedlings grow in five minutes too, using up water and nutrition as they do.'},
-      {title:'Fishing',text:'Fishing rods are crafted from the crafting menu. Chop fish on a table with a knife, cleaver or dagger to make mince for stews and other recipes.',links:['Fishing Rod','Knife']}
+      {title:'Fishing',text:'Fishing rods are crafted from the crafting menu. Chop fish on a table with a knife, cleaver or dagger to make mince for stews and other recipes.',links:['Hunting Knife','Fishing Rod']}
     ],
     sources:['code/modules/farming/soil.dm','code/modules/farming/tools.dm','code/modules/farming/seeds.dm','code/modules/farming/irrigation.dm','code/modules/farming/watering_hole.dm','code/modules/farming/composter.dm','code/modules/roguetown/roguecrafting/farming.dm','code/modules/mob/living/simple_animal/simple_animal.dm','code/modules/mob/living/simple_animal/rogue/rogueanimals.dm','code/modules/roguetown/roguejobs/alchemist/herb_flora.dm','code/modules/roguetown/roguejobs/alchemist/herb_seeds.dm']
   },
   'guide-cooking':{
     summary:'Slicing, dough, pots, pans, ovens and keeping food fresh.',
     sections:[
-      {title:'Preparing ingredients',text:'Slice most foods by clicking them with a knife on the Cut or Chop intent: meat, vegetables, fruit, bread, pies, cakes, butter and more. Chop raw meat or fish on a table to make mince. Flatten dough with a rolling pin. Each dish entry shows its exact inputs; expand an ingredient to see how to make it.',links:['Knife','Rollingpin','Dough','Butter']},
+      {title:'Preparing ingredients',text:'Slice most foods by clicking them with a knife on the Cut or Chop intent: meat, vegetables, fruit, bread, pies, cakes, butter and more. Chop raw meat or fish on a table to make mince. Flatten dough with a rolling pin. Each dish entry shows its exact inputs; expand an ingredient to see how to make it.',links:['Hunting Knife','Rollingpin','Dough','Butter']},
       {title:'Table recipes',text:'For assembled dishes, put the starting food on a table and click it with each listed ingredient in order. If you set the wrong recipe, middle-click the food to reset it.'},
       {title:'Soups, stews and hot drinks',steps:[
         'Fill a pot with water and left-click a lit hearth to place it.',
@@ -140,7 +140,7 @@ const guides={
         facts:[
           {label:'Botched cuts',value:'Only below Journeyman: 70% chance with no skill, 50% at Novice, 30% at Apprentice. A botch gives a smaller amount or nothing.'},
           {label:'Perfect cuts',value:'10% at Journeyman, 50% at Expert, every cut at Master. Each creature page lists its normal, perfect and botched yields.'}],
-        links:['Knife','Hunting Knife','Meathook','Sinew']},
+        links:['Hunting Knife','Meathook','Sinew']},
       {title:'Hides',steps:[
         'Anchor a drying rack with a wooden stake.',
         'Put an uncured hide on it.',

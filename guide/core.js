@@ -17,7 +17,7 @@
     }
     if(!routes.length&&(topic.recipe||legacy.length||topic.steps?.length))routes=[{name:'Preparation',groups:legacy,steps:topic.steps||[],requirements:topic.requirements||[],station:topic.station}];
     const seen=new Set();
-    const normalized=routes.filter(r=>{const key=JSON.stringify([r.groups,r.steps,r.outputQuantity,r.coProducts,r.tools,r.requirements]);if(seen.has(key))return false;seen.add(key);return true;}).map((r,i)=>({...r,id:String(r.id||'route-'+i),name:r.name||r.method||'Preparation '+(i+1),groups:r.groups||legacy,steps:r.steps||[],requirements:r.requirements||[],gaps:r.gaps||[]}));
+    const normalized=routes.filter(r=>{const key=JSON.stringify([r.groups,r.steps,r.outputQuantity,r.coProducts,r.tools,r.requirements]);if(seen.has(key))return false;seen.add(key);return true;}).map((r,i)=>({...r,id:String(r.id||'route-'+i),name:(r.name||r.method||'Preparation '+(i+1)).replace(/^(Reviewed|Direct food) preparation$/,'By hand'),groups:r.groups||legacy,steps:r.steps||[],requirements:r.requirements||[],gaps:r.gaps||[]}));
     // melting down finished gear is a last resort: list ore, alloys and real recipes first (ids are already fixed, so saved choices still match)
     const recycled=r=>r.method==='Stone furnace'&&r.groups.some(g=>g.options.some(o=>o.type&&!/^\/obj\/item\/rogueore\//.test(o.type)));
     // the build ranks routes (raw inputs, recipes, taking apart); without a rank, melting down gear still goes last
@@ -77,7 +77,7 @@
   function itemSummary(topic){
     const groups=topic.itemProperties?.useCases||[],p=topic.itemProperties||{},has=id=>groups.some(g=>g.id===id);
     const primary=topic.kind==='spell'?'spell':has('plant')?'plant':has('armor')?'armor':has('tool')?'tool':topic.category==='Weapons'?'weapon':has('container')&&groups.find(g=>g.id==='container').facts.some(f=>f.property==='screen_max_rows')?'container':has('reagent')?'reagent':'food';
-    const wanted={weapon:['force','force_wielded','associated_skill','minstr','wdefense','max_integrity'],armor:['body_parts_covered','armor_class','max_integrity','anvilrepair','slowdown'],plant:['produce_type','produce_amount_min','produce_amount_max','maturation_time','produce_time','perennial'],container:['screen_max_rows','screen_max_columns','max_w_class','not_while_equipped','slot_flags'],tool:['tool_behaviour','toolspeed','associated_skill','max_integrity'],reagent:['description','metabolization_rate','overdose_threshold'],spell:['primary_resource_cost','secondary_resource_cost','cast_range','cooldown_time','charge_time']}[primary]||[];
+    const wanted={weapon:['force','force_wielded','associated_skill','minstr','wdefense','max_integrity'],armor:['body_parts_covered','armor_class','max_integrity','anvilrepair','slowdown'],plant:['produce_type','produce_amount_min','produce_amount_max','maturation_time','produce_time','perennial'],container:['screen_max_rows','screen_max_columns','max_w_class','not_while_equipped','slot_flags'],tool:['tool_behaviour','toolspeed','associated_skill','max_integrity'],reagent:['description','overdose_threshold'],spell:['primary_resource_cost','secondary_resource_cost','cast_range','cooldown_time','charge_time']}[primary]||[];
     const facts=wanted.map(key=>groups.flatMap(g=>g.facts).find(f=>f.property===key)).filter(Boolean);
     if(!facts.length){if(p.quality)facts.push({label:p.brewing?'Drink quality':'Quality',value:p.quality.label});if(p.shelfLife)facts.push({label:'Storage',value:p.shelfLife.label});if(p.brewing)facts.push({label:'Batch yield',value:p.brewing.bottles+' bottles'});}
     return {primary,facts:facts.slice(0,6)};
@@ -196,9 +196,9 @@
   }
   function liquidIcon(topic) {
     const name=normalize(topic.title);
-    if(!['Drinks','Liquids','Potions','Soups & stews'].includes(topic.category)&&!(topic.section==='items'&&!/\b(?:beans?|petals?|grains?|seeds?|cake|bread|dough)\b/.test(name)&&/\b(?:wine|cider|beer|mead|brandy|cognac|voddena|rum|limoncello|coffee|tea)\b/.test(name)))return null;
+    if(!['Drinks','Liquids','Potions','Soups & stews'].includes(topic.category)&&!(topic.section==='items'&&!/\b(?:beans?|petals?|grains?|seeds?|cake|bread|dough)\b/.test(name)&&/^water\b|^milk$|\b(?:wine|cider|beer|mead|brandy|cognac|voddena|rum|limoncello|coffee|tea)\b/.test(name)))return null;
     if(topic.category==='Potions')return 'flask';
-    if(topic.category==='Liquids'||/\bjuice\b|\bmolasses\b/.test(name))return 'drop';
+    if(topic.category==='Liquids'||/^water\b|^milk$|\bjuice\b|\bmolasses\b/.test(name))return 'drop';
     if(topic.category==='Soups & stews')return 'bowl';
     if(/\btea\b|\bcoffee\b|\bchocolate\b/.test(name))return 'teapot';
     if(/\bwine\b|\bumeshu\b/.test(name))return 'wine';

@@ -5,7 +5,7 @@ function sanitize(data){
   const clone=structuredClone(data);
   clone.publicEdition=true;
   clone.topics=clone.topics.filter(t=>t.section!=='sources'&&t.kind!=='source'&&t.status!=='historical'); // removed from the game; the guide covers the current version only
-    const sourceFields=['id','title','kind','section','category','aliases','related','sources','status','sourceRevision','sourceType','sourceObjectType','sprite','spriteEvidence','itemInfo','itemProperties','preparationRoutes','sourceRecipeVariants','potRecipes','heatingRoutes','recipeRoutes','ingredients','availability','station','recipe','publicContent','traitClass','traitClasses','roleOrder','roleSlots','roleOffMaps','roleTitle','choiceType','relationships','stationTools','browseTags','acquisition'];
+    const sourceFields=['id','title','kind','section','category','aliases','related','sources','status','sourceRevision','sourceType','sourceObjectType','sprite','spriteEvidence','itemInfo','itemProperties','preparationRoutes','sourceRecipeVariants','potRecipes','heatingRoutes','recipeRoutes','ingredients','availability','station','recipe','publicContent','traitClass','traitClasses','roleOrder','roleSlots','roleOffMaps','roleTitle','choiceType','relationships','stationTools','browseTags','acquisition','origin'];
   clone.topics=clone.topics.map(t=>{
     const out=Object.fromEntries(sourceFields.filter(k=>t[k]!==undefined).map(k=>[k,t[k]]));
     if(out.category==='Armor')out.category='Clothing & armor';
@@ -58,6 +58,10 @@ function writeBundles(data){
     if(JSON.stringify(profile)!==JSON.stringify(core.recipeProfile(out)))out.recipeProfile=profile; // the app works out the rest itself
     return out;
   });
+  // one line under each ingredient: how you get it, so nobody has to open it to find out
+  const used=new Set();for(const t of data.topics)for(const r of core.recipeRoutes(t))for(const g of r.groups)for(const o of g.options||[])if(o.id)used.add(o.id);
+  const byTopic=new Map(data.topics.map(t=>[t.id,t]));
+  summary.topics.forEach((s,i)=>{if(!used.has(s.id))return;const how=howToGet(data.topics[i],byTopic);if(how)s.how=how;});
   // the map's item popups and the guide's "Show on the map" buttons look items up by game type
   const links={};for(const t of data.topics)for(const p of [t.sourceObjectType,t.sourceType,t.itemInfo?.type])if(/^\/(obj\/item|mob\/living)\//.test(p||'')&&!links[p])links[p]=[t.id,(t.sprite||'').replace('assets/sprites/','')]; // relative to assets/sprites/, which holds more than one folder
   fs.writeFileSync(path.join(root,'map-links.json'),JSON.stringify(links)+'\n');
@@ -142,6 +146,9 @@ function main(){
   require('./engineering-content.cjs').apply(data);
   require('./guides-content.cjs').apply(data);
   require('./navigation-content.cjs').apply(data,fs.existsSync(textPath)?load('ratwood2-item-text.json'):[],fs.existsSync(properties)?load('ratwood2-item-properties.json.gz'):[]);
+  // last of the acquisition modules: it only speaks up when the others found nothing
+  const origins=path.join(root,'sources/current-origins.json');
+  if(fs.existsSync(origins))require('./origins-content.cjs').apply(data,JSON.parse(fs.readFileSync(origins)),fs.existsSync(path.join(root,'sources/current-unspawned-items.json'))?load('current-unspawned-items.json'):{},placed);
   require('./missing-items-content.cjs').finish(data);
   const sprites=path.join(root,'sources/current-sprites.json');
   if(fs.existsSync(sprites)){
@@ -224,4 +231,24 @@ function main(){
   console.log(JSON.stringify(bundles));
 }
 if(require.main===module)main();
-module.exports={sanitize,writeBundles};
+// "Baking: raw loaf" · "Dropped by Volf" · "Found in Coast": the shortest true answer to "where do I get this?"
+function howToGet(t,byTopic=new Map()){
+  const core=require('../core.js'),route=core.recipeRoutes(t).find(r=>r.groups.some(g=>!g.tool&&g.label));
+  // gathering beats buying, and buying beats being lucky
+  const luck=a=>/^(Random loot|Starting|Character loadout|Chosen|Given|Worn)/.test(a.how)?2:/^(Sold|Town stockpile)/.test(a.how)?1:0;
+  const a=[...(t.acquisition||[])].sort((x,y)=>luck(x)-luck(y))[0],from=a&&(a.how==='Town stockpile'?'Sold at the town stockpile':`${a.how}${/ loot$/.test(a.how)?':':''} ${a.title.replace(/^(Wells|Cows|Chickens)\b/,w=>w.toLowerCase()).replace(/ \((specialty|role)\)$/,'').replace(/^The /,'the ')}`);
+  const place=t.foundIn?.[0],cap=s=>s[0].toUpperCase()+s.slice(1),short=s=>s.length>64?s.slice(0,61).trimEnd()+'…':s;
+  const plain=t.itemInfo?.type||t.sourceObjectType||'';
+  const raw=/\/(natural|grown|rogueore|roguegem)\//.test(plain);
+  if(a&&(/^(Mined|Gathered|Butchered|Grown|Scooped|Laid|Milked|Dug|Caught)/.test(a.how)||raw&&!route&&!luck(a)))return short(from);
+  if(raw&&place&&!route)return short('Found in '+cap(place));
+  if(raw&&a&&!route)return short(from);
+  if(route){
+    const names=route.groups.filter(g=>!g.tool).map(g=>(g.options?.length===1&&(byTopic.get(g.options[0].id)?.title||g.options[0].name))||(g.options?.length>1?'one of several':g.label)).map(n=>String(n).toLowerCase());
+    const method=route.method&&!/^(Reviewed|Direct|Handler|Crafting menu)/.test(route.method)?route.method:'Made';
+    return short(`${method==='Made'?'Made from':cap(method)+':'} ${[...new Set(names)].slice(0,3).join(' + ')}${names.length>3?' + …':''}`);
+  }
+  if(a)return short(from);
+  return place?short('Found in '+cap(place)):'';
+}
+module.exports={sanitize,howToGet,writeBundles};

@@ -7,10 +7,10 @@ const data=require('../data.js');
 
 test('drink and liquid families have distinct reference icons',()=>{
   const expected={
-    'Wine-Raspberry':'wine','Wine-Umeshu (Plum)':'wine','Cider-Apple':'tankard',
-    'Beer- Wheat':'tankard','Mead':'tankard','Apple Brandy':'bottle','Aqua Vitae':'bottle',
+    'Raspberry Wine':'wine','Umeshu (Plum Wine)':'wine','Apple Cider':'tankard',
+    'Beer':'tankard','Mead':'tankard','Apple Brandy':'bottle','Aqua Vitae':'bottle',
     'Golden Calendula Tea':'teapot','Coffee':'teapot','Spiced Chocolate':'teapot',
-    'Water':'drop','Dirty Water':'drop','Milk':'drop','Molasses':'drop',
+    'Water':'drop','Water (Gross)':'drop','Milk':'drop','Molasses':'drop',
     'Elixir of Health':'flask','Fish Stew':'bowl','Fireleaf':'cup'
   };
   for(const [title,icon]of Object.entries(expected)){

@@ -3,7 +3,7 @@
 // Edit the tables below to change wording; every refresh passes through here.
 
 // Sentences that tell the player nothing. Removed wherever they appear.
-const DROP=new Set([
+const DROP=new Set(['Meet the listed skill/trait requirements.',
   'Gather the listed materials and keep the listed tools within reach.',
   'Meet the listed skill/trait requirements and complete the crafting action.',
   'Conditional effects and character-specific restrictions are described in the linked source; live-server deployment has not been checked.',
@@ -33,10 +33,22 @@ const REWRITE=new Map([
   ['Base source value, not a guaranteed sale quote. Appraisal may randomize it by about 13%; crafted quality, derived recipe prices, loot status and the buyer can change the result.','Sale prices vary by about 13%, and quality changes them too.'],
   ['Initial source values. The normal furnace produces one result per item and ignores the declared recycle count. Damage, quality, enchantments and item interactions can change other values. Item size is an inventory class, not weight in kilograms.','Item size is an inventory size class, not weight.'],
   ['Coverage lists the initial protected zones, not a chance to block. Armor ratings are source tiers or ratings, not percentages. Fit, layering, open visors, damaged or removed parts, and special effects can change protection.','Armor ratings are tiers, not percentages. Damage and open visors lower protection.'],
-  ['Base intent settings; runtime overrides and character effects can change timings and damage. Deciseconds are tenths of a second.','Times are in deciseconds (tenths of a second).'],
+  ['Base intent settings; runtime overrides and character effects can change timings and damage. Deciseconds are tenths of a second.','Times are the base values, before your stats and skills.'],
   ['Capacity and transfer amounts use the game’s source reagent units. Grid space, item footprints, size limits and type restrictions apply together. The item-count ceiling is not the number of objects that fit in the grid. Additional insertion rules can be set during play.','Capacity is in the game’s liquid units.'],
   ['Force is the starting melee damage value, not guaranteed health damage. Attack mode, grip, stats, skill, quality, armor and item condition affect the result. A zero wielded override does not mean the weapon deals zero damage.','Damage is the base value before skill, stats, quality and armor.'],
   ['Base fare before serving. A platter raises food one rank, up to Lavish; favorites and hated foods have separate effects.','Serving it on a platter raises it one rank, up to Lavish.'],
+  ['Choose one of the source preparation routes below. Inputs are alternatives; use the quantity and tools shown for that route.','Each way below works on its own. Pick the ingredient you have.'],
+  ['Does not rot under the food decay system','Does not rot'],
+  ['Choose one source preparation input','Any one of these'],['Raw input — choose one heating route','Raw item: any one of these'],['Pot ingredient — choose one source variant','For the pot: any one of these'],
+  ['These inputs are alternatives; exact batch yields are listed only where established by the source.','Any one of them is enough.'],
+  ['Its source aging transformation produces an aged cheese wheel when its freshness/aging counter completes.','When its shelf life runs out it turns into an aged wheel, not a rotten one.'],
+  ['Leave a whole, unaged cheese wheel undisturbed where aging can progress.','Leave a whole cheese wheel somewhere safe and do not cut it.'],
+  ['Choose one of the exact animal butchery routes below, obtain its carcass and use a suitable butchering tool.','Kill one of the animals below and butcher the carcass with a knife or cleaver.'],
+  ['Choose one of the listed heating routes; they are alternatives.','Any of the cooking methods below works.'],
+  ['The raw handpie is now ready for its separate baking or frying route.','The raw handpie is ready to bake or fry.'],
+  ['A fixed batch yield is not established by the indexed processing fields.','The game files give no fixed amount for a batch.'],
+  ['Complete the action to produce its six remaining flesh portions; this route destroys the pumpkin instead of preserving its shell.','You get its six portions of flesh, but the shell is lost.'],
+  ['Water drain per source time tick','Water used per growth tick'],
   ['A complete source-backed procedure is not yet attached.','No recipe is listed for this item yet.'],
   ['Acquisition is not yet confirmed for this exact source type.','The guide does not know where to get this yet.'],
   ['This required equipment is source-identified; its acquisition remains unconfirmed.','The guide does not know where to get this yet.'],
@@ -48,7 +60,7 @@ const REWRITE=new Map([
 ]);
 
 // Gaps, source notes and facts with these phrases are verification notes for maintainers.
-const MAINTAINER=/deployment|live[- ]server|static source evidence|^Unresolved coverage|pinned (source|repository|revision|scoring)|not been (tested|checked|verified)|^Source handler values/i;
+const MAINTAINER=/^Display names are not resolved|^The initial counter uses SHELFLIFE|^Skill: null|^(source )?item null$|deployment|live[- ]server|static source evidence|^Unresolved coverage|pinned (source|repository|revision|scoring)|not been (tested|checked|verified)|^Source handler values/i;
 
 // Spec rows hidden from players; and labels reworded.
 const HIDE_PROPERTY=new Set(['mag_type','smelt_bar_num','integrity_failure','implement_refund','plant_def_type','seed_identity']);
@@ -59,16 +71,29 @@ const LABEL=new Map([
   ['Strength requirement value','Strength needed'],['Base parry defense','Parry defense'],['Wielded defense bonus','Two-handed defense bonus'],
   ['Time to equip yourself','Time to put on'],['Time to remove yourself','Time to take off'],['Base movement slowdown','Movement slowdown'],
   ['Reagent capacity (source units)','Capacity'],['Initial craftsmanship tier','Craftsmanship tier'],['Source effect description','Effect'],
+  ['Initial reagent contents','Contains'],['Metabolism per processing cycle (units)','Digested per tick (units)'],['Hard strength requirement','Unusable below that strength'],
+  ['Minimum base harvest','Smallest harvest'],['Maximum base harvest','Largest harvest'],['Base maturation time','Time to grow'],['Base produce time','Time between harvests'],
+  ['Nutrition for maturation','Soil nutrition to grow'],['Nutrition for production','Soil nutrition per harvest'],
+  ['Reagent capacity (units)','Holds (3 units make an ounce)'],['Release fatigue cost','Stamina cost'],
 ]);
 
 const SMALL=new Set(['a','an','and','as','at','by','de','des','du','for','in','la','le','of','on','or','the','to','with']);
 const macros=s=>s.replace(/\\(improper|proper|the|a|an) ?/gi,'');
+const oz=n=>+(n/3).toFixed(1);
 function text(s){
   s=macros(s);
   if(REWRITE.has(s))return REWRITE.get(s);
   // the game counts liquids in units, 3 to an ounce; players think in ounces
   s=s.replace(/(\d+(?:\.\d+)?) ounces \(\d+ source units\)/g,'$1 ounces').replace(/(\d+) source units of (\w+)/g,(_,n,what)=>`${+(n/3).toFixed(1)} ounces of ${what}`).replace(/\bsource units?\b/g,m=>m.endsWith('s')?'units':'unit');
   s=s.replace(/^(\d+) internal reagent units \(3 units per ounce\)$/,'$1 units (3 units make an ounce)').replace(/ +, +/g,', ').replace(/(\S) {2,}/g,'$1 ');
+  s=s.replace(/(\d+) (?:source )?reagent units of (\w+)/g,(_,n,what)=>`${oz(n)} ounces of ${what}`)
+    .replace(/^The source creates (\d+) [×x] (.+)\.$/,'You get $1 × $2.')
+    .replace(/,? ?Additional source flags: \d+$/,'')
+    .replace(/Unresolved source input/g,'an item the game does not name')
+    .replace(/ using its linked tenderizing route\.$/,' first; it has its own page.')
+    .replace(/ from its linked recipe\.$/,'; it has its own page.')
+    .replace(/processed with clamp\((.+?), 20, 100\)% chance\./,'threshed too, with a chance of $1 (at least 20%, at most 100%).')
+    .replace(/^crop contribution target \(potency-dependent\)$/,'× crop value');
   // a lone code identifier ("improvised_hemostat") reads as words
   if(/^[a-z]+(?:_[a-z]+)+$/.test(s))s=s.replace(/_/g,' ');
   // recipe steps: the numbered list already says "then", and every use of an item in the game is a timed action
@@ -108,6 +133,8 @@ function hiddenFact(f){
 function relabel(o){
   if(Array.isArray(o))return o.forEach(relabel);
   if(!o||typeof o!=='object')return;
+  if(/ \(deciseconds\)$/.test(o.label)&&/^[\d.]+$/.test(o.value)){o.label=o.label.replace(' (deciseconds)','');o.value=+(o.value/10).toFixed(2)+' s';}
+  if(o.skill==='null')delete o.skill;
   if(typeof o.label==='string'&&LABEL.has(o.label))o.label=LABEL.get(o.label);
   Object.values(o).forEach(relabel);
 }

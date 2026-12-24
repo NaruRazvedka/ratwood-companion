@@ -26,7 +26,7 @@ def unspawned(checkout, types):
     dme = (checkout / 'roguetown.dme').read_text(encoding='utf-8', errors='replace')
     files = [checkout / p.replace('\\', '/') for p in re.findall(r'#include "([^"]+\.dm)"', dme) if 'sexcon' not in p.lower()]
     maps = list((checkout / '_maps').rglob('*.dmm'))
-    used, families = set(), set()
+    used, families, named = set(), set(), set()
     for file in files + maps:
         if not file.exists():
             continue
@@ -36,12 +36,16 @@ def unspawned(checkout, types):
                 if m.start() == 0 and not is_map:
                     continue  # the type's own definition, proc or override at the top level
                 # every prefix counts: a used subtype keeps its family page, and "var/obj/item/x/S" names x
+                named.add(m.group(0))
+                named.add(m.group(0).rsplit('/', 1)[0] if line[max(0, m.start() - 3):m.start()] == 'var' else m.group(0))
                 parts = m.group(0).split('/')
                 used.update('/'.join(parts[:i]) for i in range(4, len(parts) + 1))
             for m in FAMILY.finditer(line):
                 if m.group(1).count('/') >= 5:  # /obj/item/a/b/c or deeper
                     families.add(m.group(1))
-    return sorted(t for t in types if t not in used and not any(t.startswith(f + '/') for f in families))
+    left = [t for t in types if not any(t.startswith(f + '/') for f in families)]
+    # unnamed: not handed out as itself, though versions of it may be
+    return sorted(t for t in left if t not in used), sorted(t for t in left if t in used and t not in named)
 
 
 def main():
@@ -54,9 +58,9 @@ def main():
         raise SystemExit(f'Checkout is at {head}; check out the pinned revision {revision} first.')
     text = json.loads((ROOT / 'sources' / 'ratwood2-item-text.json').read_text(encoding='utf-8'))
     types = sorted({r['type'] for r in text if r['type'].startswith('/obj/item/')})
-    found = unspawned(args.checkout, types)
-    OUT.write_text(json.dumps({'revision': revision, 'types': found}, indent=1) + '\n', encoding='utf-8')
-    print(f'{len(found)} of {len(types)} item types are never created')
+    found, unnamed = unspawned(args.checkout, types)
+    OUT.write_text(json.dumps({'revision': revision, 'types': found, 'unnamed': unnamed}, indent=1) + '\n', encoding='utf-8')
+    print(f'{len(found)} of {len(types)} item types are never created; {len(unnamed)} only exist as a base for others')
 
 
 if __name__ == '__main__':

@@ -93,6 +93,32 @@ def combinations_for(target, ingredients):
     return results
 
 
+LEVELS = {0: 'None', 1: 'Novice', 2: 'Apprentice', 3: 'Journeyman', 4: 'Expert', 5: 'Master', 6: 'Legendary'}
+
+
+def equipped_skills(body):
+    """Older roles raise skills and stats in their outfit code. Reads the lines every player of the role gets,
+    leaving out those under a condition (age, a weapon choice). Returns ({skill path: ranks}, {stat: change})."""
+    skills, stats, skip = {}, {}, None
+    for line in body.splitlines():
+        code = line.strip()
+        if not code or code.startswith('//'):
+            continue
+        depth = len(line) - len(line.lstrip('\t'))
+        if skip is not None and depth > skip:
+            continue
+        skip = None
+        if re.match(r'(if|else|switch|for|while)\b', code) and not re.match(r'if\s*\(!?H(\?*\.mind)?\)', code):
+            skip = depth
+            continue
+        if m := re.match(r'H\.adjust_skillrank\((/datum/skill/[\w/]+),\s*(\d+)', code):
+            skills[m[1]] = skills.get(m[1], 0) + int(m[2])
+        if m := re.match(r'H\.change_stat\((?:STATKEY_(\w+)|"(\w+)"),\s*(-?\d+)', code):
+            stat = STAT_NAMES.get(m[1], m[1].title()) if m[1] else m[2].title()
+            stats[stat] = stats.get(stat, 0) + int(m[3])
+    return skills, stats
+
+
 def main():
     base = ROOT / 'sources/ratwood-current'
     manifest = json.loads((base / 'manifest.json').read_text())
@@ -194,6 +220,14 @@ def main():
                 stats = [f"{STAT_NAMES.get(k, k.title())} {'+' if int(v) >= 0 else ''}{int(v)}" for k, v in re.findall(r'STATKEY_(\w+)\s*=\s*(-?\d+)', row['subclass_stats'])]
                 if stats:
                     t['facts'].append({'label': 'Starting stat modifiers', 'value': ', '.join(stats)})
+            if not row.get('subclass_skills') and not row.get('skills') and row.get('outfit'):
+                equip = re.search(r'^' + re.escape(row['outfit']) + r'/pre_equip\([^\n]*\n(.*?)(?=^\S|\Z)', texts.get(definition['source'], ''), re.M | re.S)
+                skills, stats = equipped_skills(equip[1]) if equip else ({}, {})
+                for skill, ranks in skills.items():
+                    t['facts'].append({'label': label(skill), 'value': LEVELS.get(ranks, 'Legendary')})
+                    t['related'].append(uid(skill))
+                if stats and not row.get('subclass_stats'):
+                    t['facts'].append({'label': 'Starting stat modifiers', 'value': ', '.join(f"{k} {'+' if v >= 0 else ''}{v}" for k, v in stats.items() if v)})
         if kind == 'skill':
             if row.get('max_untraited_level'):
                 t['facts'].append({'label': 'Ordinary training limit', 'value': row['max_untraited_level'].replace('SKILL_LEVEL_', '').title()})

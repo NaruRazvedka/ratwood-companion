@@ -22,7 +22,7 @@ class ItemUses(unittest.TestCase):
             types = ['/obj/item/cloak/cmo', '/obj/item/seed', '/obj/item/tie/red', '/obj/item/hat/fancy',
                      '/obj/item/mask/cig/rollie/apple', '/obj/item/lamp']
             # a typed var, a used subtype, a narrow family pick and a map placement all count; a broad type test does not
-            self.assertEqual(item_uses.unspawned(d, types), ['/obj/item/cloak/cmo', '/obj/item/tie/red'])
+            self.assertEqual(item_uses.unspawned(d, types), (['/obj/item/cloak/cmo', '/obj/item/tie/red'], ['/obj/item/hat/fancy']))
 
 
 if __name__ == '__main__':

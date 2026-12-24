@@ -6934,7 +6934,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/chargah": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L66"
   },
   {
@@ -6946,7 +6947,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/meat/coppiette": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L191"
   },
   {
@@ -6967,7 +6969,8 @@
     "/obj/item/clothing/cloak/raincloak/furcloak": 1,
     "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/recurve/steppesman": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L108"
   },
   {
@@ -6979,7 +6982,8 @@
    "contains": {
     "/obj/item/clothing/shoes/roguetown/boots/grenzelhoft/freifechter": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L148"
   },
   {
@@ -6991,7 +6995,8 @@
    "contains": {
     "/obj/item/clothing/under/roguetown/heavy_leather_pants/otavan/generic": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L141"
   },
   {
@@ -7003,7 +7008,8 @@
    "contains": {
     "/obj/item/clothing/gloves/roguetown/angle/grenzelgloves/freifechter": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L155"
   },
   {
@@ -7015,7 +7021,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/leather/heavy/freifechter": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L127"
   },
   {
@@ -7035,7 +7042,8 @@
     "/obj/item/rogueweapon/sword/sabre/freifechter": 1,
     "/obj/item/rogueweapon/huntingknife/idagger/navaja/freifechter": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L162"
   },
   {
@@ -7047,7 +7055,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/shirt/freifechter": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L134"
   },
   {
@@ -7059,7 +7068,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/leather/heavy/coat/steppe": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L73"
   },
   {
@@ -7072,7 +7082,8 @@
     "/obj/item/clothing/mask/rogue/facemask/steel/steppesman": 1,
     "/obj/item/clothing/mask/rogue/facemask/steel/steppesman/anthro": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L56"
   },
   {
@@ -7084,7 +7095,8 @@
    "contains": {
     "/obj/item/rogueweapon/whip/nagaika": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L28"
   },
   {
@@ -7096,7 +7108,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/papakha": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L49"
   },
   {
@@ -7108,7 +7121,8 @@
    "contains": {
     "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/recurve/steppesman": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L14"
   },
   {
@@ -7120,7 +7134,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/meat/sausage/cooked": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L180"
   },
   {
@@ -7132,7 +7147,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/sabre/steppesman": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L7"
   },
   {
@@ -7144,7 +7160,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/helmet/sallet/shishak": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L42"
   },
   {
@@ -7156,7 +7173,8 @@
    "contains": {
     "/obj/item/rogueweapon/stoneaxe/battle/steppesman": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L21"
   },
   {
@@ -7168,7 +7186,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/plate/scale/steppe": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L80"
   },
   {
@@ -7180,7 +7199,8 @@
    "contains": {
     "/obj/item/rogueweapon/shield/iron/steppesman": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L35"
   },
   {
@@ -7203,7 +7223,8 @@
     "/obj/item/rogueweapon/shield/iron/steppesman": 1,
     "/obj/item/rogueweapon/sword/sabre/steppesman": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_aavnr.dm#L87"
   },
   {
@@ -11882,7 +11903,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/cheese": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm#L105"
   },
   {
@@ -11899,7 +11921,8 @@
     "/obj/item/clothing/under/roguetown/heavy_leather_pants": 1,
     "/obj/item/clothing/shoes/roguetown/boots/armor/iron": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm#L42"
   },
   {
@@ -11911,7 +11934,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/meat/coppiette": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm#L83"
   },
   {
@@ -11923,7 +11947,8 @@
    "contains": {
     "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm#L14"
   },
   {
@@ -11935,7 +11960,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/helmet/bascinet/etruscan": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm#L35"
   },
   {
@@ -11947,7 +11973,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/falchion": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm#L7"
   },
   {
@@ -11959,7 +11986,8 @@
    "contains": {
     "/obj/item/quiver/bolts": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm#L21"
   },
   {
@@ -11971,7 +11999,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/meat/salami": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm#L72"
   },
   {
@@ -11983,7 +12012,8 @@
    "contains": {
     "/obj/item/rogueweapon/spear/boar": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm#L28"
   },
   {
@@ -11995,7 +12025,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/meat/salami": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm#L94"
   },
   {
@@ -12012,7 +12043,8 @@
     "/obj/item/clothing/under/roguetown/heavy_leather_pants": 1,
     "/obj/item/clothing/shoes/roguetown/boots/leather": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm#L57"
   },
   {
@@ -12024,7 +12056,8 @@
    "contains": {
     "/obj/item/clothing/neck/roguetown/luckcharm": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_etrusca.dm#L116"
   },
   {
@@ -12728,7 +12761,8 @@
     "/obj/item/clothing/under/roguetown/splintlegs": 1,
     "/obj/item/clothing/shoes/roguetown/boots/armor/iron": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L112"
   },
   {
@@ -12740,7 +12774,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/plate/blacksteel_half_plate": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L49"
   },
   {
@@ -12752,7 +12787,8 @@
    "contains": {
     "/obj/item/clothing/shoes/roguetown/boots/grenzelhoft": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L70"
   },
   {
@@ -12764,7 +12800,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/meat/coppiette": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L129"
   },
   {
@@ -12776,7 +12813,8 @@
    "contains": {
     "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L98"
   },
   {
@@ -12788,7 +12826,8 @@
    "contains": {
     "/obj/item/quiver/pyrobolts": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L105"
   },
   {
@@ -12800,7 +12839,8 @@
    "contains": {
     "/obj/item/clothing/gloves/roguetown/angle/grenzelgloves": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L77"
   },
   {
@@ -12812,7 +12852,8 @@
    "contains": {
     "/obj/item/rogueweapon/halberd": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L21"
   },
   {
@@ -12824,7 +12865,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/crackerscooked": 4
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L151"
   },
   {
@@ -12836,7 +12878,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/grenzelhoft": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L56"
   },
   {
@@ -12848,7 +12891,8 @@
    "contains": {
     "/obj/item/rogueweapon/huntingknife/combat": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L42"
   },
   {
@@ -12860,7 +12904,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/long/kriegmesser": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L14"
   },
   {
@@ -12872,7 +12917,8 @@
    "contains": {
     "/obj/item/clothing/cloak/stabard/grenzelhoft": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L91"
   },
   {
@@ -12884,7 +12930,8 @@
    "contains": {
     "/obj/item/clothing/under/roguetown/heavy_leather_pants/grenzelpants": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L84"
   },
   {
@@ -12896,7 +12943,8 @@
    "contains": {
     "/obj/item/rogueweapon/spear/partizan": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L28"
   },
   {
@@ -12908,7 +12956,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/grenzelhofthat": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L63"
   },
   {
@@ -12920,7 +12969,8 @@
    "contains": {
     "/obj/item/clothing/ring/statonyx": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L163"
   },
   {
@@ -12932,7 +12982,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/meat/salami": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L140"
   },
   {
@@ -12944,7 +12995,8 @@
    "contains": {
     "/obj/item/rogueweapon/huntingknife/combat": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L35"
   },
   {
@@ -12956,7 +13008,8 @@
    "contains": {
     "/obj/item/rogueweapon/greatsword/grenz": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_grenzelhoft.dm#L7"
   },
   {
@@ -12968,7 +13021,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/meat/coppiette": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L79"
   },
   {
@@ -12980,7 +13034,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/hatfur": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L17"
   },
   {
@@ -12992,7 +13047,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/leather/Huus_quyaq": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L7"
   },
   {
@@ -13004,7 +13060,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/helmet/heavy/bucket/iron": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L97"
   },
   {
@@ -13016,7 +13073,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/plate/full/iron": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L90"
   },
   {
@@ -13028,7 +13086,8 @@
    "contains": {
     "/obj/item/clothing/under/roguetown/heavy_leather_pants/nomadpants": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L12"
   },
   {
@@ -13047,7 +13106,8 @@
     "/obj/item/clothing/under/roguetown/platelegs/iron": 1,
     "/obj/item/clothing/shoes/roguetown/boots/armor/iron": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L104"
   },
   {
@@ -13059,7 +13119,8 @@
    "contains": {
     "/obj/item/rogueweapon/shield/iron/nomad": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L45"
   },
   {
@@ -13071,7 +13132,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/kurche": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L38"
   },
   {
@@ -13083,7 +13145,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/helmet/nomadhelmet": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L24"
   },
   {
@@ -13095,7 +13158,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/plate/scale/steppe": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L31"
   },
   {
@@ -13107,7 +13171,8 @@
    "contains": {
     "/obj/item/clothing/ring/statrontz": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L121"
   },
   {
@@ -13119,7 +13184,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/honey/spider": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L68"
   },
   {
@@ -13137,7 +13203,8 @@
     "/obj/item/clothing/shoes/roguetown/boots/armor/iron": 1,
     "/obj/item/rogueweapon/stoneaxe/woodcut/pick": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_gronn.dm#L52"
   },
   {
@@ -13155,7 +13222,8 @@
     "/obj/item/clothing/shoes/roguetown/boots/leather/reinforced/atgervi": 1,
     "/obj/item/rogueweapon/shield/atgervi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L118"
   },
   {
@@ -13167,7 +13235,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/meat/bacon": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L159"
   },
   {
@@ -13179,7 +13248,8 @@
    "contains": {
     "/obj/item/rogueweapon/stoneaxe/woodcut/steel/atgervi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L21"
   },
   {
@@ -13191,7 +13261,8 @@
    "contains": {
     "/obj/item/clothing/gloves/roguetown/plate/atgervi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L97"
   },
   {
@@ -13203,7 +13274,8 @@
    "contains": {
     "/obj/item/clothing/gloves/roguetown/angle/hammerholdfur": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L90"
   },
   {
@@ -13215,7 +13287,8 @@
    "contains": {
     "/obj/item/rogueweapon/mace/maul/steel": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L7"
   },
   {
@@ -13227,7 +13300,8 @@
    "contains": {
     "/obj/item/clothing/gloves/roguetown/angle/atgervi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L83"
   },
   {
@@ -13239,7 +13313,8 @@
    "contains": {
     "/obj/item/clothing/under/roguetown/trou/leather/atgervi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L104"
   },
   {
@@ -13254,7 +13329,8 @@
     "/obj/item/clothing/gloves/roguetown/plate/dwarven": 1,
     "/obj/item/clothing/shoes/roguetown/boots/armor/dwarven": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L170"
   },
   {
@@ -13270,7 +13346,8 @@
     "/obj/item/clothing/shoes/roguetown/boots/armor/dwarven": 1,
     "/obj/item/rogueweapon/shield/tower/metal": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L183"
   },
   {
@@ -13282,7 +13359,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/leather/heavy/hammerhold": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L28"
   },
   {
@@ -13294,7 +13372,8 @@
    "contains": {
     "/obj/item/clothing/gloves/roguetown/angle/hammerhold": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L43"
   },
   {
@@ -13306,7 +13385,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/brigandine/hammerhold": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L211"
   },
   {
@@ -13318,7 +13398,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/helmet/heavy/bucket/hammerhold": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L204"
   },
   {
@@ -13330,7 +13411,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/plate/iron/hammerhold": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L197"
   },
   {
@@ -13342,7 +13424,8 @@
    "contains": {
     "/obj/item/clothing/under/roguetown/heavy_leather_pants/nomadpants": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L33"
   },
   {
@@ -13354,7 +13437,8 @@
    "contains": {
     "/obj/item/clothing/under/roguetown/trou/leather/hammerhold": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L38"
   },
   {
@@ -13370,7 +13454,8 @@
     "/obj/item/clothing/under/roguetown/trou/leather/atgervi": 1,
     "/obj/item/clothing/shoes/roguetown/boots/leather/reinforced/atgervi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L134"
   },
   {
@@ -13382,7 +13467,8 @@
    "contains": {
     "/obj/item/rogueweapon/shield/atgervi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L76"
   },
   {
@@ -13394,7 +13480,8 @@
    "contains": {
     "/obj/item/clothing/shoes/roguetown/boots/leather/reinforced/atgervi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L111"
   },
   {
@@ -13406,7 +13493,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/helmet/leather/saiga/atgervi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L55"
   },
   {
@@ -13422,7 +13510,8 @@
     "/obj/item/clothing/under/roguetown/platelegs/iron/hammerhold": 1,
     "/obj/item/clothing/shoes/roguetown/boots/armor/iron/hammerhold": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L218"
   },
   {
@@ -13434,7 +13523,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/helmet/bascinet/atgervi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L48"
   },
   {
@@ -13446,7 +13536,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/leather/heavy/coat/atgervi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L69"
   },
   {
@@ -13458,7 +13549,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/meat/sausage/cooked": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L148"
   },
   {
@@ -13470,7 +13562,8 @@
    "contains": {
     "/obj/item/rogueweapon/mace/maul/spiked": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L14"
   },
   {
@@ -13482,7 +13575,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/atgervi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_hammerhold.dm#L62"
   },
   {
@@ -13974,7 +14068,8 @@
    "contains": {
     "/obj/item/clothing/shoes/roguetown/armor/rumaclan": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L98"
   },
   {
@@ -13986,7 +14081,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/basiceast/captainrobe": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L84"
   },
   {
@@ -14002,7 +14098,8 @@
     "/obj/item/clothing/under/roguetown/heavy_leather_pants/eastpants1": 1,
     "/obj/item/clothing/shoes/roguetown/armor/rumaclan": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L112"
   },
   {
@@ -14014,7 +14111,8 @@
    "contains": {
     "/obj/item/clothing/cloak/eastcloak1": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L63"
   },
   {
@@ -14026,7 +14124,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/basiceast/crafteast": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L28"
   },
   {
@@ -14038,7 +14137,8 @@
    "contains": {
     "/obj/item/rogueweapon/mace/goden/steel": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L7"
   },
   {
@@ -14050,7 +14150,8 @@
    "contains": {
     "/obj/item/clothing/under/roguetown/heavy_leather_pants/kazengun": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L35"
   },
   {
@@ -14062,7 +14163,8 @@
    "contains": {
     "/obj/item/clothing/gloves/roguetown/eastgloves2": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L91"
   },
   {
@@ -14078,7 +14180,8 @@
     "/obj/item/clothing/gloves/roguetown/eastgloves2": 1,
     "/obj/item/clothing/cloak/eastcloak1": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L126"
   },
   {
@@ -14090,7 +14193,8 @@
    "contains": {
     "/obj/item/clothing/mask/rogue/facemask/steel/kazengun/full": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L49"
   },
   {
@@ -14102,7 +14206,8 @@
    "contains": {
     "/obj/item/clothing/mask/rogue/facemask/steel/kazengun": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L56"
   },
   {
@@ -14114,7 +14219,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/mentorhat": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L42"
   },
   {
@@ -14126,7 +14232,8 @@
    "contains": {
     "/obj/item/rogueweapon/greatsword/nodachi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L21"
   },
   {
@@ -14138,7 +14245,8 @@
    "contains": {
     "/obj/item/mundane/puzzlebox/easy": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L140"
   },
   {
@@ -14150,7 +14258,8 @@
    "contains": {
     "/obj/item/mundane/puzzlebox/medium": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L147"
   },
   {
@@ -14162,7 +14271,8 @@
    "contains": {
     "/obj/item/mundane/puzzlebox/impossible": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L154"
   },
   {
@@ -14174,7 +14284,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/shirt/undershirt/eastshirt1": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L70"
   },
   {
@@ -14186,7 +14297,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/shirt/undershirt/eastshirt2": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L77"
   },
   {
@@ -14198,7 +14310,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/long/kriegmesser": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L14"
   },
   {
@@ -14210,7 +14323,8 @@
    "contains": {
     "/obj/item/clothing/under/roguetown/heavy_leather_pants/eastpants1": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_kazengun.dm#L105"
   },
   {
@@ -15256,7 +15370,8 @@
    "contains": {
     "/obj/item/roguestatue/glass": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm#L117"
   },
   {
@@ -15268,7 +15383,8 @@
    "contains": {
     "/obj/item/reagent_containers/glass/bottle/rogue": 4
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm#L105"
   },
   {
@@ -15280,7 +15396,8 @@
    "contains": {
     "/obj/item/clothing/ring/gold": 2
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm#L124"
   },
   {
@@ -15299,7 +15416,8 @@
     "/obj/item/clothing/shoes/roguetown/sandals": 1,
     "/obj/item/rogueweapon/woodstaff/implement/grand/naledi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm#L7"
   },
   {
@@ -15311,7 +15429,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/hierophant": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm#L62"
   },
   {
@@ -15323,7 +15442,8 @@
    "contains": {
     "/obj/item/clothing/mask/rogue/lordmask/naledi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm#L48"
   },
   {
@@ -15335,7 +15455,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/pontifex": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm#L76"
   },
   {
@@ -15347,7 +15468,8 @@
    "contains": {
     "/obj/item/clothing/under/roguetown/trou/leather/pontifex": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm#L69"
   },
   {
@@ -15359,7 +15481,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/roguehood/hierophant": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm#L55"
   },
   {
@@ -15378,7 +15501,8 @@
     "/obj/item/clothing/shoes/roguetown/sandals": 1,
     "/obj/item/clothing/gloves/roguetown/bandages/pontifex": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm#L24"
   },
   {
@@ -15390,7 +15514,8 @@
    "contains": {
     "/obj/item/clothing/neck/roguetown/psicross/naledi": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm#L41"
   },
   {
@@ -15402,7 +15527,8 @@
    "contains": {
     "/obj/item/clothing/ring/statgemerald": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm#L134"
   },
   {
@@ -15414,7 +15540,8 @@
    "contains": {
     "/obj/item/clothing/shoes/roguetown/sandals": 2
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm#L83"
   },
   {
@@ -15429,7 +15556,8 @@
     "/obj/item/book/rogue/naledi3": 1,
     "/obj/item/book/rogue/naledi4": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_naledi.dm#L93"
   },
   {
@@ -15441,7 +15569,8 @@
    "contains": {
     "/obj/item/clothing/shoes/roguetown/boots/otavan": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L70"
   },
   {
@@ -15453,7 +15582,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/cheese": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L121"
   },
   {
@@ -15470,7 +15600,8 @@
     "/obj/item/clothing/under/roguetown/heavy_leather_pants/otavan": 1,
     "/obj/item/clothing/shoes/roguetown/boots/otavan": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L91"
   },
   {
@@ -15482,7 +15613,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/falchion": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L21"
   },
   {
@@ -15494,7 +15626,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/plate/full": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L42"
   },
   {
@@ -15506,7 +15639,8 @@
    "contains": {
     "/obj/item/clothing/gloves/roguetown/otavan": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L63"
   },
   {
@@ -15518,7 +15652,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/plate/otavan": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L35"
   },
   {
@@ -15530,7 +15665,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/otavan": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L56"
   },
   {
@@ -15542,7 +15678,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/helmet/otavan": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L49"
   },
   {
@@ -15554,7 +15691,8 @@
    "contains": {
     "/obj/item/rogueweapon/spear/lance": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L14"
   },
   {
@@ -15566,7 +15704,8 @@
    "contains": {
     "/obj/item/rogueweapon/mace/warhammer/steel": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L28"
   },
   {
@@ -15578,7 +15717,8 @@
    "contains": {
     "/obj/item/rogueweapon/mace/steel/morningstar": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L7"
   },
   {
@@ -15590,7 +15730,8 @@
    "contains": {
     "/obj/item/clothing/ring/statamythortz": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L132"
   },
   {
@@ -15602,7 +15743,8 @@
    "contains": {
     "/obj/item/storage/backpack/rogue/satchel/otavan": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L84"
   },
   {
@@ -15619,7 +15761,8 @@
     "/obj/item/clothing/under/roguetown/heavy_leather_pants/otavan": 1,
     "/obj/item/clothing/shoes/roguetown/boots/otavan": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L106"
   },
   {
@@ -15631,7 +15774,8 @@
    "contains": {
     "/obj/item/clothing/under/roguetown/heavy_leather_pants/otavan": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_otava.dm#L77"
   },
   {
@@ -16136,7 +16280,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/grown/apple": 6
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L96"
   },
   {
@@ -16148,7 +16293,8 @@
    "contains": {
     "/obj/item/quiver/arrows": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L60"
   },
   {
@@ -16160,7 +16306,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/grown/berries/rogue": 5
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L123"
   },
   {
@@ -16172,7 +16319,8 @@
    "contains": {
     "/obj/item/quiver/bodkin": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L67"
   },
   {
@@ -16184,7 +16332,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/butter": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L136"
   },
   {
@@ -16196,7 +16345,8 @@
    "contains": {
     "/obj/item/rogueweapon/greatsword/elvish": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L169"
   },
   {
@@ -16208,7 +16358,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/long/elf": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L155"
   },
   {
@@ -16220,7 +16371,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/short/elf": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L148"
   },
   {
@@ -16232,7 +16384,8 @@
    "contains": {
     "/obj/item/rogueweapon/spear/naginata/elf": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L162"
   },
   {
@@ -16244,7 +16397,8 @@
    "contains": {
     "/obj/item/clothing/gloves/roguetown/elven_gloves": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L23"
   },
   {
@@ -16256,7 +16410,8 @@
    "contains": {
     "/obj/item/clothing/cloak/forrestercloak": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L30"
   },
   {
@@ -16268,7 +16423,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/honey": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L74"
   },
   {
@@ -16280,7 +16436,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/grown/fruit/pear": 5
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L110"
   },
   {
@@ -16292,7 +16449,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/raisinbread": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L85"
   },
   {
@@ -16304,7 +16462,8 @@
    "contains": {
     "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/recurve": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L46"
   },
   {
@@ -16316,7 +16475,8 @@
    "contains": {
     "/obj/item/clothing/cloak/raincloak/furcloak/woad": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L37"
   },
   {
@@ -16328,7 +16488,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/helmet/heavy/elven_helm": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L9"
   },
   {
@@ -16340,7 +16501,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/plate/elven_plate": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L16"
   },
   {
@@ -16352,7 +16514,8 @@
    "contains": {
     "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/longbow": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_rosawood.dm#L53"
   },
   {
@@ -17893,7 +18056,8 @@
    "contains": {
     "/obj/item/roguekey/shop": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/tools.dm#L187"
   },
   {
@@ -18001,7 +18165,8 @@
    "contains": {
     "/obj/item/reagent_containers/glass/bottle/rogue/antidote": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdark.dm#L56"
   },
   {
@@ -18013,7 +18178,8 @@
    "contains": {
     "/obj/item/quiver/arrows": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L196"
   },
   {
@@ -18025,7 +18191,8 @@
    "contains": {
     "/obj/item/quiver/bolts": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L203"
   },
   {
@@ -18037,7 +18204,8 @@
    "contains": {
     "/obj/item/rope/chain": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L211"
   },
   {
@@ -18053,7 +18221,8 @@
     "/obj/item/clothing/under/roguetown/heavy_leather_pants/shadowpants": 1,
     "/obj/item/clothing/gloves/roguetown/plate/shadowgauntlets": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdark.dm#L63"
   },
   {
@@ -18065,7 +18234,8 @@
    "contains": {
     "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow/slurbow/stalker": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L182"
   },
   {
@@ -18077,7 +18247,8 @@
    "contains": {
     "/obj/item/rogueweapon/huntingknife/idagger/silver/elvish/drow": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdark.dm#L14"
   },
   {
@@ -18089,7 +18260,8 @@
    "contains": {
     "/obj/item/clothing/gloves/roguetown/plate/shadowgauntlets": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L112"
   },
   {
@@ -18101,7 +18273,8 @@
    "contains": {
     "/obj/item/rogueweapon/huntingknife/idagger/steel/dirk": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdark.dm#L28"
   },
   {
@@ -18113,7 +18286,8 @@
    "contains": {
     "/obj/item/clothing/under/roguetown/heavy_leather_pants/shadowpants": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L161"
   },
   {
@@ -18125,7 +18299,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/shirt/shadowshirt": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L154"
   },
   {
@@ -18137,7 +18312,8 @@
    "contains": {
     "/obj/item/reagent_containers/glass/bottle/rogue/berrypoison": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdark.dm#L49"
   },
   {
@@ -18149,7 +18325,8 @@
    "contains": {
     "/obj/item/rogueweapon/huntingknife/idagger/steel/corroded": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdark.dm#L35"
   },
   {
@@ -18161,7 +18338,8 @@
    "contains": {
     "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/recurve": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L189"
   },
   {
@@ -18173,7 +18351,8 @@
    "contains": {
     "/obj/item/reagent_containers/powder/moondust": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L236"
   },
   {
@@ -18185,7 +18364,8 @@
    "contains": {
     "/obj/item/reagent_containers/glass/bottle/rogue/stampoison": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdark.dm#L42"
   },
   {
@@ -18197,7 +18377,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/sabre/stalker": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdark.dm#L7"
   },
   {
@@ -18209,7 +18390,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/plate/fluted/shadowplate": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L105"
   },
   {
@@ -18221,7 +18403,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/helmet/heavy/knight/shadowplate": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L119"
   },
   {
@@ -18233,7 +18416,8 @@
    "contains": {
     "/obj/item/restraints/legcuffs": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L218"
   },
   {
@@ -18245,7 +18429,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/leather/heavy/coat/shadowvest": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L133"
   },
   {
@@ -18257,7 +18442,8 @@
    "contains": {
     "/obj/item/clothing/gloves/roguetown/fingerless/shadowgloves": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L140"
   },
   {
@@ -18269,7 +18455,8 @@
    "contains": {
     "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow/slurbow/stalker/lesser": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdark.dm#L21"
   },
   {
@@ -18281,7 +18468,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/helmet/bascinet/pigface/shadowplate": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L126"
   },
   {
@@ -18293,7 +18481,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/long/rhomphaia/stalker": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L70"
   },
   {
@@ -18305,7 +18494,8 @@
    "contains": {
     "/obj/item/rogueweapon/halberd/bardiche/stalker": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L77"
   },
   {
@@ -18317,7 +18507,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/falx/stalker": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L28"
   },
   {
@@ -18329,7 +18520,8 @@
    "contains": {
     "/obj/item/rogueweapon/flail/peasantwarflail/stalker/alt": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L91"
   },
   {
@@ -18341,7 +18533,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/long/elf/stalker": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L35"
   },
   {
@@ -18353,7 +18546,8 @@
    "contains": {
     "/obj/item/reagent_containers/food/snacks/rogue/honey/spider": 3
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L225"
   },
   {
@@ -18365,7 +18559,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/sabre/hook/stalker": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L63"
   },
   {
@@ -18377,7 +18572,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/long/stalker": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L42"
   },
   {
@@ -18389,7 +18585,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/long/kriegmesser/stalker": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L49"
   },
   {
@@ -18401,7 +18598,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/long/shotel/stalker": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L56"
   },
   {
@@ -18413,7 +18611,8 @@
    "contains": {
     "/obj/item/rogueweapon/flail/peasantwarflail/stalker": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L84"
   },
   {
@@ -18425,7 +18624,8 @@
    "contains": {
     "/obj/item/rogueweapon/shield/tower/spidershield": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L98"
   },
   {
@@ -18437,7 +18637,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/shirt/undershirt/webs": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L175"
   },
   {
@@ -18449,7 +18650,8 @@
    "contains": {
     "/obj/item/clothing/under/roguetown/webs": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L168"
   },
   {
@@ -18461,7 +18663,8 @@
    "contains": {
     "/obj/item/rogueweapon/whip/urumi/spider": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L21"
   },
   {
@@ -18473,7 +18676,8 @@
    "contains": {
     "/obj/item/rogueweapon/whip/spiderwhip": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L14"
   },
   {
@@ -18485,7 +18689,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/sabre/stalker": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L7"
   },
   {
@@ -18497,7 +18702,8 @@
    "contains": {
     "/obj/item/clothing/mask/rogue/facemask/shadowfacemask": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_underdarkarmoury.dm#L147"
   },
   {
@@ -18513,7 +18719,8 @@
     "/obj/item/clothing/under/roguetown/splintlegs": 1,
     "/obj/item/clothing/suit/roguetown/armor/brigandine/light": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_vakra.dm#L49"
   },
   {
@@ -18525,7 +18732,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/helmet/heavy/volfplate": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_vakra.dm#L14"
   },
   {
@@ -18537,7 +18745,8 @@
    "contains": {
     "/obj/item/rogueweapon/shield/heater": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_vakra.dm#L28"
   },
   {
@@ -18549,7 +18758,8 @@
    "contains": {
     "/obj/item/quiver/heavybolts": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_vakra.dm#L42"
   },
   {
@@ -18561,7 +18771,8 @@
    "contains": {
     "/obj/item/gun/ballistic/revolver/grenadelauncher/crossbow/heavy": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_vakra.dm#L35"
   },
   {
@@ -18573,7 +18784,8 @@
    "contains": {
     "/obj/item/clothing/neck/roguetown/gorget/forlorncollar": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_vakra.dm#L7"
   },
   {
@@ -18585,7 +18797,8 @@
    "contains": {
     "/obj/item/rogueweapon/mace/warhammer/steel/silver": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_vakra.dm#L21"
   },
   {
@@ -18945,7 +19158,8 @@
    "contains": {
     "/obj/item/bomb": 5
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/zadpack.dm#L21"
   },
   {
@@ -18957,7 +19171,8 @@
    "contains": {
     "/obj/item/zadpack": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/zadpack.dm#L8"
   },
   {
@@ -18969,7 +19184,8 @@
    "contains": {
     "/obj/item/zadcage": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/zadpack.dm#L33"
   },
   {
@@ -18993,7 +19209,8 @@
    "contains": {
     "/obj/item/clothing/wrists/roguetown/bracers/copper": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L170"
   },
   {
@@ -19005,7 +19222,8 @@
    "contains": {
     "/obj/item/clothing/mask/rogue/facemask/copper": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L163"
   },
   {
@@ -19017,7 +19235,8 @@
    "contains": {
     "/obj/item/clothing/neck/roguetown/gorget/copper": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L156"
   },
   {
@@ -19038,7 +19257,8 @@
     "/obj/item/clothing/shoes/roguetown/shalal": 1,
     "/obj/item/storage/belt/rogue/leather/shalal": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L27"
   },
   {
@@ -19050,7 +19270,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/gambeson/zyb": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L60"
   },
   {
@@ -19062,7 +19283,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/short/gladius": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L191"
   },
   {
@@ -19074,7 +19296,8 @@
    "contains": {
     "/obj/item/rogueweapon/mace/goden/steel": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L100"
   },
   {
@@ -19086,7 +19309,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/roguehood/shalal/hijab": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L135"
   },
   {
@@ -19108,7 +19332,8 @@
     "/obj/item/storage/belt/rogue/leather/shalal": 1,
     "/obj/item/clothing/cloak/citywatch/janissary": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L7"
   },
   {
@@ -19120,7 +19345,8 @@
    "contains": {
     "/obj/item/quiver/javelin/iron": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L128"
   },
   {
@@ -19132,7 +19358,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/short/messer/bronze": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L198"
   },
   {
@@ -19144,7 +19371,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/leather/heavy/coat/zyb": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L46"
   },
   {
@@ -19156,7 +19384,8 @@
    "contains": {
     "/obj/item/rogueweapon/huntingknife/idagger/navaja": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L93"
   },
   {
@@ -19168,7 +19397,8 @@
    "contains": {
     "/obj/item/clothing/suit/roguetown/armor/leather/heavy/coat/zyb": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L53"
   },
   {
@@ -19180,7 +19410,8 @@
    "contains": {
     "/obj/item/gun/ballistic/revolver/grenadelauncher/bow/recurve": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L121"
   },
   {
@@ -19192,7 +19423,8 @@
    "contains": {
     "/obj/item/storage/belt/rogue/leather/shalal": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L184"
   },
   {
@@ -19204,7 +19436,8 @@
    "contains": {
     "/obj/item/clothing/head/roguetown/roguehood/shalal": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L142"
   },
   {
@@ -19216,7 +19449,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/long/marlin": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L86"
   },
   {
@@ -19228,7 +19462,8 @@
    "contains": {
     "/obj/item/clothing/neck/roguetown/shalal": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L149"
   },
   {
@@ -19240,7 +19475,8 @@
    "contains": {
     "/obj/item/clothing/shoes/roguetown/shalal": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L177"
   },
   {
@@ -19252,7 +19488,8 @@
    "contains": {
     "/obj/item/rogueweapon/sword/sabre/shamshir": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L79"
   },
   {
@@ -19264,7 +19501,8 @@
    "contains": {
     "/obj/item/rogueweapon/halberd/bardiche": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L107"
   },
   {
@@ -19276,7 +19514,8 @@
    "contains": {
     "/obj/item/rogueweapon/shield/tower": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L72"
   },
   {
@@ -19288,7 +19527,8 @@
    "contains": {
     "/obj/item/rogueweapon/whip": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L114"
   },
   {
@@ -19300,7 +19540,8 @@
    "contains": {
     "/obj/item/clothing/under/roguetown/trou/leather/pontifex/zyb": 1
    },
-   "hidden": true,
+   "hidden": false,
+   "private": true,
    "source": "code/modules/cargo/packsrogue/merchant/foreign/cultural_zybantium.dm#L67"
   },
   {

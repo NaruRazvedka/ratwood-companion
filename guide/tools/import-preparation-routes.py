@@ -87,7 +87,8 @@ def parse_definitions(text,source):
 
 def list_values(value):
     if not value or value=='null':return []
-    if re.fullmatch(PATH,value.strip()):return [{'type':value.strip(),'amount':1}]
+    value=re.sub(r'^list\s+\(','list(',value.strip())
+    if re.fullmatch(PATH+'/?',value):return [{'type':value.rstrip('/'),'amount':1}]
     if not value.startswith('list('):return []
     result=[]
     for fragment in value[5:-1].split(','):
@@ -149,10 +150,11 @@ def main():
              '/datum/skill/craft/blacksmithing':'Blacksmithing','/datum/skill/craft/armorsmithing':'Armorsmithing',
              '/datum/skill/craft/crafting':'Crafting','/datum/skill/craft/sewing':'Sewing','/datum/skill/craft/carpentry':'Carpentry',
              '/datum/skill/craft/alchemy':'Alchemy','/datum/skill/craft/ceramics':'Ceramics',
-             '/obj/item/clothing/head/peaceflower':'Peaceflower'}
+             '/obj/item/clothing/head/peaceflower':'Peaceflower','/obj/item/paper/scroll':'Papyrus scroll','/obj/item/paper':'Parchment',
+             '/obj/item/phylactery':'Phylactery','/obj/item/skull':'Skull','/obj/item/reagent_containers/food/snacks/smallrat':'Rat'}
     def label(path):
         value=objects.get(path,{}).get('name')
-        if value:return value
+        if value and value!='item':return value
         if path and path.startswith('/obj/item/rotation_contraption/'):
             fields=resolved.get(path,{})
             override=HELP['literal_text'](fields.get('item_name',''))
@@ -161,7 +163,8 @@ def main():
             placed_name=objects.get(placed,{}).get('name')
             if placed_name:return placed_name+' item'
         raw=resolved.get(path,{}).get('name')
-        return (HELP['literal_text'](raw) if raw else None) or aliases.get(path)
+        name=HELP['literal_text'](raw) if raw else None
+        return (name if name!='item' else None) or aliases.get(path)
     def ingredient(item):return {**item,'name':label(item['type'])}
     routes=[]
     coverage=[]
@@ -169,7 +172,7 @@ def main():
         source=URL+definition['source']+f'#L{definition["line"]}'
         identity='\0'.join([method,definition['type'],input_type or '',output,str(definition['line']),extra.get('variant','')])
         requirements=list(requirements)
-        if extra.get('skill'):requirements.append('Skill: '+extra['skill'])
+        if extra.get('skill') not in (None,'','null'):requirements.append('Skill: '+extra['skill'])
         if extra.get('difficulty') is not None:requirements.append('Recipe difficulty: '+str(extra['difficulty']).replace('SKILL_LEVEL_','').lower())
         unnamed=[i['type'] for i in [*ingredients,*tools] if not label(i['type'])]
         if not label(output):unnamed.append(output)
@@ -179,12 +182,12 @@ def main():
              'inputType':input_type,'inputName':label(input_type) if input_type else None,'outputType':output,'outputName':label(output),
              'ingredients':[ingredient(i) for i in ingredients],'requirements':requirements,'toolTypes':[ingredient(t) for t in tools],
              'steps':list(steps) if evidence=='source' else [],'source':source,'sources':[{'title':'Ratwood 2.0 source','url':source}],
-             'evidence':evidence,'outputQuantity':quantity,'gaps':gaps,'priority':{'Reviewed preparation':0,'Direct food preparation':1,'Crafting menu':2,'Smithing':2,'Brewing':2,'Alchemical grinding':2,'Cutting':3,'Milling':3}.get(method,4) if evidence=='source' else 99,**extra}
+             'evidence':evidence,'outputQuantity':quantity,'gaps':gaps,'priority':{'Reviewed preparation':0,'Direct food preparation':1,'Crafting menu':2,'Smithing':2,'Brewing':2,'Alchemical grinding':2,'Artificer table':2,"Potter's wheel":2,'Rune ritual':2,'Cutting':3,'Milling':3}.get(method,4) if evidence=='source' else 99,**extra}
         routes.append(row)
         return row['id']
     # Concrete recipe datums: inherited tools/materials are as important as direct fields.
     for type_path,definition in sorted(definitions.items()):
-        family=next((p for p in ['/datum/crafting_recipe','/datum/anvil_recipe','/datum/alch_grind_recipe','/datum/alch_cauldron_recipe','/datum/brewing_recipe'] if type_path.startswith(p+'/')),None)
+        family=next((p for p in ['/datum/crafting_recipe','/datum/anvil_recipe','/datum/alch_grind_recipe','/datum/alch_cauldron_recipe','/datum/brewing_recipe','/datum/artificer_recipe','/datum/pottery_wheel_recipe','/datum/runeritual/enchanting'] if type_path.startswith(p+'/')),None)
         if not family:continue
         data=resolved[type_path]
         if definition['own'].get('abstract_type','').rstrip('/')==type_path:continue
@@ -196,6 +199,8 @@ def main():
         secret=['Recipe books do not list this one. It still shows in the menu once you have the right materials in place.'] if data.get('hides_from_books')=='TRUE' else []
         if family=='/datum/crafting_recipe':
             outputs=list_values(data.get('result'))
+            if len({o['type'] for o in outputs})<len(outputs): # "two of these" written as the same item twice
+                outputs=[{'type':t,'amount':n} for t,n in Counter(o['type'] for o in outputs).items()]
             inputs=list_values(data.get('reqs'))
             tools=list_values(data.get('tools'))
             requirements=[label(t['type']) or 'Unresolved tool name (see linked source)' for t in tools]
@@ -235,9 +240,48 @@ def main():
                 extra['seconds']=float(duration[1])*{'SECONDS':1,'MINUTES':60,'HOURS':3600}[duration[2]]
                 extra['timeLabel']=duration[1]+' '+duration[2].lower()+' base brewing time; heating can change the speed'
             inputs=[{**i,'unit':'source reagent units'} for i in list_values(data.get('needed_reagents'))]+[{**i,'unit':'crop contribution target (potency-dependent)'} for i in list_values(data.get('needed_crops'))]+list_values(data.get('needed_items'))
-            if output and re.fullmatch(PATH,output) and inputs:
-                row['routeIds'].append(add('Brewing',definition,None,output,inputs,['Brewing barrel'],
-                    [f'Select "{name}" on an empty brewing barrel.','Add the listed ingredients and liquids in the quantities shown.','Start the selected batch and let it complete before drawing the drink.'],quantity=None,outputAliases=[name,HELP['literal_text'](data.get('bottle_name','')) or ''],outputLabel=str(data.get('brewed_amount','Unknown'))+' bottles',brewTimeExpression=data.get('brew_time'),preRequisite=data.get('pre_reqs'),**extra))
+            before=data.get('pre_reqs')
+            before=before if before and re.fullmatch(PATH,before) else None
+            if output and re.fullmatch(PATH,output) and (inputs or before):
+                heated=bool(data.get('heat_required'))
+                keg='copper distiller' if heated else 'brewing barrel'
+                if before:inputs=[{'type':before,'amount':1,'unit':'finished batch of'},*inputs]
+                steps=[f'Brew {label(before) or before} in a {keg} first and leave the finished batch inside.'] if before else []
+                steps.append(f'Right-click the {keg}{"" if before else " while it is empty"} and select "{name}".')
+                if len(inputs)>bool(before):steps.append('Add the listed ingredients and liquids in the quantities shown.')
+                steps.append('Start the batch'+(' and keep a fire under the distiller; brewing only moves on while it is hot.' if heated else ' and let it finish before drawing the drink.'))
+                row['routeIds'].append(add('Brewing',definition,None,output,inputs,['Copper distiller' if heated else 'Brewing barrel','Apprentice Cooking skill'],
+                    steps,quantity=None,outputAliases=[name,HELP['literal_text'](data.get('bottle_name','')) or ''],outputLabel=str(data.get('brewed_amount','Unknown'))+' bottles',brewTimeExpression=data.get('brew_time'),preRequisite=data.get('pre_reqs'),**extra))
+        elif family=='/datum/artificer_recipe':
+            outputs=list_values(data.get('created_item'))
+            base=data.get('required_item')
+            added=list_values(data.get('additional_items'))
+            extra['difficulty']=data.get('skill_level') or '0'
+            if outputs and base and re.fullmatch(PATH,base):
+                counts=Counter(i['type'] for i in added)
+                steps=[f'Put {label(base) or "the listed material"} on an artificer table.',f'Hit it with a hammer, pick the "{data.get("i_type","").strip(chr(34))}" list, then "{name}".']
+                steps.append('Keep hammering. Each time you are told to add a part, use it on the table, then hammer again: '+', '.join(f'{n} {label(t) or t}' for t,n in counts.items())+'.' if counts else 'Keep hammering until it is finished.')
+                for output,quantity in Counter(i['type'] for i in outputs).items():
+                    row['routeIds'].append(add('Artificer table',definition,None,output,[{'type':t,'amount':n} for t,n in (Counter({base:1})+counts).items()],['Artificer table','Hammer'],steps,quantity=quantity,
+                        gaps=['Below the listed skill, each hit has a chance to ruin the work.'] if extra['difficulty']!='0' else [],**extra))
+        elif family=='/datum/pottery_wheel_recipe':
+            output=data.get('result_type')
+            clay=data.get('required_clay_type')
+            if output and clay and output!=clay:
+                extra={**extra,'skill':'Pottery','difficulty':data.get('craftdiff') or '0'}
+                wetting=2 if clay.endswith('/refined') else 1
+                row['routeIds'].append(add("Potter's wheel",definition,None,output,[{'type':clay,'amount':1}],["Potter's wheel",'Water container'],
+                    [f'Put {label(clay)} on a potter’s wheel.',f'Right-click the wheel with an empty hand and choose "{name}".',
+                     f'Use a water container on the wheel after {"each of the first two spins" if wetting==2 else "the first spin"}, then right-click again. It takes {data.get("spins_required")} spins.','Fire the shaped piece in a kiln to finish it.'],
+                    quantity=int(data.get('result_count') or 1),gaps=['Up to Expert Pottery, each spin can collapse the clay: 50% with no skill, down to 5% at Expert.'],**extra))
+        elif family=='/datum/runeritual/enchanting':
+            tier=int(data.get('tier') or 0)
+            inputs=list_values(data.get('required_atoms'))
+            for output in list_values(data.get('result_atoms')):
+                greater=tier>2
+                row['routeIds'].append(add('Rune ritual',definition,None,output['type'],inputs,['Any Arcyne skill','Arcyne silver dagger' if greater else 'Stick of chalk'],
+                    [('Draw a Greater Imbuement Array: use the arcyne silver dagger in hand to cut your palm, then use it again and pick the rune.' if greater else 'Use the chalk in hand and pick the Imbuement Array to draw it. Leave clear ground around you.'),
+                     'Put the listed materials on or next to the rune.',f'Click the rune with an empty hand and choose "{name}".'],quantity=output['amount'],**extra))
         if not row['routeIds']:
             row['state']='needs-review'
             row['reason']='No complete literal input/output route was resolved; may be an abstract parent, inherited/dynamic recipe or unsupported recipe expression.'

@@ -48,11 +48,11 @@ test('non-food recipes preserve smithing and sewing requirements',()=>{
 });
 
 test('wine values distinguish untapped keg, sealed bottle, and variable appraisal',()=>{
-  const wine=data.topics.find(t=>t.title==='Wine-Raspberry').itemProperties;
+  const wine=data.topics.find(t=>t.title==='Raspberry Wine').itemProperties;
   assert.equal(wine.brewing.recipeQuote,50);assert.equal(wine.brewing.barrelValue,65);assert.equal(wine.brewing.bottleValue,8);
   assert.match(wine.value.conditions,/tapping.*zero/i);assert.match(wine.value.conditions,/not guaranteed/);
   assert.match(data.topics.find(t=>t.title==='Dough').itemProperties.value.label,/No fixed price/);
-  for(const title of ['Aqua Vitae','Aqua Vitae-Pear','Rice Spirits'])assert.ok(data.topics.find(t=>t.title===title).itemProperties?.brewing,title);
+  for(const title of ['Aqua Vitae','Apple Brandy','Rice Spirit'])assert.ok(data.topics.find(t=>t.title===title).itemProperties?.brewing,title);
 });
 
 test('shared display names cannot replace poisoned berries or raw/cooked ingredients',()=>{
@@ -81,8 +81,8 @@ test('actual article renderers show metadata, units and gaps while escaping sour
   const context={GUIDE_DATA:data,GuideCore:core,window:{localStorage:{getItem:()=>null}},location:{href:'https://example.invalid/guide/'},URL};
   vm.runInNewContext(prefix+'globalThis.renderers={propertiesHTML,recipePanelHTML,image};})();',context);
   const html=context.renderers.propertiesHTML({section:'items',category:'Dishes',itemProperties:{shelfLife:{label:'<script>bad()</script>',conditions:'<b>unsafe</b>'},quality:{label:'Fine'},value:{label:'Variable'},sources:['javascript:alert(1)']}});
-  assert.match(html,/&lt;script&gt;/);assert.doesNotMatch(html,/<script>|href="javascript:/);
-  assert.match(context.renderers.propertiesHTML(data.topics.find(t=>t.title==='Wine-Raspberry')),/Finished untapped keg/);
+  assert.match(html,/&lt;b&gt;unsafe/);assert.doesNotMatch(html,/<script>|href="javascript:/);
+  assert.match(context.renderers.propertiesHTML(data.topics.find(t=>t.title==='Raspberry Wine')),/Finished untapped keg/);
   const rendered=context.renderers.recipePanelHTML({id:'test',title:'Test',steps:[],preparationRoutes:[{method:'Brewing',ingredients:[{amount:10,unit:'source units',name:'Water'}],requirements:[],steps:['Wait.'],source:'https://example.invalid/'}]});
   assert.match(rendered,/10 source units Water/);assert.doesNotMatch(rendered,/10 ×/);
   assert.match(context.renderers.image({title:'Unknown',category:'Materials'}),/material\.svg/);

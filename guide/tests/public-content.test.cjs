@@ -114,7 +114,7 @@ test('alchemy combinations include fixed yields, Apprentice health, and no tied 
 });
 
 test('acquisition and ordinary barrel wine are actionable and remain distinct from cauldron brewing',()=>{
-  const sinew=data.topics.find(t=>t.title==='Sinew'),wine=data.topics.find(t=>t.title==='Wine-Raspberry');
+  const sinew=data.topics.find(t=>t.title==='Sinew'),wine=data.topics.find(t=>t.title==='Raspberry Wine');
   assert.ok(sinew.recipeRoutes.some(r=>r.method==='Butchery'&&r.animalName==='cow'&&r.quality==='normal'&&r.outputQuantity===3));
   assert.ok(sinew.recipeRoutes.every(r=>r.name&&r.steps.length));
   assert.ok(wine.preparationRoutes.some(r=>r.method==='Brewing'&&r.ingredients.some(i=>i.type==='/datum/reagent/water'&&i.amount===198)));
