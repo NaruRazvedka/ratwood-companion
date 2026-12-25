@@ -1,15 +1,15 @@
 {
-  "from": "bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8",
-  "to": "d0e933631f5a74f0ea31a0581e73148b2acf1d08",
+  "from": "d0e933631f5a74f0ea31a0581e73148b2acf1d08",
+  "to": "0f5556eaf9bcc8e2b9aa90ed9c59cb25479a625c",
   "changes": [
     {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3715.yml",
+      "state": "M",
+      "path": "code/game/objects/items.dm",
       "inSnapshot": true
     },
     {
-      "state": "M",
-      "path": "html/changelogs/archive/2026-12.yml",
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3736.yml",
       "inSnapshot": true
     }
   ],

@@ -1,6 +1,6 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "d0e933631f5a74f0ea31a0581e73148b2acf1d08",
+  "revision": "0f5556eaf9bcc8e2b9aa90ed9c59cb25479a625c",
   "reviewed": "2026-12-25",
   "files": [
     {
@@ -1489,7 +1489,7 @@
     },
     {
       "path": "code/game/objects/items.dm",
-      "sha256": "e592b3b55f3cb7641c867382707d6d0770c751665617bb16fa28cb4ba019d65b"
+      "sha256": "68fc2b509dc11d64b383b6dee0176f5232850c8a894d6dc8730375f1ad9a28b5"
     },
     {
       "path": "code/game/objects/items/bakers_dozen.dm",
@@ -7192,6 +7192,10 @@
       "sha256": "95c7940e5916d853c3f3f3f65775e6980db328e39244d29c5d7e0482f436e400"
     },
     {
+      "path": "html/changelogs/AutoChangeLog-pr-3736.yml",
+      "sha256": "44137b1072fa87215b935ae266c73ed987c6e02ec9c89b2c2591ec60a99fec39"
+    },
+    {
       "path": "html/changelogs/archive/2015-04.yml",
       "sha256": "da81df9c4e58b0ebebcab9ed0f81e0a19708efdb644d9ea87eb6a1a4d4118ede"
     },
@@ -9063,13 +9067,13 @@
     }
   ],
   "changes": {
-    "previousRevision": "bf6563ceaff014b20ba3b1f5f353fcc4a8f175d8",
-    "added": [],
-    "removed": [
-      "html/changelogs/AutoChangeLog-pr-3715.yml"
+    "previousRevision": "d0e933631f5a74f0ea31a0581e73148b2acf1d08",
+    "added": [
+      "html/changelogs/AutoChangeLog-pr-3736.yml"
     ],
+    "removed": [],
     "changed": [
-      "html/changelogs/archive/2026-12.yml"
+      "code/game/objects/items.dm"
     ]
   }
 }

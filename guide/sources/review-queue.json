@@ -1,3 +1,16 @@
 {
- "modules": {}
+ "modules": {
+  "guide/tools/handler-content.cjs": {
+   "reviewedAt": "d0e933631f5a74f0ea31a0581e73148b2acf1d08",
+   "files": [
+    "code/game/objects/items.dm"
+   ]
+  },
+  "guide/tools/scenario-data.cjs": {
+   "reviewedAt": "d0e933631f5a74f0ea31a0581e73148b2acf1d08",
+   "files": [
+    "code/game/objects/items.dm"
+   ]
+  }
+ }
 }
