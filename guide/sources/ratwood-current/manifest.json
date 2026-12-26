@@ -1,6 +1,6 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "ffa450e712c58b5bc12d7f58d9aa2fa0bdf7042e",
+  "revision": "9b2b886791bafc42f511dbfce2b514b1c264a2e2",
   "reviewed": "2026-12-26",
   "files": [
     {
@@ -2917,7 +2917,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/cloaks.dm",
-      "sha256": "3a5a8b5855d4d7b5347551f94c3be2ed9a68cfd08575a28e7445548cff1a5a80"
+      "sha256": "58507ad854f5efb70537326a19daab1ec20490692e37ca423d6a5e8338abbed5"
     },
     {
       "path": "code/modules/clothing/rogueclothes/dummy_items.dm",
@@ -2973,7 +2973,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/hats.dm",
-      "sha256": "5e08eb4caa3dd2242e1a398cf8afd923e4f14a1ff408c9e94e99d9d0d25a0ea1"
+      "sha256": "d301cb7641cdaa92bd4b92fffdde9ed335bf34d2d089188ddd6fc16ecba1fb4d"
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/helmet/blacksteel.dm",
@@ -2989,7 +2989,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/helmet/medium_helmet.dm",
-      "sha256": "7d3dcaa397ed4900ff318e2c1ab8264aa9af6e56dbbdd975be1a728c7c086e7f"
+      "sha256": "6d0b2f3a345efd585b06857165580b39b4a9d62ab9078969d3a62663b4f3e09f"
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/helmet/special.dm",
@@ -3389,7 +3389,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/noble.dm",
-      "sha256": "8c578a96ffdd4292e7a274166530ec8a6810b17fbf94218b254419241512305f"
+      "sha256": "c4cbd936424328d2469c88f6fc285e9ccc1d9a122d3a7487409c9edf155cdd13"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/ranger.dm",
@@ -3821,7 +3821,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm",
-      "sha256": "91b4a334bc003fa5bb6c3c57e7faf101f14feccace61dde03d047936e4768d52"
+      "sha256": "c6efb031a9e267d4356ff9403c2d36292b544d193cf6be931bf4d798067dadac"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/courtier/councillor_offices.dm",
@@ -4053,7 +4053,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/prince.dm",
-      "sha256": "a27cb1137166f8aed491fed22cb65f98dbd79afad4cb04f0206f061e566a0310"
+      "sha256": "7c73454d567a1f06a903d31c81ae4a2b58003c58b9fc60115144174eba5d442d"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/steward.dm",
@@ -4805,7 +4805,7 @@
     },
     {
       "path": "code/modules/roguetown/roguecrafting/weaving.dm",
-      "sha256": "d2bb15060d3b5ec733ba30413c4812cdb7b06326a630e4c7c32011fa6f84417b"
+      "sha256": "aff31ec62c56103fffb9c4ad23c0f222509ba50af1cca13ad1662167a88fd60c"
     },
     {
       "path": "code/modules/roguetown/roguejobs/alchemist/container.dm",
@@ -7192,12 +7192,12 @@
       "sha256": "95c7940e5916d853c3f3f3f65775e6980db328e39244d29c5d7e0482f436e400"
     },
     {
-      "path": "html/changelogs/AutoChangeLog-pr-3736.yml",
-      "sha256": "44137b1072fa87215b935ae266c73ed987c6e02ec9c89b2c2591ec60a99fec39"
+      "path": "html/changelogs/AutoChangeLog-pr-3740.yml",
+      "sha256": "437a9e985bf5ef34827d47b9e7de300ce5bcddf18b7a6de8f3b987a859b49df0"
     },
     {
-      "path": "html/changelogs/AutoChangeLog-pr-3737.yml",
-      "sha256": "e4debd001ab992febf903a5e77e7678f075338b6550611688538a5a01c710d76"
+      "path": "html/changelogs/AutoChangeLog-pr-3741.yml",
+      "sha256": "91175b26470ae1626a53a25b09790d75e43e81e86a2cd207704aaf71e51a030e"
     },
     {
       "path": "html/changelogs/archive/2015-04.yml",
@@ -7461,7 +7461,7 @@
     },
     {
       "path": "html/changelogs/archive/2026-12.yml",
-      "sha256": "52d0c51bf83fc8ca41835763a3c0b76426f503be39e24598b8a530b2ffcb7641"
+      "sha256": "793f160a45be20f83f3a810e35a5f9fa5580cd035f3c693b487fdceb934aacbb"
     },
     {
       "path": "html/changelogs/example.yml",
@@ -8089,7 +8089,7 @@
     },
     {
       "path": "modular_azurepeak/code/datums/loadout.dm",
-      "sha256": "2a5effae04eb255f8e649eb0225b25b8234fd9d29085e7efb12e072bac548b23"
+      "sha256": "61ffe804b90449815272a06c03ecf5c87a7641dc61494f65f8ea27f974056655"
     },
     {
       "path": "modular_azurepeak/code/datums/mind.dm",
@@ -9071,14 +9071,24 @@
     }
   ],
   "changes": {
-    "previousRevision": "0f5556eaf9bcc8e2b9aa90ed9c59cb25479a625c",
+    "previousRevision": "ffa450e712c58b5bc12d7f58d9aa2fa0bdf7042e",
     "added": [
+      "html/changelogs/AutoChangeLog-pr-3740.yml",
+      "html/changelogs/AutoChangeLog-pr-3741.yml"
+    ],
+    "removed": [
+      "html/changelogs/AutoChangeLog-pr-3736.yml",
       "html/changelogs/AutoChangeLog-pr-3737.yml"
     ],
-    "removed": [],
     "changed": [
+      "code/modules/clothing/rogueclothes/cloaks.dm",
       "code/modules/clothing/rogueclothes/headwear/hats.dm",
-      "code/modules/roguetown/roguecrafting/sewing.dm",
+      "code/modules/clothing/rogueclothes/headwear/helmet/medium_helmet.dm",
+      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/noble.dm",
+      "code/modules/jobs/job_types/roguetown/courtier/councillor.dm",
+      "code/modules/jobs/job_types/roguetown/nobility/prince.dm",
+      "code/modules/roguetown/roguecrafting/weaving.dm",
+      "html/changelogs/archive/2026-12.yml",
       "modular_azurepeak/code/datums/loadout.dm"
     ]
   }

@@ -23170,6 +23170,34 @@
     "mechanics": 1
   },
   {
+    "id": "prep-270060f16f00",
+    "title": "Obsidian Hat",
+    "type": "/obj/item/clothing/head/roguetown/rosa",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-3c57b6f7e990",
+    "title": "Sable Hat",
+    "type": "/obj/item/clothing/head/roguetown/rosa/five",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-f76d5dda3151",
+    "title": "Maroon Hat",
+    "type": "/obj/item/clothing/head/roguetown/rosa/six",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "prep-923ce00d5bf7",
+    "title": "Velvet Hat",
+    "type": "/obj/item/clothing/head/roguetown/rosa/three",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "prep-ff6372f6cdbc",
     "title": "Windy Scarf",
     "type": "/obj/item/clothing/head/roguetown/scarf/windy",
@@ -31451,6 +31479,13 @@
     "mechanics": 1
   },
   {
+    "id": "item-6f16267ec94a85",
+    "title": "Huntmaster's Cloak",
+    "type": "/obj/item/clothing/cloak/wardencloak/huntmaster",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "item-46a2a7988c8b37",
     "title": "Black Gloves",
     "type": "/obj/item/clothing/gloves/roguetown/eastgloves1",
@@ -34499,6 +34534,13 @@
     "id": "item-9ef73ea765b01c",
     "title": "Ancient Hood",
     "type": "/obj/item/clothing/head/roguetown/roguehood/shalal/hijab/lich",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
+    "id": "item-6e82f6178ad365",
+    "title": "Huntmaster's Hood",
+    "type": "/obj/item/clothing/head/roguetown/roguehood/warden/huntmaster",
     "status": "description",
     "mechanics": 1
   },

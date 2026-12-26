@@ -8270,7 +8270,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/headwear/hats.dm#L265"
+    "source": "code/modules/clothing/rogueclothes/headwear/hats.dm#L292"
    }
   },
   "/obj/item/clothing/head/roguetown/helmet/heavy/graggar": {
@@ -8373,7 +8373,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/headwear/hats.dm#L426"
+    "source": "code/modules/clothing/rogueclothes/headwear/hats.dm#L453"
    }
   },
   "/obj/item/clothing/mask/rogue/facemask/prisoner": {
@@ -10337,7 +10337,7 @@
     "WIL": 1
    },
    "duration": "-1",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L451"
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L452"
   },
   "/datum/status_effect/buff/churnernegative": {
    "stats": {},
@@ -11594,7 +11594,7 @@
     "WIL": 1
    },
    "duration": "-1",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L485"
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L486"
   },
   "/datum/status_effect/buff/wardenbuff": {
    "stats": {

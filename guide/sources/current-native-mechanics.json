@@ -1,5 +1,5 @@
 {
-  "revision": "ffa450e712c58b5bc12d7f58d9aa2fa0bdf7042e",
+  "revision": "9b2b886791bafc42f511dbfce2b514b1c264a2e2",
   "evidenceKind": "native-isolated-handler",
   "byondVersion": "516.1688",
   "passed": 75,
@@ -531,7 +531,7 @@
       "tolerance": 0
     }
   ],
-  "manifestSha256": "c54e82ea3843836dc5ebe8ac9e2628b799402e37b4a6d24127a75ae1b8c1308e",
+  "manifestSha256": "f2f262c072ce9a147ac107dc7daaf651d1fa3261e03a818877e82a6871085aa3",
   "recordedAtUtc": "2026-12-23T05:57:27.102136+00:00",
   "sourceBlocks": [
     {
@@ -638,5 +638,5 @@
     "cleanup": "Linux DreamDaemon 516.1688 run under a 30-second timeout; the world deleted itself and no daemon remained."
   },
   "runRevision": "653da84a321bd134374da6a155e5080075bfd9fd",
-  "carriedForward": "Engine run recorded at 653da84a321bd134374da6a155e5080075bfd9fd; every executed source block is byte-identical at ffa450e712c58b5bc12d7f58d9aa2fa0bdf7042e, so the results were carried forward without a rerun."
+  "carriedForward": "Engine run recorded at 653da84a321bd134374da6a155e5080075bfd9fd; every executed source block is byte-identical at 9b2b886791bafc42f511dbfce2b514b1c264a2e2, so the results were carried forward without a rerun."
 }

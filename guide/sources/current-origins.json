@@ -703,7 +703,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/lipstick_red",
    "title": "Red Lipstick",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2346"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2362"
   }
  ],
  "/obj/item/azure_lipstick/black": [
@@ -717,7 +717,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/lipstick_black",
    "title": "Black Lipstick",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2361"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2377"
   }
  ],
  "/obj/item/azure_lipstick/jade": [
@@ -731,7 +731,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/lipstick_jade",
    "title": "Jade Lipstick",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2351"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2367"
   }
  ],
  "/obj/item/azure_lipstick/purple": [
@@ -745,7 +745,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/lipstick_purple",
    "title": "Purple Lipstick",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2356"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2372"
   }
  ],
  "/obj/item/banhammer": [
@@ -1100,7 +1100,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/kazengunite_smithing_manual",
    "title": "Kajutsu no Densho",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2537"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2553"
   }
  ],
  "/obj/item/book/rogue/bibble": [
@@ -1198,7 +1198,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tenbibble",
    "title": "The Verses and Acts of the Ten",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2268"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2284"
   }
  ],
  "/obj/item/book/rogue/playerbook": [
@@ -1254,7 +1254,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/caparison/azure",
    "title": "Ducal Caparison",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2560"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2576"
   }
  ],
  "/obj/item/caparison/fogbeast/azure": [
@@ -1262,7 +1262,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/caparison/fogbeast/azure",
    "title": "Ducal Caparison (Fogbeast)",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2568"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2584"
   }
  ],
  "/obj/item/caparison/fogbeast/heartfelt": [
@@ -1654,7 +1654,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/chastity_belt",
    "title": "Chastity Belt",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1009"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1025"
   }
  ],
  "/obj/item/clothing/barding/drider": [
@@ -1690,7 +1690,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/battlenun_cloak",
    "title": "Nun Cloak",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1353"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1369"
   }
  ],
  "/obj/item/clothing/cloak/cape/knight": [
@@ -1799,7 +1799,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/eastcloak2",
    "title": "Leather Cloak",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L555"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L571"
   }
  ],
  "/obj/item/clothing/cloak/forrestercloak/blessed": [
@@ -1833,7 +1833,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/forrester_snow",
    "title": "Snow Forrester Cloak",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1361"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1377"
   }
  ],
  "/obj/item/clothing/cloak/graggar": [
@@ -1975,7 +1975,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/raincloak",
    "title": "Rain Cloak",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L535"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L551"
   },
   {
    "how": "Worn by",
@@ -1989,7 +1989,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/daring",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L86",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L87",
    "roles": [
     "/datum/advclass/heir/daring"
    ]
@@ -1998,7 +1998,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/bookworm",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L155",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L156",
    "roles": [
     "/datum/advclass/heir/bookworm"
    ]
@@ -2007,7 +2007,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/aristocrat",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L227",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L228",
    "roles": [
     "/datum/advclass/heir/aristocrat"
    ]
@@ -2016,7 +2016,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/inbred",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L298",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L299",
    "roles": [
     "/datum/advclass/heir/inbred"
    ]
@@ -2025,7 +2025,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/scamp",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L368",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L369",
    "roles": [
     "/datum/advclass/heir/scamp"
    ]
@@ -2070,7 +2070,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_reform_tabard",
    "title": "Reformist Tabard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1671"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1687"
   }
  ],
  "/obj/item/clothing/cloak/sash/vanguard": [
@@ -2107,15 +2107,6 @@
   }
  ],
  "/obj/item/clothing/cloak/stabard/surcoat/councillor": [
-  {
-   "how": "Starting choice for",
-   "owner": "/datum/outfit/job/roguetown/councillor/basic",
-   "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L102",
-   "roles": [
-    "/datum/advclass/councillor"
-   ]
-  },
   {
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/councillor/office",
@@ -2371,7 +2362,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_astrata_tabard",
    "title": "Astratan Tabard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1642"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1658"
   }
  ],
  "/obj/item/clothing/cloak/templar/eoran": [
@@ -2416,7 +2407,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_eora_tabard",
    "title": "Eoran Tabard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1659"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1675"
   }
  ],
  "/obj/item/clothing/cloak/templar/malumite": [
@@ -2488,7 +2479,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_malum_tabard",
    "title": "Malumite Tabard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1647"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1663"
   }
  ],
  "/obj/item/clothing/cloak/templar/necran": [
@@ -2514,7 +2505,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_necra_tabard",
    "title": "Necran Tabard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1651"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1667"
   }
  ],
  "/obj/item/clothing/cloak/templar/psydon": [
@@ -2540,7 +2531,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tabard/psydon",
    "title": "Psydon Tabard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L507"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L523"
   }
  ],
  "/obj/item/clothing/cloak/templar/undivided": [
@@ -2548,7 +2539,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_see_tabard",
    "title": "See Tabard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1679"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1695"
   }
  ],
  "/obj/item/clothing/cloak/thief_cloak": [
@@ -2565,7 +2556,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/thief_cloak",
    "title": "Rapscallion's Shawl",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L559"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L575"
   }
  ],
  "/obj/item/clothing/cloak/thief_cloak/lich": [
@@ -2620,7 +2611,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_see_cloak",
    "title": "See Cloak",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1684"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1700"
   }
  ],
  "/obj/item/clothing/cloak/volfmantle/shoulderpad": [
@@ -2628,7 +2619,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/shoulderpad_metal",
    "title": "Plate spaulders",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1373"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1389"
   }
  ],
  "/obj/item/clothing/cloak/volfmantle/shoulderpad/lightleather": [
@@ -2654,7 +2645,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/shoulderpad_leatherlight",
    "title": "Light leather spaulders",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1381"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1397"
   }
  ],
  "/obj/item/clothing/gloves/roguetown/bandages/abboteer": [
@@ -2860,7 +2851,7 @@
    "how": "Attached to",
    "owner": "/obj/item/clothing/cloak/desert",
    "title": "desert cloak",
-   "source": "code/modules/clothing/rogueclothes/cloaks.dm#L2848"
+   "source": "code/modules/clothing/rogueclothes/cloaks.dm#L2853"
   }
  ],
  "/obj/item/clothing/head/hooded/rainhood/amirhood": [
@@ -2909,7 +2900,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_grenzelhoft_hat_capless",
    "title": "Capless Grenzelhoft Hat",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L458"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L474"
   }
  ],
  "/obj/item/clothing/head/roguetown/chaperon/brown": [
@@ -2936,7 +2927,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/chaperon/alt",
    "title": "Chaperon (Alt)",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1250"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1266"
   }
  ],
  "/obj/item/clothing/head/roguetown/chaperon/greyscale/elder": [
@@ -4179,7 +4170,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/aristocrat",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L222",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L223",
    "roles": [
     "/datum/advclass/heir/aristocrat"
    ]
@@ -4188,7 +4179,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/inbred",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L292",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L293",
    "roles": [
     "/datum/advclass/heir/inbred"
    ]
@@ -4205,7 +4196,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/loadoutpapakha",
    "title": "Soft-sided papakha",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L462"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L478"
   }
  ],
  "/obj/item/clothing/head/roguetown/padded/briarthorns": [
@@ -4213,7 +4204,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/briarthorns",
    "title": "Briar Thorns Headpiece",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1447"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1463"
   }
  ],
  "/obj/item/clothing/head/roguetown/puritan/armored": [
@@ -4232,7 +4223,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/hood_astrata_stonekeep",
    "title": "Sunwrought Visage",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1468"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1484"
   }
  ],
  "/obj/item/clothing/head/roguetown/roguehood/bogman": [
@@ -4323,7 +4314,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/shroudblack",
    "title": "Tabard's Shroud, Black",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L578"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L594"
   }
  ],
  "/obj/item/clothing/head/roguetown/roguehood/shroudscarlet": [
@@ -4331,7 +4322,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/shroudscarlet",
    "title": "Tabard's Shroud, Scarlet",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L570"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L586"
   }
  ],
  "/obj/item/clothing/head/roguetown/roguehood/warden/antler": [
@@ -4360,12 +4351,23 @@
    ]
   }
  ],
+ "/obj/item/clothing/head/roguetown/roguehood/warden/huntmaster": [
+  {
+   "how": "Starting choice for",
+   "owner": "/datum/outfit/job/roguetown/councillor/huntmaster",
+   "title": "",
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L122",
+   "roles": [
+    "/datum/advclass/councillor/huntmaster"
+   ]
+  }
+ ],
  "/obj/item/clothing/head/roguetown/smokingcap": [
   {
    "how": "Character loadout",
    "owner": "/datum/loadout_item/smokingcap",
    "title": "Smoking Cap",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L378"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L394"
   },
   {
    "how": "Worn by",
@@ -4390,7 +4392,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/daring",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L90",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L91",
    "roles": [
     "/datum/advclass/heir/daring"
    ]
@@ -4399,7 +4401,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/bookworm",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L158",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L159",
    "roles": [
     "/datum/advclass/heir/bookworm"
    ]
@@ -4408,7 +4410,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/aristocrat",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L230",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L231",
    "roles": [
     "/datum/advclass/heir/aristocrat"
    ]
@@ -4417,7 +4419,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/inbred",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L301",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L302",
    "roles": [
     "/datum/advclass/heir/inbred"
    ]
@@ -4426,7 +4428,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/scamp",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L371",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L372",
    "roles": [
     "/datum/advclass/heir/scamp"
    ]
@@ -4486,7 +4488,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/councillor/huntmaster",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L136",
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L145",
    "roles": [
     "/datum/advclass/councillor/huntmaster"
    ]
@@ -4683,7 +4685,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/fake_blindfold",
    "title": "Fake Blindfold",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1089"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1105"
   }
  ],
  "/obj/item/clothing/mask/rogue/facemask/steel/confessor/lensed": [
@@ -4733,7 +4735,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/kitsune_mask",
    "title": "Old Kitsune Mask",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1308"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1324"
   }
  ],
  "/obj/item/clothing/mask/rogue/lordmask/l": [
@@ -4945,7 +4947,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/collar_feldcollar",
    "title": "Feldcollar",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1287"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1303"
   }
  ],
  "/obj/item/clothing/neck/roguetown/collar/prisoner": [
@@ -5113,7 +5115,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_noble_amulet",
    "title": "Noble Amulet",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1752"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1768"
   }
  ],
  "/obj/item/clothing/neck/roguetown/psicross/abyssor/pagan": [
@@ -5193,7 +5195,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/psicross/paganabyssor",
    "title": "Amulet of the Kraken",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1230"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1246"
   }
  ],
  "/obj/item/clothing/neck/roguetown/psicross/astrata/bronze": [
@@ -5295,7 +5297,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/psicross/pagandendor",
    "title": "Amulet of the Volfskinned Man",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1234"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1250"
   }
  ],
  "/obj/item/clothing/neck/roguetown/psicross/inhumen/baotha/pagan": [
@@ -5375,7 +5377,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/psicross/paganmbaotha",
    "title": "Amulet of the Leopard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1226"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1242"
   }
  ],
  "/obj/item/clothing/neck/roguetown/psicross/inhumen/bronze": [
@@ -5466,7 +5468,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/psicross/pagangraggar",
    "title": "Amulet of the Moose",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1214"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1230"
   }
  ],
  "/obj/item/clothing/neck/roguetown/psicross/inhumen/matthios/gilded": [
@@ -5554,7 +5556,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/psicross/paganmatthios",
    "title": "Amulet of the Bear",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1218"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1234"
   }
  ],
  "/obj/item/clothing/neck/roguetown/psicross/inhumen/pagan": [
@@ -5634,7 +5636,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/psicross/paganzizo",
    "title": "Amulet of the Wolf",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1222"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1238"
   }
  ],
  "/obj/item/clothing/neck/roguetown/psicross/inhumen/pagan/special": [
@@ -5749,7 +5751,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/psicross/ten",
    "title": "Amulet of Ten",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1210"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1226"
   }
  ],
  "/obj/item/clothing/ring/band": [
@@ -5757,7 +5759,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/wedding_band",
    "title": "silver wedding band",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1238"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1254"
   }
  ],
  "/obj/item/clothing/ring/band/bronze": [
@@ -5765,7 +5767,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/bronze_wedding_band",
    "title": "bronze wedding band",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1242"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1258"
   }
  ],
  "/obj/item/clothing/ring/bronze": [
@@ -5792,7 +5794,7 @@
    "how": "Granted to",
    "owner": "/datum/ministry/church",
    "title": "Church Ministry",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L254"
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L263"
   }
  ],
  "/obj/item/clothing/ring/minister/guild": [
@@ -5800,7 +5802,7 @@
    "how": "Granted to",
    "owner": "/datum/ministry/guild",
    "title": "Guild Ministry",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L246"
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L255"
   }
  ],
  "/obj/item/clothing/ring/minister/innkeeper": [
@@ -5808,7 +5810,7 @@
    "how": "Granted to",
    "owner": "/datum/ministry/innkeeper",
    "title": "Tavern Ministry",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L356"
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L365"
   }
  ],
  "/obj/item/clothing/ring/minister/inquisition": [
@@ -5816,7 +5818,7 @@
    "how": "Granted to",
    "owner": "/datum/ministry/inquisition",
    "title": "Inquisition Ministry",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L294"
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L303"
   }
  ],
  "/obj/item/clothing/ring/minister/mage": [
@@ -5824,7 +5826,7 @@
    "how": "Granted to",
    "owner": "/datum/ministry/mage",
    "title": "Arcane Ministry",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L318"
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L327"
   }
  ],
  "/obj/item/clothing/ring/minister/merchant": [
@@ -5832,7 +5834,7 @@
    "how": "Granted to",
    "owner": "/datum/ministry/merchant",
    "title": "Trade Ministry",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L365"
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L374"
   }
  ],
  "/obj/item/clothing/ring/minister/night": [
@@ -5840,7 +5842,7 @@
    "how": "Granted to",
    "owner": "/datum/ministry/night",
    "title": "Night Ministry",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L279"
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L288"
   }
  ],
  "/obj/item/clothing/ring/minister/physician": [
@@ -5848,7 +5850,7 @@
    "how": "Granted to",
    "owner": "/datum/ministry/physician",
    "title": "Physician Ministry",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L344"
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L353"
   }
  ],
  "/obj/item/clothing/shoes/roguetown/boots/armor/avantyne/zizo": [
@@ -5912,7 +5914,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/ankletsfur",
    "title": "Fur Anklets",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L635"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L651"
   }
  ],
  "/obj/item/clothing/shoes/roguetown/boots/muffle_matthios": [
@@ -6034,7 +6036,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/mentor_suit",
    "title": "Eastern Mentor Suit",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1404"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1420"
   }
  ],
  "/obj/item/clothing/suit/roguetown/armor/brigandine/agha": [
@@ -6144,7 +6146,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/padded_kini",
    "title": "Padded corslet",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1898"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1914"
   }
  ],
  "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/black": [
@@ -6254,7 +6256,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/councillor/basic",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L105",
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L111",
    "roles": [
     "/datum/advclass/councillor"
    ]
@@ -6301,7 +6303,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/daring",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L73",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L74",
    "roles": [
     "/datum/advclass/heir/daring"
    ]
@@ -6310,7 +6312,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/bookworm",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L133",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L134",
    "roles": [
     "/datum/advclass/heir/bookworm"
    ]
@@ -6319,7 +6321,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/inbred",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L287",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L288",
    "roles": [
     "/datum/advclass/heir/inbred"
    ]
@@ -6328,7 +6330,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/scamp",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L361",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L362",
    "roles": [
     "/datum/advclass/heir/scamp"
    ]
@@ -6339,7 +6341,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/daring",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L75",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L76",
    "roles": [
     "/datum/advclass/heir/daring"
    ]
@@ -6348,7 +6350,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/bookworm",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L135",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L136",
    "roles": [
     "/datum/advclass/heir/bookworm"
    ]
@@ -6357,7 +6359,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/inbred",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L295",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L296",
    "roles": [
     "/datum/advclass/heir/inbred"
    ]
@@ -6366,7 +6368,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/scamp",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L363",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L364",
    "roles": [
     "/datum/advclass/heir/scamp"
    ]
@@ -6927,7 +6929,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/daring",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L96",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L97",
    "roles": [
     "/datum/advclass/heir/daring"
    ]
@@ -6936,7 +6938,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/bookworm",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L164",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L165",
    "roles": [
     "/datum/advclass/heir/bookworm"
    ]
@@ -6945,7 +6947,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/aristocrat",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L236",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L237",
    "roles": [
     "/datum/advclass/heir/aristocrat"
    ]
@@ -6954,7 +6956,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/inbred",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L308",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L309",
    "roles": [
     "/datum/advclass/heir/inbred"
    ]
@@ -6963,7 +6965,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/scamp",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L377",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L378",
    "roles": [
     "/datum/advclass/heir/scamp"
    ]
@@ -6985,17 +6987,6 @@
    "source": "code/modules/jobs/job_types/roguetown/youngfolk/shophand.dm#L83",
    "roles": [
     "/datum/advclass/shophand"
-   ]
-  }
- ],
- "/obj/item/clothing/suit/roguetown/shirt/dress/gen/purple": [
-  {
-   "how": "Starting choice for",
-   "owner": "/datum/outfit/job/roguetown/adventurer/noble",
-   "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/noble.dm#L55",
-   "roles": [
-    "/datum/advclass/noble"
    ]
   }
  ],
@@ -7072,7 +7063,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/thawb",
    "title": "Thawb",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L738"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L754"
   },
   {
    "how": "Starting choice for",
@@ -7107,7 +7098,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/thawbgold",
    "title": "Golden Thawb",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L742"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L758"
   }
  ],
  "/obj/item/clothing/suit/roguetown/shirt/dress/thawb/random": [
@@ -7215,7 +7206,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/bisht",
    "title": "Bisht",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L730"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L746"
   }
  ],
  "/obj/item/clothing/suit/roguetown/shirt/robe/bisht/merchantbisht": [
@@ -7252,7 +7243,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/bishtpurple",
    "title": "Purple Bisht",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L734"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L750"
   }
  ],
  "/obj/item/clothing/suit/roguetown/shirt/robe/bisht/random": [
@@ -7279,7 +7270,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tabardblack",
    "title": "Tabard, Black",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L574"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L590"
   }
  ],
  "/obj/item/clothing/suit/roguetown/shirt/robe/tabardscarlet": [
@@ -7287,7 +7278,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tabardscarlet",
    "title": "Tabard, Scarlet",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L566"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L582"
   }
  ],
  "/obj/item/clothing/suit/roguetown/shirt/sultan": [
@@ -7346,7 +7337,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/sailorshirt",
    "title": "Striped Shirt",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L698"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L714"
   }
  ],
  "/obj/item/clothing/suit/roguetown/shirt/undershirt/vagrant/l": [
@@ -7510,7 +7501,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_eastern_pants_2",
    "title": "Eastern Pants (White)",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2038"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2054"
   }
  ],
  "/obj/item/clothing/under/roguetown/heavy_leather_pants/kazengun/black": [
@@ -7574,7 +7565,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/daring",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L94",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L95",
    "roles": [
     "/datum/advclass/heir/daring"
    ]
@@ -7583,7 +7574,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/bookworm",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L162",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L163",
    "roles": [
     "/datum/advclass/heir/bookworm"
    ]
@@ -7592,7 +7583,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/aristocrat",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L234",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L235",
    "roles": [
     "/datum/advclass/heir/aristocrat"
    ]
@@ -7601,7 +7592,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/inbred",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L305",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L306",
    "roles": [
     "/datum/advclass/heir/inbred"
    ]
@@ -7610,7 +7601,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/scamp",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L375",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L376",
    "roles": [
     "/datum/advclass/heir/scamp"
    ]
@@ -7851,6 +7842,23 @@
    ]
   }
  ],
+ "/obj/item/clothing/under/roguetown/trou/beltpants": [
+  {
+   "how": "Starting choice for",
+   "owner": "/datum/outfit/job/roguetown/nightmaiden/dominatrix",
+   "title": "Bathhouse Attendant",
+   "source": "code/modules/jobs/job_types/roguetown/peasants/bathmaid.dm#L215",
+   "roles": [
+    "/datum/advclass/nightmaiden/dominatrix"
+   ]
+  },
+  {
+   "how": "Worn by",
+   "owner": "/mob/living/carbon/human/species/skeleton/dead/adventurer",
+   "title": "adventurer",
+   "source": "modular_helmsguard/code/modules/mobs/farm/skeleton_corpse.dm#L54"
+  }
+ ],
  "/obj/item/clothing/wrists/roguetown/bracers/cloth/gladiator": [
   {
    "how": "Starting choice for",
@@ -8068,7 +8076,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_bat",
    "title": "Donator Kit - Handcarved Harp",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2166"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2182"
   }
  ],
  "/obj/item/enchantingkit/bigfoot": [
@@ -8076,7 +8084,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_bigfoot",
    "title": "Donator Kit - Gilded Knight Helm",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2181"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2197"
   }
  ],
  "/obj/item/enchantingkit/bigfoot_axe": [
@@ -8084,7 +8092,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_bigfoot_axe",
    "title": "Donator kit - Gilded Greataxe",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2186"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2202"
   }
  ],
  "/obj/item/enchantingkit/plexiant": [
@@ -8092,7 +8100,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_plex",
    "title": "Donator Kit - Rapier di Aliseo",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2151"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2167"
   }
  ],
  "/obj/item/enchantingkit/rebel": [
@@ -8100,7 +8108,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_rebel",
    "title": "Donator Kit - Gilded Sallet",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2176"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2192"
   }
  ],
  "/obj/item/enchantingkit/ryebread": [
@@ -8108,7 +8116,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_mansa",
    "title": "Donator Kit - Wortträger",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2171"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2187"
   }
  ],
  "/obj/item/enchantingkit/srusu": [
@@ -8116,7 +8124,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_sru",
    "title": "Donator Kit - Emerald Dress",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2156"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2172"
   }
  ],
  "/obj/item/enchantingkit/strudle": [
@@ -8124,7 +8132,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_strudel",
    "title": "Donator Kit - Grenzelhoftian Mage Vest",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2161"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2177"
   }
  ],
  "/obj/item/enchantingkit/zydras": [
@@ -8132,7 +8140,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_zydras",
    "title": "Donator Kit - Padded silky dress",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2191"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2207"
   }
  ],
  "/obj/item/fishingrod": [
@@ -10095,13 +10103,13 @@
    "how": "Salvaged from",
    "owner": "/obj/item/clothing/head/roguetown/papakha",
    "title": "papakha",
-   "source": "code/modules/clothing/rogueclothes/headwear/hats.dm#L81"
+   "source": "code/modules/clothing/rogueclothes/headwear/hats.dm#L108"
   },
   {
    "how": "Salvaged from",
    "owner": "/obj/item/clothing/head/roguetown/loadoutpapakha",
    "title": "Soft-sided papakha",
-   "source": "code/modules/clothing/rogueclothes/headwear/hats.dm#L92"
+   "source": "code/modules/clothing/rogueclothes/headwear/hats.dm#L119"
   },
   {
    "how": "Salvaged from",
@@ -10615,19 +10623,25 @@
    "how": "Salvaged from",
    "owner": "/obj/item/clothing/cloak/rosa",
    "title": "regal cloak",
-   "source": "code/modules/clothing/rogueclothes/cloaks.dm#L2262"
+   "source": "code/modules/clothing/rogueclothes/cloaks.dm#L2267"
+  },
+  {
+   "how": "Salvaged from",
+   "owner": "/obj/item/clothing/head/roguetown/rosa",
+   "title": "obsidian hat",
+   "source": "code/modules/clothing/rogueclothes/headwear/hats.dm#L66"
   },
   {
    "how": "Salvaged from",
    "owner": "/obj/item/clothing/head/roguetown/courtphysician",
    "title": "sanguine hat",
-   "source": "code/modules/clothing/rogueclothes/headwear/hats.dm#L714"
+   "source": "code/modules/clothing/rogueclothes/headwear/hats.dm#L741"
   },
   {
    "how": "Salvaged from",
    "owner": "/obj/item/clothing/head/roguetown/hscarf",
    "title": "head scarf",
-   "source": "code/modules/clothing/rogueclothes/headwear/hats.dm#L865"
+   "source": "code/modules/clothing/rogueclothes/headwear/hats.dm#L892"
   },
   {
    "how": "Salvaged from",
@@ -15644,7 +15658,7 @@
    "how": "Granted to",
    "owner": "/datum/ministry/church",
    "title": "Church Ministry",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L251"
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L260"
   }
  ],
  "/obj/item/roguekey/courtphysician": [
@@ -15658,7 +15672,7 @@
    "how": "Granted to",
    "owner": "/datum/ministry/physician",
    "title": "Physician Ministry",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L338"
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L347"
   }
  ],
  "/obj/item/roguekey/craftermaster": [
@@ -16016,7 +16030,7 @@
    "how": "Granted to",
    "owner": "/datum/ministry/church",
    "title": "Church Ministry",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L251"
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L260"
   }
  ],
  "/obj/item/roguekey/hand": [
@@ -18058,7 +18072,7 @@
    "how": "Granted to",
    "owner": "/datum/ministry/mage",
    "title": "Arcane Ministry",
-   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L312"
+   "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L321"
   }
  ],
  "/obj/item/roguekey/townie": [
@@ -19421,7 +19435,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/branding_stick",
    "title": "Crude Branding Stick",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2371"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2387"
   }
  ],
  "/obj/item/rogueweapon/surgery/hammer": [
@@ -19900,7 +19914,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_naledi_staff",
    "title": "Naledi Staff (Decorative)",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2128"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2144"
   }
  ],
  "/obj/item/rogueweapon/woodstaff/wise": [
@@ -20297,7 +20311,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/daring",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L93",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L94",
    "roles": [
     "/datum/advclass/heir/daring"
    ]
@@ -20306,7 +20320,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/bookworm",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L161",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L162",
    "roles": [
     "/datum/advclass/heir/bookworm"
    ]
@@ -20315,7 +20329,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/aristocrat",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L233",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L234",
    "roles": [
     "/datum/advclass/heir/aristocrat"
    ]
@@ -20324,7 +20338,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/inbred",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L304",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L305",
    "roles": [
     "/datum/advclass/heir/inbred"
    ]
@@ -20333,7 +20347,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/heir/scamp",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L374",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L375",
    "roles": [
     "/datum/advclass/heir/scamp"
    ]
@@ -20355,7 +20369,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/jafar",
    "title": "Large Sash",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1136"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1152"
   }
  ],
  "/obj/item/storage/belt/rogue/leather/stakebelt": [
