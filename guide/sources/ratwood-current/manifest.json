@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "0f5556eaf9bcc8e2b9aa90ed9c59cb25479a625c",
-  "reviewed": "2026-12-25",
+  "revision": "ffa450e712c58b5bc12d7f58d9aa2fa0bdf7042e",
+  "reviewed": "2026-12-26",
   "files": [
     {
       "path": "LICENSE",
@@ -2973,7 +2973,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/hats.dm",
-      "sha256": "a342ab75d8951f4b5a521a55ec1a0581c85a97d782421ffa3ab370f865acb9ec"
+      "sha256": "5e08eb4caa3dd2242e1a398cf8afd923e4f14a1ff408c9e94e99d9d0d25a0ea1"
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/helmet/blacksteel.dm",
@@ -4785,7 +4785,7 @@
     },
     {
       "path": "code/modules/roguetown/roguecrafting/sewing.dm",
-      "sha256": "38c3e9ba8bde1a03a23ac0ac78e7b1a4eb257e3da7029b7b667daa07ed57d737"
+      "sha256": "fcd4eb31dc64798f08a496d6b8f5201845821faba385ce73f06c1ff01d0d1c29"
     },
     {
       "path": "code/modules/roguetown/roguecrafting/statues.dm",
@@ -7196,6 +7196,10 @@
       "sha256": "44137b1072fa87215b935ae266c73ed987c6e02ec9c89b2c2591ec60a99fec39"
     },
     {
+      "path": "html/changelogs/AutoChangeLog-pr-3737.yml",
+      "sha256": "e4debd001ab992febf903a5e77e7678f075338b6550611688538a5a01c710d76"
+    },
+    {
       "path": "html/changelogs/archive/2015-04.yml",
       "sha256": "da81df9c4e58b0ebebcab9ed0f81e0a19708efdb644d9ea87eb6a1a4d4118ede"
     },
@@ -8085,7 +8089,7 @@
     },
     {
       "path": "modular_azurepeak/code/datums/loadout.dm",
-      "sha256": "9427b0ab2db2152f26e5a71b72ec5f9dd953090441f7bbc10555a68bb2c9ba1b"
+      "sha256": "2a5effae04eb255f8e649eb0225b25b8234fd9d29085e7efb12e072bac548b23"
     },
     {
       "path": "modular_azurepeak/code/datums/mind.dm",
@@ -9067,13 +9071,15 @@
     }
   ],
   "changes": {
-    "previousRevision": "d0e933631f5a74f0ea31a0581e73148b2acf1d08",
+    "previousRevision": "0f5556eaf9bcc8e2b9aa90ed9c59cb25479a625c",
     "added": [
-      "html/changelogs/AutoChangeLog-pr-3736.yml"
+      "html/changelogs/AutoChangeLog-pr-3737.yml"
     ],
     "removed": [],
     "changed": [
-      "code/game/objects/items.dm"
+      "code/modules/clothing/rogueclothes/headwear/hats.dm",
+      "code/modules/roguetown/roguecrafting/sewing.dm",
+      "modular_azurepeak/code/datums/loadout.dm"
     ]
   }
 }
