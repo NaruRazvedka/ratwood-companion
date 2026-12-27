@@ -6,7 +6,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SOURCE = HERE.parents[1] / 'guide/sources/ratwood-current'
-REVISION = '9b2b886791bafc42f511dbfce2b514b1c264a2e2'
+REVISION = 'd8af2777d21851387093783b345a0f6ffb5d7cb1'
 SPECS = [  # path, first text of the block, text that follows it (None: the next definition or the end of the file)
     ('code/modules/roguetown/roguejobs/blacksmith/smelter.dm', '/obj/machinery/light/rogue/smelter/proc/handle_smelting()', '/obj/machinery/light/rogue/smelter/burn_out()'),
     ('code/modules/roguetown/roguecrafting/alchemy/cauldron.dm', '/obj/machinery/light/rogue/cauldron/process()', '/obj/machinery/light/rogue/cauldron/attackby('),

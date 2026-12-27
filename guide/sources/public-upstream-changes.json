@@ -1,79 +1,14 @@
 {
-  "from": "ffa450e712c58b5bc12d7f58d9aa2fa0bdf7042e",
-  "to": "9b2b886791bafc42f511dbfce2b514b1c264a2e2",
+  "from": "9b2b886791bafc42f511dbfce2b514b1c264a2e2",
+  "to": "d8af2777d21851387093783b345a0f6ffb5d7cb1",
   "changes": [
     {
-      "state": "M",
-      "path": "code/datums/mob_descriptors/descriptors/other.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/datums/sexcon/sex_action.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/datums/sexcon/sexcon.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/modules/clothing/rogueclothes/cloaks.dm",
-      "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "code/modules/clothing/rogueclothes/headwear/hats.dm",
-      "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "code/modules/clothing/rogueclothes/headwear/helmet/medium_helmet.dm",
-      "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/noble.dm",
-      "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm",
-      "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "code/modules/jobs/job_types/roguetown/nobility/prince.dm",
-      "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "code/modules/mob/dead/new_player/sprite_accessory/genitals.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/modules/roguetown/roguecrafting/weaving.dm",
-      "inSnapshot": true
-    },
-    {
       "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3736.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3737.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "A",
       "path": "html/changelogs/AutoChangeLog-pr-3740.yml",
       "inSnapshot": true
     },
     {
-      "state": "A",
+      "state": "D",
       "path": "html/changelogs/AutoChangeLog-pr-3741.yml",
       "inSnapshot": true
     },
@@ -81,33 +16,7 @@
       "state": "M",
       "path": "html/changelogs/archive/2026-12.yml",
       "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "modular_azurepeak/code/datums/loadout.dm",
-      "inSnapshot": true
     }
   ],
-  "outsideSnapshot": [
-    {
-      "state": "M",
-      "path": "code/datums/mob_descriptors/descriptors/other.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/datums/sexcon/sex_action.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/datums/sexcon/sexcon.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/modules/mob/dead/new_player/sprite_accessory/genitals.dm",
-      "inSnapshot": false
-    }
-  ]
+  "outsideSnapshot": []
 }

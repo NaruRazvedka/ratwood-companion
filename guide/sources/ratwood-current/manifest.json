@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "9b2b886791bafc42f511dbfce2b514b1c264a2e2",
-  "reviewed": "2026-12-26",
+  "revision": "d8af2777d21851387093783b345a0f6ffb5d7cb1",
+  "reviewed": "2026-12-27",
   "files": [
     {
       "path": "LICENSE",
@@ -7192,14 +7192,6 @@
       "sha256": "95c7940e5916d853c3f3f3f65775e6980db328e39244d29c5d7e0482f436e400"
     },
     {
-      "path": "html/changelogs/AutoChangeLog-pr-3740.yml",
-      "sha256": "437a9e985bf5ef34827d47b9e7de300ce5bcddf18b7a6de8f3b987a859b49df0"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3741.yml",
-      "sha256": "91175b26470ae1626a53a25b09790d75e43e81e86a2cd207704aaf71e51a030e"
-    },
-    {
       "path": "html/changelogs/archive/2015-04.yml",
       "sha256": "da81df9c4e58b0ebebcab9ed0f81e0a19708efdb644d9ea87eb6a1a4d4118ede"
     },
@@ -7461,7 +7453,7 @@
     },
     {
       "path": "html/changelogs/archive/2026-12.yml",
-      "sha256": "793f160a45be20f83f3a810e35a5f9fa5580cd035f3c693b487fdceb934aacbb"
+      "sha256": "bfbd2cc569fabccd89cfd2592a74604b915a32db4ac4782e63c830db63396737"
     },
     {
       "path": "html/changelogs/example.yml",
@@ -9071,25 +9063,14 @@
     }
   ],
   "changes": {
-    "previousRevision": "ffa450e712c58b5bc12d7f58d9aa2fa0bdf7042e",
-    "added": [
+    "previousRevision": "9b2b886791bafc42f511dbfce2b514b1c264a2e2",
+    "added": [],
+    "removed": [
       "html/changelogs/AutoChangeLog-pr-3740.yml",
       "html/changelogs/AutoChangeLog-pr-3741.yml"
     ],
-    "removed": [
-      "html/changelogs/AutoChangeLog-pr-3736.yml",
-      "html/changelogs/AutoChangeLog-pr-3737.yml"
-    ],
     "changed": [
-      "code/modules/clothing/rogueclothes/cloaks.dm",
-      "code/modules/clothing/rogueclothes/headwear/hats.dm",
-      "code/modules/clothing/rogueclothes/headwear/helmet/medium_helmet.dm",
-      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/noble.dm",
-      "code/modules/jobs/job_types/roguetown/courtier/councillor.dm",
-      "code/modules/jobs/job_types/roguetown/nobility/prince.dm",
-      "code/modules/roguetown/roguecrafting/weaving.dm",
-      "html/changelogs/archive/2026-12.yml",
-      "modular_azurepeak/code/datums/loadout.dm"
+      "html/changelogs/archive/2026-12.yml"
     ]
   }
 }
