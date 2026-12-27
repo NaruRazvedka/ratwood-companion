@@ -3434,14 +3434,6 @@
       "note": "Recipe from the game source."
     },
     {
-      "id": "item-table",
-      "title": "Table",
-      "type": "/obj/structure/table",
-      "state": "acquisition-gap",
-      "procedures": 0,
-      "note": "No recipe is listed for this item yet."
-    },
-    {
       "id": "item-rollingpin",
       "title": "Rollingpin",
       "type": "/obj/item/kitchen/rollingpin",
@@ -41416,6 +41408,30 @@
       "state": "source-procedure",
       "procedures": 1,
       "note": "Recipe from the game source."
+    },
+    {
+      "id": "equipment-111c6d3391ea31",
+      "title": "Mobile Stove",
+      "type": "/obj/machinery/light/rogue/hearth/mobilestove",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "equipment-810341691055ee",
+      "title": "Table",
+      "type": "/obj/structure/table",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
+    },
+    {
+      "id": "equipment-1fa58960728c89",
+      "title": "Hole",
+      "type": "/obj/structure/closet/dirthole",
+      "state": "acquisition-gap",
+      "procedures": 0,
+      "note": "No recipe is listed for this item yet."
     }
   ],
   "processingCoverage": [

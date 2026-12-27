@@ -99,6 +99,15 @@ class PreparationRoutes(unittest.TestCase):
         grain=next(r for r in rows if r['method']=='Milling' and r['outputType']=='/obj/item/reagent_containers/powder/flour')
         self.assertEqual(grain['outputName'].lower(),'flour')
 
+    def test_crafting_menu_recipes_name_the_station_they_need(self):
+        rows=json.loads((ROOT/'sources/ratwood2-preparation-routes.json').read_text())
+        weaving=[r for r in rows if r['method']=='Crafting menu' and r['recipeType'].startswith('/datum/crafting_recipe/roguetown/weaving/')]
+        self.assertTrue(weaving)
+        for r in weaving:
+            self.assertIn('/obj/machinery/loom',[t['type'] for t in r['toolTypes']],r['recipeType'])
+            self.assertIn('Stand facing the loom.',r['steps'])
+        self.assertFalse([r['recipeType'] for r in rows if 'Unresolved station name (see linked source)' in r['requirements']])
+
     def test_remaining_stateful_foods_keep_order_units_and_yields(self):
         rows=json.loads((ROOT/'sources/ratwood2-preparation-routes.json').read_text())
         prefix='/obj/item/reagent_containers/food/snacks/rogue/'
