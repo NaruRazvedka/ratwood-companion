@@ -3003,13 +3003,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-table",
-    "title": "Table",
-    "type": "/obj/structure/table",
-    "status": "empty",
-    "mechanics": 0
-  },
-  {
     "id": "item-rollingpin",
     "title": "Rollingpin",
     "type": "/obj/item/kitchen/rollingpin",
@@ -36236,6 +36229,27 @@
     "title": "Ananas Seeds",
     "type": "/obj/item/seeds/pineapple",
     "status": "unmatched",
+    "mechanics": 0
+  },
+  {
+    "id": "equipment-111c6d3391ea31",
+    "title": "Mobile Stove",
+    "type": "/obj/machinery/light/rogue/hearth/mobilestove",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "equipment-810341691055ee",
+    "title": "Table",
+    "type": "/obj/structure/table",
+    "status": "empty",
+    "mechanics": 0
+  },
+  {
+    "id": "equipment-1fa58960728c89",
+    "title": "Hole",
+    "type": "/obj/structure/closet/dirthole",
+    "status": "description",
     "mechanics": 0
   }
 ]

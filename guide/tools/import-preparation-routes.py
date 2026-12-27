@@ -151,7 +151,7 @@ def main():
              '/datum/skill/craft/crafting':'Crafting','/datum/skill/craft/sewing':'Sewing','/datum/skill/craft/carpentry':'Carpentry',
              '/datum/skill/craft/alchemy':'Alchemy','/datum/skill/craft/ceramics':'Ceramics',
              '/obj/item/clothing/head/peaceflower':'Peaceflower','/obj/item/paper/scroll':'Papyrus scroll','/obj/item/paper':'Parchment',
-             '/obj/item/phylactery':'Phylactery','/obj/item/skull':'Skull','/obj/item/reagent_containers/food/snacks/smallrat':'Rat'}
+             '/obj/item/phylactery':'Phylactery','/obj/structure/roguemachine/chimeric_heart_beast':'heartbeast','/obj/item/skull':'Skull','/obj/item/reagent_containers/food/snacks/smallrat':'Rat'}
     def label(path):
         value=objects.get(path,{}).get('name')
         if value and value!='item':return value
@@ -205,12 +205,16 @@ def main():
             tools=list_values(data.get('tools'))
             requirements=[label(t['type']) or 'Unresolved tool name (see linked source)' for t in tools]
             if data.get('req_table')=='TRUE':requirements.append('Table (craft on its surface)')
+            # the crafting menu only works facing a tile that holds this structure (crafting.dm)
+            station=re.match(PATH,data.get('structurecraft') or '')
+            station=station and {'type':station[0].rstrip('/'),'amount':1}
+            if station:requirements.append(label(station['type']) or 'Unresolved station name (see linked source)')
             if data.get('always_availible')!='TRUE':requirements.append('Recipe knowledge (availability depends on role/learning)')
             if data.get('req_trait') not in [None,'null']:requirements.append('Required trait: '+data['req_trait'])
             if outputs and inputs:
                 for output in outputs:
                     row['routeIds'].append(add('Crafting menu',definition,None,output['type'],inputs,requirements,
-                        ['Gather the listed materials and keep the listed tools within reach.',f'Open the crafting menu and select "{name}".','Meet the listed skill/trait requirements and complete the crafting action.'],tools=tools,quantity=output['amount'],knowledgeRequired=data.get('always_availible')!='TRUE',gaps=secret,**extra))
+                        ['Gather the listed materials and keep the listed tools within reach.',*([f'Stand facing the {label(station["type"]) or "listed station"}.'] if station else []),f'Open the crafting menu and select "{name}".','Meet the listed skill/trait requirements and complete the crafting action.'],tools=tools+([station] if station else []),quantity=output['amount'],knowledgeRequired=data.get('always_availible')!='TRUE',gaps=secret,**extra))
         elif family=='/datum/anvil_recipe':
             output=data.get('created_item')
             bar=data.get('req_bar')
