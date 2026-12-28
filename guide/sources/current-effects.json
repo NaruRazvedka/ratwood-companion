@@ -6580,7 +6580,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L855"
+    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L852"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/convert_heretic_priest": {
@@ -8302,7 +8302,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1577"
+    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1592"
    }
   },
   "/obj/item/clothing/head/roguetown/helmet/heavy/mimic": {
@@ -8324,7 +8324,7 @@
       "cond": false
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1543"
+    "source": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm#L1558"
    }
   },
   "/obj/item/clothing/head/roguetown/helmet/heavy/pestran": {
@@ -10337,7 +10337,7 @@
     "WIL": 1
    },
    "duration": "-1",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L452"
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L453"
   },
   "/datum/status_effect/buff/churnernegative": {
    "stats": {},
@@ -11594,7 +11594,7 @@
     "WIL": 1
    },
    "duration": "-1",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L486"
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L487"
   },
   "/datum/status_effect/buff/wardenbuff": {
    "stats": {

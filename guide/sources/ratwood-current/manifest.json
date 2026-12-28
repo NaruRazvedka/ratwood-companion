@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "d8af2777d21851387093783b345a0f6ffb5d7cb1",
-  "reviewed": "2026-12-27",
+  "revision": "5db141b32dfd2ec3fdddd808b48c30271b9bb6e6",
+  "reviewed": "2026-12-28",
   "files": [
     {
       "path": "LICENSE",
@@ -841,7 +841,7 @@
     },
     {
       "path": "code/__DEFINES/turf_flags.dm",
-      "sha256": "87a6ec682683538bd5a916607b0452b65853c08d16032d3eed0c311e6973c8c8"
+      "sha256": "000dfba83c435c478d781ab778e6286bb2b8e93da2fc57c7523567089dae8122"
     },
     {
       "path": "code/__DEFINES/typeids.dm",
@@ -1837,7 +1837,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/intents.dm",
-      "sha256": "49335f76449699d821146dd5a2b04ca2e045d11c019ed71445231dce4d8b490a"
+      "sha256": "4021a59cadd0301bda3ea79595aa22a57071c101fdba5a929f9c44303c68b948"
     },
     {
       "path": "code/game/objects/items/rogueweapons/intents/special.dm",
@@ -1853,7 +1853,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/axe/axes.dm",
-      "sha256": "08451c4779d9141d67e2a19174dc99e64c5b0ef4388284036928ffcc26801109"
+      "sha256": "321590181aaf212860e02757ccdd99c532e215c5124ae65b5cbfef0aed1fafd2"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/bandit.dm",
@@ -1861,15 +1861,15 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/blunt.dm",
-      "sha256": "1288e28e9d28bcc76c26a2261bcbec8dd45c791d72a9294519094eff08c5cd25"
+      "sha256": "068f265ff9739362a0346d63c3c801b658d34f92c6828d5723318f604ea67876"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/flail.dm",
-      "sha256": "a2139621f374bd829cc35abf1d85fba76661965df395be5cfcf0fe43069521c2"
+      "sha256": "4b2bd3513b870af9febd5a400fab0367815097ecdfb21baa9db56d783999486d"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/knives.dm",
-      "sha256": "2b5c907e8df8b935280f928cc02027ad7ecd8e83bde7fb7de7888733c65b5101"
+      "sha256": "00c89fcb0608ad4b8d12d652604e77f5905259fa9dcf7b97721c4928be5e5abd"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/polearms/lance.dm",
@@ -1877,7 +1877,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm",
-      "sha256": "fdd9d990bc3ce2959d1b9db0b24b3b42a3d9486db4420fc065eb3290b6e3e02a"
+      "sha256": "d2ad63fb2e22398161ba6db7edf975ad6c306121def5a859f36758adac7b0d0a"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/special.dm",
@@ -1893,11 +1893,11 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
-      "sha256": "4a72172a11022fe45f63f5dddd75c7fb58057dc0d1ad246adb650dc9c6a8cc3b"
+      "sha256": "c3784e2c7ef124ec914a1b2d64832c42fa5aa592726915d008fc9615221a52ba"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/unarmed.dm",
-      "sha256": "380d52c3314e66239573a1151eb8dc65ae3c54309aba710338e607bc054017fa"
+      "sha256": "9f313fca21f38a842f97d7d8bb4133ee559067ea4bbc10ed276d555b5f0eb738"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/whip.dm",
@@ -2489,7 +2489,7 @@
     },
     {
       "path": "code/game/turfs/change_turf.dm",
-      "sha256": "b4bebe9e0959dff09c96528793e042c8785b9dfdd51633bdd2c8852513fc56cd"
+      "sha256": "41b39a34e5743e75006cdfe4237aa97f7245efb59cc76d3ed30f09a05d5e120e"
     },
     {
       "path": "code/game/turfs/closed/_closed.dm",
@@ -2529,7 +2529,7 @@
     },
     {
       "path": "code/game/turfs/open/floor/roguefloor.dm",
-      "sha256": "eb5b83c55a1778a55a4a4be19ea10598ccd914f43241aabd68504dd0b9aac2d3"
+      "sha256": "da0a84e01a2a438589f85a1ea4f855e516ed302ed5807087098f3255e395029a"
     },
     {
       "path": "code/game/turfs/open/lava.dm",
@@ -2553,11 +2553,11 @@
     },
     {
       "path": "code/game/turfs/turf.dm",
-      "sha256": "84961b828dc5529a53fa3f3e23988705212bb0bce130f66a7b795b5c02f41b58"
+      "sha256": "a6f933c7db5ef6d7546ac557e7a44b94233dfb778d619396ff7429c29bfb15ec"
     },
     {
       "path": "code/game/turfs/turf_defense.dm",
-      "sha256": "42db0a34c52a0dca0bf855ffd4b96e29da157ff9fe40b79c04aa16569169a6a3"
+      "sha256": "49d4d6e5732e2c34e567fb43e7af714c978fd312d0604ad43b635445877c1510"
     },
     {
       "path": "code/modules/cargo/exports.dm",
@@ -2957,7 +2957,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/gloves/unique.dm",
-      "sha256": "078a408f3c1fd77a2ee43b580e5bc2283e8af1a43893be5ffadba1aa726e3c25"
+      "sha256": "90f5359e9743380f16ed7647d11c7d39ef0900589aaa886577045b7fbb61b3e7"
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/_head.dm",
@@ -2981,7 +2981,7 @@
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm",
-      "sha256": "be30b7ee90eb0c9c0deda2c27149ad38e5f83f392445a1266ab05ac2064a6410"
+      "sha256": "cd32ac9fe2025f3d45afa1b37b7e233170bcde99497486dc02dcd1b85beccc0c"
     },
     {
       "path": "code/modules/clothing/rogueclothes/headwear/helmet/light_helmet.dm",
@@ -3409,7 +3409,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/spellblade_chant.dm",
-      "sha256": "fae56d0758a6ab1ea473adbb810c0be76b6d96e767fcd16a98027e0ffc531741"
+      "sha256": "92c458d4338db29b2b56734583fdf491c49d372284e6d2c40f4e261b763290da"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/spellfist_chant.dm",
@@ -3685,11 +3685,11 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm",
-      "sha256": "b73160ca377de158803d072d23609b5447494a6ec5fd44a7c6ce3c6a8e8f02b0"
+      "sha256": "865899fecc7d769cd4d6ad6af2337b5c428a26af8ae78af84bde07db5781c232"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic_spellblade.dm",
-      "sha256": "4fcbab829f5fdeb65750c06897f79eae81f7f053c442029a3944d26099bbe5ec"
+      "sha256": "361dbfaab2959c86f4b46dda286d7bd6d31d16156841e941ce03a21781bf784b"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic_spellfist.dm",
@@ -3801,11 +3801,11 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/church/templar.dm",
-      "sha256": "41913704593f96a99637519692cbb6f3f303b288ce05696f75eec8a984c77bb1"
+      "sha256": "98b2065ce9f4f16c1cc91abfa846ab9a435dd9b21c1aa2af43fec5d3b7b1021b"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/church/templar/templar_spellblade.dm",
-      "sha256": "46d9674bf97097e7f47f73d97b69c91ad7597422f6f679bf8810bfb5fa91b941"
+      "sha256": "8494b7069f4a641a68f9462e0e1084879d7d83bd4199872c73128b1a5ffa38ea"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/courtier/apothecary.dm",
@@ -3821,7 +3821,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm",
-      "sha256": "c6efb031a9e267d4356ff9403c2d36292b544d193cf6be931bf4d798067dadac"
+      "sha256": "963cdce55ee578edfabb2f155aa2cb7e1b506af9b7257318b61ddce77292f41c"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/courtier/councillor_offices.dm",
@@ -4037,7 +4037,7 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/clerk.dm",
-      "sha256": "f4c4f69fc25fbc67a965aa0db8beed3c9b7c5fa1efb39afcb39e14dcceb96d99"
+      "sha256": "cd3817087c32c3ef403fd09e750c15939b372bc649483aca76579f084142e672"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/consort.dm",
@@ -4053,11 +4053,11 @@
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/prince.dm",
-      "sha256": "7c73454d567a1f06a903d31c81ae4a2b58003c58b9fc60115144174eba5d442d"
+      "sha256": "f2a97beeedaad89c83db829348523ce9b2bda5f1c84bab00ae04ebed1c4a93b1"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/steward.dm",
-      "sha256": "74931f04f0b2a03b2b374265f12e26afe01250b1b0e26514b67a18f190f6d017"
+      "sha256": "20a6017cc0b4569f3bc4c80b03fcf2556a7a98bd52aaa20e6677bf1b1d21d30a"
     },
     {
       "path": "code/modules/jobs/job_types/roguetown/nobility/suitor.dm",
@@ -4873,7 +4873,7 @@
     },
     {
       "path": "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/weapons.dm",
-      "sha256": "6c5820e65e52460c7681f32e37398cb06a5fc9bb8e85be209145280536360fde"
+      "sha256": "4620a206a3b30dfd0f81a75bb0bf72bbc1e4ce2ba24e92a0f7403db7cdba00ab"
     },
     {
       "path": "code/modules/roguetown/roguejobs/blacksmith/casting.dm",
@@ -4965,7 +4965,7 @@
     },
     {
       "path": "code/modules/roguetown/roguejobs/gravedigger/hole.dm",
-      "sha256": "ca3f968cd3b5179c160eba18a56b97e4de62643a2cce0f4e7941c576ac9b0fe8"
+      "sha256": "ada087586dc08117ddfdf90b780e98b49094c4553deee391e5c3f65775f37004"
     },
     {
       "path": "code/modules/roguetown/roguejobs/gravedigger/tools.dm",
@@ -7192,6 +7192,22 @@
       "sha256": "95c7940e5916d853c3f3f3f65775e6980db328e39244d29c5d7e0482f436e400"
     },
     {
+      "path": "html/changelogs/AutoChangeLog-pr-3661.yml",
+      "sha256": "c780b62320c876237d163cb666a6ef411f770e8fc1f44ea06f20786ef0439ee1"
+    },
+    {
+      "path": "html/changelogs/AutoChangeLog-pr-3730.yml",
+      "sha256": "7829ee8a2e30f992892609af1906d6b889d57636d521ceb2638fc03b0de7922e"
+    },
+    {
+      "path": "html/changelogs/AutoChangeLog-pr-3745.yml",
+      "sha256": "98c5c98dec9387c83e440274bca60ae26e4e53b10e1b487aebc1d128300fc6ee"
+    },
+    {
+      "path": "html/changelogs/AutoChangeLog-pr-3750.yml",
+      "sha256": "7d09fb24b497517547d65689b4ff4fa1d145df8c385fb41cc77e8469f4be42cc"
+    },
+    {
       "path": "html/changelogs/archive/2015-04.yml",
       "sha256": "da81df9c4e58b0ebebcab9ed0f81e0a19708efdb644d9ea87eb6a1a4d4118ede"
     },
@@ -9063,14 +9079,41 @@
     }
   ],
   "changes": {
-    "previousRevision": "9b2b886791bafc42f511dbfce2b514b1c264a2e2",
-    "added": [],
-    "removed": [
-      "html/changelogs/AutoChangeLog-pr-3740.yml",
-      "html/changelogs/AutoChangeLog-pr-3741.yml"
+    "previousRevision": "d8af2777d21851387093783b345a0f6ffb5d7cb1",
+    "added": [
+      "html/changelogs/AutoChangeLog-pr-3661.yml",
+      "html/changelogs/AutoChangeLog-pr-3730.yml",
+      "html/changelogs/AutoChangeLog-pr-3745.yml",
+      "html/changelogs/AutoChangeLog-pr-3750.yml"
     ],
+    "removed": [],
     "changed": [
-      "html/changelogs/archive/2026-12.yml"
+      "code/__DEFINES/turf_flags.dm",
+      "code/game/objects/items/rogueweapons/intents.dm",
+      "code/game/objects/items/rogueweapons/melee/axe/axes.dm",
+      "code/game/objects/items/rogueweapons/melee/blunt.dm",
+      "code/game/objects/items/rogueweapons/melee/flail.dm",
+      "code/game/objects/items/rogueweapons/melee/knives.dm",
+      "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm",
+      "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
+      "code/game/objects/items/rogueweapons/melee/unarmed.dm",
+      "code/game/turfs/change_turf.dm",
+      "code/game/turfs/open/floor/roguefloor.dm",
+      "code/game/turfs/turf.dm",
+      "code/game/turfs/turf_defense.dm",
+      "code/modules/clothing/rogueclothes/gloves/unique.dm",
+      "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm",
+      "code/modules/jobs/job_types/roguetown/adventurer/types/combat/spellblade_chant.dm",
+      "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm",
+      "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic_spellblade.dm",
+      "code/modules/jobs/job_types/roguetown/church/templar.dm",
+      "code/modules/jobs/job_types/roguetown/church/templar/templar_spellblade.dm",
+      "code/modules/jobs/job_types/roguetown/courtier/councillor.dm",
+      "code/modules/jobs/job_types/roguetown/nobility/clerk.dm",
+      "code/modules/jobs/job_types/roguetown/nobility/prince.dm",
+      "code/modules/jobs/job_types/roguetown/nobility/steward.dm",
+      "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/weapons.dm",
+      "code/modules/roguetown/roguejobs/gravedigger/hole.dm"
     ]
   }
 }

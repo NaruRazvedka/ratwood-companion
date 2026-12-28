@@ -1,22 +1,498 @@
 {
-  "from": "9b2b886791bafc42f511dbfce2b514b1c264a2e2",
-  "to": "d8af2777d21851387093783b345a0f6ffb5d7cb1",
+  "from": "d8af2777d21851387093783b345a0f6ffb5d7cb1",
+  "to": "5db141b32dfd2ec3fdddd808b48c30271b9bb6e6",
   "changes": [
     {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3740.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3741.yml",
+      "state": "M",
+      "path": "code/__DEFINES/turf_flags.dm",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "html/changelogs/archive/2026-12.yml",
+      "path": "code/datums/gods/_patron.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/abyssor.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/astrata.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/dendor.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/eora.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/malum.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/necra.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/noc.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/pestra.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/ravox.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/xylix.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/inhumen/baotha.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/inhumen/graggar.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/inhumen/matthios.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/inhumen/zizo.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/old_god.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/intents.dm",
       "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/axe/axes.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/blunt.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/flail.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/knives.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/unarmed.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/turfs/change_turf.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/turfs/open/floor/roguefloor.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/turfs/turf.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/turfs/turf_defense.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/view_variables/admin_delete.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/buildmode/submodes/basic.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/gloves/unique.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/headwear/helmet/heavy_helmet.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/events/antagonist/solo/zizo_cult.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/spellblade_chant.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic_spellblade.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/church/templar.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/church/templar/templar_spellblade.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/nobility/clerk.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/nobility/prince.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/nobility/steward.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mapping/mapping_helpers.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mapping/reader.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/weapons.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/gravedigger/hole.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3661.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3730.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3745.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3750.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "icons/effects/floor_breach_blocker.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/clothing/head.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/clothing/onmob/64x64/head.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/axes32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/axes64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/blunt32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/blunt64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/daggers32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/polearms64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/swords32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/swords64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/weapons/templar_daggers32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/unarmed32.dmi",
+      "inSnapshot": false
     }
   ],
-  "outsideSnapshot": []
+  "outsideSnapshot": [
+    {
+      "state": "M",
+      "path": "code/datums/gods/_patron.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/abyssor.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/astrata.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/dendor.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/eora.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/malum.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/necra.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/noc.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/pestra.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/ravox.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/divine/xylix.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/inhumen/baotha.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/inhumen/graggar.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/inhumen/matthios.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/inhumen/zizo.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/gods/patrons/old_god.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/admin/view_variables/admin_delete.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/buildmode/submodes/basic.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/events/antagonist/solo/zizo_cult.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mapping/mapping_helpers.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mapping/reader.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/effects/floor_breach_blocker.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/clothing/head.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/clothing/onmob/64x64/head.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/axes32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/axes64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/blunt32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/blunt64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/daggers32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/polearms64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/swords32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/swords64.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "icons/roguetown/weapons/templar_daggers32.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/weapons/unarmed32.dmi",
+      "inSnapshot": false
+    }
+  ]
 }

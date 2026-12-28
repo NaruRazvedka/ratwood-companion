@@ -23002,6 +23002,13 @@
     "mechanics": 2
   },
   {
+    "id": "prep-0e86b5e6e304",
+    "title": "Iron Knuckles",
+    "type": "/obj/item/clothing/gloves/roguetown/knuckles/iron",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
     "id": "prep-fab6031f7422",
     "title": "Arm Harness",
     "type": "/obj/item/clothing/gloves/roguetown/leather/horsey",
@@ -24444,9 +24451,44 @@
     "mechanics": 0
   },
   {
+    "id": "prep-6a258240cc94",
+    "title": "Silver Ravager Claws",
+    "type": "/obj/item/rogueweapon/handclaw/gronn/silver",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-5a01ab367607",
+    "title": "Iron Fighting Claws",
+    "type": "/obj/item/rogueweapon/handclaw/ironclaw",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-9ad969605ae1",
+    "title": "Iron Grip Club",
+    "type": "/obj/item/rogueweapon/handclaw/ironclaw/blunt",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-f0b4518e4169",
+    "title": "Silver-tipped Stake",
+    "type": "/obj/item/rogueweapon/huntingknife/idagger/silver/stake",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "prep-299ffa575604",
     "title": "Barotrauma",
     "type": "/obj/item/rogueweapon/katar/abyssor",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-a2b704d6ada0",
+    "title": "Silver Katar",
+    "type": "/obj/item/rogueweapon/katar/silver",
     "status": "description",
     "mechanics": 0
   },
@@ -24531,6 +24573,13 @@
     "id": "prep-68a2502707a0",
     "title": "Sawtoothed Slab-sword",
     "type": "/obj/item/rogueweapon/sword/long/exe/sawtooth",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-fbdbf74e2951",
+    "title": "Eclipsum Sword",
+    "type": "/obj/item/rogueweapon/sword/long/holysee",
     "status": "description",
     "mechanics": 0
   },
@@ -25616,6 +25665,20 @@
     "id": "prep-6a6e0db09b47",
     "title": "Toll",
     "type": "/obj/item/thetoll",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-97dd64bd776c",
+    "title": "Amulet of Malum",
+    "type": "/obj/item/clothing/neck/roguetown/psicross/malum",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "prep-2689d7538d8d",
+    "title": "Sharpened Stake",
+    "type": "/obj/item/rogueweapon/huntingknife/idagger/stake",
     "status": "description",
     "mechanics": 0
   },
@@ -29106,6 +29169,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-aeb1eacea800f8",
+    "title": "See Arming Sword",
+    "type": "/obj/item/rogueweapon/sword/church",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-a474040c87eab2",
     "title": "Repenta En",
     "type": "/obj/item/rogueweapon/whip/antique",
@@ -29459,6 +29529,13 @@
     "id": "handler-d23061b4a3a133",
     "title": "Aavnic Lándzsa",
     "type": "/obj/item/rogueweapon/spear/boar/aav",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-8826385832f6ab",
+    "title": "Moonlight Spear",
+    "type": "/obj/item/rogueweapon/spear/boar/noc",
     "status": "description",
     "mechanics": 0
   },
@@ -30604,6 +30681,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-93921453907f30",
+    "title": "Holy See Flail",
+    "type": "/obj/item/rogueweapon/flail/sflail/holysee",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-e29aba9da76dc1",
     "title": "Silver-decorated Scabbard",
     "type": "/obj/item/rogueweapon/scabbard/sword/noble",
@@ -30782,6 +30866,13 @@
     "id": "handler-51294dc1d6e539",
     "title": "Aavnic Punchdagger",
     "type": "/obj/item/rogueweapon/katar/punchdagger/aav",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-ee362b7e925c1a",
+    "title": "Duel Settler",
+    "type": "/obj/item/rogueweapon/mace/maul/grand/ravox",
     "status": "description",
     "mechanics": 0
   },
@@ -31423,6 +31514,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-537566a3bad099",
+    "title": "Avantyne-threaded Longsword",
+    "type": "/obj/item/rogueweapon/sword/long/zizo/threaded",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-eaba90679ccee1",
     "title": "Drow Hook Sword",
     "type": "/obj/item/rogueweapon/sword/sabre/hook/stalker",
@@ -31703,13 +31801,6 @@
     "mechanics": 0
   },
   {
-    "id": "item-97dd64bd776cd9",
-    "title": "Amulet of Malum",
-    "type": "/obj/item/clothing/neck/roguetown/psicross/malum",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-6067c70288270f",
     "title": "Amulet of Necra",
     "type": "/obj/item/clothing/neck/roguetown/psicross/necra",
@@ -31773,13 +31864,6 @@
     "mechanics": 0
   },
   {
-    "id": "handler-2689d7538d8d10",
-    "title": "Sharpened Stake",
-    "type": "/obj/item/rogueweapon/huntingknife/idagger/stake",
-    "status": "description",
-    "mechanics": 0
-  },
-  {
     "id": "item-bdf0142f0d7dc6",
     "title": "Grôzehamer",
     "type": "/obj/item/rogueweapon/mace/maul/grand/ferramancy",
@@ -31794,9 +31878,23 @@
     "mechanics": 0
   },
   {
+    "id": "handler-9ea45d69a71faa",
+    "title": "Holy See Axe",
+    "type": "/obj/item/rogueweapon/stoneaxe/battle/holyseeaxe",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-fba40914d5cce7",
     "title": "Aavnic Valaška",
     "type": "/obj/item/rogueweapon/stoneaxe/battle/steppesman",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-e266df580166f2",
+    "title": "Moonlight Kriegmesser",
+    "type": "/obj/item/rogueweapon/sword/long/kriegmesser/noc",
     "status": "description",
     "mechanics": 0
   },
@@ -32060,6 +32158,20 @@
     "mechanics": 0
   },
   {
+    "id": "handler-fe04b315ded2e6",
+    "title": "Vicious Mantlebreaker",
+    "type": "/obj/item/rogueweapon/handclaw/steel/graggarblunt",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-fd5f05f8ab6929",
+    "title": "Vicious Sickleclaw",
+    "type": "/obj/item/rogueweapon/handclaw/steel/graggaredged",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-7a4ee474e369f6",
     "title": "Navaja",
     "type": "/obj/item/rogueweapon/huntingknife/idagger/navaja",
@@ -32077,6 +32189,13 @@
     "id": "handler-6bd046a416445c",
     "title": "Wardens' Axe",
     "type": "/obj/item/rogueweapon/stoneaxe/woodcut/wardenpick",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-668b7e715f3800",
+    "title": "Absolutio",
+    "type": "/obj/item/rogueweapon/sword/long/church/absolutio",
     "status": "description",
     "mechanics": 0
   },
@@ -32259,6 +32378,13 @@
     "id": "item-19d4f27055d0ec",
     "title": "Lux Bolt",
     "type": "/obj/item/ammo_casing/caseless/rogue/heavy_bolt/lux",
+    "status": "description",
+    "mechanics": 2
+  },
+  {
+    "id": "handler-a58df9d56d2921",
+    "title": "Silver Knuckles",
+    "type": "/obj/item/clothing/gloves/roguetown/knuckles/silver",
     "status": "description",
     "mechanics": 2
   },
@@ -32914,6 +33040,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-3b3763f0a737eb",
+    "title": "Sunburst",
+    "type": "/obj/item/rogueweapon/mace/steel/holyseemace/sunburst",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "handler-f4894553eb9ae7",
     "title": "Gilded Eleonora",
     "type": "/obj/item/rogueweapon/pick/woodcutter/dolabra/pioneer",
@@ -33404,9 +33537,9 @@
     "mechanics": 0
   },
   {
-    "id": "handler-f0b4518e4169fd",
-    "title": "Silver-tipped Stake",
-    "type": "/obj/item/rogueweapon/huntingknife/idagger/silver/stake",
+    "id": "handler-1a5f0e51a3b86e",
+    "title": "Briarfang",
+    "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/dendor",
     "status": "description",
     "mechanics": 0
   },
@@ -33589,6 +33722,20 @@
     "id": "item-0a253bad6a7322",
     "title": "Arcyne Silver Dagger",
     "type": "/obj/item/rogueweapon/huntingknife/idagger/silver/arcyne",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-f3e8a82ab6a8cf",
+    "title": "Riptide Fang",
+    "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/abyssor",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-ab9640d39a48e2",
+    "title": "Dawnbringer",
+    "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/astrata",
     "status": "description",
     "mechanics": 0
   },
@@ -34244,6 +34391,20 @@
     "mechanics": 0
   },
   {
+    "id": "handler-994cb4b6c67af5",
+    "title": "Embertongue",
+    "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/kris/malum",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-d60d87e6b438da",
+    "title": "Echo of Triumph",
+    "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/kris/ravox",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-ca2cb0d07ade70",
     "title": "Bauernwehr",
     "type": "/obj/item/rogueweapon/huntingknife/throwingknife/bauernwehr",
@@ -34436,6 +34597,13 @@
     "id": "item-11702ef2cf1c57",
     "title": "Bottle of Ratkept",
     "type": "/obj/item/reagent_containers/glass/bottle/rogue/beer/ratkept",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-7d03981430b56b",
+    "title": "Devilsknife",
+    "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/devilsknife",
     "status": "description",
     "mechanics": 0
   },
@@ -34709,6 +34877,13 @@
     "id": "handler-9876e4d457fa27",
     "title": "Dark Elvish Dagger",
     "type": "/obj/item/rogueweapon/huntingknife/idagger/silver/elvish/drow",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
+    "id": "handler-9b7c5043a6fdd8",
+    "title": "Twilight Fang",
+    "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/noc_twilight",
     "status": "description",
     "mechanics": 0
   },
@@ -35140,6 +35315,13 @@
     "mechanics": 0
   },
   {
+    "id": "handler-8f5ab2496319c7",
+    "title": "Osteotome",
+    "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/necra_osteotome",
+    "status": "description",
+    "mechanics": 0
+  },
+  {
     "id": "item-5b7409d09b2e8e",
     "title": "Heavy Blessed Runed Sphere",
     "type": "/obj/item/ammo_casing/caseless/bullet/lead/runelock/heavy/blessed",
@@ -35525,6 +35707,13 @@
     "mechanics": 1
   },
   {
+    "id": "handler-a70827837cf385",
+    "title": "Avantyne-threaded Barbute",
+    "type": "/obj/item/clothing/head/roguetown/helmet/heavy/barbute/visor/avantyne",
+    "status": "description",
+    "mechanics": 1
+  },
+  {
     "id": "item-47a1dc956181bf",
     "title": "Arsonist Hood",
     "type": "/obj/item/clothing/head/roguetown/helmet/leather/timesoldier_arsonist",
@@ -35691,6 +35880,13 @@
     "type": "/obj/item/reagent_containers/food/snacks/rogue/raisins/sweetglass/lemon",
     "status": "description",
     "mechanics": 6
+  },
+  {
+    "id": "handler-471d453e024245",
+    "title": "Misericorde",
+    "type": "/obj/item/rogueweapon/huntingknife/idagger/steel/rondel/eora_misericorde",
+    "status": "description",
+    "mechanics": 0
   },
   {
     "id": "item-144d6f57b31f28",
