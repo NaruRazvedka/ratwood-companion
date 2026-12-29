@@ -703,7 +703,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/lipstick_red",
    "title": "Red Lipstick",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2362"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2444"
   }
  ],
  "/obj/item/azure_lipstick/black": [
@@ -717,7 +717,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/lipstick_black",
    "title": "Black Lipstick",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2377"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2459"
   }
  ],
  "/obj/item/azure_lipstick/jade": [
@@ -731,7 +731,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/lipstick_jade",
    "title": "Jade Lipstick",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2367"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2449"
   }
  ],
  "/obj/item/azure_lipstick/purple": [
@@ -745,7 +745,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/lipstick_purple",
    "title": "Purple Lipstick",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2372"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2454"
   }
  ],
  "/obj/item/banhammer": [
@@ -1092,7 +1092,7 @@
    "how": "Comes from",
    "owner": "/obj/item/bomb",
    "title": "bottle bomb",
-   "source": "code/game/objects/items/rogueitems/bombs.dm#L106"
+   "source": "code/game/objects/items/rogueitems/bombs.dm#L107"
   }
  ],
  "/obj/item/book/granter/trait/kazengunite_smith": [
@@ -1100,7 +1100,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/kazengunite_smithing_manual",
    "title": "Kajutsu no Densho",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2553"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2635"
   }
  ],
  "/obj/item/book/rogue/bibble": [
@@ -1198,7 +1198,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tenbibble",
    "title": "The Verses and Acts of the Ten",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2284"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2366"
   }
  ],
  "/obj/item/book/rogue/playerbook": [
@@ -1254,7 +1254,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/caparison/azure",
    "title": "Ducal Caparison",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2576"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2658"
   }
  ],
  "/obj/item/caparison/fogbeast/azure": [
@@ -1262,7 +1262,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/caparison/fogbeast/azure",
    "title": "Ducal Caparison (Fogbeast)",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2584"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2666"
   }
  ],
  "/obj/item/caparison/fogbeast/heartfelt": [
@@ -1376,7 +1376,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/bauble",
    "title": "raw porcelain bauble",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L653"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L665"
   }
  ],
  "/obj/item/carvedgem/porcelain/bust": [
@@ -1384,7 +1384,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/bust",
    "title": "raw porcelain bust",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L602"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L614"
   }
  ],
  "/obj/item/carvedgem/porcelain/cameo": [
@@ -1392,7 +1392,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/cameo",
    "title": "raw porcelain cameo",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L576"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L588"
   }
  ],
  "/obj/item/carvedgem/porcelain/comb": [
@@ -1400,7 +1400,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/comb",
    "title": "raw porcelain comb",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L613"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L625"
   }
  ],
  "/obj/item/carvedgem/porcelain/duck": [
@@ -1408,7 +1408,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/duck",
    "title": "raw porcelain duck",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L618"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L630"
   }
  ],
  "/obj/item/carvedgem/porcelain/fancyvase": [
@@ -1416,7 +1416,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/fancyvase",
    "title": "raw fancy porcelain vase",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L608"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L620"
   }
  ],
  "/obj/item/carvedgem/porcelain/figurine": [
@@ -1424,7 +1424,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/figurine",
    "title": "raw porcelain figurine",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L581"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L593"
   }
  ],
  "/obj/item/carvedgem/porcelain/fish": [
@@ -1432,7 +1432,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/fish",
    "title": "raw porcelain fish figurine",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L586"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L598"
   }
  ],
  "/obj/item/carvedgem/porcelain/obelisk": [
@@ -1440,7 +1440,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/obelisk",
    "title": "raw porcelain obelisk",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L638"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L650"
   }
  ],
  "/obj/item/carvedgem/porcelain/statue": [
@@ -1448,7 +1448,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/statue",
    "title": "raw porcelain statue",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L633"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L645"
   }
  ],
  "/obj/item/carvedgem/porcelain/tablet": [
@@ -1456,7 +1456,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/tablet",
    "title": "raw porcelain tablet",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L591"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L603"
   }
  ],
  "/obj/item/carvedgem/porcelain/turtle": [
@@ -1464,7 +1464,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/turtle",
    "title": "raw porcelain turtle carving",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L643"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L655"
   }
  ],
  "/obj/item/carvedgem/porcelain/urn": [
@@ -1472,7 +1472,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/urn",
    "title": "raw porcelain urn",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L628"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L640"
   }
  ],
  "/obj/item/carvedgem/porcelain/vase": [
@@ -1480,7 +1480,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/vase",
    "title": "raw porcelain vase",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L597"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L609"
   }
  ],
  "/obj/item/ccg_card_single": [
@@ -1654,7 +1654,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/chastity_belt",
    "title": "Chastity Belt",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1025"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1035"
   }
  ],
  "/obj/item/clothing/barding/drider": [
@@ -1690,7 +1690,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/battlenun_cloak",
    "title": "Nun Cloak",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1369"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1399"
   }
  ],
  "/obj/item/clothing/cloak/cape/knight": [
@@ -1833,7 +1833,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/forrester_snow",
    "title": "Snow Forrester Cloak",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1377"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1407"
   }
  ],
  "/obj/item/clothing/cloak/graggar": [
@@ -1841,7 +1841,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/graggar",
    "title": "Rune of Violence",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1938"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1941"
   }
  ],
  "/obj/item/clothing/cloak/half/brown": [
@@ -2070,7 +2070,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_reform_tabard",
    "title": "Reformist Tabard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1687"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1717"
   }
  ],
  "/obj/item/clothing/cloak/sash/vanguard": [
@@ -2362,7 +2362,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_astrata_tabard",
    "title": "Astratan Tabard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1658"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1688"
   }
  ],
  "/obj/item/clothing/cloak/templar/eoran": [
@@ -2407,7 +2407,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_eora_tabard",
    "title": "Eoran Tabard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1675"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1705"
   }
  ],
  "/obj/item/clothing/cloak/templar/malumite": [
@@ -2479,7 +2479,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_malum_tabard",
    "title": "Malumite Tabard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1663"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1693"
   }
  ],
  "/obj/item/clothing/cloak/templar/necran": [
@@ -2505,7 +2505,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_necra_tabard",
    "title": "Necran Tabard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1667"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1697"
   }
  ],
  "/obj/item/clothing/cloak/templar/psydon": [
@@ -2539,7 +2539,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_see_tabard",
    "title": "See Tabard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1695"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1725"
   }
  ],
  "/obj/item/clothing/cloak/thief_cloak": [
@@ -2611,7 +2611,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_see_cloak",
    "title": "See Cloak",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1700"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1730"
   }
  ],
  "/obj/item/clothing/cloak/volfmantle/shoulderpad": [
@@ -2619,7 +2619,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/shoulderpad_metal",
    "title": "Plate spaulders",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1389"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1419"
   }
  ],
  "/obj/item/clothing/cloak/volfmantle/shoulderpad/lightleather": [
@@ -2645,7 +2645,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/shoulderpad_leatherlight",
    "title": "Light leather spaulders",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1397"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1427"
   }
  ],
  "/obj/item/clothing/gloves/roguetown/bandages/abboteer": [
@@ -2818,7 +2818,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/graggar",
    "title": "Rune of Violence",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1922"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1925"
   }
  ],
  "/obj/item/clothing/gloves/roguetown/plate/medium/zizo": [
@@ -2835,7 +2835,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1442"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1445"
   }
  ],
  "/obj/item/clothing/head/hooded": [
@@ -2927,7 +2927,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/chaperon/alt",
    "title": "Chaperon (Alt)",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1266"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1292"
   }
  ],
  "/obj/item/clothing/head/roguetown/chaperon/greyscale/elder": [
@@ -3806,7 +3806,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1421"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1424"
   }
  ],
  "/obj/item/clothing/head/roguetown/helmet/heavy/graggar/skull": [
@@ -3814,7 +3814,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/graggar",
    "title": "Rune of Violence",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1904"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1907"
   }
  ],
  "/obj/item/clothing/head/roguetown/helmet/heavy/holysee": [
@@ -3875,7 +3875,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1423"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1426"
   }
  ],
  "/obj/item/clothing/head/roguetown/helmet/heavy/necrahelm/hooded": [
@@ -3979,7 +3979,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1425"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1428"
   }
  ],
  "/obj/item/clothing/head/roguetown/helmet/kettle/shadow": [
@@ -4215,7 +4215,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/briarthorns",
    "title": "Briar Thorns Headpiece",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1463"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1493"
   }
  ],
  "/obj/item/clothing/head/roguetown/puritan/armored": [
@@ -4234,7 +4234,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/hood_astrata_stonekeep",
    "title": "Sunwrought Visage",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1484"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1514"
   }
  ],
  "/obj/item/clothing/head/roguetown/roguehood/bogman": [
@@ -4594,7 +4594,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2103"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2106"
   }
  ],
  "/obj/item/clothing/mask/cigarette/rollie/apple": [
@@ -4602,7 +4602,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2092"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2095"
   }
  ],
  "/obj/item/clothing/mask/cigarette/rollie/blackberry": [
@@ -4610,7 +4610,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2093"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2096"
   }
  ],
  "/obj/item/clothing/mask/cigarette/rollie/calendula": [
@@ -4618,7 +4618,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2100"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2103"
   }
  ],
  "/obj/item/clothing/mask/cigarette/rollie/carrot": [
@@ -4626,7 +4626,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2096"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2099"
   }
  ],
  "/obj/item/clothing/mask/cigarette/rollie/chocolate": [
@@ -4634,7 +4634,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2094"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2097"
   }
  ],
  "/obj/item/clothing/mask/cigarette/rollie/jacksberries": [
@@ -4642,7 +4642,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2102"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2105"
   }
  ],
  "/obj/item/clothing/mask/cigarette/rollie/lime": [
@@ -4650,7 +4650,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2097"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2100"
   }
  ],
  "/obj/item/clothing/mask/cigarette/rollie/salvia": [
@@ -4658,7 +4658,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2098"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2101"
   }
  ],
  "/obj/item/clothing/mask/cigarette/rollie/shhig": [
@@ -4672,7 +4672,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2104"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2107"
   }
  ],
  "/obj/item/clothing/mask/cigarette/rollie/strawberry": [
@@ -4680,7 +4680,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2095"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2098"
   }
  ],
  "/obj/item/clothing/mask/cigarette/rollie/zigar": [
@@ -4688,7 +4688,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2101"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2104"
   }
  ],
  "/obj/item/clothing/mask/rogue/blindfold/fake": [
@@ -4696,7 +4696,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/fake_blindfold",
    "title": "Fake Blindfold",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1105"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1115"
   }
  ],
  "/obj/item/clothing/mask/rogue/facemask/steel/confessor/lensed": [
@@ -4704,7 +4704,7 @@
    "how": "Comes from",
    "owner": "/obj/item/clothing/mask/rogue/facemask/steel/confessor",
    "title": "strange mask",
-   "source": "code/modules/clothing/rogueclothes/mask.dm#L262"
+   "source": "code/modules/clothing/rogueclothes/mask.dm#L268"
   },
   {
    "how": "Starting choice for",
@@ -4729,7 +4729,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/graggar",
    "title": "Rune of Violence",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1917"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1920"
   }
  ],
  "/obj/item/clothing/mask/rogue/facemask/yoruku_kitsune": [
@@ -4746,27 +4746,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/kitsune_mask",
    "title": "Old Kitsune Mask",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1324"
-  }
- ],
- "/obj/item/clothing/mask/rogue/lordmask/l": [
-  {
-   "how": "Starting choice for",
-   "owner": "/datum/outfit/job/roguetown/tribalchieftain",
-   "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/byos/tribalchief.dm#L70",
-   "roles": [
-    "/datum/job/roguetown/tribalchieftain"
-   ]
-  },
-  {
-   "how": "Starting choice for",
-   "owner": "/datum/outfit/job/roguetown/lord",
-   "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/lord.dm#L131",
-   "roles": [
-    "/datum/job/roguetown/lord"
-   ]
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1350"
   }
  ],
  "/obj/item/clothing/mask/rogue/physician/head": [
@@ -4875,14 +4855,6 @@
    "source": "modular_azurepeak/code/game/objects/items/matthios_tools.dm#L920"
   }
  ],
- "/obj/item/clothing/mask/rogue/spectacles/monocle": [
-  {
-   "how": "Made by the spell",
-   "owner": "/datum/action/cooldown/spell/conjure_spectacles",
-   "title": "Conjure Spectacles",
-   "source": "code/modules/spells/spell_types/wizard/conjure/conjure_spectacles.dm#L42"
-  }
- ],
  "/obj/item/clothing/mask/rogue/spectacles/onyxa_lesser_summoned": [
   {
    "how": "Made by the spell",
@@ -4905,7 +4877,21 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1437"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1440"
+  }
+ ],
+ "/obj/item/clothing/neck/roguetown/carved/porcelainamulet": [
+  {
+   "how": "Baked from",
+   "owner": "/obj/item/natural/clay/porcelain/amulet",
+   "title": "raw porcelain amulet",
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L675"
+  },
+  {
+   "how": "Character loadout",
+   "owner": "/datum/loadout_item/porcelain_amulet",
+   "title": "Porcelain Amulet",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1284"
   }
  ],
  "/obj/item/clothing/neck/roguetown/chaincoif/chainmantle/matthios": [
@@ -4913,7 +4899,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/matthios",
    "title": "Rune of Transaction",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1692"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1695"
   }
  ],
  "/obj/item/clothing/neck/roguetown/chaincoif/full/black": [
@@ -4958,7 +4944,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/collar_feldcollar",
    "title": "Feldcollar",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1303"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1329"
   }
  ],
  "/obj/item/clothing/neck/roguetown/collar/prisoner": [
@@ -4990,7 +4976,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/graggar",
    "title": "Rune of Violence",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1916"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1919"
   }
  ],
  "/obj/item/clothing/neck/roguetown/luckcharm/mercmedal": [
@@ -5126,7 +5112,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_noble_amulet",
    "title": "Noble Amulet",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1768"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1810"
   }
  ],
  "/obj/item/clothing/neck/roguetown/psicross/abyssor/pagan": [
@@ -5206,7 +5192,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/psicross/paganabyssor",
    "title": "Amulet of the Kraken",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1246"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1256"
   }
  ],
  "/obj/item/clothing/neck/roguetown/psicross/astrata/bronze": [
@@ -5308,7 +5294,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/psicross/pagandendor",
    "title": "Amulet of the Volfskinned Man",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1250"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1260"
   }
  ],
  "/obj/item/clothing/neck/roguetown/psicross/inhumen/baotha/pagan": [
@@ -5388,7 +5374,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/psicross/paganmbaotha",
    "title": "Amulet of the Leopard",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1242"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1252"
   }
  ],
  "/obj/item/clothing/neck/roguetown/psicross/inhumen/bronze": [
@@ -5479,7 +5465,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/psicross/pagangraggar",
    "title": "Amulet of the Moose",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1230"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1240"
   }
  ],
  "/obj/item/clothing/neck/roguetown/psicross/inhumen/matthios/gilded": [
@@ -5567,7 +5553,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/psicross/paganmatthios",
    "title": "Amulet of the Bear",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1234"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1244"
   }
  ],
  "/obj/item/clothing/neck/roguetown/psicross/inhumen/pagan": [
@@ -5647,7 +5633,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/psicross/paganzizo",
    "title": "Amulet of the Wolf",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1238"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1248"
   }
  ],
  "/obj/item/clothing/neck/roguetown/psicross/inhumen/pagan/special": [
@@ -5762,34 +5748,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/psicross/ten",
    "title": "Amulet of Ten",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1226"
-  }
- ],
- "/obj/item/clothing/ring/band": [
-  {
-   "how": "Character loadout",
-   "owner": "/datum/loadout_item/wedding_band",
-   "title": "silver wedding band",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1254"
-  }
- ],
- "/obj/item/clothing/ring/band/bronze": [
-  {
-   "how": "Character loadout",
-   "owner": "/datum/loadout_item/bronze_wedding_band",
-   "title": "bronze wedding band",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1258"
-  }
- ],
- "/obj/item/clothing/ring/bronze": [
-  {
-   "how": "Starting choice for",
-   "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
-   "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L242",
-   "roles": [
-    "/datum/advclass/foreigner/bronzeclad"
-   ]
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1236"
   }
  ],
  "/obj/item/clothing/ring/griefflower": [
@@ -5864,6 +5823,20 @@
    "source": "code/modules/jobs/job_types/roguetown/courtier/councillor.dm#L354"
   }
  ],
+ "/obj/item/clothing/ring/porcelain": [
+  {
+   "how": "Baked from",
+   "owner": "/obj/item/natural/clay/porcelain/ring",
+   "title": "raw porcelain ring",
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L670"
+  },
+  {
+   "how": "Character loadout",
+   "owner": "/datum/loadout_item/porcelain_ring",
+   "title": "Porcelain Ring",
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1280"
+  }
+ ],
  "/obj/item/clothing/shoes/roguetown/boots/armor/avantyne/zizo": [
   {
    "how": "Starting choice for",
@@ -5878,7 +5851,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1441"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1444"
   }
  ],
  "/obj/item/clothing/shoes/roguetown/boots/armor/baotha": [
@@ -6047,7 +6020,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/mentor_suit",
    "title": "Eastern Mentor Suit",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1420"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1450"
   }
  ],
  "/obj/item/clothing/suit/roguetown/armor/brigandine/agha": [
@@ -6097,7 +6070,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/graggar",
    "title": "Rune of Violence",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1914"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1917"
   }
  ],
  "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/matthios": [
@@ -6105,7 +6078,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/matthios",
    "title": "Rune of Transaction",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1687"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1690"
   }
  ],
  "/obj/item/clothing/suit/roguetown/armor/chainmail/hauberk/timesoldier/temperance/eb_armor": [
@@ -6130,7 +6103,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1435"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1438"
   }
  ],
  "/obj/item/clothing/suit/roguetown/armor/gambeson/baotha": [
@@ -6157,7 +6130,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/padded_kini",
    "title": "Padded corslet",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1914"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1996"
   }
  ],
  "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/black": [
@@ -6825,7 +6798,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1439"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1442"
   }
  ],
  "/obj/item/clothing/suit/roguetown/armor/plate/full/graggar": [
@@ -6833,7 +6806,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/graggar",
    "title": "Rune of Violence",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1919"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1922"
   }
  ],
  "/obj/item/clothing/suit/roguetown/armor/plate/iron/stolen": [
@@ -7512,7 +7485,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_eastern_pants_2",
    "title": "Eastern Pants (White)",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2054"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2136"
   }
  ],
  "/obj/item/clothing/under/roguetown/heavy_leather_pants/kazengun/black": [
@@ -7548,7 +7521,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1440"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1443"
   }
  ],
  "/obj/item/clothing/under/roguetown/sirwal/fancy/random": [
@@ -7895,7 +7868,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/graggar",
    "title": "Rune of Violence",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1915"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1918"
   }
  ],
  "/obj/item/clothing/wrists/roguetown/bracers/graggar/heavy": [
@@ -7903,7 +7876,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/graggar",
    "title": "Rune of Violence",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1924"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1927"
   }
  ],
  "/obj/item/clothing/wrists/roguetown/bracers/leather/baotha": [
@@ -7919,7 +7892,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/matthios",
    "title": "Rune of Transaction",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1690"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1693"
   }
  ],
  "/obj/item/clothing/wrists/roguetown/bracers/zizo": [
@@ -7936,7 +7909,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1436"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1439"
   }
  ],
  "/obj/item/compost": [
@@ -7971,7 +7944,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/platter",
    "title": "raw porcelain platter",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L690"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L712"
   }
  ],
  "/obj/item/coveter": [
@@ -8087,7 +8060,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_bat",
    "title": "Donator Kit - Handcarved Harp",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2182"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2264"
   }
  ],
  "/obj/item/enchantingkit/bigfoot": [
@@ -8095,7 +8068,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_bigfoot",
    "title": "Donator Kit - Gilded Knight Helm",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2197"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2279"
   }
  ],
  "/obj/item/enchantingkit/bigfoot_axe": [
@@ -8103,7 +8076,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_bigfoot_axe",
    "title": "Donator kit - Gilded Greataxe",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2202"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2284"
   }
  ],
  "/obj/item/enchantingkit/plexiant": [
@@ -8111,7 +8084,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_plex",
    "title": "Donator Kit - Rapier di Aliseo",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2167"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2249"
   }
  ],
  "/obj/item/enchantingkit/rebel": [
@@ -8119,7 +8092,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_rebel",
    "title": "Donator Kit - Gilded Sallet",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2192"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2274"
   }
  ],
  "/obj/item/enchantingkit/ryebread": [
@@ -8127,7 +8100,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_mansa",
    "title": "Donator Kit - Wortträger",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2187"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2269"
   }
  ],
  "/obj/item/enchantingkit/srusu": [
@@ -8135,7 +8108,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_sru",
    "title": "Donator Kit - Emerald Dress",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2172"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2254"
   }
  ],
  "/obj/item/enchantingkit/strudle": [
@@ -8143,7 +8116,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_strudel",
    "title": "Donator Kit - Grenzelhoftian Mage Vest",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2177"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2259"
   }
  ],
  "/obj/item/enchantingkit/zydras": [
@@ -8151,7 +8124,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/donator_zydras",
    "title": "Donator Kit - Padded silky dress",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2207"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2289"
   }
  ],
  "/obj/item/fishingrod": [
@@ -8450,7 +8423,7 @@
    "how": "Comes from",
    "owner": "/obj/structure/roguemachine/escrow/tailor",
    "title": "TAILORING COMMISSIONER",
-   "source": "code/modules/roguetown/roguemachine/escrow.dm#L1122"
+   "source": "code/modules/roguetown/roguemachine/escrow.dm#L1123"
   }
  ],
  "/obj/item/ingot/aaslag": [
@@ -8576,12 +8549,6 @@
   },
   {
    "how": "Smelted from",
-   "owner": "/obj/item/clothing/gloves/roguetown/chain/ancient",
-   "title": "ancient chain gauntlets",
-   "source": "code/modules/clothing/rogueclothes/gloves/chain.dm#L26"
-  },
-  {
-   "how": "Smelted from",
    "owner": "/obj/item/clothing/gloves/roguetown/plate/ancient",
    "title": "ancient plate gauntlets",
    "source": "code/modules/clothing/rogueclothes/gloves/plate.dm#L44"
@@ -8626,7 +8593,7 @@
    "how": "Smelted from",
    "owner": "/obj/item/clothing/mask/rogue/facemask/ancient",
    "title": "ancient mask",
-   "source": "code/modules/clothing/rogueclothes/mask.dm#L366"
+   "source": "code/modules/clothing/rogueclothes/mask.dm#L372"
   },
   {
    "how": "Smelted from",
@@ -9066,7 +9033,7 @@
    "how": "Smelted from",
    "owner": "/obj/item/reagent_containers/glass/bucket/pot/kettle/tankard/blacksteel",
    "title": "blacksteel tankard",
-   "source": "modular/Neu_Food/code/cookware/pot.dm#L297"
+   "source": "modular/Neu_Food/code/cookware/pot.dm#L332"
   },
   {
    "how": "Smelted from",
@@ -9094,7 +9061,7 @@
    "how": "Smelted from",
    "owner": "/obj/item/clothing/ring/dragon_ring",
    "title": "dragonstone ring",
-   "source": "code/modules/clothing/rogueclothes/rings.dm#L562"
+   "source": "code/modules/clothing/rogueclothes/rings.dm#L594"
   }
  ],
  "/obj/item/ingot/gilbranze": [
@@ -9410,7 +9377,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/fork",
    "title": "raw porcelain fork",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L658"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L680"
   }
  ],
  "/obj/item/kitchen/spoon/carved/porcelain": [
@@ -9418,7 +9385,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/spoon",
    "title": "raw porcelain spoon",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L663"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L685"
   }
  ],
  "/obj/item/legwears/black": [
@@ -9646,13 +9613,13 @@
    "how": "Smelted from",
    "owner": "/obj/item/clothing/mask/rogue/skullmask",
    "title": "skull mask",
-   "source": "code/modules/clothing/rogueclothes/mask.dm#L624"
+   "source": "code/modules/clothing/rogueclothes/mask.dm#L662"
   },
   {
    "how": "Salvaged from",
    "owner": "/obj/item/clothing/mask/rogue/skullmask",
    "title": "skull mask",
-   "source": "code/modules/clothing/rogueclothes/mask.dm#L625"
+   "source": "code/modules/clothing/rogueclothes/mask.dm#L663"
   },
   {
    "how": "Carried by",
@@ -9810,7 +9777,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/claybrick",
    "title": "uncooked clay brick",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L394"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L406"
   },
   {
    "how": "Smelted from",
@@ -10126,7 +10093,7 @@
    "how": "Salvaged from",
    "owner": "/obj/item/clothing/neck/roguetown/collar/fur",
    "title": "fur collar",
-   "source": "code/modules/clothing/rogueclothes/neck.dm#L1422"
+   "source": "code/modules/clothing/rogueclothes/neck.dm#L1441"
   },
   {
    "how": "Carried by",
@@ -10144,7 +10111,7 @@
    "how": "Comes from",
    "owner": "/obj/structure/roguemachine/escrow/tailor",
    "title": "TAILORING COMMISSIONER",
-   "source": "code/modules/roguetown/roguemachine/escrow.dm#L1118"
+   "source": "code/modules/roguetown/roguemachine/escrow.dm#L1119"
   },
   {
    "how": "Comes from",
@@ -10664,7 +10631,7 @@
    "how": "Salvaged from",
    "owner": "/obj/item/clothing/mask/rogue/exoticsilkmask",
    "title": "exotic silk mask",
-   "source": "code/modules/clothing/rogueclothes/mask.dm#L716"
+   "source": "code/modules/clothing/rogueclothes/mask.dm#L754"
   },
   {
    "how": "Salvaged from",
@@ -10748,7 +10715,7 @@
    "how": "Comes from",
    "owner": "/obj/structure/roguemachine/escrow/tailor",
    "title": "TAILORING COMMISSIONER",
-   "source": "code/modules/roguetown/roguemachine/escrow.dm#L1115"
+   "source": "code/modules/roguetown/roguemachine/escrow.dm#L1116"
   },
   {
    "how": "Comes from",
@@ -14893,7 +14860,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2153"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2156"
   }
  ],
  "/obj/item/reagent_containers/glass/bottle/claybottleclassic": [
@@ -14901,7 +14868,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/claybottleclassic",
    "title": "unglazed clay bottle",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L34"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L46"
   }
  ],
  "/obj/item/reagent_containers/glass/bottle/clayfancyvaseclassic": [
@@ -14909,7 +14876,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/clayfancyvaseclassic",
    "title": "unglazed fancy clay vase",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L205"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L217"
   }
  ],
  "/obj/item/reagent_containers/glass/bottle/clayvaseclassic": [
@@ -14917,7 +14884,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/clayvaseclassic",
    "title": "unglazed clay vase",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L120"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L132"
   }
  ],
  "/obj/item/reagent_containers/glass/bottle/rogue/beer/baijiu": [
@@ -14925,7 +14892,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2138"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2141"
   }
  ],
  "/obj/item/reagent_containers/glass/bottle/rogue/beer/huangjiu": [
@@ -14933,7 +14900,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2137"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2140"
   }
  ],
  "/obj/item/reagent_containers/glass/bottle/rogue/beer/kgunlager": [
@@ -14941,7 +14908,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2133"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2136"
   }
  ],
  "/obj/item/reagent_containers/glass/bottle/rogue/beer/kgunshochu": [
@@ -14955,7 +14922,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2136"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2139"
   }
  ],
  "/obj/item/reagent_containers/glass/bottle/rogue/beer/komuchisake": [
@@ -14963,7 +14930,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2144"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2147"
   }
  ],
  "/obj/item/reagent_containers/glass/bottle/rogue/beer/yaojiu": [
@@ -14971,7 +14938,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2139"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2142"
   }
  ],
  "/obj/item/reagent_containers/glass/bottle/waterskin/milk": [
@@ -15001,7 +14968,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/bowl",
    "title": "raw porcelain bowl",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L668"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L690"
   }
  ],
  "/obj/item/reagent_containers/glass/bucket/pot/teapot": [
@@ -15009,7 +14976,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/rawteapot",
    "title": "raw teapot",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L376"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L388"
   }
  ],
  "/obj/item/reagent_containers/glass/bucket/pot/teapot/porcelain": [
@@ -15017,7 +14984,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/teapot",
    "title": "raw porcelain teapot",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L695"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L717"
   }
  ],
  "/obj/item/reagent_containers/glass/bucket/pot/teapot/porcelain/decorative": [
@@ -15025,7 +14992,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/decorativeteapot",
    "title": "raw decorative teapot",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L707"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L729"
   }
  ],
  "/obj/item/reagent_containers/glass/cup/ceramic": [
@@ -15033,7 +15000,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/rawteacup",
    "title": "raw teacup",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L385"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L397"
   }
  ],
  "/obj/item/reagent_containers/glass/cup/claycup": [
@@ -15041,7 +15008,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/claycup",
    "title": "unglazed clay canister",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L282"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L294"
   }
  ],
  "/obj/item/reagent_containers/glass/cup/claycupclassic": [
@@ -15049,7 +15016,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/claycupclassic",
    "title": "unglazed clay canister",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L290"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L302"
   }
  ],
  "/obj/item/reagent_containers/glass/cup/cocaudo_husk": [
@@ -15071,7 +15038,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/cup",
    "title": "raw porcelain teacup",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L674"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L696"
   }
  ],
  "/obj/item/reagent_containers/glass/cup/porcelain/fancy": [
@@ -15079,7 +15046,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/fancycup",
    "title": "raw fancy porcelain cup",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L680"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L702"
   }
  ],
  "/obj/item/reagent_containers/lux/eoran_aril": [
@@ -18286,7 +18253,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1451"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1454"
   }
  ],
  "/obj/item/rogueweapon/greatsword/bsword/psy/relic": [
@@ -18670,7 +18637,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/matthios",
    "title": "Rune of Transaction",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1701"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1704"
   }
  ],
  "/obj/item/rogueweapon/katar/punchdagger/aav": [
@@ -18744,7 +18711,7 @@
    "how": "Baked from",
    "owner": "/obj/item/natural/clay/porcelain/rungu",
    "title": "raw porcelain rungu",
-   "source": "code/game/objects/items/rogueitems/ceramics.dm#L648"
+   "source": "code/game/objects/items/rogueitems/ceramics.dm#L660"
   }
  ],
  "/obj/item/rogueweapon/mace/cudgel/psy/old": [
@@ -19075,7 +19042,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/graggar",
    "title": "Rune of Violence",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1933"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1936"
   }
  ],
  "/obj/item/rogueweapon/shield/tower/metal/ancient": [
@@ -19114,7 +19081,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1455"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1458"
   }
  ],
  "/obj/item/rogueweapon/shield/tower/zyb": [
@@ -19173,7 +19140,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1463"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1466"
   }
  ],
  "/obj/item/rogueweapon/spear/boar/aav": [
@@ -19346,7 +19313,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/baotha",
    "title": "Rune of Hedonism",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2236"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L2239"
   }
  ],
  "/obj/item/rogueweapon/spear/partizan/martyr": [
@@ -19450,7 +19417,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/graggar",
    "title": "Rune of Violence",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1932"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1935"
   }
  ],
  "/obj/item/rogueweapon/stoneaxe/woodcut/troll": [
@@ -19500,7 +19467,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/branding_stick",
    "title": "Crude Branding Stick",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2387"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2469"
   }
  ],
  "/obj/item/rogueweapon/surgery/hammer": [
@@ -19615,7 +19582,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1468"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1471"
   }
  ],
  "/obj/item/rogueweapon/sword/capsabre": [
@@ -19762,7 +19729,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1460"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1463"
   }
  ],
  "/obj/item/rogueweapon/sword/long/martyr": [
@@ -19778,7 +19745,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/matthios",
    "title": "Rune of Transaction",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1699"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1702"
   }
  ],
  "/obj/item/rogueweapon/sword/long/oathbreaker_matthios": [
@@ -19786,7 +19753,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/matthios",
    "title": "Rune of Transaction",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1703"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1706"
   }
  ],
  "/obj/item/rogueweapon/sword/long/oldpsysword": [
@@ -19912,7 +19879,7 @@
    "how": "Made by a rite at",
    "owner": "/obj/structure/ritualcircle/zizo",
    "title": "Rune of Ambition",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1457"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1460"
   }
  ],
  "/obj/item/rogueweapon/sword/sabre/eiren": [
@@ -20034,7 +20001,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/tri_naledi_staff",
    "title": "Naledi Staff (Decorative)",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L2144"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L2226"
   }
  ],
  "/obj/item/rogueweapon/woodstaff/wise": [
@@ -20489,7 +20456,7 @@
    "how": "Character loadout",
    "owner": "/datum/loadout_item/jafar",
    "title": "Large Sash",
-   "source": "modular_azurepeak/code/datums/loadout.dm#L1152"
+   "source": "modular_azurepeak/code/datums/loadout.dm#L1162"
   }
  ],
  "/obj/item/storage/belt/rogue/leather/stakebelt": [
@@ -20774,7 +20741,7 @@
    "how": "Comes from",
    "owner": "/obj/item/soulthread",
    "title": "lux-thread",
-   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1231"
+   "source": "modular_azurepeak/code/game/objects/items/ritualcircles.dm#L1234"
   }
  ],
  "/obj/item/timesoldier/grenade/stick": [
@@ -20866,7 +20833,7 @@
    "how": "Comes from",
    "owner": "/obj/item/bomb",
    "title": "bottle bomb",
-   "source": "code/game/objects/items/rogueitems/bombs.dm#L113"
+   "source": "code/game/objects/items/rogueitems/bombs.dm#L115"
   }
  ]
 }

@@ -3,7 +3,31 @@
   "guide/tools/guides-content.cjs": {
    "reviewedAt": "d8af2777d21851387093783b345a0f6ffb5d7cb1",
    "files": [
-    "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/weapons.dm"
+    "code/modules/roguetown/roguecrafting/ceramics.dm",
+    "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/armor.dm",
+    "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/valuables.dm",
+    "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/weapons.dm",
+    "code/modules/roguetown/roguemachine/merchant/navigator.dm",
+    "modular/Neu_Food/code/cookware/pot.dm"
+   ]
+  },
+  "guide/tools/handler-content.cjs": {
+   "reviewedAt": "5db141b32dfd2ec3fdddd808b48c30271b9bb6e6",
+   "files": [
+    "code/game/objects/items.dm"
+   ]
+  },
+  "guide/tools/special-items-content.cjs": {
+   "reviewedAt": "5db141b32dfd2ec3fdddd808b48c30271b9bb6e6",
+   "files": [
+    "code/modules/clothing/rogueclothes/mask.dm",
+    "modular_azurepeak/code/game/objects/items/ritualcircles.dm"
+   ]
+  },
+  "guide/tools/scenario-data.cjs": {
+   "reviewedAt": "5db141b32dfd2ec3fdddd808b48c30271b9bb6e6",
+   "files": [
+    "code/game/objects/items.dm"
    ]
   }
  }
