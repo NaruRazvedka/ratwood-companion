@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: AGPL-3.0-or-later */
 const fs=require('node:fs'),path=require('node:path');
-const revision='1222809ddacf2b0f12b584f00158166e3d69e7d9';
+const revision='f4ab205a7b810c01dd79f04c6ac03598c2361b6c';
 const dir=path.join(__dirname,'../sources/ratwood-current');
 const base=`https://github.com/Rotwood-Vale/Ratwood-2.0/blob/${revision}/`;
 const skills=['NONE','NOVICE','APPRENTICE','JOURNEYMAN','EXPERT','MASTER','LEGENDARY'];

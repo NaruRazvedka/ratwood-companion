@@ -1,6 +1,6 @@
 {
- "revision": "1222809ddacf2b0f12b584f00158166e3d69e7d9",
- "entriesWithMapButton": 1381,
+ "revision": "f4ab205a7b810c01dd79f04c6ac03598c2361b6c",
+ "entriesWithMapButton": 1389,
  "withoutEntry": {
   "creature or NPC without an entry": [
    "dwarfskeleton — /mob/living/carbon/human/species/dwarfskeleton/ambush",
@@ -120,6 +120,9 @@
    "dead mouse — /obj/item/reagent_containers/food/snacks/deadmouse",
    "fried rat — /obj/item/reagent_containers/food/snacks/rogue/friedrat",
    "Psydon's Chalice — /obj/item/reagent_containers/glass/cup/golden/psydon",
+   "The Smith's Legacy — /obj/item/recipe_book/blacksmithing",
+   "The Builder's Handbook - For Carpenters and Masons — /obj/item/recipe_book/builder",
+   "The Comprehensive Guide to the Economy — /obj/item/recipe_book/economy",
    "gross — /obj/item/roguebin/water/gross",
    "pile — /obj/item/roguecoin/copper/pile",
    "pile — /obj/item/roguecoin/gilbranze/pile",
@@ -137,7 +140,6 @@
    "bluntbolts — /obj/item/quiver/bluntbolts",
    "nicotine — /obj/item/quiver/zigs/nicotine",
    "Secrets of Alchemy — /obj/item/recipe_book/alchemy",
-   "The Smith's Legacy — /obj/item/recipe_book/blacksmithing",
    "The Potter's Handbook — /obj/item/recipe_book/ceramics",
    "The Culinary Codex — /obj/item/recipe_book/cooking",
    "The Artificer's Handbook — /obj/item/recipe_book/engineering",
