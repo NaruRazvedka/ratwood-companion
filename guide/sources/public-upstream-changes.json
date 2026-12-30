@@ -1,58 +1,22 @@
 {
-  "from": "3a9881e05f9b2ab695db45e505ddc532b0960a78",
-  "to": "e6e51d14df37628fda6109e2b306ed3f28de45ef",
+  "from": "e6e51d14df37628fda6109e2b306ed3f28de45ef",
+  "to": "2772500300937eb573d336617ac092bb3f16c3ab",
   "changes": [
     {
       "state": "M",
-      "path": "_maps/map_files/rockhill/rockhill.dmm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/modules/language/roguetown/thievescant.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "A",
-      "path": "html/changelogs/AutoChangeLog-pr-3777.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "A",
-      "path": "html/changelogs/AutoChangeLog-pr-3781.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "A",
-      "path": "html/changelogs/AutoChangeLog-pr-3782.yml",
+      "path": "code/game/objects/items/rogueweapons/melee/axe/axes.dm",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "icons/misc/language.dmi",
-      "inSnapshot": false
+      "path": "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
+      "inSnapshot": true
     },
     {
-      "state": "M",
-      "path": "modular_twilight_axis/code/modules/bildings/blueprint_planner.dm",
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3748.yml",
       "inSnapshot": true
     }
   ],
-  "outsideSnapshot": [
-    {
-      "state": "M",
-      "path": "_maps/map_files/rockhill/rockhill.dmm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/modules/language/roguetown/thievescant.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "icons/misc/language.dmi",
-      "inSnapshot": false
-    }
-  ]
+  "outsideSnapshot": []
 }

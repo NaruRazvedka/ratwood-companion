@@ -1,6 +1,6 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "e6e51d14df37628fda6109e2b306ed3f28de45ef",
+  "revision": "2772500300937eb573d336617ac092bb3f16c3ab",
   "reviewed": "2026-12-30",
   "files": [
     {
@@ -1853,7 +1853,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/axe/axes.dm",
-      "sha256": "321590181aaf212860e02757ccdd99c532e215c5124ae65b5cbfef0aed1fafd2"
+      "sha256": "a1384673951906a0d18ebc774151f547245605baae41924602d04d82243ea324"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/bandit.dm",
@@ -1893,7 +1893,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/swords/swords.dm",
-      "sha256": "c3784e2c7ef124ec914a1b2d64832c42fa5aa592726915d008fc9615221a52ba"
+      "sha256": "c5c228b4d354edecd75f3e9f44d61da8998a21fb15a8aa5437b7480ac666c2fe"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/unarmed.dm",
@@ -7192,6 +7192,10 @@
       "sha256": "95c7940e5916d853c3f3f3f65775e6980db328e39244d29c5d7e0482f436e400"
     },
     {
+      "path": "html/changelogs/AutoChangeLog-pr-3748.yml",
+      "sha256": "ba947119ae26cf6a233dcc8f57afe818c4d5afe89f27da9733a41d516a3b0c27"
+    },
+    {
       "path": "html/changelogs/AutoChangeLog-pr-3777.yml",
       "sha256": "ed44a6662822cc2b0c0efa0c820896757cdf08d226684fe4ad71d9325829a726"
     },
@@ -9075,15 +9079,14 @@
     }
   ],
   "changes": {
-    "previousRevision": "3a9881e05f9b2ab695db45e505ddc532b0960a78",
+    "previousRevision": "e6e51d14df37628fda6109e2b306ed3f28de45ef",
     "added": [
-      "html/changelogs/AutoChangeLog-pr-3777.yml",
-      "html/changelogs/AutoChangeLog-pr-3781.yml",
-      "html/changelogs/AutoChangeLog-pr-3782.yml"
+      "html/changelogs/AutoChangeLog-pr-3748.yml"
     ],
     "removed": [],
     "changed": [
-      "modular_twilight_axis/code/modules/bildings/blueprint_planner.dm"
+      "code/game/objects/items/rogueweapons/melee/axe/axes.dm",
+      "code/game/objects/items/rogueweapons/melee/swords/swords.dm"
     ]
   }
 }
