@@ -1,17 +1,58 @@
 {
-  "from": "f4ab205a7b810c01dd79f04c6ac03598c2361b6c",
-  "to": "3a9881e05f9b2ab695db45e505ddc532b0960a78",
+  "from": "3a9881e05f9b2ab695db45e505ddc532b0960a78",
+  "to": "e6e51d14df37628fda6109e2b306ed3f28de45ef",
   "changes": [
     {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3654.yml",
+      "state": "M",
+      "path": "_maps/map_files/rockhill/rockhill.dmm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/language/roguetown/thievescant.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3777.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3781.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3782.yml",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "html/changelogs/archive/2026-12.yml",
+      "path": "icons/misc/language.dmi",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "modular_twilight_axis/code/modules/bildings/blueprint_planner.dm",
       "inSnapshot": true
     }
   ],
-  "outsideSnapshot": []
+  "outsideSnapshot": [
+    {
+      "state": "M",
+      "path": "_maps/map_files/rockhill/rockhill.dmm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/language/roguetown/thievescant.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/misc/language.dmi",
+      "inSnapshot": false
+    }
+  ]
 }

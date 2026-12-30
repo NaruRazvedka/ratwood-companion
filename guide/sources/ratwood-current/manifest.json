@@ -1,6 +1,6 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "3a9881e05f9b2ab695db45e505ddc532b0960a78",
+  "revision": "e6e51d14df37628fda6109e2b306ed3f28de45ef",
   "reviewed": "2026-12-30",
   "files": [
     {
@@ -7192,6 +7192,18 @@
       "sha256": "95c7940e5916d853c3f3f3f65775e6980db328e39244d29c5d7e0482f436e400"
     },
     {
+      "path": "html/changelogs/AutoChangeLog-pr-3777.yml",
+      "sha256": "ed44a6662822cc2b0c0efa0c820896757cdf08d226684fe4ad71d9325829a726"
+    },
+    {
+      "path": "html/changelogs/AutoChangeLog-pr-3781.yml",
+      "sha256": "e857a992f40b968df83892dd6b0bd1dc89c9f9f99ba08639262fa5ab99cd98d9"
+    },
+    {
+      "path": "html/changelogs/AutoChangeLog-pr-3782.yml",
+      "sha256": "51e99628b3c9ab108626890fc1c478144ca0c2b8ef0832e0000903644d43e512"
+    },
+    {
       "path": "html/changelogs/archive/2015-04.yml",
       "sha256": "da81df9c4e58b0ebebcab9ed0f81e0a19708efdb644d9ea87eb6a1a4d4118ede"
     },
@@ -8749,7 +8761,7 @@
     },
     {
       "path": "modular_twilight_axis/code/modules/bildings/blueprint_planner.dm",
-      "sha256": "8c69f5eab019e94e43a3ee7943667ae73d7386a053216979985390780caadd10"
+      "sha256": "f831c342c8cd9d971f78eb1eef0f94ad5630e0eb5f381f78420bed362afe4b0a"
     },
     {
       "path": "modular_twilight_axis/code/modules/structures/cannon.dm",
@@ -9063,13 +9075,15 @@
     }
   ],
   "changes": {
-    "previousRevision": "f4ab205a7b810c01dd79f04c6ac03598c2361b6c",
-    "added": [],
-    "removed": [
-      "html/changelogs/AutoChangeLog-pr-3654.yml"
+    "previousRevision": "3a9881e05f9b2ab695db45e505ddc532b0960a78",
+    "added": [
+      "html/changelogs/AutoChangeLog-pr-3777.yml",
+      "html/changelogs/AutoChangeLog-pr-3781.yml",
+      "html/changelogs/AutoChangeLog-pr-3782.yml"
     ],
+    "removed": [],
     "changed": [
-      "html/changelogs/archive/2026-12.yml"
+      "modular_twilight_axis/code/modules/bildings/blueprint_planner.dm"
     ]
   }
 }
