@@ -1,38 +1,17 @@
 {
-  "from": "1222809ddacf2b0f12b584f00158166e3d69e7d9",
-  "to": "f4ab205a7b810c01dd79f04c6ac03598c2361b6c",
+  "from": "f4ab205a7b810c01dd79f04c6ac03598c2361b6c",
+  "to": "3a9881e05f9b2ab695db45e505ddc532b0960a78",
   "changes": [
     {
-      "state": "M",
-      "path": "_maps/map_files/rockhill/rockhill.dmm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/builder.dm",
-      "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "code/modules/jobs/job_types/roguetown/yeomen/guildmaster.dm",
-      "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "code/modules/roguetown/roguemachine/ATM.dm",
-      "inSnapshot": true
-    },
-    {
-      "state": "A",
+      "state": "D",
       "path": "html/changelogs/AutoChangeLog-pr-3654.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "html/changelogs/archive/2026-12.yml",
       "inSnapshot": true
     }
   ],
-  "outsideSnapshot": [
-    {
-      "state": "M",
-      "path": "_maps/map_files/rockhill/rockhill.dmm",
-      "inSnapshot": false
-    }
-  ]
+  "outsideSnapshot": []
 }

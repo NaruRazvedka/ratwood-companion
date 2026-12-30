@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "f4ab205a7b810c01dd79f04c6ac03598c2361b6c",
-  "reviewed": "2026-12-29",
+  "revision": "3a9881e05f9b2ab695db45e505ddc532b0960a78",
+  "reviewed": "2026-12-30",
   "files": [
     {
       "path": "LICENSE",
@@ -7192,10 +7192,6 @@
       "sha256": "95c7940e5916d853c3f3f3f65775e6980db328e39244d29c5d7e0482f436e400"
     },
     {
-      "path": "html/changelogs/AutoChangeLog-pr-3654.yml",
-      "sha256": "8f636b03d6846d746c4b4d808f23add6ed68d127cfcad7d0a873b945e6822311"
-    },
-    {
       "path": "html/changelogs/archive/2015-04.yml",
       "sha256": "da81df9c4e58b0ebebcab9ed0f81e0a19708efdb644d9ea87eb6a1a4d4118ede"
     },
@@ -7457,7 +7453,7 @@
     },
     {
       "path": "html/changelogs/archive/2026-12.yml",
-      "sha256": "1ec8ee5a119c5bee0749c30e11221ffb96cc3591dfa4ff18312147a8dceb5d3d"
+      "sha256": "9a69a1a5fcd803fb429c56b781156d948bb835659c018ff6042eec7c5404c4b0"
     },
     {
       "path": "html/changelogs/example.yml",
@@ -9067,15 +9063,13 @@
     }
   ],
   "changes": {
-    "previousRevision": "1222809ddacf2b0f12b584f00158166e3d69e7d9",
-    "added": [
+    "previousRevision": "f4ab205a7b810c01dd79f04c6ac03598c2361b6c",
+    "added": [],
+    "removed": [
       "html/changelogs/AutoChangeLog-pr-3654.yml"
     ],
-    "removed": [],
     "changed": [
-      "code/modules/jobs/job_types/roguetown/adventurer/types/pilgrim/builder.dm",
-      "code/modules/jobs/job_types/roguetown/yeomen/guildmaster.dm",
-      "code/modules/roguetown/roguemachine/ATM.dm"
+      "html/changelogs/archive/2026-12.yml"
     ]
   }
 }
