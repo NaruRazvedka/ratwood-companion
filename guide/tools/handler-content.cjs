@@ -1,6 +1,6 @@
 /* SPDX-License-Identifier: AGPL-3.0-or-later */
 const {createHash}=require('node:crypto');
-const revision='2772500300937eb573d336617ac092bb3f16c3ab';
+const revision='26d88d8df820551fc8878f8600afc9f0bdfdbef4';
 const base=`https://github.com/Rotwood-Vale/Ratwood-2.0/blob/${revision}/`;
 const source=(file,line)=>({title:'Ratwood 2.0 handler',url:base+file+'#L'+line});
 const farming='code/modules/farming/',jobs='code/modules/roguetown/roguejobs/';

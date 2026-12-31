@@ -1,7 +1,7 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "2772500300937eb573d336617ac092bb3f16c3ab",
-  "reviewed": "2026-12-30",
+  "revision": "26d88d8df820551fc8878f8600afc9f0bdfdbef4",
+  "reviewed": "2026-12-31",
   "files": [
     {
       "path": "LICENSE",
@@ -7192,22 +7192,6 @@
       "sha256": "95c7940e5916d853c3f3f3f65775e6980db328e39244d29c5d7e0482f436e400"
     },
     {
-      "path": "html/changelogs/AutoChangeLog-pr-3748.yml",
-      "sha256": "ba947119ae26cf6a233dcc8f57afe818c4d5afe89f27da9733a41d516a3b0c27"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3777.yml",
-      "sha256": "ed44a6662822cc2b0c0efa0c820896757cdf08d226684fe4ad71d9325829a726"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3781.yml",
-      "sha256": "e857a992f40b968df83892dd6b0bd1dc89c9f9f99ba08639262fa5ab99cd98d9"
-    },
-    {
-      "path": "html/changelogs/AutoChangeLog-pr-3782.yml",
-      "sha256": "51e99628b3c9ab108626890fc1c478144ca0c2b8ef0832e0000903644d43e512"
-    },
-    {
       "path": "html/changelogs/archive/2015-04.yml",
       "sha256": "da81df9c4e58b0ebebcab9ed0f81e0a19708efdb644d9ea87eb6a1a4d4118ede"
     },
@@ -7469,7 +7453,7 @@
     },
     {
       "path": "html/changelogs/archive/2026-12.yml",
-      "sha256": "9a69a1a5fcd803fb429c56b781156d948bb835659c018ff6042eec7c5404c4b0"
+      "sha256": "7bd74f29156ecb89ff19bc05a1d796212ef508a9bcd87121989e90131cdb5ede"
     },
     {
       "path": "html/changelogs/example.yml",
@@ -9079,14 +9063,16 @@
     }
   ],
   "changes": {
-    "previousRevision": "e6e51d14df37628fda6109e2b306ed3f28de45ef",
-    "added": [
-      "html/changelogs/AutoChangeLog-pr-3748.yml"
+    "previousRevision": "2772500300937eb573d336617ac092bb3f16c3ab",
+    "added": [],
+    "removed": [
+      "html/changelogs/AutoChangeLog-pr-3748.yml",
+      "html/changelogs/AutoChangeLog-pr-3777.yml",
+      "html/changelogs/AutoChangeLog-pr-3781.yml",
+      "html/changelogs/AutoChangeLog-pr-3782.yml"
     ],
-    "removed": [],
     "changed": [
-      "code/game/objects/items/rogueweapons/melee/axe/axes.dm",
-      "code/game/objects/items/rogueweapons/melee/swords/swords.dm"
+      "html/changelogs/archive/2026-12.yml"
     ]
   }
 }
