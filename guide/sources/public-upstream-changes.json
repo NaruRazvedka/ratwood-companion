@@ -1,32 +1,53 @@
 {
-  "from": "2772500300937eb573d336617ac092bb3f16c3ab",
-  "to": "26d88d8df820551fc8878f8600afc9f0bdfdbef4",
+  "from": "26d88d8df820551fc8878f8600afc9f0bdfdbef4",
+  "to": "e7286ebb58490ebeba77185ee02d57855976bca4",
   "changes": [
     {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3748.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3777.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3781.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3782.yml",
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/blunt.dm",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "html/changelogs/archive/2026-12.yml",
+      "path": "code/modules/mob/living/carbon/human/update_icons.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/tailor/dyer.dm",
       "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3662.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3787.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3790.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/items/booksbaotha.dmi",
+      "inSnapshot": false
     }
   ],
-  "outsideSnapshot": []
+  "outsideSnapshot": [
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/update_icons.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "icons/roguetown/items/booksbaotha.dmi",
+      "inSnapshot": false
+    }
+  ]
 }

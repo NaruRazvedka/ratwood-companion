@@ -1,5 +1,31 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "kind": "Quality of life",
+   "text": "Dye brush can be washed in any reagent container that holds water.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Fixed",
+   "text": "fixed book of revelry image states",
+   "author": "IronDragoon"
+  },
+  {
+   "kind": "Fixed",
+   "text": "Fixed the Ravox Maul NOT having the patron-based strength requirement reduction and blessing mechanic that all the other holy mauls had.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Fixed",
+   "text": "Fixed the Malum Maul NOT having the same weapon intents that the other holy mauls had.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Fixed",
+   "text": "Fixed both mauls not having equivalent durability as the other holy maul.",
+   "author": "SirSwagmeyer"
+  }
+ ],
  "days": [
   {
    "date": "2026-12-31",

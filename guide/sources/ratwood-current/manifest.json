@@ -1,6 +1,6 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "26d88d8df820551fc8878f8600afc9f0bdfdbef4",
+  "revision": "e7286ebb58490ebeba77185ee02d57855976bca4",
   "reviewed": "2026-12-31",
   "files": [
     {
@@ -1861,7 +1861,7 @@
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/blunt.dm",
-      "sha256": "068f265ff9739362a0346d63c3c801b658d34f92c6828d5723318f604ea67876"
+      "sha256": "2684337876ff2af0a3fe0a1e85201dfecd620aaea24a917c3f0a161f20a64dd4"
     },
     {
       "path": "code/game/objects/items/rogueweapons/melee/flail.dm",
@@ -5021,7 +5021,7 @@
     },
     {
       "path": "code/modules/roguetown/roguejobs/tailor/dyer.dm",
-      "sha256": "a8eb776a09cdd2b2d806534c35d311209ba42d6126429e289a0725835f7d3f2a"
+      "sha256": "5b34a24b97851cbdf428f0f61bb4127c54f108f4f4704e933516e779f7d8fe0c"
     },
     {
       "path": "code/modules/roguetown/roguejobs/tailor/loom.dm",
@@ -7192,6 +7192,18 @@
       "sha256": "95c7940e5916d853c3f3f3f65775e6980db328e39244d29c5d7e0482f436e400"
     },
     {
+      "path": "html/changelogs/AutoChangeLog-pr-3662.yml",
+      "sha256": "9e37fe208ee149d75bc5b53fb7325cf550cc83b7b13e022ec633e9bb41e1fd7b"
+    },
+    {
+      "path": "html/changelogs/AutoChangeLog-pr-3787.yml",
+      "sha256": "a691cdfc652a1f9670aca3f0bd6c16e576aa988c72e5a7e94451a67df4979481"
+    },
+    {
+      "path": "html/changelogs/AutoChangeLog-pr-3790.yml",
+      "sha256": "63d54b7975fdc9fbfc134321b31d4a4d49f1d54aaf0579ad5e13d5e18909a41c"
+    },
+    {
       "path": "html/changelogs/archive/2015-04.yml",
       "sha256": "da81df9c4e58b0ebebcab9ed0f81e0a19708efdb644d9ea87eb6a1a4d4118ede"
     },
@@ -9063,16 +9075,16 @@
     }
   ],
   "changes": {
-    "previousRevision": "2772500300937eb573d336617ac092bb3f16c3ab",
-    "added": [],
-    "removed": [
-      "html/changelogs/AutoChangeLog-pr-3748.yml",
-      "html/changelogs/AutoChangeLog-pr-3777.yml",
-      "html/changelogs/AutoChangeLog-pr-3781.yml",
-      "html/changelogs/AutoChangeLog-pr-3782.yml"
+    "previousRevision": "26d88d8df820551fc8878f8600afc9f0bdfdbef4",
+    "added": [
+      "html/changelogs/AutoChangeLog-pr-3662.yml",
+      "html/changelogs/AutoChangeLog-pr-3787.yml",
+      "html/changelogs/AutoChangeLog-pr-3790.yml"
     ],
+    "removed": [],
     "changed": [
-      "html/changelogs/archive/2026-12.yml"
+      "code/game/objects/items/rogueweapons/melee/blunt.dm",
+      "code/modules/roguetown/roguejobs/tailor/dyer.dm"
     ]
   }
 }
