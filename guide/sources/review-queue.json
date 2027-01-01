@@ -3,6 +3,8 @@
   "guide/tools/guides-content.cjs": {
    "reviewedAt": "d8af2777d21851387093783b345a0f6ffb5d7cb1",
    "files": [
+    "code/game/objects/items/rogueitems/keys.dm",
+    "code/game/objects/items/rogueitems/magic/mageitems.dm",
     "code/modules/mob/living/combat/dodge.dm",
     "code/modules/mob/living/combat/parry.dm",
     "code/modules/roguetown/roguecrafting/ceramics.dm",
@@ -40,7 +42,10 @@
   "guide/tools/characters-content.cjs": {
    "reviewedAt": "e7286ebb58490ebeba77185ee02d57855976bca4",
    "files": [
-    "code/modules/client/preferences.dm"
+    "code/__DEFINES/traits.dm",
+    "code/datums/character_flaw/_character_flaw.dm",
+    "code/modules/client/preferences.dm",
+    "modular_azurepeak/virtues/combat.dm"
    ]
   },
   "guide/tools/import-preparation-routes.py": {

@@ -4897,7 +4897,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/spell_types/classunique/berserker/berserkrage.dm#L98"
+    "source": "code/modules/spells/spell_types/classunique/berserker/berserkrage.dm#L99"
    }
   },
   "/datum/status_effect/buff/churnernegative": {
@@ -5418,7 +5418,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L339"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L340"
    }
   },
   "/datum/status_effect/buff/ozium": {
@@ -5514,7 +5514,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/spell_types/classunique/berserker/berserkrage.dm#L55"
+    "source": "code/modules/spells/spell_types/classunique/berserker/berserkrage.dm#L56"
    }
   },
   "/datum/status_effect/buff/second_chance": {
@@ -5602,13 +5602,17 @@
      {
       "trait": "TRAIT_LIGHT_STEP",
       "cond": false
+     },
+     {
+      "trait": "TRAIT_LONGSTRIDER",
+      "cond": false
      }
     ],
     "damage": [],
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/standard_bearer.dm#L192"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/standard_bearer.dm#L194"
    }
   },
   "/datum/status_effect/buff/starsugar": {
@@ -6580,7 +6584,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L852"
+    "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L851"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/convert_heretic_priest": {
@@ -7110,7 +7114,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L427"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L428"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/heartfelt/focustarget": {
@@ -7142,7 +7146,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L355"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L356"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/movemovemove": {
@@ -7158,7 +7162,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L162"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L163"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/onfeet": {
@@ -7174,7 +7178,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L283"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L284"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/order/retreat": {
@@ -7206,7 +7210,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L238"
+    "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L239"
    }
   },
   "/obj/effect/proc_holder/spell/invoked/painkiller": {
@@ -8085,7 +8089,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/spells/spell_types/classunique/berserker/berserkrage.dm#L27"
+    "source": "code/modules/spells/spell_types/classunique/berserker/berserkrage.dm#L28"
    }
   },
   "/obj/effect/proc_holder/spell/self/saddleborn/sendaway": {
@@ -10223,7 +10227,7 @@
     "CON": 2
    },
    "duration": "45 SECONDS",
-   "source": "code/modules/spells/spell_types/classunique/berserker/berserkrage.dm#L87"
+   "source": "code/modules/spells/spell_types/classunique/berserker/berserkrage.dm#L88"
   },
   "/datum/status_effect/buff/black_rot_carrier": {
    "stats": {},
@@ -10867,10 +10871,18 @@
    "duration": "-1",
    "source": "code/datums/status_effects/rogue/roguebuff.dm#L1674"
   },
+  "/datum/status_effect/buff/knight_inspiration": {
+   "stats": {
+    "WIL": 1,
+    "INT": 1
+   },
+   "duration": "15 SECONDS",
+   "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight.dm#L200"
+  },
   "/datum/status_effect/buff/knight_prox": {
    "stats": {},
    "duration": "-1",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight.dm#L162"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight.dm#L175"
   },
   "/datum/status_effect/buff/lay_hands": {
    "stats": {},
@@ -11105,19 +11117,19 @@
     "CON": 2
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L404"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L405"
   },
   "/datum/status_effect/buff/order/movemovemove": {
    "stats": {
     "SPD": 5
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L203"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L204"
   },
   "/datum/status_effect/buff/order/onfeet": {
    "stats": {},
    "duration": "30 SECONDS",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L329"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L330"
   },
   "/datum/status_effect/buff/order/retreat": {
    "stats": {
@@ -11131,7 +11143,7 @@
     "PER": 5
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L223"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L224"
   },
   "/datum/status_effect/buff/originhealing": {
    "stats": {},
@@ -11294,12 +11306,12 @@
     "STR": 2
    },
    "duration": "45 SECONDS",
-   "source": "code/modules/spells/spell_types/classunique/berserker/berserkrage.dm#L46"
+   "source": "code/modules/spells/spell_types/classunique/berserker/berserkrage.dm#L47"
   },
   "/datum/status_effect/buff/rage_stamina": {
    "stats": {},
    "duration": "15 SECONDS",
-   "source": "code/modules/spells/spell_types/classunique/berserker/berserkrage.dm#L77"
+   "source": "code/modules/spells/spell_types/classunique/berserker/berserkrage.dm#L78"
   },
   "/datum/status_effect/buff/ravox_vow": {
    "stats": {
@@ -11480,6 +11492,14 @@
    "duration": "-1",
    "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight.dm#L118"
   },
+  "/datum/status_effect/buff/squire_training": {
+   "stats": {
+    "WIL": 1,
+    "INT": 1
+   },
+   "duration": "15 SECONDS",
+   "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight.dm#L143"
+  },
   "/datum/status_effect/buff/stagehands_silence": {
    "stats": {},
    "duration": "20 MINUTES",
@@ -11487,10 +11507,10 @@
   },
   "/datum/status_effect/buff/standard_steady": {
    "stats": {
-    "LCK": 1
+    "SPD": 1
    },
-   "duration": "2 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/standard_bearer.dm#L186"
+   "duration": "5 MINUTES",
+   "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/standard_bearer.dm#L188"
   },
   "/datum/status_effect/buff/starsugar": {
    "stats": {
@@ -11599,7 +11619,7 @@
     "WIL": 1
    },
    "duration": "-1",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L487"
+   "source": "code/modules/jobs/job_types/roguetown/nobility/prince.dm#L488"
   },
   "/datum/status_effect/buff/wardenbuff": {
    "stats": {
@@ -11714,7 +11734,7 @@
     "LCK": -1
    },
    "duration": "100",
-   "source": "code/datums/character_flaw/_character_flaw.dm#L589"
+   "source": "code/datums/character_flaw/_character_flaw.dm#L621"
   },
   "/datum/status_effect/debuff/addiction/junkie": {
    "stats": {
@@ -11799,7 +11819,7 @@
     "SPD": -5
    },
    "duration": "10 SECONDS",
-   "source": "code/datums/character_flaw/_character_flaw.dm#L199"
+   "source": "code/datums/character_flaw/_character_flaw.dm#L207"
   },
   "/datum/status_effect/debuff/baitcd": {
    "stats": {},
@@ -12414,7 +12434,7 @@
     "CON": -2
    },
    "duration": "1 MINUTES",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L444"
+   "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L445"
   },
   "/datum/status_effect/debuff/order/heartfelt/focustarget": {
    "stats": {

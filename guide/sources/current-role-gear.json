@@ -68,7 +68,7 @@
    "shoes",
    "wrists"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/church/monk.dm#L148",
+  "source": "code/modules/jobs/job_types/roguetown/church/monk.dm#L151",
   "age": {}
  },
  "/datum/advclass/apothecary": {
@@ -2085,7 +2085,7 @@
    "l_hand",
    "r_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/grenzelhoft.dm#L100",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/grenzelhoft.dm#L101",
   "age": {}
  },
  "/datum/advclass/foreigner/gronn": {
@@ -2549,7 +2549,7 @@
    "/obj/item/listeningdevice_hand": 4
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L207",
+  "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L208",
   "age": {}
  },
  "/datum/advclass/hand/blademaster": {
@@ -2571,7 +2571,7 @@
    "shirt",
    "shoes"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L81",
+  "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L82",
   "age": {
    "old": [
     {
@@ -2603,7 +2603,7 @@
    "shirt",
    "shoes"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L141",
+  "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L142",
   "age": {
    "old": [
     {
@@ -4009,7 +4009,7 @@
    "/obj/item/recipe_book/survival": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/knightly_journey/kj_knight.dm#L201",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/knightly_journey/kj_knight.dm#L187",
   "age": {}
  },
  "/datum/advclass/kj_squire": {
@@ -4143,7 +4143,7 @@
    "l_hand",
    "r_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_foot.dm#L31",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_foot.dm#L32",
   "age": {}
  },
  "/datum/advclass/knight/heavy": {
@@ -4163,7 +4163,7 @@
    "head",
    "r_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_heavy.dm#L32",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_heavy.dm#L33",
   "age": {}
  },
  "/datum/advclass/knight/irregularknight": {
@@ -4184,7 +4184,7 @@
    "r_hand",
    "shirt"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_champion.dm#L42",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_champion.dm#L43",
   "age": {}
  },
  "/datum/advclass/knight/mountedknight": {
@@ -4207,7 +4207,7 @@
    "l_hand",
    "r_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_mounted.dm#L43",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_mounted.dm#L44",
   "age": {}
  },
  "/datum/advclass/lady/gutterdarling": {
@@ -4616,7 +4616,7 @@
    "shirt",
    "wrists"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/cavalry.dm#L43",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/cavalry.dm#L44",
   "age": {}
  },
  "/datum/advclass/manorguard/footsman": {
@@ -4643,7 +4643,7 @@
    "shirt",
    "wrists"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/footman.dm#L36",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/footman.dm#L37",
   "age": {}
  },
  "/datum/advclass/manorguard/gormless": {
@@ -4669,7 +4669,7 @@
    "head",
    "r_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/gormless.dm#L31",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/gormless.dm#L32",
   "age": {}
  },
  "/datum/advclass/manorguard/retainer": {
@@ -4696,7 +4696,7 @@
    "shirt",
    "wrists"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/retainer.dm#L37",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/retainer.dm#L38",
   "age": {}
  },
  "/datum/advclass/manorguard/skirmisher": {
@@ -4718,7 +4718,7 @@
    "r_hand",
    "shirt"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/skirmisher.dm#L35",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/skirmisher.dm#L36",
   "age": {}
  },
  "/datum/advclass/manorguard/standard_bearer": {
@@ -4744,7 +4744,7 @@
   "varies": [
    "r_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/standard_bearer.dm#L29",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/standard_bearer.dm#L30",
   "age": {}
  },
  "/datum/advclass/marshal/classic": {
@@ -6621,7 +6621,7 @@
    "/obj/item/scomstone": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm#L76",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm#L77",
   "age": {}
  },
  "/datum/advclass/puritan/inspector": {
@@ -6654,7 +6654,7 @@
    "/obj/item/clothing/neck/roguetown/psicross/silver": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L55",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L56",
   "age": {}
  },
  "/datum/advclass/puritan/ordinator": {
@@ -6680,7 +6680,7 @@
    "/obj/item/paper/inqslip/arrival/inq": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm#L47",
+  "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm#L48",
   "age": {}
  },
  "/datum/advclass/ranger": {
@@ -7182,7 +7182,7 @@
    "l_hand",
    "r_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L84",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm#L85",
   "age": {}
  },
  "/datum/advclass/servant/butler": {
@@ -7390,7 +7390,7 @@
    "r_hand",
    "shirt"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L245",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L256",
   "age": {}
  },
  "/datum/advclass/sfighter/duelist": {
@@ -7423,7 +7423,7 @@
    "l_hand",
    "r_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L140",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L155",
   "age": {}
  },
  "/datum/advclass/sfighter/ironclad": {
@@ -7451,7 +7451,7 @@
    "r_hand",
    "shirt"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L378",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L392",
   "age": {}
  },
  "/datum/advclass/sfighter/mhunter": {
@@ -7482,7 +7482,7 @@
    "shirt",
    "wrists"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L512",
+  "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L526",
   "age": {
    "old": [
     {
@@ -8997,7 +8997,7 @@
    "gloves": "/obj/item/clothing/gloves/roguetown/plate/iron",
    "wrists": "/obj/item/clothing/wrists/roguetown/splintarms/iron",
    "shoes": "/obj/item/clothing/shoes/roguetown/boots/armor",
-   "beltr": "/obj/item/storage/keyring/guardcastle",
+   "beltr": "/obj/item/roguekey/veteran",
    "backr": "/obj/item/storage/backpack/rogue/satchel/black",
    "cloak": "/obj/item/clothing/cloak/half/vet",
    "belt": "/obj/item/storage/belt/rogue/leather/black"
@@ -9007,7 +9007,7 @@
    "/obj/item/rogueweapon/scabbard/sheath": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/veteran.dm#L89",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/veteran.dm#L90",
   "age": {}
  },
  "/datum/advclass/veteran/calvaryman": {
@@ -9028,27 +9028,33 @@
   "pack": {
    "/obj/item/rogueweapon/huntingknife/idagger/steel/special": 1,
    "/obj/item/rogueweapon/scabbard/sheath": 1,
-   "/obj/item/storage/keyring/guardcastle": 1,
-   "/obj/item/storage/belt/rogue/pouch/coins/mid": 1
+   "/obj/item/roguekey/veteran": 1
   },
-  "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/veteran.dm#L308",
+  "varies": [
+   "backl",
+   "beltl",
+   "beltr",
+   "r_hand"
+  ],
+  "source": "code/modules/jobs/job_types/roguetown/garrison/veteran.dm#L312",
   "age": {}
  },
  "/datum/advclass/veteran/footman": {
   "outfit": "/datum/outfit/job/roguetown/vet/footman",
   "gear": {
    "neck": "/obj/item/clothing/neck/roguetown/gorget",
-   "armor": "/obj/item/clothing/suit/roguetown/armor/plate/half",
+   "armor": "/obj/item/clothing/suit/roguetown/armor/plate/cuirass",
    "shirt": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy",
-   "head": "/obj/item/clothing/head/roguetown/helmet/sallet/visored",
    "pants": "/obj/item/clothing/under/roguetown/chainlegs",
    "gloves": "/obj/item/clothing/gloves/roguetown/plate",
    "wrists": "/obj/item/clothing/wrists/roguetown/bracers",
    "shoes": "/obj/item/clothing/shoes/roguetown/boots/armor",
+   "l_hand": "/obj/item/rogueweapon/sword",
    "beltl": "/obj/item/rogueweapon/scabbard/sword",
-   "beltr": "/obj/item/storage/keyring/guardcastle",
+   "beltr": "/obj/item/roguekey/veteran",
    "backr": "/obj/item/storage/backpack/rogue/satchel/black",
+   "backl": "/obj/item/rogueweapon/shield/tower/metal",
+   "r_hand": "/obj/item/rogueweapon/spear/billhook",
    "belt": "/obj/item/storage/belt/rogue/leather/black",
    "cloak": "/obj/item/clothing/cloak/half/vet"
   },
@@ -9058,7 +9064,7 @@
    "/obj/item/rogueweapon/scabbard/sheath": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/veteran.dm#L195",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/veteran.dm#L203",
   "age": {}
  },
  "/datum/advclass/veteran/merc": {
@@ -9068,12 +9074,12 @@
    "wrists": "/obj/item/clothing/wrists/roguetown/bracers",
    "shirt": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy/grenzelhoft",
    "head": "/obj/item/clothing/head/roguetown/grenzelhofthat",
-   "armor": "/obj/item/clothing/suit/roguetown/armor/plate/blacksteel_half_plate",
+   "armor": "/obj/item/clothing/suit/roguetown/armor/plate/half",
    "pants": "/obj/item/clothing/under/roguetown/heavy_leather_pants/grenzelpants",
-   "shoes": "/obj/item/clothing/shoes/roguetown/boots/grenzelhoft",
+   "shoes": "/obj/item/clothing/shoes/roguetown/grenzelhoft",
    "gloves": "/obj/item/clothing/gloves/roguetown/angle/grenzelgloves",
    "beltl": "/obj/item/rogueweapon/sword/short",
-   "beltr": "/obj/item/storage/keyring/guardcastle",
+   "beltr": "/obj/item/roguekey/veteran",
    "backr": "/obj/item/storage/backpack/rogue/satchel/black",
    "belt": "/obj/item/storage/belt/rogue/leather/black",
    "cloak": "/obj/item/clothing/cloak/half/vet"
@@ -9083,35 +9089,34 @@
    "/obj/item/rogueweapon/scabbard/sheath": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/veteran.dm#L412",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/veteran.dm#L433",
   "age": {}
  },
  "/datum/advclass/veteran/scout": {
   "outfit": "/datum/outfit/job/roguetown/vet/scout",
   "gear": {
-   "head": "/obj/item/clothing/head/roguetown/helmet/bascinet/antler",
-   "mask": "/obj/item/clothing/head/roguetown/roguehood/warden",
    "neck": "/obj/item/clothing/neck/roguetown/gorget",
-   "armor": "/obj/item/clothing/suit/roguetown/armor/leather/studded/warden",
+   "armor": "/obj/item/clothing/suit/roguetown/armor/leather/hide",
    "shirt": "/obj/item/clothing/suit/roguetown/armor/gambeson/heavy",
-   "pants": "/obj/item/clothing/under/roguetown/chainlegs",
-   "gloves": "/obj/item/clothing/gloves/roguetown/angle",
-   "wrists": "/obj/item/clothing/wrists/roguetown/bracers/iron",
-   "shoes": "/obj/item/clothing/shoes/roguetown/boots/armor/iron",
-   "beltr": "/obj/item/flashlight/flare/torch/lantern",
+   "pants": "/obj/item/clothing/under/roguetown/trou/leather",
+   "gloves": "/obj/item/clothing/gloves/roguetown/fingerless_leather",
+   "wrists": "/obj/item/clothing/wrists/roguetown/bracers/leather",
+   "shoes": "/obj/item/clothing/shoes/roguetown/boots/leather",
    "backr": "/obj/item/storage/backpack/rogue/satchel/black",
-   "backl": "/obj/item/rogueweapon/scabbard/gwstrap",
-   "r_hand": "/obj/item/rogueweapon/greataxe/steel",
+   "backl": "/obj/item/rogueweapon/stoneaxe/woodcut/pick",
    "belt": "/obj/item/storage/belt/rogue/leather/black",
-   "cloak": "/obj/item/clothing/cloak/wardencloak"
+   "cloak": "/obj/item/clothing/cloak/half/vet"
   },
   "pack": {
    "/obj/item/rogueweapon/huntingknife/idagger/steel/special": 1,
-   "/obj/item/storage/keyring/guardcastle": 1,
+   "/obj/item/roguekey/veteran": 1,
    "/obj/item/rogueweapon/scabbard/sheath": 1
   },
-  "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/veteran.dm#L517",
+  "varies": [
+   "beltl",
+   "beltr"
+  ],
+  "source": "code/modules/jobs/job_types/roguetown/garrison/veteran.dm#L549",
   "age": {}
  },
  "/datum/advclass/veteran/spy": {
@@ -9133,12 +9138,12 @@
   "pack": {
    "/obj/item/rogueweapon/huntingknife/idagger/silver/elvish": 1,
    "/obj/item/rogueweapon/scabbard/sheath": 1,
-   "/obj/item/storage/keyring/guardcastle": 1,
+   "/obj/item/roguekey/veteran": 1,
    "/obj/item/reagent_containers/glass/bottle/rogue/poison": 1,
    "/obj/item/lockpickring/mundane": 1
   },
   "varies": [],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/veteran.dm#L622",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/veteran.dm#L667",
   "age": {}
  },
  "/datum/advclass/voice": {
@@ -9302,7 +9307,7 @@
    "beltr",
    "r_hand"
   ],
-  "source": "code/modules/jobs/job_types/roguetown/garrison/watchcaptain.dm#L80",
+  "source": "code/modules/jobs/job_types/roguetown/garrison/watchcaptain.dm#L81",
   "age": {}
  },
  "/datum/advclass/whitecheese": {

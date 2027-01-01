@@ -1,5 +1,216 @@
 {
- "pending": [],
+ "pending": [
+  {
+   "kind": "Added",
+   "text": "Added the ability for knights and squires to gain special buffs for teaming up and sticking close.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Added",
+   "text": "Gave Veterans the option to pick from a list of debilitating injuries - who put you into retirement?",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Increased Knight slots from 3 to 4.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Removes Master skills from knight, disgraced knight, berserker, martyr, and knightly journey knight.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Lowered wrestling skills of a majority of non-unarmed melee classes to journeyman. Lowered the wrestling skills non pure-unarmed unarmed classes from master to expert.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Capped the melee skill grind to journeyman. You can raise the cap to expert by taking a combat apprentice virtue, or by playing a garrison role.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Lowered the melee skills of the Men-At-Arms/City Watch to only pick expert in one class.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Lowered the integrity of City Watch armor.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Gigabuffed the Standard Bearer's abilities to have even more benefits.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Bogmaster Skeletons can no longer train you up to expert.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Removees the Rage ability from Lunacy Embracer.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Patched the infinite Rage loop exploit.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Capped medicine skill to apprentice, unless you have the Self-Sustenance, Expert Homesteader, Expert Tailor, or Medicine Expert traits.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Touches up the dolabra to have weaker pick intents.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Removes crit resistance from Gronnic Itinerant - this was an oversight I missed from a previous PR that took out crit resist from most classes.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Removes blood resistance from Lunacy Embracer, due to the recent buff stacking with crit resistance to make them virtually unkillable through bleed.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Increases crit resistance bleed reduction to 60%.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Gives ranged pick an effective range.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Balance",
+   "text": "Allows radical clergy acolytes to grind medicine up to expert, starting at jman, and allows loyalist clergy acolytes to grind up to legendary, starting at expert.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Fixed",
+   "text": "Fixed a bug that was causing a Knight with an oath to their squire to be removed if an Heir named a knight as their champion.",
+   "author": "SirSwagmeyer"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage projectile bags.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage game satchels.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage bags.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage waterskins.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage purified waterskin; additional bronze bar salvaged.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage scabbards.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage sheaths.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage bombdoliers.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage surgeon's bag.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage scholar's pouch.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage hurlbat bandolier.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage quivers.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage rucksacks.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage cooling backpack; additional bronze bar salvaged.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage rope.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Quality of life",
+   "text": "You can salvage sacks.",
+   "author": "ronfino"
+  },
+  {
+   "kind": "Added",
+   "text": "Blindness rework. Blind characters now sense a small circle around them instead of seeing a black screen, and nearby sounds briefly outline what made them.",
+   "author": "WitchLilly"
+  },
+  {
+   "kind": "Added",
+   "text": "Blind characters can right-click a staff to tap the ground ahead and feel things by examining them within reach.",
+   "author": "WitchLilly"
+  },
+  {
+   "kind": "Added",
+   "text": "Holding a blind character's hand or arm guides them, widening their senses and preventing them from falling on stairs.",
+   "author": "WitchLilly"
+  },
+  {
+   "kind": "Added",
+   "text": "Blind characters hear strangers as voice types and sense them by build until they learn their name by talking or touch.",
+   "author": "WitchLilly"
+  },
+  {
+   "kind": "Balance",
+   "text": "Blind characters may stumble on stairs without a staff or a guide",
+   "author": "WitchLilly"
+  },
+  {
+   "kind": "Balance",
+   "text": "The Blindness flaw now puts a wooden staff and a blindfold in your stash instead of equipping them round start.",
+   "author": "WitchLilly"
+  }
+ ],
  "days": [
   {
    "date": "2027-01-01",

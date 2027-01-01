@@ -1,5 +1,5 @@
 {
-  "revision": "76800e30236edc40bda8eb3071a8e7ced283d1d6",
+  "revision": "e266cf3fd9e67be51cb291c10268049cefed3147",
   "evidenceKind": "native-isolated-handler",
   "sourceBlocks": [
     {
@@ -98,7 +98,7 @@
   "harnessFiles": [
     {
       "path": "prepare.py",
-      "sha256": "a12554a47ef9d43551dfaad84311fd8f5ec7ae3e922adad97b87f798b104f28e"
+      "sha256": "4e13ccc18e0e16680a9837215527623f4fa7e6ae1d7f3e3143d64c0dc707c612"
     },
     {
       "path": "scaffold.dm",

@@ -1,7 +1,12 @@
 {
-  "from": "e7286ebb58490ebeba77185ee02d57855976bca4",
-  "to": "76800e30236edc40bda8eb3071a8e7ced283d1d6",
+  "from": "76800e30236edc40bda8eb3071a8e7ced283d1d6",
+  "to": "e266cf3fd9e67be51cb291c10268049cefed3147",
   "changes": [
+    {
+      "state": "M",
+      "path": "_maps/map_files/dun_world/dun_world.dmm",
+      "inSnapshot": false
+    },
     {
       "state": "M",
       "path": "_maps/map_files/rockhill/rockhill.dmm",
@@ -14,72 +19,147 @@
     },
     {
       "state": "M",
-      "path": "code/__DEFINES/obj_flags.dm",
+      "path": "code/__DEFINES/dcs/signals/signals_atom/signals_atom_movement.dm",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "code/_globalvars/special_traits.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/datums/components/armour_filtering.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/datums/components/vitae_blood.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/datums/status_effects/rogue/roguebuff.dm",
+      "path": "code/__DEFINES/roguetown/combat.dm",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "code/game/objects/items/rogueweapons/rmb_intents.dm",
+      "path": "code/__DEFINES/traits.dm",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "code/modules/antagonists/roguetown/villain/dreamwalker.dm",
+      "path": "code/_globalvars/traits.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/antagonists/roguetown/villain/gnoll/gnoll.dm",
+      "path": "code/_onclick/click.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/antagonists/roguetown/villain/zombie/zombie_disease.dm",
+      "path": "code/_onclick/hud/mouseover.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/antagonists/roguetown/villain/zombie/zombie_wound_infection.dm",
+      "path": "code/datums/character_flaw/_character_flaw.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "code/datums/components/blind_senses.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/datums/components/blind_senses_touch.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/client/preferences.dm",
+      "path": "code/datums/components/skill_blessed.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/clothing/rogueclothes/armor/blacksteel.dm",
+      "path": "code/datums/skill_holder.dm",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "code/modules/clothing/rogueclothes/armor/gambeson.dm",
+      "path": "code/datums/skills/combat.dm",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "code/modules/clothing/rogueclothes/armor/manual.dm",
+      "path": "code/datums/skills/misc.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/datums/sleep_adv/sleep_adv.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueitems/bags.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueitems/keys.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueitems/magic/mageitems.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueitems/ropechainbola/rope.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueitems/waterskin.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/knives.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/storage/bags.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/structures/stairs.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/say.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/game/sound.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/lich.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/unbound_deathknight.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/brigandine.dm",
       "inSnapshot": true
     },
     {
@@ -89,12 +169,297 @@
     },
     {
       "state": "M",
-      "path": "code/modules/clothing/rogueclothes/armor/regenerating.dm",
+      "path": "code/modules/clothing/rogueclothes/storage/storage.dm",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "code/modules/clothing/rogueclothes/rings.dm",
+      "path": "code/modules/clothing/rogueclothes/wrists.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/orthoclasses/adjudicator.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/orthodoxist.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/Iconoclast.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/brigand.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/hedgeknight.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/pioneer.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/sellsword.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/cleric.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/drow.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/eastern.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/grenzelhoft.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/gronn.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/naledi.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/underdweller.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/czwarteki/czwartekihussar.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfelthand.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltknight.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/heartfeltlord.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/retinue/heartfeltprior.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/heartfelt/retinue/heartfeltwarriors.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/knightly_journey/kj_knight.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/migrant/unknightly_heretic_journey/ukj_dark_itinerant.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/berserker.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/lunacyembracer.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/plaguebearer.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/pyromaniac.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/adventurer/wretch.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/church/druid.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/church/martyr/martyr.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/church/martyr/martyr_component.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/church/monk.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/church/templar.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/courtier/chaplain.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/knight/knight.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_champion.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_foot.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_heavy.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/knight/knight_mounted.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/manorguard/cavalry.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/manorguard/footman.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/manorguard/gormless.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/manorguard/manorguard.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/manorguard/retainer.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/manorguard/skirmisher.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/manorguard/standard_bearer.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/sergeant.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/townguard.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/veteran.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/warden.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/wardenmaster.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/garrison/watchcaptain.dm",
       "inSnapshot": true
     },
     {
@@ -104,33 +469,93 @@
     },
     {
       "state": "M",
-      "path": "code/modules/mob/living/blood.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/modules/mob/living/carbon/human/species_types/furry/harpy.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/construct/constructm.dm",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/gronn.dm",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/wildshape_transformation.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/modules/mob/living/carbon/life.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "M",
-      "path": "code/modules/mob/living/combat/dodge.dm",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/hangyaku.dm",
       "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/oathmarked.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/steppesman.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/nobility/bailiff.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/nobility/baron.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/nobility/captain.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/nobility/hand.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/nobility/prince.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/other/goblin.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/carbon.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/human_helpers.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/npc/dwarfskeleton.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/npc/goblin.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/npc/skeleton/skeleton.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/npc/skeleton/skeleton_bogguard.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/npc/soldiers/bog_deserters.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/skeletonize.dm",
+      "inSnapshot": false
     },
     {
       "state": "M",
@@ -139,76 +564,116 @@
     },
     {
       "state": "M",
-      "path": "code/modules/roguetown/roguecrafting/leather/leather_unique_recipes.dm",
+      "path": "code/modules/mob/living/living.dm",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "code/modules/roguetown/roguemachine/bounty.dm",
-      "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "code/modules/roguetown/roguemachine/escrow.dm",
-      "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "code/modules/spells/roguetown/necromancer.dm",
-      "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "code/modules/spells/spell_types/wizard/conjure/conjure_arcyne_ward.dm",
-      "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "code/modules/vampire_neu/coven_action.dm",
+      "path": "code/modules/mob/mob.dm",
       "inSnapshot": false
     },
     {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3662.yml",
+      "state": "M",
+      "path": "code/modules/mob/mob_helpers.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/status_procs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/typing_indicator.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguejobs/artificer/contraptions.dm",
       "inSnapshot": true
     },
     {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3787.yml",
+      "state": "M",
+      "path": "code/modules/spells/spell_types/classunique/berserker/berserkrage.dm",
       "inSnapshot": true
     },
     {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3790.yml",
+      "state": "M",
+      "path": "code/modules/spells/spell_types/skills/invoked_single_target/learn.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/skills/invoked_single_target/refocusstudies.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/skills/invoked_single_target/teach.dm",
       "inSnapshot": true
     },
     {
       "state": "A",
-      "path": "html/changelogs/archive/2027-01.yml",
+      "path": "html/changelogs/AutoChangeLog-pr-3610.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3655.yml",
+      "inSnapshot": true
+    },
+    {
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3688.yml",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "modular/Neu_Food/code/NeuFood.dm",
+      "path": "modular_azurepeak/_customization_trait.dm",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "modular/Neu_Food/code/expansion/interactions.dm",
+      "path": "modular_azurepeak/code/game/objects/items/bmbstrap.dm",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "modular_azurepeak/code/game/objects/items/ritualcircles.dm",
+      "path": "modular_azurepeak/code/game/objects/items/hurlstrap.dm",
       "inSnapshot": true
     },
     {
       "state": "M",
-      "path": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm",
+      "path": "modular_azurepeak/code/game/objects/items/quiver.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/code/game/objects/items/scabbard.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/code/game/objects/items/surgery_bag.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/virtues/combat.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "roguetown.dme",
       "inSnapshot": true
     }
   ],
   "outsideSnapshot": [
+    {
+      "state": "M",
+      "path": "_maps/map_files/dun_world/dun_world.dmm",
+      "inSnapshot": false
+    },
     {
       "state": "M",
       "path": "_maps/map_files/rockhill/rockhill.dmm",
@@ -216,67 +681,117 @@
     },
     {
       "state": "M",
-      "path": "code/_globalvars/special_traits.dm",
+      "path": "code/_globalvars/traits.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/datums/components/armour_filtering.dm",
+      "path": "code/_onclick/click.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/datums/components/vitae_blood.dm",
+      "path": "code/_onclick/hud/mouseover.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/datums/components/blind_senses.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "A",
+      "path": "code/datums/components/blind_senses_touch.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/antagonists/roguetown/villain/dreamwalker.dm",
+      "path": "code/datums/components/skill_blessed.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/antagonists/roguetown/villain/gnoll/gnoll.dm",
+      "path": "code/datums/sleep_adv/sleep_adv.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/antagonists/roguetown/villain/zombie/zombie_disease.dm",
+      "path": "code/game/say.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/antagonists/roguetown/villain/zombie/zombie_wound_infection.dm",
+      "path": "code/game/sound.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/client/preferences.dm",
+      "path": "code/modules/antagonists/roguetown/villain/lich.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/mob/living/blood.dm",
+      "path": "code/modules/antagonists/roguetown/villain/unbound_deathknight.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/mob/living/carbon/human/species_types/furry/harpy.dm",
+      "path": "code/modules/mob/living/carbon/carbon.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/wildshape_transformation.dm",
+      "path": "code/modules/mob/living/carbon/human/human_helpers.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/mob/living/carbon/life.dm",
+      "path": "code/modules/mob/living/carbon/human/npc/dwarfskeleton.dm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/vampire_neu/coven_action.dm",
+      "path": "code/modules/mob/living/carbon/human/npc/goblin.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/npc/skeleton/skeleton.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/npc/skeleton/skeleton_bogguard.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/npc/soldiers/bog_deserters.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/skeletonize.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/mob.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/mob_helpers.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/status_procs.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/typing_indicator.dm",
       "inSnapshot": false
     }
   ]

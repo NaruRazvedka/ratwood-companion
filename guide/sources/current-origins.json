@@ -654,7 +654,7 @@
    "how": "Comes inside",
    "owner": "/obj/item/quiver/bolt/heavy/silver",
    "title": "heavy bolt pouch",
-   "source": "modular_azurepeak/code/game/objects/items/quiver.dm#L514"
+   "source": "modular_azurepeak/code/game/objects/items/quiver.dm#L518"
   }
  ],
  "/obj/item/ammo_casing/caseless/rogue/heavy_bolt/stake": [
@@ -662,7 +662,7 @@
    "how": "Comes inside",
    "owner": "/obj/item/quiver/bolt/heavy/stake",
    "title": "heavy bolt pouch",
-   "source": "modular_azurepeak/code/game/objects/items/quiver.dm#L521"
+   "source": "modular_azurepeak/code/game/objects/items/quiver.dm#L525"
   }
  ],
  "/obj/item/ammo_casing/caseless/rogue/heavy_bolt/stake_silver": [
@@ -670,7 +670,7 @@
    "how": "Comes inside",
    "owner": "/obj/item/quiver/bolt/heavy/stake_silver",
    "title": "heavy bolt pouch",
-   "source": "modular_azurepeak/code/game/objects/items/quiver.dm#L528"
+   "source": "modular_azurepeak/code/game/objects/items/quiver.dm#L532"
   }
  ],
  "/obj/item/ammo_casing/caseless/rogue/heavy_bolt/tempest": [
@@ -923,7 +923,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/bandit/iconoclast",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/Iconoclast.dm#L125",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/Iconoclast.dm#L123",
    "roles": [
     "/datum/advclass/iconoclast"
    ]
@@ -1162,7 +1162,7 @@
    "how": "Starting choice for",
    "owner": "/datum/advclass/acolyte",
    "title": "Acolyte",
-   "source": "code/modules/jobs/job_types/roguetown/church/monk.dm#L139",
+   "source": "code/modules/jobs/job_types/roguetown/church/monk.dm#L142",
    "roles": [
     "/datum/advclass/acolyte"
    ]
@@ -1706,7 +1706,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L205",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L206",
    "roles": [
     "/datum/advclass/foreigner/bronzeclad"
    ]
@@ -2379,7 +2379,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/monk/basic",
    "title": "Acolyte",
-   "source": "code/modules/jobs/job_types/roguetown/church/monk.dm#L206",
+   "source": "code/modules/jobs/job_types/roguetown/church/monk.dm#L209",
    "roles": [
     "/datum/advclass/acolyte"
    ]
@@ -2451,7 +2451,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/monk/basic",
    "title": "Acolyte",
-   "source": "code/modules/jobs/job_types/roguetown/church/monk.dm#L214",
+   "source": "code/modules/jobs/job_types/roguetown/church/monk.dm#L217",
    "roles": [
     "/datum/advclass/acolyte"
    ]
@@ -2627,7 +2627,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/barbarian",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L343",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L357",
    "roles": [
     "/datum/advclass/sfighter/barbarian"
    ]
@@ -2636,7 +2636,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/adventurer/amazon",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L737",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L751",
    "roles": [
     "/datum/advclass/sfighter/amazon"
    ]
@@ -2646,6 +2646,38 @@
    "owner": "/datum/loadout_item/shoulderpad_leatherlight",
    "title": "Light leather spaulders",
    "source": "modular_azurepeak/code/datums/loadout.dm#L1427"
+  }
+ ],
+ "/obj/item/clothing/cloak/wardencloak": [
+  {
+   "how": "Found on",
+   "owner": "/obj/structure/deadbody/warden",
+   "title": "dead warden",
+   "source": "code/game/objects/structures/roguetown/deadbodies.dm#L177"
+  },
+  {
+   "how": "Starting choice for",
+   "owner": "/datum/outfit/job/roguetown/baron_retainer/greyleaf",
+   "title": "",
+   "source": "code/modules/jobs/job_types/roguetown/garrison/retainer.dm#L222",
+   "roles": [
+    "/datum/advclass/baron_retainer/greyleaf"
+   ]
+  },
+  {
+   "how": "Starting choice for",
+   "owner": "/datum/outfit/job/roguetown/warden",
+   "title": "",
+   "source": "code/modules/jobs/job_types/roguetown/garrison/warden.dm#L46",
+   "roles": [
+    "/datum/job/roguetown/warden"
+   ]
+  },
+  {
+   "how": "Comes inside",
+   "owner": "/obj/structure/closet/crate/chest/steward/warden",
+   "title": "chest",
+   "source": "code/modules/roguetown/roguestock/crown_imports.dm#L85"
   }
  ],
  "/obj/item/clothing/gloves/roguetown/bandages/abboteer": [
@@ -2662,7 +2694,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/arbiter",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm#L133",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm#L134",
    "roles": [
     "/datum/advclass/puritan/arbiter"
    ]
@@ -2671,7 +2703,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/wretch/hereticmonk",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L720",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L719",
    "roles": [
     "/datum/advclass/wretch/heretic/monk"
    ]
@@ -2709,7 +2741,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/wretch/hereticmonk",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L722",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L721",
    "roles": [
     "/datum/advclass/wretch/heretic/monk"
    ]
@@ -2718,7 +2750,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/wretch/lunacyembracer",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/lunacyembracer.dm#L89",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/lunacyembracer.dm#L86",
    "roles": [
     "/datum/advclass/wretch/lunacyembracer"
    ]
@@ -2783,7 +2815,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/wretch/hereticmonk",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L704",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L703",
    "roles": [
     "/datum/advclass/wretch/heretic/monk"
    ]
@@ -2946,7 +2978,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/hand/blademaster",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L84",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L85",
    "roles": [
     "/datum/advclass/hand/blademaster"
    ]
@@ -2955,7 +2987,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/hand/advisor",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L261",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L262",
    "roles": [
     "/datum/advclass/hand/advisor"
    ]
@@ -3532,7 +3564,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/barbarian",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L295",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L307",
    "roles": [
     "/datum/advclass/sfighter/barbarian"
    ]
@@ -3543,7 +3575,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L180",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L181",
    "roles": [
     "/datum/advclass/foreigner/bronzeclad"
    ]
@@ -3553,6 +3585,26 @@
    "owner": "/mob/living/carbon/human/species/skeleton/dead/adventurer",
    "title": "adventurer",
    "source": "modular_helmsguard/code/modules/mobs/farm/skeleton_corpse.dm#L107"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/helmet/bascinet/antler": [
+  {
+   "how": "Starting choice for",
+   "owner": "/datum/outfit/job/roguetown/warden/ranger",
+   "title": "",
+   "source": "code/modules/jobs/job_types/roguetown/garrison/warden.dm#L123",
+   "roles": [
+    "/datum/advclass/warden/ranger"
+   ]
+  },
+  {
+   "how": "Starting choice for",
+   "owner": "/datum/outfit/job/roguetown/wardenmaster",
+   "title": "",
+   "source": "code/modules/jobs/job_types/roguetown/garrison/wardenmaster.dm#L34",
+   "roles": [
+    "/datum/job/roguetown/wardenmaster"
+   ]
   }
  ],
  "/obj/item/clothing/head/roguetown/helmet/bascinet/antler/melee": [
@@ -3712,7 +3764,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/wretch/hereticmonk",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L780",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L779",
    "roles": [
     "/datum/advclass/wretch/heretic/monk"
    ]
@@ -3723,7 +3775,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/ironclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L397",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L411",
    "roles": [
     "/datum/advclass/sfighter/ironclad"
    ]
@@ -3855,7 +3907,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/mhunter",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L670",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L684",
    "roles": [
     "/datum/advclass/sfighter/mhunter"
    ]
@@ -3948,7 +4000,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/wretch/berserker",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/berserker.dm#L153",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/berserker.dm#L147",
    "roles": [
     "/datum/advclass/wretch/berserker"
    ]
@@ -3959,7 +4011,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/mhunter",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L668",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L682",
    "roles": [
     "/datum/advclass/sfighter/mhunter"
    ]
@@ -4223,7 +4275,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/mhunter",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L629",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L643",
    "roles": [
     "/datum/advclass/sfighter/mhunter"
    ]
@@ -4334,6 +4386,41 @@
    "owner": "/datum/loadout_item/shroudscarlet",
    "title": "Tabard's Shroud, Scarlet",
    "source": "modular_azurepeak/code/datums/loadout.dm#L586"
+  }
+ ],
+ "/obj/item/clothing/head/roguetown/roguehood/warden": [
+  {
+   "how": "Found on",
+   "owner": "/obj/structure/deadbody/warden",
+   "title": "dead warden",
+   "source": "code/game/objects/structures/roguetown/deadbodies.dm#L186"
+  },
+  {
+   "how": "Starting choice for",
+   "owner": "/datum/outfit/job/roguetown/baron_retainer/greyleaf",
+   "title": "",
+   "source": "code/modules/jobs/job_types/roguetown/garrison/retainer.dm#L221",
+   "roles": [
+    "/datum/advclass/baron_retainer/greyleaf"
+   ]
+  },
+  {
+   "how": "Starting choice for",
+   "owner": "/datum/outfit/job/roguetown/warden/ranger",
+   "title": "",
+   "source": "code/modules/jobs/job_types/roguetown/garrison/warden.dm#L135",
+   "roles": [
+    "/datum/advclass/warden/ranger"
+   ]
+  },
+  {
+   "how": "Starting choice for",
+   "owner": "/datum/outfit/job/roguetown/warden/forester",
+   "title": "",
+   "source": "code/modules/jobs/job_types/roguetown/garrison/warden.dm#L233",
+   "roles": [
+    "/datum/advclass/warden/forester"
+   ]
   }
  ],
  "/obj/item/clothing/head/roguetown/roguehood/warden/antler": [
@@ -4787,7 +4874,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/hand/spymaster",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L154",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L155",
    "roles": [
     "/datum/advclass/hand/spymaster"
    ]
@@ -5200,7 +5287,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L236",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L237",
    "roles": [
     "/datum/advclass/foreigner/bronzeclad"
    ]
@@ -5211,7 +5298,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L228",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L229",
    "roles": [
     "/datum/advclass/foreigner/bronzeclad"
    ]
@@ -5382,7 +5469,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L230",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L231",
    "roles": [
     "/datum/advclass/foreigner/bronzeclad"
    ]
@@ -5715,7 +5802,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L238",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L239",
    "roles": [
     "/datum/advclass/foreigner/bronzeclad"
    ]
@@ -5726,7 +5813,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L240",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L241",
    "roles": [
     "/datum/advclass/foreigner/bronzeclad"
    ]
@@ -5737,7 +5824,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L234",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L235",
    "roles": [
     "/datum/advclass/foreigner/bronzeclad"
    ]
@@ -6050,7 +6137,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/barbarian",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L342",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L356",
    "roles": [
     "/datum/advclass/sfighter/barbarian"
    ]
@@ -6059,7 +6146,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/adventurer/amazon",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L906",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L920",
    "roles": [
     "/datum/advclass/sfighter/amazon"
    ]
@@ -6202,7 +6289,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/hand/spymaster",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L151",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L152",
    "roles": [
     "/datum/advclass/hand/spymaster"
    ]
@@ -6619,7 +6706,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/barbarian",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L319",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L333",
    "roles": [
     "/datum/advclass/sfighter/barbarian"
    ]
@@ -6630,7 +6717,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/barbarian",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L315",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L329",
    "roles": [
     "/datum/advclass/sfighter/barbarian"
    ]
@@ -6652,7 +6739,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L191",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L192",
    "roles": [
     "/datum/advclass/foreigner/bronzeclad"
    ]
@@ -6674,7 +6761,7 @@
    "how": "Chosen with the virtue",
    "owner": "/datum/virtue/combat/tough_hide",
    "title": "Natural Armor",
-   "source": "modular_azurepeak/virtues/combat.dm#L244"
+   "source": "modular_azurepeak/virtues/combat.dm#L249"
   }
  ],
  "/obj/item/clothing/suit/roguetown/armor/manual/resting/chest/barbarian": [
@@ -6682,7 +6769,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/barbarian",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L314",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L328",
    "roles": [
     "/datum/advclass/sfighter/barbarian"
    ]
@@ -6704,7 +6791,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L190",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L191",
    "roles": [
     "/datum/advclass/foreigner/bronzeclad"
    ]
@@ -6726,7 +6813,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/bandit/iconoclast",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/Iconoclast.dm#L84",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/antag/Iconoclast.dm#L82",
    "roles": [
     "/datum/advclass/iconoclast"
    ]
@@ -6979,7 +7066,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/hand/blademaster",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L88",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L89",
    "roles": [
     "/datum/advclass/hand/blademaster"
    ]
@@ -6990,7 +7077,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/hand/blademaster",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L90",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L91",
    "roles": [
     "/datum/advclass/hand/blademaster"
    ]
@@ -7701,7 +7788,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L183",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L184",
    "roles": [
     "/datum/advclass/foreigner/bronzeclad"
    ]
@@ -7848,7 +7935,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L189",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L190",
    "roles": [
     "/datum/advclass/foreigner/bronzeclad"
    ]
@@ -7966,7 +8053,7 @@
    "how": "Comes from",
    "owner": "/obj/item/customlock",
    "title": "unfinished lock",
-   "source": "code/game/objects/items/rogueitems/keys.dm#L953"
+   "source": "code/game/objects/items/rogueitems/keys.dm#L959"
   }
  ],
  "/obj/item/dice/d00": [
@@ -8132,7 +8219,7 @@
    "how": "Comes inside",
    "owner": "/obj/item/storage/roguebag/food",
    "title": "sack",
-   "source": "code/game/objects/items/rogueitems/bags.dm#L101"
+   "source": "code/game/objects/items/rogueitems/bags.dm#L104"
   },
   {
    "how": "Starting choice for",
@@ -8251,7 +8338,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L150",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L151",
    "roles": [
     "/datum/advclass/foreigner/bronzeclad"
    ]
@@ -8308,7 +8395,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/inspector",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L115",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L116",
    "roles": [
     "/datum/advclass/puritan/inspector"
    ]
@@ -8327,7 +8414,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/inspector",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L110",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L111",
    "roles": [
     "/datum/advclass/puritan/inspector"
    ]
@@ -8467,13 +8554,13 @@
    "how": "Smelted from",
    "owner": "/obj/item/rogueweapon/spear/ancient",
    "title": "ancient spear",
-   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L429"
+   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L543"
   },
   {
    "how": "Smelted from",
    "owner": "/obj/item/rogueweapon/halberd/bardiche/ancient",
    "title": "ancient bardiche",
-   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L928"
+   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1042"
   },
   {
    "how": "Smelted from",
@@ -8757,37 +8844,37 @@
    "how": "Smelted from",
    "owner": "/obj/item/rogueweapon/fishspear/depthseek",
    "title": "blessed depthseeker",
-   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L733"
+   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L847"
   },
   {
    "how": "Smelted from",
    "owner": "/obj/item/rogueweapon/halberd/blacksteel",
    "title": "blacksteel halberd",
-   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L975"
+   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1089"
   },
   {
    "how": "Smelted from",
    "owner": "/obj/item/rogueweapon/eaglebeak/blacksteel",
    "title": "blacksteel lucerne",
-   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1148"
+   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1262"
   },
   {
    "how": "Smelted from",
    "owner": "/obj/item/rogueweapon/woodstaff/quarterstaff/blacksteel",
    "title": "blacksteel quarterstaff",
-   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1387"
+   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1501"
   },
   {
    "how": "Smelted from",
    "owner": "/obj/item/rogueweapon/spear/blacksteel",
    "title": "blacksteel spear",
-   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1488"
+   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1602"
   },
   {
    "how": "Smelted from",
    "owner": "/obj/item/rogueweapon/halberd/capglaive",
    "title": "'Deliverer'",
-   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1593"
+   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1707"
   },
   {
    "how": "Smelted from",
@@ -9131,25 +9218,25 @@
    "how": "Smelted from",
    "owner": "/obj/item/rogueweapon/spear/psyspear",
    "title": "psydonic spear",
-   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L536"
+   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L650"
   },
   {
    "how": "Smelted from",
    "owner": "/obj/item/rogueweapon/halberd/psyhalberd",
    "title": "psydonic halberd",
-   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1067"
+   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1181"
   },
   {
    "how": "Smelted from",
    "owner": "/obj/item/rogueweapon/woodstaff/implement/greater/sojourner",
    "title": "sojourner staff",
-   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1334"
+   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1448"
   },
   {
    "how": "Smelted from",
    "owner": "/obj/item/rogueweapon/woodstaff/quarterstaff/psy",
    "title": "psydonic quarterstaff",
-   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1421"
+   "source": "code/game/objects/items/rogueweapons/melee/polearms/polearms.dm#L1535"
   },
   {
    "how": "Smelted from",
@@ -10905,7 +10992,7 @@
    "how": "Comes inside",
    "owner": "/obj/item/storage/roguebag/food",
    "title": "sack",
-   "source": "code/game/objects/items/rogueitems/bags.dm#L105"
+   "source": "code/game/objects/items/rogueitems/bags.dm#L108"
   },
   {
    "how": "Starting choice for",
@@ -10974,7 +11061,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/monk/basic",
    "title": "Acolyte",
-   "source": "code/modules/jobs/job_types/roguetown/church/monk.dm#L193",
+   "source": "code/modules/jobs/job_types/roguetown/church/monk.dm#L196",
    "roles": [
     "/datum/advclass/acolyte"
    ]
@@ -11330,7 +11417,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/inspector",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L111",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L112",
    "roles": [
     "/datum/advclass/puritan/inspector"
    ]
@@ -14844,7 +14931,7 @@
    "how": "Comes inside",
    "owner": "/obj/item/storage/roguebag/fetish",
    "title": "sack",
-   "source": "code/game/objects/items/rogueitems/bags.dm#L136"
+   "source": "code/game/objects/items/rogueitems/bags.dm#L139"
   }
  ],
  "/obj/item/reagent_containers/glass/bottle/brewing_bottle": [
@@ -14946,7 +15033,7 @@
    "how": "Comes inside",
    "owner": "/obj/item/storage/roguebag/food",
    "title": "sack",
-   "source": "code/game/objects/items/rogueitems/bags.dm#L100"
+   "source": "code/game/objects/items/rogueitems/bags.dm#L103"
   }
  ],
  "/obj/item/reagent_containers/glass/bottle/waterskin/timesoldier": [
@@ -15666,7 +15753,7 @@
    "how": "Comes from",
    "owner": "/obj/item/customblank",
    "title": "blank custom key",
-   "source": "code/game/objects/items/rogueitems/keys.dm#L908"
+   "source": "code/game/objects/items/rogueitems/keys.dm#L914"
   }
  ],
  "/obj/item/roguekey/dungeon": [
@@ -18209,7 +18296,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/ordinator",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm#L117",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm#L118",
    "roles": [
     "/datum/advclass/puritan/ordinator"
    ]
@@ -18261,7 +18348,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/ordinator",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm#L111",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm#L112",
    "roles": [
     "/datum/advclass/puritan/ordinator"
    ]
@@ -18288,7 +18375,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/barbarian",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L320",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L334",
    "roles": [
     "/datum/advclass/sfighter/barbarian"
    ]
@@ -18299,7 +18386,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/ordinator",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm#L104",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm#L105",
    "roles": [
     "/datum/advclass/puritan/ordinator"
    ]
@@ -18372,7 +18459,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/inspector",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L138",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L139",
    "roles": [
     "/datum/advclass/puritan/inspector"
    ]
@@ -18381,7 +18468,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/ordinator",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm#L127",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm#L128",
    "roles": [
     "/datum/advclass/puritan/ordinator"
    ]
@@ -18400,7 +18487,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/wretch/hereticmonk",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L702",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L701",
    "roles": [
     "/datum/advclass/wretch/heretic/monk"
    ]
@@ -18409,7 +18496,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/wretch/lunacyembracer",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/lunacyembracer.dm#L78",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/lunacyembracer.dm#L75",
    "roles": [
     "/datum/advclass/wretch/lunacyembracer"
    ]
@@ -18429,7 +18516,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/wretch/hereticmonk",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L698",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L697",
    "roles": [
     "/datum/advclass/wretch/heretic/monk"
    ]
@@ -18440,7 +18527,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/wretch/hereticmonk",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L696",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L695",
    "roles": [
     "/datum/advclass/wretch/heretic/monk"
    ]
@@ -18469,7 +18556,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/wretch/hereticmonk",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L789",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L788",
    "roles": [
     "/datum/advclass/wretch/heretic/monk"
    ]
@@ -18488,7 +18575,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/mhunter",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L528",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L542",
    "roles": [
     "/datum/advclass/sfighter/mhunter"
    ]
@@ -18499,19 +18586,19 @@
    "how": "Comes from",
    "owner": "/obj/item/clothing/wrists/roguetown/bracers/arbiter",
    "title": "blacksteeled bracers",
-   "source": "code/modules/clothing/rogueclothes/wrists.dm#L610"
+   "source": "code/modules/clothing/rogueclothes/wrists.dm#L631"
   },
   {
    "how": "Comes from",
    "owner": "/obj/item/clothing/wrists/roguetown/bracers/sheathed",
    "title": "fluted bracers",
-   "source": "code/modules/clothing/rogueclothes/wrists.dm#L622"
+   "source": "code/modules/clothing/rogueclothes/wrists.dm#L643"
   },
   {
    "how": "Comes from",
    "owner": "/obj/item/clothing/wrists/roguetown/artificedbracers",
    "title": "bracers",
-   "source": "code/modules/clothing/rogueclothes/wrists.dm#L642"
+   "source": "code/modules/clothing/rogueclothes/wrists.dm#L663"
   }
  ],
  "/obj/item/rogueweapon/huntingknife/idagger/steel/matthios": [
@@ -18546,7 +18633,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/wretch/hereticmonk",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L781",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L780",
    "roles": [
     "/datum/advclass/wretch/heretic/monk"
    ]
@@ -18586,7 +18673,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/wretch/hereticmonk",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L785",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L784",
    "roles": [
     "/datum/advclass/wretch/heretic/monk"
    ]
@@ -18597,7 +18684,7 @@
    "how": "Chosen with the virtue",
    "owner": "/datum/virtue/combat/duelist",
    "title": "Duelist's Apprentice",
-   "source": "modular_azurepeak/virtues/combat.dm#L78"
+   "source": "modular_azurepeak/virtues/combat.dm#L79"
   }
  ],
  "/obj/item/rogueweapon/huntingknife/throwingknife/aetherknife": [
@@ -18621,7 +18708,7 @@
    "how": "Comes inside",
    "owner": "/obj/item/storage/belt/rogue/leather/knifebelt/black/kazengun",
    "title": "tossblade belt",
-   "source": "code/modules/clothing/rogueclothes/storage/storage.dm#L571"
+   "source": "code/modules/clothing/rogueclothes/storage/storage.dm#L589"
   }
  ],
  "/obj/item/rogueweapon/huntingknife/throwingknife/psydon": [
@@ -18629,7 +18716,7 @@
    "how": "Comes inside",
    "owner": "/obj/item/storage/belt/rogue/leather/knifebelt/black/psydon",
    "title": "tossblade belt",
-   "source": "code/modules/clothing/rogueclothes/storage/storage.dm#L564"
+   "source": "code/modules/clothing/rogueclothes/storage/storage.dm#L582"
   }
  ],
  "/obj/item/rogueweapon/katar/drakkyrmaw": [
@@ -18730,7 +18817,7 @@
    "how": "Starting choice for",
    "owner": "/datum/advclass/puritan/arbiter",
    "title": "Arbiter",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm#L53",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm#L54",
    "roles": [
     "/datum/advclass/puritan/arbiter"
    ]
@@ -18815,7 +18902,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/manorguard/gormless",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/gormless.dm#L48",
+   "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/gormless.dm#L49",
    "roles": [
     "/datum/advclass/manorguard/gormless"
    ]
@@ -18833,7 +18920,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/watchcaptain/watchcaptain",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/watchcaptain.dm#L105",
+   "source": "code/modules/jobs/job_types/roguetown/garrison/watchcaptain.dm#L106",
    "roles": [
     "/datum/advclass/watchcaptain/watchcaptain"
    ]
@@ -18934,7 +19021,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/mhunter",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L541",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L555",
    "roles": [
     "/datum/advclass/sfighter/mhunter"
    ]
@@ -18963,7 +19050,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/mhunter",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L564",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L578",
    "roles": [
     "/datum/advclass/sfighter/mhunter"
    ]
@@ -19012,7 +19099,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/hand/advisor",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L259",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L260",
    "roles": [
     "/datum/advclass/hand/advisor"
    ]
@@ -19061,7 +19148,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/ordinator",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm#L113",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/ordinator.dm#L114",
    "roles": [
     "/datum/advclass/puritan/ordinator"
    ]
@@ -19100,7 +19187,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/monk/basic",
    "title": "Acolyte",
-   "source": "code/modules/jobs/job_types/roguetown/church/monk.dm#L192",
+   "source": "code/modules/jobs/job_types/roguetown/church/monk.dm#L195",
    "roles": [
     "/datum/advclass/acolyte"
    ]
@@ -19232,7 +19319,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/barbarian",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L286",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L298",
    "roles": [
     "/datum/advclass/sfighter/barbarian"
    ]
@@ -19254,7 +19341,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/manorguard/standard_bearer",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/standard_bearer.dm#L56",
+   "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/standard_bearer.dm#L57",
    "roles": [
     "/datum/advclass/manorguard/standard_bearer"
    ]
@@ -19274,7 +19361,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/manorguard/standard_bearer",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/standard_bearer.dm#L58",
+   "source": "code/modules/jobs/job_types/roguetown/garrison/manorguard/standard_bearer.dm#L59",
    "roles": [
     "/datum/advclass/manorguard/standard_bearer"
    ]
@@ -19433,13 +19520,13 @@
    "how": "Comes inside",
    "owner": "/obj/item/storage/belt/rogue/surgery_bag",
    "title": "surgeon's bag",
-   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L24"
+   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L26"
   },
   {
    "how": "Comes inside",
    "owner": "/obj/item/storage/belt/rogue/surgery_bag/full/physician",
    "title": "surgeon's bag",
-   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L40"
+   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L42"
   }
  ],
  "/obj/item/rogueweapon/surgery/cautery": [
@@ -19447,13 +19534,13 @@
    "how": "Comes inside",
    "owner": "/obj/item/storage/belt/rogue/surgery_bag",
    "title": "surgeon's bag",
-   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L25"
+   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L27"
   },
   {
    "how": "Comes inside",
    "owner": "/obj/item/storage/belt/rogue/surgery_bag/full/physician",
    "title": "surgeon's bag",
-   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L41"
+   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L43"
   }
  ],
  "/obj/item/rogueweapon/surgery/cautery/branding/crude": [
@@ -19461,7 +19548,7 @@
    "how": "Comes inside",
    "owner": "/obj/item/storage/roguebag/fetish",
    "title": "sack",
-   "source": "code/game/objects/items/rogueitems/bags.dm#L141"
+   "source": "code/game/objects/items/rogueitems/bags.dm#L144"
   },
   {
    "how": "Character loadout",
@@ -19475,44 +19562,16 @@
    "how": "Comes inside",
    "owner": "/obj/item/storage/belt/rogue/surgery_bag",
    "title": "surgeon's bag",
-   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L26"
+   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L28"
   },
   {
    "how": "Comes inside",
    "owner": "/obj/item/storage/belt/rogue/surgery_bag/full/physician",
    "title": "surgeon's bag",
-   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L43"
+   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L45"
   }
  ],
  "/obj/item/rogueweapon/surgery/hemostat/first": [
-  {
-   "how": "Comes inside",
-   "owner": "/obj/item/storage/belt/rogue/surgery_bag",
-   "title": "surgeon's bag",
-   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L19"
-  },
-  {
-   "how": "Comes inside",
-   "owner": "/obj/item/storage/belt/rogue/surgery_bag/full/physician",
-   "title": "surgeon's bag",
-   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L35"
-  }
- ],
- "/obj/item/rogueweapon/surgery/hemostat/second": [
-  {
-   "how": "Comes inside",
-   "owner": "/obj/item/storage/belt/rogue/surgery_bag",
-   "title": "surgeon's bag",
-   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L20"
-  },
-  {
-   "how": "Comes inside",
-   "owner": "/obj/item/storage/belt/rogue/surgery_bag/full/physician",
-   "title": "surgeon's bag",
-   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L36"
-  }
- ],
- "/obj/item/rogueweapon/surgery/hemostat/third": [
   {
    "how": "Comes inside",
    "owner": "/obj/item/storage/belt/rogue/surgery_bag",
@@ -19526,7 +19585,7 @@
    "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L37"
   }
  ],
- "/obj/item/rogueweapon/surgery/retractor": [
+ "/obj/item/rogueweapon/surgery/hemostat/second": [
   {
    "how": "Comes inside",
    "owner": "/obj/item/storage/belt/rogue/surgery_bag",
@@ -19540,18 +19599,46 @@
    "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L38"
   }
  ],
- "/obj/item/rogueweapon/surgery/saw": [
+ "/obj/item/rogueweapon/surgery/hemostat/third": [
   {
    "how": "Comes inside",
    "owner": "/obj/item/storage/belt/rogue/surgery_bag",
    "title": "surgeon's bag",
-   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L18"
+   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L23"
   },
   {
    "how": "Comes inside",
    "owner": "/obj/item/storage/belt/rogue/surgery_bag/full/physician",
    "title": "surgeon's bag",
-   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L34"
+   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L39"
+  }
+ ],
+ "/obj/item/rogueweapon/surgery/retractor": [
+  {
+   "how": "Comes inside",
+   "owner": "/obj/item/storage/belt/rogue/surgery_bag",
+   "title": "surgeon's bag",
+   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L24"
+  },
+  {
+   "how": "Comes inside",
+   "owner": "/obj/item/storage/belt/rogue/surgery_bag/full/physician",
+   "title": "surgeon's bag",
+   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L40"
+  }
+ ],
+ "/obj/item/rogueweapon/surgery/saw": [
+  {
+   "how": "Comes inside",
+   "owner": "/obj/item/storage/belt/rogue/surgery_bag",
+   "title": "surgeon's bag",
+   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L20"
+  },
+  {
+   "how": "Comes inside",
+   "owner": "/obj/item/storage/belt/rogue/surgery_bag/full/physician",
+   "title": "surgeon's bag",
+   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L36"
   }
  ],
  "/obj/item/rogueweapon/surgery/scalpel": [
@@ -19559,13 +19646,13 @@
    "how": "Comes inside",
    "owner": "/obj/item/storage/belt/rogue/surgery_bag",
    "title": "surgeon's bag",
-   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L17"
+   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L19"
   },
   {
    "how": "Comes inside",
    "owner": "/obj/item/storage/belt/rogue/surgery_bag/full/physician",
    "title": "surgeon's bag",
-   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L33"
+   "source": "modular_azurepeak/code/game/objects/items/surgery_bag.dm#L35"
   }
  ],
  "/obj/item/rogueweapon/sword/arming/zizo": [
@@ -19634,7 +19721,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/fencerguy",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/grenzelhoft.dm#L110",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/grenzelhoft.dm#L111",
    "roles": [
     "/datum/advclass/foreigner/fencerguy"
    ]
@@ -19709,7 +19796,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/mhunter",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L563",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L577",
    "roles": [
     "/datum/advclass/sfighter/mhunter"
    ]
@@ -19770,7 +19857,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/wretch/hereticmonk",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L742",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/wretch/heretic.dm#L741",
    "roles": [
     "/datum/advclass/wretch/heretic/monk"
    ]
@@ -19808,7 +19895,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/hand/advisor",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L258",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L259",
    "roles": [
     "/datum/advclass/hand/advisor"
    ]
@@ -19848,7 +19935,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/inspector",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L150",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L151",
    "roles": [
     "/datum/advclass/puritan/inspector"
    ]
@@ -19859,7 +19946,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/inspector",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L144",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L145",
    "roles": [
     "/datum/advclass/puritan/inspector"
    ]
@@ -19922,7 +20009,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/mhunter",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L544",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L558",
    "roles": [
     "/datum/advclass/sfighter/mhunter"
    ]
@@ -19944,7 +20031,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/mhunter",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L540",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/warrior.dm#L554",
    "roles": [
     "/datum/advclass/sfighter/mhunter"
    ]
@@ -19961,7 +20048,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/arbiter",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm#L123",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/arbiter.dm#L124",
    "roles": [
     "/datum/advclass/puritan/arbiter"
    ]
@@ -19970,7 +20057,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/inspector",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L133",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L134",
    "roles": [
     "/datum/advclass/puritan/inspector"
    ]
@@ -20028,7 +20115,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/hand",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L36",
+   "source": "code/modules/jobs/job_types/roguetown/nobility/hand.dm#L37",
    "roles": [
     "/datum/job/roguetown/hand"
    ]
@@ -20359,7 +20446,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/adventurer/bronzeclad",
    "title": "",
-   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L193",
+   "source": "code/modules/jobs/job_types/roguetown/adventurer/types/combat/foreigner/thespian.dm#L194",
    "roles": [
     "/datum/advclass/foreigner/bronzeclad"
    ]
@@ -20486,7 +20573,7 @@
    "how": "Starting choice for",
    "owner": "/datum/outfit/job/roguetown/puritan/inspector",
    "title": "Inquisitor",
-   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L109",
+   "source": "code/modules/jobs/job_types/roguetown/Inquisition/puritanclasses/inspector.dm#L110",
    "roles": [
     "/datum/advclass/puritan/inspector"
    ]
