@@ -3257,7 +3257,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "modular/Neu_Food/code/expansion/interactions.dm#L372"
+    "source": "modular/Neu_Food/code/expansion/interactions.dm#L375"
    }
   },
   "/datum/reagent/rogueacid": {
@@ -8946,7 +8946,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/armor/manual.dm#L41"
+    "source": "code/modules/clothing/rogueclothes/armor/manual.dm#L42"
    }
   },
   "/obj/item/clothing/suit/roguetown/armor/plate/full/bronze": {
@@ -8968,7 +8968,7 @@
       "cond": true
      }
     ],
-    "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L771"
+    "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L775"
    }
   },
   "/obj/item/clothing/suit/roguetown/armor/plate/scale/inqcoat/armored": {
@@ -8984,7 +8984,7 @@
     "energy": [],
     "stamina": [],
     "stats": [],
-    "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L723"
+    "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L726"
    }
   },
   "/obj/item/clothing/suit/roguetown/shirt/robe/monk/holy": {
@@ -10404,6 +10404,11 @@
    "stats": {},
    "duration": "UTILITY_AOE_BUFF_DURATION",
    "source": "code/datums/status_effects/rogue/roguebuff.dm#L423"
+  },
+  "/datum/status_effect/buff/defense_chain": {
+   "stats": {},
+   "duration": "12",
+   "source": "code/datums/status_effects/rogue/roguebuff.dm#L2894"
   },
   "/datum/status_effect/buff/dendor_vigil": {
    "stats": {},

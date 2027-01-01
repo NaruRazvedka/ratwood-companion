@@ -1,52 +1,282 @@
 {
-  "from": "26d88d8df820551fc8878f8600afc9f0bdfdbef4",
-  "to": "e7286ebb58490ebeba77185ee02d57855976bca4",
+  "from": "e7286ebb58490ebeba77185ee02d57855976bca4",
+  "to": "76800e30236edc40bda8eb3071a8e7ced283d1d6",
   "changes": [
     {
       "state": "M",
-      "path": "code/game/objects/items/rogueweapons/melee/blunt.dm",
-      "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "code/modules/mob/living/carbon/human/update_icons.dm",
+      "path": "_maps/map_files/rockhill/rockhill.dmm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "code/modules/roguetown/roguejobs/tailor/dyer.dm",
+      "path": "code/__DEFINES/components.dm",
       "inSnapshot": true
     },
     {
-      "state": "A",
+      "state": "M",
+      "path": "code/__DEFINES/obj_flags.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/_globalvars/special_traits.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/components/armour_filtering.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/components/vitae_blood.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/status_effects/rogue/roguebuff.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/game/objects/items/rogueweapons/rmb_intents.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/dreamwalker.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/gnoll/gnoll.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/zombie/zombie_disease.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/zombie/zombie_wound_infection.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/blacksteel.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/gambeson.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/manual.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/plate.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/armor/regenerating.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/clothing/rogueclothes/rings.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/jobs/job_types/roguetown/mercenaries/classes/crocs.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/blood.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/harpy.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/roguetown/construct/constructm.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/wildshape_transformation.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/life.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/combat/dodge.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/combat/parry.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguecrafting/leather/leather_unique_recipes.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguemachine/bounty.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/roguetown/roguemachine/escrow.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/roguetown/necromancer.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/spells/spell_types/wizard/conjure/conjure_arcyne_ward.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "code/modules/vampire_neu/coven_action.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "D",
       "path": "html/changelogs/AutoChangeLog-pr-3662.yml",
       "inSnapshot": true
     },
     {
-      "state": "A",
+      "state": "D",
       "path": "html/changelogs/AutoChangeLog-pr-3787.yml",
       "inSnapshot": true
     },
     {
-      "state": "A",
+      "state": "D",
       "path": "html/changelogs/AutoChangeLog-pr-3790.yml",
       "inSnapshot": true
     },
     {
+      "state": "A",
+      "path": "html/changelogs/archive/2027-01.yml",
+      "inSnapshot": true
+    },
+    {
       "state": "M",
-      "path": "icons/roguetown/items/booksbaotha.dmi",
-      "inSnapshot": false
+      "path": "modular/Neu_Food/code/NeuFood.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular/Neu_Food/code/expansion/interactions.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/code/game/objects/items/ritualcircles.dm",
+      "inSnapshot": true
+    },
+    {
+      "state": "M",
+      "path": "modular_azurepeak/code/modules/spells/pantheon/inhumen/matthios.dm",
+      "inSnapshot": true
     }
   ],
   "outsideSnapshot": [
     {
       "state": "M",
-      "path": "code/modules/mob/living/carbon/human/update_icons.dm",
+      "path": "_maps/map_files/rockhill/rockhill.dmm",
       "inSnapshot": false
     },
     {
       "state": "M",
-      "path": "icons/roguetown/items/booksbaotha.dmi",
+      "path": "code/_globalvars/special_traits.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/components/armour_filtering.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/datums/components/vitae_blood.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/dreamwalker.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/gnoll/gnoll.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/zombie/zombie_disease.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/antagonists/roguetown/villain/zombie/zombie_wound_infection.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/client/preferences.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/blood.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/furry/harpy.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/human/species_types/wildshape/wildshape_transformation.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/mob/living/carbon/life.dm",
+      "inSnapshot": false
+    },
+    {
+      "state": "M",
+      "path": "code/modules/vampire_neu/coven_action.dm",
       "inSnapshot": false
     }
   ]

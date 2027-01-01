@@ -3,11 +3,15 @@
   "guide/tools/guides-content.cjs": {
    "reviewedAt": "d8af2777d21851387093783b345a0f6ffb5d7cb1",
    "files": [
+    "code/modules/mob/living/combat/dodge.dm",
+    "code/modules/mob/living/combat/parry.dm",
     "code/modules/roguetown/roguecrafting/ceramics.dm",
+    "code/modules/roguetown/roguecrafting/leather/leather_unique_recipes.dm",
     "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/armor.dm",
     "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/valuables.dm",
     "code/modules/roguetown/roguejobs/blacksmith/anvil_recipes/weapons.dm",
     "code/modules/roguetown/roguemachine/merchant/navigator.dm",
+    "modular/Neu_Food/code/NeuFood.dm",
     "modular/Neu_Food/code/cookware/pot.dm"
    ]
   },
@@ -20,7 +24,10 @@
   "guide/tools/special-items-content.cjs": {
    "reviewedAt": "5db141b32dfd2ec3fdddd808b48c30271b9bb6e6",
    "files": [
+    "code/datums/components/armour_filtering.dm",
+    "code/modules/antagonists/roguetown/villain/dreamwalker.dm",
     "code/modules/clothing/rogueclothes/mask.dm",
+    "code/modules/mob/living/carbon/life.dm",
     "modular_azurepeak/code/game/objects/items/ritualcircles.dm"
    ]
   },
@@ -28,6 +35,18 @@
    "reviewedAt": "5db141b32dfd2ec3fdddd808b48c30271b9bb6e6",
    "files": [
     "code/game/objects/items.dm"
+   ]
+  },
+  "guide/tools/characters-content.cjs": {
+   "reviewedAt": "e7286ebb58490ebeba77185ee02d57855976bca4",
+   "files": [
+    "code/modules/client/preferences.dm"
+   ]
+  },
+  "guide/tools/import-preparation-routes.py": {
+   "reviewedAt": "e7286ebb58490ebeba77185ee02d57855976bca4",
+   "files": [
+    "modular/Neu_Food/code/NeuFood.dm"
    ]
   }
  }

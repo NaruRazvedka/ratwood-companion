@@ -1,6 +1,6 @@
 {
- "revision": "e7286ebb58490ebeba77185ee02d57855976bca4",
- "entriesWithMapButton": 1389,
+ "revision": "76800e30236edc40bda8eb3071a8e7ced283d1d6",
+ "entriesWithMapButton": 1388,
  "withoutEntry": {
   "creature or NPC without an entry": [
    "dwarfskeleton — /mob/living/carbon/human/species/dwarfskeleton/ambush",
@@ -37,6 +37,7 @@
    "skeleton — /mob/living/carbon/human/species/skeleton/npc/rockhill",
    "skeleton — /mob/living/carbon/human/species/skeleton/npc/supereasy",
    "butterfly — /mob/living/simple_animal/butterfly",
+   "grenchensnacker — /mob/living/simple_animal/grenchensnacker",
    "goose — /mob/living/simple_animal/hostile/retaliate/goose",
    "saddled giant woolly chafer beetle — /mob/living/simple_animal/hostile/retaliate/rogue/beetle/tame/saddled",
    "earthen behemoth — /mob/living/simple_animal/hostile/retaliate/rogue/elemental/behemoth",
@@ -58,6 +59,7 @@
    "haunt — /mob/living/simple_animal/hostile/rogue/haunt",
    "black cat — /mob/living/simple_animal/pet/cat/rogue/black",
    "Boris — /mob/living/simple_animal/pet/cat/rogue/rat",
+   "Ripplefox — /mob/living/simple_animal/pet/familiar/ripplefox",
    "zizoconstruct — /mob/living/carbon/human/species/construct/metal/zizoconstruct",
    "zizoconstruct — /mob/living/carbon/human/species/construct/metal/zizoconstruct/ambush",
    "summoned — /mob/living/carbon/human/species/dwarfskeleton/ambush/knight/summoned",
@@ -72,7 +74,6 @@
    "skeleton — /mob/living/carbon/human/species/skeleton/npc/hardspread",
    "skeleton — /mob/living/carbon/human/species/skeleton/npc/mediumspread",
    "skeleton — /mob/living/carbon/human/species/skeleton/npc/no_equipment",
-   "grenchensnacker — /mob/living/simple_animal/grenchensnacker",
    "Baroness — /mob/living/simple_animal/hostile/boss/baroness",
    "Archlich — /mob/living/simple_animal/hostile/boss/lich",
    "gaseous mist — /mob/living/simple_animal/hostile/retaliate/gaseousform",
@@ -85,7 +86,6 @@
    "minor dream fiend — /mob/living/simple_animal/hostile/rogue/dreamfiend/unbound",
    "WEREWOLF — /mob/living/simple_animal/hostile/rogue/werewolf/f",
    "inn — /mob/living/simple_animal/pet/cat/inn",
-   "Ripplefox — /mob/living/simple_animal/pet/familiar/ripplefox",
    "Whisper Stoat — /mob/living/simple_animal/pet/familiar/whisper_stoat"
   ],
   "placeholder that becomes another item at round start": [

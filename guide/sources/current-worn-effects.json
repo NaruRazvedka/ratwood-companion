@@ -240,7 +240,7 @@
   "traits": [
    "TRAIT_MONK_ROBE"
   ],
-  "source": "code/modules/clothing/rogueclothes/armor/manual.dm#L41"
+  "source": "code/modules/clothing/rogueclothes/armor/manual.dm#L42"
  },
  "/obj/item/clothing/suit/roguetown/armor/plate/full/bronze": {
   "stats": {
@@ -248,7 +248,7 @@
    "Speed": -1
   },
   "traits": [],
-  "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L771"
+  "source": "code/modules/clothing/rogueclothes/armor/plate.dm#L775"
  },
  "/obj/item/clothing/suit/roguetown/shirt/robe/monk/holy": {
   "stats": {},
