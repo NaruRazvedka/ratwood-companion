@@ -2,7 +2,7 @@
 // Player guides, written against the Ratwood 2.0 revision below. Each section explains a workflow;
 // exact recipes stay on their item entries, linked by title in `links`. Re-check these against the
 // source whenever the pinned revision changes (see `revision`).
-const revision='444116b2e247d83aac455003883525baac7d844d';
+const revision='57079334cf4d67846daea09d8b462a8cf3897516';
 const src=path=>({title:'Ratwood 2.0 · '+path.split('/').pop(),url:`https://github.com/Rotwood-Vale/Ratwood-2.0/blob/${revision}/${path}`});
 
 const guides={

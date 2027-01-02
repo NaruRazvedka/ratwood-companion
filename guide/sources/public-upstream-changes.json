@@ -1,38 +1,17 @@
 {
-  "from": "e266cf3fd9e67be51cb291c10268049cefed3147",
-  "to": "444116b2e247d83aac455003883525baac7d844d",
+  "from": "444116b2e247d83aac455003883525baac7d844d",
+  "to": "57079334cf4d67846daea09d8b462a8cf3897516",
   "changes": [
     {
       "state": "M",
-      "path": "code/_onclick/hud/mouseover.dm",
-      "inSnapshot": false
-    },
-    {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3610.yml",
+      "path": "code/game/objects/items/rogueitems/instruments.dm",
       "inSnapshot": true
     },
     {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3655.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "D",
-      "path": "html/changelogs/AutoChangeLog-pr-3688.yml",
-      "inSnapshot": true
-    },
-    {
-      "state": "M",
-      "path": "html/changelogs/archive/2027-01.yml",
+      "state": "A",
+      "path": "html/changelogs/AutoChangeLog-pr-3805.yml",
       "inSnapshot": true
     }
   ],
-  "outsideSnapshot": [
-    {
-      "state": "M",
-      "path": "code/_onclick/hud/mouseover.dm",
-      "inSnapshot": false
-    }
-  ]
+  "outsideSnapshot": []
 }

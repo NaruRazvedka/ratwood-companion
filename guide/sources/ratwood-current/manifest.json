@@ -1,6 +1,6 @@
 {
   "repository": "Rotwood-Vale/Ratwood-2.0",
-  "revision": "444116b2e247d83aac455003883525baac7d844d",
+  "revision": "57079334cf4d67846daea09d8b462a8cf3897516",
   "reviewed": "2027-01-02",
   "files": [
     {
@@ -1673,7 +1673,7 @@
     },
     {
       "path": "code/game/objects/items/rogueitems/instruments.dm",
-      "sha256": "48ee305e514d685251e321b11eecea0251037f4c8918dfc37cc53fded67774df"
+      "sha256": "a4de58d4589e06509a492428a19ad24ce50d1e53babd9ebac664e058f549e42d"
     },
     {
       "path": "code/game/objects/items/rogueitems/keyrings.dm",
@@ -7192,6 +7192,10 @@
       "sha256": "95c7940e5916d853c3f3f3f65775e6980db328e39244d29c5d7e0482f436e400"
     },
     {
+      "path": "html/changelogs/AutoChangeLog-pr-3805.yml",
+      "sha256": "28d620d9ffa111424c6be6be02a1a52a9022a15691402b06e1b27f95f807d81e"
+    },
+    {
       "path": "html/changelogs/archive/2015-04.yml",
       "sha256": "da81df9c4e58b0ebebcab9ed0f81e0a19708efdb644d9ea87eb6a1a4d4118ede"
     },
@@ -9067,15 +9071,13 @@
     }
   ],
   "changes": {
-    "previousRevision": "e266cf3fd9e67be51cb291c10268049cefed3147",
-    "added": [],
-    "removed": [
-      "html/changelogs/AutoChangeLog-pr-3610.yml",
-      "html/changelogs/AutoChangeLog-pr-3655.yml",
-      "html/changelogs/AutoChangeLog-pr-3688.yml"
+    "previousRevision": "444116b2e247d83aac455003883525baac7d844d",
+    "added": [
+      "html/changelogs/AutoChangeLog-pr-3805.yml"
     ],
+    "removed": [],
     "changed": [
-      "html/changelogs/archive/2027-01.yml"
+      "code/game/objects/items/rogueitems/instruments.dm"
     ]
   }
 }
